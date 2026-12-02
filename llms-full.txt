@@ -186,7 +186,7 @@ Según el T&C, puede pasar que el wagering no avance como esperabas **y** que ad
 1. **Elegibilidad y opt-in** del bono (si aplica).
 2. **Max bet** mientras haya bono/WR.
 3. **Tabla de contribución** y lista de juegos excluidos.
-4. **Qué se anula** si incumples (bono, ganancias, ambas), según el T&C. No siempre pasa.
+4. **Qué se anula** si incumples (bono, ganancias, ambas), según el T&C, aunque no siempre.
 5. **Timezone** de vencimiento del WR. El método de lectura está en [cómo leer una promo](https://www.planetaruleta.com/guias/como-leer-una-promo-casino/).
 
 No reabrimos aquí el ABC de Declarado, [wagering](https://www.planetaruleta.com/faq/#wagering) y D+B del FAQ; esto es la capa max bet y contribución encima de eso.

@@ -632,7 +632,7 @@ FICHAS = {
                 "id": "lobby-rainbet-gates-olympus-40k-2026-09-30",
                 "date": "2026-09-30",
                 "when": "30 SEP 2026 · Lobby",
-                "title": "Gates of Olympus 2500: torneo $40K de multiplicadores, no jackpot por caer",
+                "title": "Gates of Olympus 2500: torneo $40K (multiplicadores, no jackpot por caer)",
                 "line": "Promo oficial verificado el 30 SEP 2026. Pozo publicado 40.000 USD, 100 lugares. No es el Daily Race ni el chip de welcome.",
             },
             {
