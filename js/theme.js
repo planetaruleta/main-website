@@ -10,6 +10,7 @@
     try { var v = localStorage.getItem(KEY); return v === "paper" || v === "navy" ? v : null; } catch (e) { return null; }
   }
   function device() {
+    if (root.getAttribute("data-pr-follow") === "off") return "navy";
     try { return matchMedia("(prefers-color-scheme: light)").matches ? "paper" : "navy"; } catch (e) { return "navy"; }
   }
   function apply(theme) {

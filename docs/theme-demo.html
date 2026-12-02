@@ -4,17 +4,17 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark light" />
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1520" />
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f0e7" />
+<meta name="theme-color" content="#0b1520" />
 <title>Theme demo (not published: docs/ is excluded in _config.yml)</title>
 <script>
 (function () {
-  var follow = true, theme = null;
+  var follow = false, theme = null;
   try { theme = localStorage.getItem("pr-theme"); } catch (e) {}
   if (theme !== "paper" && theme !== "navy") {
     theme = "navy";
     try { if (follow && matchMedia("(prefers-color-scheme: light)").matches) theme = "paper"; } catch (e) {}
   }
+  if (!follow) document.documentElement.setAttribute("data-pr-follow", "off");
   document.documentElement.setAttribute("data-theme", theme);
 })();
 </script>

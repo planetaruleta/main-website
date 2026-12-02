@@ -1,5 +1,5 @@
 /* Planeta Ruleta theme tokens: navy and paper.
-   Not loaded by any page yet. Pages opt in when they are migrated (see docs/theme.md).
+   Pages opt in when they are migrated.
    Tokens are prefixed --pr- so they never clash with page variables (--ink means
    different things in guias and mesa). */
 
@@ -29,9 +29,9 @@
   --pr-mark-ink: #ebe6da;
 }
 
-/* Paper. Link and muted text are a little darker than in the approved mockups so
-   they reach 4.5:1 on all three tinted frames (mockup values gave 3.9 to 4.0 for
-   links and 4.4 for muted text on the third frame). */
+/* Paper. Link and muted text are a little darker than #a2551f and #586270, which gave
+   3.9 to 4.0:1 (links) and 4.4:1 (muted text) on the tinted frames, so these values
+   reach 4.5:1 on all three. */
 :root[data-theme="paper"] {
   color-scheme: light;
   --pr-bg: #f4f0e7;
@@ -43,23 +43,6 @@
   --pr-frame-2: #d2e1dc;
   --pr-frame-3: #efd5c1;
   --pr-mark-ink: #0b1520;
-}
-
-/* No JavaScript, no saved choice: follow the device. Browsers only report light or
-   dark, so a device with no preference reports light and gets paper here. */
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme]) {
-    color-scheme: light;
-    --pr-bg: #f4f0e7;
-    --pr-ink: #0b1520;
-    --pr-muted: #505a68;
-    --pr-link: #8f4a19;
-    --pr-line: #d9d2c3;
-    --pr-frame-1: #e6dcc6;
-    --pr-frame-2: #d2e1dc;
-    --pr-frame-3: #efd5c1;
-    --pr-mark-ink: #0b1520;
-  }
 }
 
 /* Saturn mark: assets/saturn-exact.png is opaque, so it cannot sit on paper.
