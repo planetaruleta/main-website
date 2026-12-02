@@ -1,5 +1,5 @@
 /**
- * Planeta Ruleta — soft canal CTA href.
+ * Planeta Ruleta: soft canal CTA href.
  * Reads window.SITE_CTA_TG_URL from config.js and points a[data-site-cta-tg]
  * at it. Static HTML already links https://t.me/planetaruleta so the path
  * exists without JS. Only https://t.me/ and https://telegram.me/ are applied.

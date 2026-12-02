@@ -1,5 +1,5 @@
 /**
- * Planeta Ruleta — GA4 (page_view), Telegram CTA clicks, outbound clicks.
+ * Planeta Ruleta: GA4 (page_view), Telegram CTA clicks, outbound clicks.
  * Reads window.PR_GA_MEASUREMENT_ID / PR_GOOGLE_SITE_VERIFICATION from config.js.
  * No marketing pixels. No PII in events. Does not add affiliate or UTM params.
  *
@@ -9,7 +9,7 @@
  *   t.me / telegram.me link, tagged or not; sent with beacon transport
  * - outbound_click (link_url, link_domain, optional link_context from data-link-context)
  *
- * Readable source. Public pages load /js/analytics.min.js — keep that file in sync.
+ * Readable source. Public pages load /js/analytics.min.js, so keep that file in sync.
  */
 (function () {
   "use strict";

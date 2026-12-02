@@ -131,7 +131,7 @@ def assert_matches_intel(items: list[dict]) -> None:
         extra = sorted(set(feed_by_id) - set(intel_by_id))
         raise SystemExit(
             "señales feed and intel pack diverged. "
-            f"missing from feed: {missing or '—'} extra in feed: {extra or '—'}"
+            f"missing from feed: {missing or 'none'} extra in feed: {extra or 'none'}"
         )
     for item_id, item in feed_by_id.items():
         intel_row = intel_by_id[item_id]
@@ -357,7 +357,7 @@ def render_jsonld(items: list[dict]) -> str:
                 "@type": "CollectionPage",
                 "@id": "https://www.planetaruleta.com/senales/#webpage",
                 "url": "https://www.planetaruleta.com/senales/",
-                "name": "Archivo de señales — Planeta Ruleta",
+                "name": "Archivo de señales | Planeta Ruleta",
                 "description": description,
                 "inLanguage": "es",
                 "dateModified": collection_fecha(items),
@@ -575,7 +575,7 @@ def main() -> int:
     listed = itemlist_rows(ordered)
     print(f"homepage ({HOME_LIMIT}): " + ", ".join(item["id"] for item in home_items))
     print(f"archive ({len(ordered)}): " + ", ".join(item["id"] for item in ordered))
-    print("expired (archive only): " + (", ".join(expired) if expired else "—"))
+    print("expired (archive only): " + (", ".join(expired) if expired else "none"))
     print(f"itemlist ({len(listed)}): " + ", ".join(item["id"] for item in listed))
     return 0
 

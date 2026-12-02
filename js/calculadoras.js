@@ -1,5 +1,5 @@
 /**
- * Planeta Ruleta — calculadoras (rakeback vs cashback, rollover de bono).
+ * Planeta Ruleta: calculadoras (rakeback vs cashback, rollover de bono).
  * Pure client-side math. No network calls, no storage, no analytics events
  * beyond the site's existing GA4 page_view. Numbers in and out use Spanish
  * format (coma decimal, punto de miles).
@@ -27,7 +27,7 @@
   }
 
   function formatNumero(n, dec) {
-    if (typeof n !== "number" || !isFinite(n)) return "—";
+    if (typeof n !== "number" || !isFinite(n)) return "No aplica";
     var d = typeof dec === "number" ? dec : 2;
     var neg = n < 0;
     var fixed = Math.abs(n).toFixed(d);
@@ -191,10 +191,10 @@
       var r = rolloverBono(p);
       pintar(scope, "requisito", formatNumero(r.requisito));
       pintar(scope, "apuesta", formatNumero(r.apuestaReal));
-      pintar(scope, "veces", isFinite(r.vecesBono) ? formatNumero(r.vecesBono, 1) + " veces el bono" : "—");
+      pintar(scope, "veces", isFinite(r.vecesBono) ? formatNumero(r.vecesBono, 1) + " veces el bono" : "No aplica");
       pintar(scope, "perdida", formatNumero(r.perdidaEsperada));
       pintar(scope, "valor", formatNumero(r.valorNeto));
-      pintar(scope, "equilibrio", isFinite(r.ventajaEquilibrioPct) ? formatNumero(r.ventajaEquilibrioPct) + " %" : "—");
+      pintar(scope, "equilibrio", isFinite(r.ventajaEquilibrioPct) ? formatNumero(r.ventajaEquilibrioPct) + " %" : "No aplica");
       var lectura;
       if (Math.abs(r.valorNeto) < 0.005) lectura = "Con estos datos, el valor esperado del bono es cero: lo que se espera perder al cumplir el rollover iguala al bono.";
       else if (r.valorNeto < 0) lectura = "Con estos datos, cumplir el rollover cuesta en promedio más que el bono: el valor esperado es negativo.";

@@ -1,5 +1,5 @@
 /**
- * Planeta Ruleta — public site config (safe to commit; no secrets).
+ * Planeta Ruleta: public site config (safe to commit; no secrets).
  *
  * 1. GA4: Admin → Data streams → your Web stream → Measurement ID (G-…).
  *    Real ID is set below. analytics.min.js will not load gtag.js for empty /

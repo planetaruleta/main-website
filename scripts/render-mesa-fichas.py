@@ -564,7 +564,7 @@ FICHAS = {
     "rainbet": {
         "name": "Rainbet",
         "h1": "Rainbet: ficha de la mesa",
-        "title": "Rainbet: licencia, KYC y welcome — ficha | Planeta Ruleta",
+        "title": "Rainbet: licencia, KYC y welcome (ficha) | Planeta Ruleta",
         "description": "Rainbet declara licencia de Anjouan y un welcome x40 o sin ese rollover. Sin puntaje. Una licencia offshore no es una licencia local de tu país. +18.",
         "modified": "2026-11-04",
         "lede": [
@@ -625,28 +625,28 @@ FICHAS = {
                 "id": "lobby-rainbet-daily-race-2026-10-03",
                 "date": "2026-10-03",
                 "when": "03 OCT 2026 · Lobby",
-                "title": "Daily Race 03 OCT: ventana de 24 h — race por volumen",
+                "title": "Daily Race 03 OCT: race por volumen en una ventana de 24 h",
                 "line": "Página daily-race verificada el 03 OCT 2026. Ventana distinta del 26 SEP. 200 lugares. Escalera de página 1 sin signo de moneda (#1=4000). No publicamos pozo total. No es el chip de bono de la mesa.",
             },
             {
                 "id": "lobby-rainbet-gates-olympus-40k-2026-09-30",
                 "date": "2026-09-30",
                 "when": "30 SEP 2026 · Lobby",
-                "title": "Gates of Olympus 2500: torneo $40K — multiplicadores, no jackpot por caer",
+                "title": "Gates of Olympus 2500: torneo $40K (multiplicadores, no jackpot por caer)",
                 "line": "Promo oficial verificado el 30 SEP 2026. Pozo publicado 40.000 USD, 100 lugares. No es el Daily Race ni el chip de welcome.",
             },
             {
                 "id": "lobby-rainbet-daily-race-2026-09-26",
                 "date": "2026-09-26",
                 "when": "26 SEP 2026 · Lobby",
-                "title": "Daily Race: ventana de 24 h — race por volumen",
+                "title": "Daily Race: race por volumen en una ventana de 24 h",
                 "line": "Página daily-race verificada el 26 SEP 2026. 200 lugares. No publicamos pozo total. No es el chip de bono de la mesa.",
             },
             {
                 "id": "bono-rainbet-x40-dual-2026-09-25",
                 "date": "2026-09-25",
                 "when": "25 SEP 2026 · Bono",
-                "title": "Dos caminos de welcome — x40 sobre D+B o unlock sin rollover",
+                "title": "Dos caminos de welcome: x40 sobre D+B o unlock sin rollover",
                 "line": "Homepage, fetch 25 SEP 2026. Este es el chip de la fila.",
             },
         ],
@@ -672,7 +672,7 @@ FICHAS = {
     "shuffle": {
         "name": "Shuffle",
         "h1": "Shuffle: ficha de la mesa",
-        "title": "Shuffle: licencia, KYC y rakeback — ficha | Planeta Ruleta",
+        "title": "Shuffle: licencia, KYC y rakeback (ficha) | Planeta Ruleta",
         "description": "Rakeback 5% del house edge (Bronze) y licencia Curaçao OGL/2024/1337/0628. Sin puntaje. Una licencia offshore no es una licencia local de tu país. +18.",
         "modified": "2026-11-04",
         "lede": [
@@ -729,7 +729,7 @@ FICHAS = {
                 "id": "bono-shuffle-level-up-approx-2026-10-02",
                 "date": "2026-10-02",
                 "when": "02 OCT 2026 · Bono",
-                "title": "Level Up ≠ solo rakeback — paquete aprox",
+                "title": "Level Up ≠ solo rakeback: paquete aprox",
                 "line": "Help y promo oficiales. Números aproximados en el escalón 1. No es el rakeback 5% HE. Peter QC PASS 02 OCT 2026.",
             },
             {
@@ -769,7 +769,7 @@ FICHAS = {
     "stake": {
         "name": "Stake",
         "h1": "Stake: ficha de la mesa",
-        "title": "Stake: licencia, KYC y rakeback — ficha | Planeta Ruleta",
+        "title": "Stake: licencia, KYC y rakeback (ficha) | Planeta Ruleta",
         "description": "Según sus Terms (§14.3, revisado 30 oct 2026), Stake.com no se puede usar desde Argentina, Colombia, México ni Perú. Licencia de Curazao. +18.",
         "modified": "2026-11-04",
         "lede": [
@@ -1013,7 +1013,7 @@ FICHAS = {
     "roobet": {
         "name": "Roobet",
         "h1": "Roobet: ficha de la mesa",
-        "title": "Roobet: licencia, KYC y rakeback — ficha | Planeta Ruleta",
+        "title": "Roobet: licencia, KYC y rakeback (ficha) | Planeta Ruleta",
         "description": "Instant rakeback y +10% por 24 h al registrarse. Licencia de Curaçao según sus términos. Una licencia offshore no es una licencia local de tu país. +18.",
         "modified": "2026-11-04",
         "lede": [
@@ -1081,7 +1081,7 @@ FICHAS = {
     "duelbits": {
         "name": "Duelbits",
         "h1": "Duelbits: ficha de la mesa",
-        "title": "Duelbits: licencia, KYC y métodos — ficha | Planeta Ruleta",
+        "title": "Duelbits: licencia, KYC y métodos (ficha) | Planeta Ruleta",
         "description": "Duelbits: licencia CGA OGL/2024/1507/0838. Sin puntaje. Una licencia offshore no es una licencia local de tu país. +18.",
         "modified": "2026-11-04",
         "published": "2026-10-24",
@@ -1392,7 +1392,7 @@ VISUAL = {
         "caveat_strong": "Pesos por CBU/CVU ≠ casino regulado en Argentina.",
         "caveat": "Offshore no es un casino regulado en tu país.",
         "chain": ["email", "datos", "ID", "domicilio"],
-        "big": "—",
+        "big": "Sin dato",
         "big_label": "sin ventana de horas citada",
         "kyc_note": "ID de gobierno antes del primer retiro.",
     },
@@ -1469,7 +1469,7 @@ VISUAL = {
         "caveat_strong": "Moneda local ≠ licencia local.",
         "caveat": "Offshore no es un casino regulado en tu país.",
         "chain": ["pasaporte", "DNI ambos lados", "licencia ambos lados"],
-        "big": "—",
+        "big": "Sin dato",
         "big_label": "cuándo lo exigen: no verificado",
         "kyc_note": "Foto y vigencia de al menos 3 meses. Fuente: help 24 ago 2026.",
     },
@@ -1488,7 +1488,7 @@ VISUAL = {
         "facts": [
             ("Welcome", "$2.5k", "tope · 30 días"),
             ("Rakeback", "10%", "HE · casino"),
-            ("Retiro", "—", "sin SLA en la fila"),
+            ("Retiro", "Sin dato", "sin SLA en la fila"),
             ("KYC", "L2", "ID + domicilio + face"),
         ],
         "bonus_sub": "Un paquete y un rakeback, no dos caminos para elegir. No hay un Nx publicado.",
@@ -1561,7 +1561,7 @@ VISUAL = {
         "facts": [
             ("Welcome", "+10%", "instant RB · 24 h"),
             ("Ritmo", "30 min", "reclamo · sin vencimiento"),
-            ("Retiro", "—", "sin dato en la fila"),
+            ("Retiro", "Sin dato", "sin dato en la fila"),
             ("KYC", "L2", "pasaporte, licencia o gobierno"),
         ],
         "bonus_sub": "Instant rakeback y un boost de 24 h. No es un match. No hay un Nx publicado.",

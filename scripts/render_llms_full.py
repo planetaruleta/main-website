@@ -52,7 +52,7 @@ INLINE_TAGS = {
 }
 HEADING_TAGS = {"h1", "h2", "h3", "h4"}
 
-HEADER = """# Planeta Ruleta — texto de las guías
+HEADER = """# Planeta Ruleta: texto de las guías
 
 > Copia en texto de las guías públicas de alfabetización. El wording es el de cada página. Este archivo no agrega cifras, licencias ni rankings. +18. No es consejo de apuesta ni un enlace de afiliado.
 
