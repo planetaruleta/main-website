@@ -687,10 +687,18 @@ def output_marks(rel: str, text: str) -> int:
     try:
         data = json.loads(text)  # decoded, so a mark written as a \u00ab escape is counted too
         if rel == "content/novedades.json":
-            return sum(_marks(_strings(it.get(k, ""))) for it in data.get("items", []) if isinstance(it, dict) for k in NOVEDADES_OUTPUT_KEYS)
+            items = data.get("items")  # no "items" list: the renderer cannot run, so count the file whole below
+            if isinstance(items, list):
+                return sum(_marks(str(it.get(k, ""))) for it in items if isinstance(it, dict) for k in NOVEDADES_OUTPUT_KEYS)  # str(): render_novedades prints str(value)
         return _marks(_strings(data))
     except (ValueError, AttributeError):
         return _marks(text)
+
+
+def decode_marks(text: str) -> str:
+    """Entity and \\uXXXX forms of a guillemet decoded, so a mark a reader sees is a mark counted."""
+    text = re.sub(r"\\u00(ab|bb)", lambda m: OPEN_GUILLEMET if m.group(1).lower() == "ab" else CLOSE_GUILLEMET, text, flags=re.I)
+    return html.unescape(text)
 
 
 def count_guillemets(root: Path, report: Report, enforce: bool):
@@ -704,6 +712,8 @@ def count_guillemets(root: Path, report: Report, enforce: bool):
         if f.suffix not in (".html", ".txt", ".xml", ".css", ".js", ".json", ".py", ".md"):
             continue
         text = f.read_text(encoding="utf-8", errors="replace")
+        if f.suffix in (".html", ".xml"):
+            text = decode_marks(text)  # &laquo; / &#171; / a \\u00ab inside JSON-LD render as a guillemet too
         n = output_marks(rel.as_posix(), text) if rel.parts[0] == "content" and f.suffix == ".json" else _marks(text)
         if n == 0:
             continue

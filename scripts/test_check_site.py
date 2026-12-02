@@ -383,6 +383,20 @@ class CheckSite(unittest.TestCase):
             self.s.write("content/novedades.json", json.dumps({"items": [item]}))
             self.assertTrue(self.guillemet_fails(), key)
 
+    def test_guillemets_entity_and_escape_forms_in_html_count(self):
+        """R-BB(4), R-AR(4)(e): &laquo;, &#171; and a \\u00ab inside JSON-LD render as a guillemet, so they count."""
+        for form in ("&laquo;x&raquo;", "&#171;x&#187;", "&#xAB;x&#xBB;", "\\u00abx\\u00bb"):
+            self.s.write("faq/index.html", f"<p>{form}</p>")
+            self.assertTrue(self.guillemet_fails(), form)
+
+    def test_guillemets_novedades_non_string_title_and_missing_items_count(self):
+        """R-BB(4): render_novedades prints str(value), so a mark in a dict key of a title counts; no "items" list counts whole."""
+        item = {"date": "2026-11-01", "title": {"\u00abk\u00bb": "v"}, "href": "/", "line": "L"}
+        self.s.write("content/novedades.json", json.dumps({"items": [item]}))
+        self.assertTrue(self.guillemet_fails())
+        self.s.write("content/novedades.json", json.dumps({"entries": [{"title": "\u00abx\u00bb"}]}))
+        self.assertTrue(self.guillemet_fails())
+
     def test_guillemets_intel_json_is_not_output(self):
         """R-BB(4): the intel pack is read only for an assert, so its marks do not fail the sweep gate."""
         self.s.write("content/intel/pack.json", json.dumps({"note": "\u00abx\u00bb"}))
