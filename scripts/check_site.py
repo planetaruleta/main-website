@@ -81,8 +81,9 @@ for _i, _m in enumerate(["enero", "febrero", "marzo", "abril", "mayo", "junio", 
 VISIBLE_RE = re.compile(r"^Revisado el (\d{1,2}) (" + "|".join(MONTHS_ES) + r") (\d{4})$")
 HEADER_RE = re.compile(r"(?i)^(revisad[oa]s?|actualizad[oa])\s+(?:el\s+)?(\d{1,2}\s+(?:de\s+)?[a-zñ]+\.?\s+(?:de\s+)?\d{4})")
 PAGE_TYPES = {"page", "feed"}
+FEED_PAGES = {"/senales/"}  # the only page whose date a generator writes (Peter, Q3); a new feed needs a ruling
 LLMS_KINDS = {"page", "stamps"}
-LLMS_DATE_RE = re.compile(r"(?i)\b(?:revisad[oa]s?|actualizad[oa]s?)\s+(?:el\s+)?(\d{1,2}\s+(?:de\s+)?[a-zñ]+\.?\s+(?:de\s+)?\d{4})")
+LLMS_DATE_RE = re.compile(r"(?i)\b\d{1,2}\s+(?:de\s+)?[a-zñ]{3,10}\.?\s+(?:de\s+)?\d{4}\b|\b\d{4}-\d{2}-\d{2}\b|\b\d{1,2}/\d{1,2}/\d{4}\b")
 LLMS_URL_RE = re.compile(r"\(" + re.escape(ORIGIN) + r"(/[^)\s]*)\)")
 ISO_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 BLOCK = {"p", "div", "li", "ul", "ol", "br", "h1", "h2", "h3", "h4", "h5", "h6", "tr", "td", "th", "table",
@@ -128,6 +129,15 @@ def parse_date(text: str) -> date | None:
             except ValueError:
                 return None
     return None
+
+
+def today_il() -> date:
+    """Today in Israel (the review day is an Israel day, rereads README); falls back to the machine date."""
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.now(ZoneInfo("Asia/Jerusalem")).date()
+    except Exception:  # noqa: BLE001
+        return date.today()
 
 
 def visible_line(d: date) -> str:
@@ -418,8 +428,9 @@ def check_feed_dates(page: Page, rec: dict, lastmod: str, today: date, report: R
     if len(marked) > 1:
         report.fail("dates", f"{path}: want at most one data-reviewed line, found {len(marked)}")
     for m in marked:
-        if norm(m["text"]) != visible_line(d):
-            report.fail("dates", f"{path}: visible line {norm(m['text'])!r} != {visible_line(d)!r}")
+        want = visible_line(d).replace("Revisado el", "Actualizado el", 1)
+        if norm(m["text"]) != want:
+            report.fail("dates", f"{path}: feed visible line {norm(m['text'])!r} != {want!r} (a feed is updated, not reviewed)")
         if m["time"] != [dm]:
             report.fail("dates", f"{path}: <time datetime> {m['time']} != [{dm!r}]")
 
@@ -447,6 +458,9 @@ def check_dates(page: Page, rec: dict, lastmod: str, today: date, report: Report
     if ptype not in PAGE_TYPES:
         report.fail("dates", f"{path}: unknown type {ptype!r} in pages.json (want one of {sorted(PAGE_TYPES)})")
         return
+    if ptype == "feed" and path not in FEED_PAGES:
+        report.fail("dates", f"{path}: type feed is allowed only for {sorted(FEED_PAGES)}; this page needs a logged re-read")
+        ptype = "page"
     if ptype == "feed":
         check_feed_dates(page, rec, lastmod, today, report, dms, dps, marked, header)
         return
@@ -501,7 +515,12 @@ def check_dates(page: Page, rec: dict, lastmod: str, today: date, report: Report
     if not logp or not reread.get("log_sha256"):
         report.fail("dates", f"{path}: reread needs log and log_sha256")
         return
-    lf = Path(logp) if Path(logp).is_absolute() else logs_root / logp
+    lf = logs_root / logp
+    try:
+        lf.resolve().relative_to(logs_root.resolve())
+    except ValueError:
+        report.fail("dates", f"{path}: re-read log {logp!r} is outside --logs-root; log is a path relative to the logs folder")
+        return
     if not lf.is_file():
         report.fail("dates", f"{path}: re-read log not found: {lf}")
         return
@@ -509,10 +528,15 @@ def check_dates(page: Page, rec: dict, lastmod: str, today: date, report: Report
         report.fail("dates", f"{path}: log sha256 {sha256_file(lf)[:8]} != recorded {reread['log_sha256'][:8]}")
     log_text = lf.read_text(encoding="utf-8", errors="replace")
     pm = re.search(r"(?im)^\W*page\W*[:：]\s*(\S+)", log_text)
-    if not pm or pm.group(1).strip("`*") != path:
+    if not pm:
         report.warn("dates", f"{path}: log has no 'Page: {path}' line")
-    if not re.search(r"(?im)^\W*scope\W*[:：].*whole[- ]page", log_text):
+    elif pm.group(1).strip("`*") != path:
+        report.fail("dates", f"{path}: log is for page {pm.group(1)!r}, not {path}")
+    sm = re.search(r"(?im)^\W*scope\W*[:：]\s*(.+)$", log_text)
+    if not sm:
         report.warn("dates", f"{path}: log has no 'Scope: whole page' line")
+    elif not re.match(r"(?i)\W*whole[- ]page\b", sm.group(1)):
+        report.fail("dates", f"{path}: log scope is {sm.group(1).strip()!r}; only a whole-page re-read moves a page date")
     m = re.search(r"(?im)^\W*(?:date|fecha)\W*[:：]\s*(.+)$", log_text)
     ld = parse_date(m.group(1)) if m else None
     if ld is None:
@@ -651,14 +675,25 @@ def count_guillemets(root: Path, report: Report, enforce: bool):
             report.fail("guillemets", f"{name}: {n} guillemet marks")
 
 
+def llms_date(text: str) -> date | None:
+    """Any date a reader could take as a review, capture or calculation date: D mes AAAA, ISO, D/M/AAAA."""
+    m = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(\d{4})", text)
+    if m:
+        try:
+            return date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+        except ValueError:
+            return None
+    return parse_date(text)
+
+
 def llms_dated_lines(root: Path) -> dict[str, list[str]] | None:
-    """{page path: sorted ISO dates} for each llms.txt line that carries a 'revisado/actualizado D mes AAAA'."""
+    """{page path: sorted ISO dates} for each llms.txt line that carries any date (revisado, recogido, capturada, ISO, D/M/AAAA)."""
     f = root / "llms.txt"
     if not f.is_file():
         return None
     out: dict[str, list[str]] = {}
     for n, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
-        dates = sorted({d.isoformat() for m in LLMS_DATE_RE.finditer(line) if (d := parse_date(m.group(1)))})
+        dates = sorted({d.isoformat() for m in LLMS_DATE_RE.finditer(line) if (d := llms_date(m.group(0)))})
         if not dates:
             continue
         u = LLMS_URL_RE.search(line)
@@ -773,7 +808,7 @@ def run(root: Path, args) -> Report:
     entries = sitemap_entries(root)
     check_sitemap(root, None, report, pages_json, entries)
     pages: dict[str, Page] = {}
-    today = date.fromisoformat(args.today) if args.today else date.today()
+    today = date.fromisoformat(args.today) if args.today else today_il()
     logs_root = Path(args.logs_root) if args.logs_root else root
     faq_total = 0
     for path, rec in sorted(pages_json["pages"].items()):

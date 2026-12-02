@@ -118,6 +118,7 @@ class CheckSite(unittest.TestCase):
 
     # ---- baseline
     def test_clean_site_passes(self):
+        """Baseline: a site that follows pages.json passes (R-BD(2) check sentence, nothing moved)."""
         r = self.s.run()
         self.assertEqual(r.fails, [])
 
@@ -172,6 +173,7 @@ class CheckSite(unittest.TestCase):
         self.s.write("guia/index.html", page_html("/guia/", modified="2026-11-04", links=["/"], body=f"<p>{text}</p>"))
 
     def test_hand_byline_equal_to_legacy_header_passes(self):
+        """Allowed by Peter Q1 and R-BF(2): a hand-written header equal to its frozen legacy_visible_header."""
         self.hand_byline()
         pj = self.s.load()
         pj["pages"]["/guia/"]["legacy_visible_header"] = "2026-11-25"
@@ -198,6 +200,7 @@ class CheckSite(unittest.TestCase):
         self.assertTrue(any("left beside" in m for c, m in self.s.run().fails if c == "dates"))
 
     def test_hand_byline_equal_to_reread_passes(self):
+        """Allowed by A1 and R-BF(2): the old header may stay when it carries the same date as the re-read."""
         log, sha = self.make_log()
         self.set_reread(sha=sha, log=log)
         self.s.write("guia/index.html", page_html("/guia/", modified="2026-12-02", published="2026-10-01",
@@ -206,6 +209,7 @@ class CheckSite(unittest.TestCase):
         self.assertEqual(self.s.run().fails, [])
 
     def test_byline_after_first_h2_is_not_a_header(self):
+        """Scope of the header rule (R-BF(2)): only the block between the first h1 and the first h2; per-line stamps are R-AU."""
         self.s.write("guia/index.html", page_html("/guia/", modified="2026-11-04", links=["/"],
                                                    body="<h2>S</h2><p>Revisado el 25 nov 2026</p>"))
         self.assertEqual(self.s.run().fails, [])
@@ -246,6 +250,7 @@ class CheckSite(unittest.TestCase):
         self.assertTrue(any(c == "base" for c, _ in r.fails))
 
     def test_page_without_date_modified(self):
+        """Allowed by R-AW(1): the rule applies only to pages that have a dateModified."""
         pj = self.s.load()
         pj["pages"]["/"]["legacy_date_modified"] = None
         self.s.pages_json(pj["pages"])
@@ -254,6 +259,7 @@ class CheckSite(unittest.TestCase):
 
     # ---- re-read
     def test_good_reread_passes(self):
+        """R-BD(2): all three outputs equal reread.date with a matching log."""
         log, sha = self.make_log()
         self.set_reread(sha=sha, log=log)
         self.assertEqual(self.s.run().fails, [])
@@ -306,6 +312,7 @@ class CheckSite(unittest.TestCase):
         self.assertTrue(any("before datePublished" in m for c, m in self.s.run().fails))
 
     def test_logs_root(self):
+        """Peter Q2: logs are read from --logs-root."""
         sub = self.s.root / "logs"
         sub.mkdir()
         (sub / "l.md").write_text("Fecha: 2 de diciembre de 2026\n", encoding="utf-8")
@@ -316,6 +323,7 @@ class CheckSite(unittest.TestCase):
 
     # ---- faq
     def test_faq_parity(self):
+        """R-AI(1) and R-BB(2): FAQ text equals the visible text on decoded text."""
         self.s.write("guia/index.html", page_html("/guia/", modified="2026-11-04", links=["/"],
                                                    faq=[("¿Pregunta?", "Respuesta con <a href='/'>enlace</a>.")]))
         self.assertEqual(self.s.run().fails, [])
@@ -326,6 +334,7 @@ class CheckSite(unittest.TestCase):
         self.assertIn("faq", checks(self.s.run()))
 
     def test_faq_in_closed_fold_warns(self):
+        """R-AW(2): a closed fold is a warning here, not a failure; standing lines are a gate step."""
         raw = page_html("/guia/", modified="2026-11-04", links=["/"], faq=[("¿Pregunta?", "Respuesta A.")])
         raw = raw.replace("<h3>¿Pregunta?</h3><p>Respuesta A.</p>", "<details><summary>¿Pregunta?</summary><p>Respuesta A.</p></details>")
         self.s.write("guia/index.html", raw)
@@ -343,6 +352,7 @@ class CheckSite(unittest.TestCase):
         self.assertIn("links", checks(self.s.run()))
 
     def test_good_anchor_and_external_ignored(self):
+        """External links are out of scope; local anchors must resolve."""
         self.s.write("guia/index.html", page_html("/guia/", modified="2026-11-04",
                                                    links=["/#top", "#seccion", "https://t.me/planetaruleta", "mailto:a@b.c", ORIGIN + "/"],
                                                    body='<h2 id="seccion">S</h2>'))
@@ -350,6 +360,7 @@ class CheckSite(unittest.TestCase):
 
     # ---- guillemets
     def test_guillemets_counted_only_on_request(self):
+        """R-BB: the sweep gate is --no-guillemets; the count alone never fails."""
         self.s.write("guia/index.html", page_html("/guia/", modified="2026-11-04", links=["/"], body="<p>\u00abhola\u00bb</p>"))
         self.assertEqual(self.s.run().fails, [])
         self.assertIn("guillemets", checks(self.s.run(no_guillemets=True)))
@@ -388,6 +399,8 @@ class CheckSite(unittest.TestCase):
 
     # ---- feed pages (Q3)
     def make_feed(self, modified="2026-12-01", reviewed=None, lastmod=None, sitemap=True):
+        cs.FEED_PAGES = {"/guia/"}  # the throwaway site's one feed page
+        self.addCleanup(setattr, cs, "FEED_PAGES", {"/senales/"})
         pj = self.s.load()
         pj["pages"]["/guia/"]["type"] = "feed"
         self.s.pages_json(pj["pages"])
@@ -396,6 +409,7 @@ class CheckSite(unittest.TestCase):
         self.s.sitemap({"/": "2026-10-24", "/guia/": lastmod or modified})
 
     def test_feed_date_moves_without_reread(self):
+        """Allowed by Peter Q3: a feed page moves with its generator, with equal dates, and carries no re-read."""
         self.make_feed()
         self.assertEqual(self.s.run().fails, [])
 
@@ -404,9 +418,9 @@ class CheckSite(unittest.TestCase):
         self.assertIn("dates", checks(self.s.run()))
 
     def test_feed_visible_line_must_equal_date_modified(self):
-        self.make_feed(reviewed=("2026-12-01", "Revisado el 1 dic 2026"))
+        self.make_feed(reviewed=("2026-12-01", "Actualizado el 1 dic 2026"))
         self.assertEqual(self.s.run().fails, [])
-        self.make_feed(reviewed=("2026-11-30", "Revisado el 30 nov 2026"))
+        self.make_feed(reviewed=("2026-11-30", "Actualizado el 30 nov 2026"))
         self.assertTrue(any("visible line" in m or "<time" in m for c, m in self.s.run().fails))
 
     def test_feed_carries_no_reread(self):
@@ -450,6 +464,7 @@ class CheckSite(unittest.TestCase):
         self.s.llms(self.PLINKO, self.STAKE)
 
     def test_llms_frozen_lines_pass(self):
+        """Peter Q4: dated llms.txt lines equal their frozen dates."""
         self.freeze_llms()
         self.assertEqual(self.s.run().fails, [])
 
@@ -501,6 +516,56 @@ class CheckSite(unittest.TestCase):
         self.s.pages_json(pj["pages"], {"llms_txt": pj["llms_txt"]})
         self.s.llms(self.PLINKO.replace("30 oct", "2 dic"), self.STAKE)
         self.assertTrue(any("llms_txt dates changed" in m for c, m in self.s.run(base="main").fails if c == "base"))
+
+    # ---- addendum A (gate of dd3fe362)
+    def test_feed_is_limited_to_the_allowlist(self):
+        pj = self.s.load()
+        pj["pages"]["/guia/"]["type"] = "feed"
+        self.s.pages_json(pj["pages"])
+        self.s.write("guia/index.html", page_html("/guia/", modified="2026-12-01", published="2026-10-01", links=["/"]))
+        self.s.sitemap({"/": "2026-10-24", "/guia/": "2026-12-01"})
+        r = self.s.run()
+        self.assertTrue(any("type feed is allowed only" in m for c, m in r.fails))
+        self.assertTrue(any("no reread is logged" in m for c, m in r.fails))  # and it is still judged as a page
+
+    def test_feed_visible_line_says_actualizado_not_revisado(self):
+        self.make_feed(reviewed=("2026-12-01", "Revisado el 1 dic 2026"))
+        self.assertTrue(any("updated, not reviewed" in m for c, m in self.s.run().fails))
+
+    def test_llms_any_date_wording_must_be_frozen(self):
+        self.freeze_llms()
+        for extra in (" Recogido el 2 dic 2026.", " 2026-12-02.", " 02/12/2026.", " Capturada el 2 de diciembre de 2026."):
+            self.s.llms(self.PLINKO, self.STAKE, "- [Otra](" + ORIGIN + "/otra/): Texto." + extra)
+            self.assertTrue(any("does not freeze" in m for c, m in self.s.run().fails), extra)
+
+    def test_log_outside_logs_root_fails(self):
+        outside = self.s.root.parent / (self.s.root.name + "-outside.md")
+        outside.write_text("Date: 2 Dec 2026\nPage: /guia/\nScope: whole page\n", encoding="utf-8")
+        self.addCleanup(outside.unlink)
+        sha = hashlib.sha256(outside.read_bytes()).hexdigest()
+        for ref in (str(outside), "../" + outside.name):
+            self.set_reread(sha=sha, log=ref)
+            self.assertTrue(any("outside --logs-root" in m for c, m in self.s.run().fails), ref)
+
+    def test_log_for_another_page_or_partial_scope_fails(self):
+        log, sha = self.make_log(text="Date: 2026-12-02\nPage: /otra/\nScope: whole page\n")
+        self.set_reread(sha=sha, log=log)
+        self.assertTrue(any("is for page" in m for c, m in self.s.run().fails))
+        log, sha = self.make_log(text="Date: 2026-12-02\nPage: /guia/\nScope: partial check\n")
+        self.set_reread(sha=sha, log=log)
+        self.assertTrue(any("only a whole-page re-read" in m for c, m in self.s.run().fails))
+
+    def test_log_root_missing_or_empty_fails_when_a_reread_is_set(self):
+        log, sha = self.make_log(text="Date: 2026-12-02\nPage: /guia/\nScope: whole page\n")
+        self.set_reread(sha=sha, log=log)
+        empty = self.s.root / "empty"
+        empty.mkdir()
+        for root in (str(self.s.root / "nope"), str(empty)):
+            self.assertTrue(any("not found" in m for c, m in self.s.run(logs_root=root).fails), root)
+
+    def test_today_default_is_the_israel_day(self):
+        d = cs.today_il()
+        self.assertLessEqual(abs((d - cs.date.today()).days), 1)
 
     def test_date_helpers(self):
         self.assertEqual(cs.visible_line(cs.parse_date("2026-12-02")), "Revisado el 2 dic 2026")
