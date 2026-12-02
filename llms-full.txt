@@ -854,7 +854,7 @@ No hay un ganador en esta comparación ni una recomendación de usar uno de los 
 
 **EDITORIAL — juego responsable.** No trates una secuencia como un plan para ganar dinero o recuperar pérdidas. Define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo; no lo amplíes por una racha ni por un ciclo incompleto. No perseguir un resultado también implica poder parar sin completar la secuencia.
 
-Ningún número de esta guía predice tu sesión. No garantizamos resultados. +18. Si estás persiguiendo pérdidas, detente y busca ayuda de juego responsable donde estés.
+Ningún número de esta guía predice tu sesión. No garantizamos resultados. +18. Si estás persiguiendo pérdidas, detente y [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés.
 
 ## 10. Preguntas frecuentes
 
@@ -870,15 +870,11 @@ Martingala, Paroli, d'Alembert y Labouchère, sobre una apuesta simple en el mod
 
 No. Los importes que crecen más despacio que al duplicar cambian solo la forma de las pérdidas. La ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 % en ruleta europea, con las reglas del modelo. En el d'Alembert de 100 giros, el 41,03 % de las sesiones termina abajo y el 23,28 % pierde 50 unidades o más; el promedio es −2,70 % de lo apostado. No hay aquí un sistema «más seguro».
 
-### ¿Sirven en ruleta americana?
-
-Tampoco eliminan la ventaja en una rueda de dos ceros. Para una apuesta que paga 1 a 1 y pierde con cualquiera de los ceros, la ventaja es 2/38 ≈ 5,26 %.
-
-Ningún número de esta guía predice tu sesión. No garantizamos resultados. Si se te va de las manos, busca ayuda de juego responsable donde estés. +18.
+Ningún número de esta guía predice tu sesión. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
 
 ## Fuentes
 
-Cálculo editorial del 20 nov 2026, con rueda europea de un cero y apuesta simple, sin la partage ni en prison. El detalle reproducible está en el script de la serie y en su salida (ver flags de revisión). Los topes de mesa y los fondos del modelo son hipotéticos, no límites de una sala. La cuenta de las ruedas está también en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). La cuenta 1-2-4 del Paroli está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/) (revisado 8 nov 2026); las probabilidades p² y p³ de la sección 4 son las mismas fracciones 324/1.369 y 5.832/50.653. No hay fuentes externas en esta guía.
+Cálculo editorial del 20 nov 2026, con rueda europea de un cero y apuesta simple, sin la partage ni en prison. Los topes de mesa y los fondos del modelo son hipotéticos, no límites de una sala. La cuenta de las ruedas está también en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). La cuenta 1-2-4 del Paroli está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/) (revisado 8 nov 2026); las probabilidades p² y p³ de la sección 4 son las mismas fracciones 324/1.369 y 5.832/50.653. No hay fuentes externas en esta guía.
 
 URL: https://www.planetaruleta.com/guias/progresiones-ruleta/
 
@@ -933,7 +929,7 @@ En ambos casos, un ciclo que sí se completa deja +1 unidad. En ambos, el result
 
 **EDITORIAL — matemática de manual.** Con los supuestos de la sección 1, el resultado esperado de apostar 1 unidad es 1 × 18/37 − 1 × 19/37 = −1/37 ≈ **−2,70 %**. Una apuesta más grande no recibe una probabilidad mejor por venir después de una pérdida. Cualquier regla que solo elija el tamaño de la siguiente apuesta deja el resultado esperado de la sesión, dividido por lo apostado esperado, en −1/37.
 
-Se ve en las dos filas de la sección 3: el script da, en ambos casos, un cociente de −2,70 %, que es −1/37. Las cifras −0,2052 y 7,5938 (y −0,3056 y 11,3082) son el resultado esperado y lo apostado esperado por ciclo, redondeados a cuatro decimales; sin redondear, su cociente es exactamente −1/37. Duplicar no reinicia la rueda ni vuelve positiva la cuenta. El detalle de por qué una racha no cambia esa ventaja está en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
+Se ve en las dos filas de la sección 3: en ambos casos, un cociente de −2,70 %, que es −1/37. Las cifras −0,2052 y 7,5938 (y −0,3056 y 11,3082) son el resultado esperado y lo apostado esperado por ciclo, redondeados a cuatro decimales; sin redondear, su cociente es exactamente −1/37. Duplicar no reinicia la rueda ni vuelve positiva la cuenta. El detalle de por qué una racha no cambia esa ventaja está en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
 
 ## 5. Variantes: gran martingala y anti-martingala
 
@@ -951,7 +947,7 @@ Tampoco se arregla el sistema por cambiar de paño. En una rueda americana de do
 
 **EDITORIAL — juego responsable.** No trates una secuencia como un plan para ganar dinero o recuperar pérdidas. Define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo; no lo amplíes por una racha ni por un ciclo incompleto. No perseguir un resultado también implica poder parar sin completar la secuencia.
 
-Ningún número de esta guía predice tu sesión. No garantizamos resultados. +18. Si estás persiguiendo pérdidas, detente y busca ayuda de juego responsable donde estés.
+Ningún número de esta guía predice tu sesión. No garantizamos resultados. +18. Si estás persiguiendo pérdidas, detente y [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés.
 
 ## 8. Preguntas frecuentes
 
@@ -967,19 +963,11 @@ En el modelo, el ciclo se corta porque ya no puedes seguir duplicando. Con el to
 
 Depende del límite hipotético que se use, no hay un número único. Con el tope hipotético de 100 veces la mínima, bastan siete (pérdida 127 unidades, probabilidad 0,94 %). Con fondos hipotéticos de 1.023 unidades y sin un tope de mesa por debajo de 512, bastan diez (pérdida 1.023 unidades, probabilidad ≈ 0,13 %). Son parámetros del modelo, no límites de una sala.
 
-### ¿Martingala o Paroli?
-
-Ninguno cambia la ventaja de cada apuesta, y no recomendamos ninguno. La comparación en cuatro filas está en la guía del [sistema Paroli, sección «Paroli vs martingala»](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/).
-
-### ¿Sirve en ruleta americana?
-
-Tampoco elimina la ventaja en una rueda de dos ceros. Para una apuesta que paga 1 a 1 y pierde con cualquiera de los ceros, la ventaja es 2/38 ≈ 5,26 %. En la martingala del modelo, siete pérdidas seguidas tienen probabilidad 1,12 %, frente a 0,94 % en la europea; el tope hipotético de 100 veces la mínima sigue dejando una pérdida de 127 unidades si se alcanza.
-
-Ningún número de esta guía predice tu sesión. No garantizamos resultados. Si se te va de las manos, busca ayuda de juego responsable donde estés. +18.
+Ningún número de esta guía predice tu sesión. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
 
 ## Fuentes
 
-Cálculo editorial del 20 nov 2026, con rueda europea de un cero y apuesta simple, sin la partage ni en prison. El detalle reproducible está en el mismo script de la serie que usa el hub (ver flags de revisión). Los topes de mesa y los fondos del modelo son hipotéticos, no límites de una sala. La cuenta de las ruedas está también en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). La anti-martingala 1-2-4 está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/) (revisado 8 nov 2026). No hay fuentes externas en esta guía.
+Cálculo editorial del 20 nov 2026, con rueda europea de un cero y apuesta simple, sin la partage ni en prison. Los topes de mesa y los fondos del modelo son hipotéticos, no límites de una sala. La cuenta de las ruedas está también en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). La anti-martingala 1-2-4 está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/) (revisado 8 nov 2026). No hay fuentes externas en esta guía.
 
 URL: https://www.planetaruleta.com/guias/martingala-ruleta/
 
