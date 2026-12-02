@@ -6,7 +6,7 @@ Status: PR 1 of the redesign. These files are not loaded by any page yet. A page
 | File | What it is |
 |---|---|
 | `css/theme.css` | Tokens for navy (default) and paper, the Saturn mark as an ink-coloured mask, the toggle button |
-| `js/theme-init.js` | Eight lines that set `data-theme` before first paint. Inline them in `<head>` |
+| `js/theme-init.js` | A few lines that set `data-theme` before first paint. Inline them in `<head>` |
 | `js/theme.js` | Adds the toggle to the header, saves the choice, keeps `theme-color` in step. Load with `defer` |
 | `assets/saturn-mask.png` | The Saturn mark as an alpha mask (made from `assets/saturn-exact.png`) |
 | `docs/theme-demo.html` | Local demo of every token. `docs/` is excluded from the site in `_config.yml`, so it is not published |
