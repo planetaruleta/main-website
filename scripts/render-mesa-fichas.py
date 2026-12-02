@@ -339,12 +339,13 @@ def brand() -> str:
     return f'<a class="brand" href="/"><img src="{SATURN}" alt="" width="34" height="26" /><span>Planeta Ruleta</span></a>'
 
 
-def mast() -> str:
+def mast(themed: bool = False) -> str:
+    end = '\n      <span class="mast-end"></span>' if themed else ""
     return f"""<a class="skip" href="#contenido">Saltar al contenido</a>
   <header class="mast">
     <div class="wrap mast-inner">
       {brand()}
-      <span class="tag">Inteligencia en casinos</span>
+      <span class="tag">Inteligencia en casinos</span>{end}
     </div>
     <nav class="mast-nav wrap" aria-label="Principal">
       <a href="/#senales">Señales</a>
@@ -384,8 +385,26 @@ def footer() -> str:
   </script>"""
 
 
-def head(title: str, description: str, path: str, graph: list, og_type: str = "article") -> str:
+def head(title: str, description: str, path: str, graph: list, og_type: str = "article", themed: bool = False) -> str:
     url = f"{HOST}{path}"
+    if themed:
+        theme_head = (
+            '<meta name="color-scheme" content="dark" />\n'
+            '  <meta name="theme-color" content="#0b1520" />\n'
+            f"  <script>{theme_init_code()}</script>"
+        )
+        sheets = (
+            '<link rel="stylesheet" href="/css/fonts.css" />\n'
+            '  <link rel="stylesheet" href="/css/theme.css" />\n'
+            '  <link rel="stylesheet" href="/css/ficha.css" />'
+        )
+    else:
+        theme_head = '<meta name="theme-color" content="#0B1520" />'
+        sheets = (
+            '<link rel="stylesheet" href="/css/fonts.css" />\n'
+            '  <link rel="stylesheet" href="/css/brand.css" />\n'
+            '  <link rel="stylesheet" href="/css/mesa.css" />'
+        )
     payload = {"@context": "https://schema.org", "@graph": graph}
     ld = json.dumps(payload, ensure_ascii=False, indent=2)
     return f"""<!DOCTYPE html>
@@ -415,29 +434,28 @@ def head(title: str, description: str, path: str, graph: list, og_type: str = "a
   <script type="application/ld+json">
 {ld}
   </script>
-  <meta name="theme-color" content="#0B1520" />
+  {theme_head}
   <link rel="preload" href="/assets/fonts/ibarra-real-nova-600-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/assets/fonts/ibarra-real-nova-500-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/css/fonts.css" />
-  <link rel="stylesheet" href="/css/brand.css" />
-  <link rel="stylesheet" href="/css/mesa.css" />
+  {sheets}
   <script src="/js/config.js"></script>
   <script src="/js/canal-cta.js"></script>
   <script src="/js/analytics.min.js"></script>
 </head>"""
 
 
-def page(title: str, description: str, path: str, graph: list, body: str, og_type: str = "article", with_toc: bool = False) -> str:
+def page(title: str, description: str, path: str, graph: list, body: str, og_type: str = "article", with_toc: bool = False, themed: bool = False) -> str:
     wrap = "wrap with-toc" if with_toc else "wrap"
-    return f"""{head(title, description, path, graph, og_type)}
+    tail = '\n  <script src="/js/theme.js" defer></script>' if themed else ""
+    return f"""{head(title, description, path, graph, og_type, themed)}
 <body>
-  {mast()}
+  {mast(themed)}
   <main id="contenido">
     <div class="{wrap}">
       {body}
       {footer()}
     </div>
-  </main>
+  </main>{tail}
 </body>
 </html>
 """
@@ -572,20 +590,20 @@ FICHAS = {
             "Esta ficha no pone nota ni abre un depósito. Junta la fila, las señales y lo que sigue sin verificar. Revisar la ley local es responsabilidad tuya. +18.",
         ],
         "sheet": [
-            ("Empresa", "Los términos de rainbet.com (revisado 10 nov 2026) nombran a Rain Group Ltd, con registro de empresa 16077; el JSON-LD de su homepage (revisado 10 nov 2026) dice que RBGAMING N.V. opera Rainbet. No tenemos evidencia que aclare la relación entre ambas entidades."),
-            ("Licencia", "En el registro de anjouangaming.com (revisado 10 nov 2026) figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com, con estado \"valid\" y vencimiento 13 jun 2027. Esta observación del registro no confirma su validez jurídica ni supone una licencia local de tu país."),
-            ("Monedas", "FAQ de rainbet.com, 25 SEP 2026: BTC, ETH, LTC, XRP, SOL, TRX, BNB, USDT y USDC. Redes: no verificado · 03 OCT 2026."),
-            ("Idiomas", "JSON-LD knowsLanguage: en, ar, es, fr, ja, pt, ru, tr, zh (homepage, 03 OCT 2026)."),
-            ("Última revisión", "Fila de la mesa: 25 SEP 2026. RakeBoosts: 05 OCT 2026. Señales de lobby: Daily Race 03 OCT 2026, Daily Race 26 SEP 2026 y torneo Gates of Olympus 30 SEP 2026. Brewers–Rays: 22 OCT 2026. Huecos marcados al armar la ficha: 03 OCT 2026."),
+            ("Empresa", "Los términos de rainbet.com (revisado 2 dic 2026) nombran a Rain Group Ltd, con registro de empresa 16077; el JSON-LD de su homepage (revisado 2 dic 2026) dice que RBGAMING N.V. opera Rainbet. No tenemos evidencia que aclare la relación entre ambas entidades."),
+            ("Licencia", "En el registro de anjouangaming.com (revisado 2 dic 2026) figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com, con estado \"valid\" y vencimiento 13 jun 2027. Esta observación del registro no confirma su validez jurídica ni supone una licencia local de tu país."),
+            ("Monedas", "FAQ de rainbet.com, 02 DIC 2026: BTC, ETH, LTC, XRP, SOL, TRX, BNB, USDT y USDC. Redes: no verificado · 03 OCT 2026."),
+            ("Idiomas", "JSON-LD knowsLanguage: en, ar, es, fr, ja, pt, ru, tr, zh (homepage, 02 DIC 2026)."),
+            ("Última revisión", "Términos, AML, registro de Anjouan, homepage y ayuda de Rainbet: 02 DIC 2026. Fila de la mesa: 25 SEP 2026. Señal de RakeBoosts: 05 OCT 2026. Señales de lobby: Daily Race 03 OCT 2026, Daily Race 26 SEP 2026 y torneo Gates of Olympus 30 SEP 2026. Brewers–Rays: 22 OCT 2026. Huecos marcados al armar la ficha: 03 OCT 2026."),
         ],
         "licencia_note_html": '<p>Qué se puede verificar y qué no: <a href="/guias/rainbet-que-se-puede-verificar/">Rainbet, licencia y sitios oficiales</a>.</p>',
         "fuentes": [
             ("rainbet.com", "https://rainbet.com/"),
             ("Rewards overview", "https://help.rainbet.com/en/articles/9171035-rewards-overview"),
             ("Terms", "https://rainbet.com/terms"),
-            ("Homepage JSON-LD (8 nov 2026 06:48:17 IL)", "https://rainbet.com/"),
-            ("Terms (8 nov 2026 06:48:25 IL)", "https://rainbet.com/terms"),
-            ("Registro anjouangaming.com (8 nov 2026 21:52:29 IL)", "https://anjouangaming.com/license-register/"),
+            ("Homepage JSON-LD (2 dic 2026 15:12:19 IL)", "https://rainbet.com/"),
+            ("Terms (2 dic 2026 15:12:19 IL)", "https://rainbet.com/terms"),
+            ("Registro anjouangaming.com (2 dic 2026 15:12:25 IL)", "https://anjouangaming.com/license-register/"),
             ("AML", "https://rainbet.com/aml"),
             ("Daily Race", "https://rainbet.com/daily-race"),
             ("Torneo Gates of Olympus", "https://rainbet.com/promotions/gates-of-olympus-2500-multiplier-mayhem-40k-tournament"),
@@ -595,16 +613,16 @@ FICHAS = {
         "plata": [
             "El FAQ declara criptos, entre ellas USDT, y también bank transfers, cards y gift cards. La tira de la home sigue en la clase crypto · fiat/cards. La tabla de esta ficha lista las criptos del FAQ. Redes: no verificado.",
             "Ese \"bank transfer\" es una frase del operador; no encontramos a qué bancos o países aplica.",
-            "Moneda local, país por país (ayuda de Rainbet \"How to Make a Fiat Withdraw\", 29 MAY 2026, revisada el 15 OCT 2026). Para retirar, AstroPay figura en Argentina, Chile, Colombia, Ecuador, México y Uruguay. Mínimo $50 (la ayuda no aclara la moneda) y una comisión del 0,5% de la operación. Necesitas una cuenta activa de AstroPay y estar en una región donde AstroPay opere. Perú no figura en esa lista. Para depositar en moneda local no encontramos un artículo en la ayuda (búsqueda del 15 OCT 2026). Pagar o cobrar en moneda local no es una licencia local. Fuente: oficial (ayuda de Rainbet).",
+            "Moneda local, país por país (ayuda de Rainbet \"How to Make a Fiat Withdraw\", 29 MAY 2026, revisada el 02 DIC 2026). Para retirar, AstroPay figura en Argentina, Chile, Colombia, Ecuador, México y Uruguay. Mínimo $50 (la ayuda no aclara la moneda) y una comisión del 0,5% de la operación. Necesitas una cuenta activa de AstroPay y estar en una región donde AstroPay opere. Perú no figura en esa lista. Para depositar en moneda local no encontramos un artículo en la ayuda (búsqueda del 02 DIC 2026). Pagar o cobrar en moneda local no es una licencia local. Fuente: oficial (ayuda de Rainbet).",
             "En la homepage también está escrito un mínimo de retiro de 15 USD y apostar 1x el depósito antes de retirar. No es un plazo. Los 5 a 15 minutos de la home y de la ayuda (según Rainbet es lo habitual, con posibles revisiones de seguridad) no entran como SLA: el retiro de la mesa sigue en sin dato.",
         ],
         "bono": [
-            "El chip de la fila es el welcome, no el race ni los RakeBoosts. Camino A: 40x sobre depósito+bono (100% / 50% / 100% + 20 tiradas, mínimo 30 USD, máximo 700 USD por tramo, apuesta máxima 2% del depósito según T&C (la ayuda dice 1%), slots con RTP mayor a 97,4% fuera). Camino B: sin ese rollover; se desbloquea al jugar. Hay que optar en promotions antes de depositar. Fuente: homepage, 25 SEP 2026.",
+            "El chip de la fila es el welcome, no el race ni los RakeBoosts. Camino A: 40x sobre depósito+bono (100% / 50% / 100% + 20 tiradas, mínimo 30 USD, máximo 700 USD por tramo, apuesta máxima 2% del depósito según T&C (la ayuda dice 1%), slots con RTP mayor a 97,4% fuera). Camino B: sin ese rollover; se desbloquea al jugar. Hay que optar en promotions antes de depositar. Fuente: homepage, 02 DIC 2026.",
             "El Daily Race del 03 OCT (ventana distinta del 26 SEP) y el torneo Gates of Olympus 2500 del 30 SEP son señales de lobby, con ventana publicada. No reemplazan el chip.",
-            "RakeBoosts (help Rewards overview, revisado 5 oct 2026; el artículo figura actualizado el 27 may 2026): Daily Reload +15% por 60 min; Daily Bonus, Weekly Bonus y Monthly Bonus +10% por 60 min cada uno; Affiliate Code Redemption +20% por 72 h; New Signup Bonus +15% por 24 h. No se suman ni se encolan: solo aplica el porcentaje más alto. El rakeback se reclama cada 15 min sobre el total apostado. El Daily Reload se puede reclamar 3 veces por día (cada 8 h) y vence si no se reclama dentro de 24 h. Un reward sin reclamar vence cuando se desbloquea el siguiente. Es un boost al rakeback, no un porcentaje del depósito. Ese artículo no publica la tasa base de rakeback ni cómo se calcula el boost: no hay conversión a dólares. No reemplaza el chip de welcome.",
+            "RakeBoosts (help Rewards overview, revisado 2 dic 2026; el artículo figura actualizado el 27 may 2026): Daily Reload +15% por 60 min; Daily Bonus, Weekly Bonus y Monthly Bonus +10% por 60 min cada uno; Affiliate Code Redemption +20% por 72 h; New Signup Bonus +15% por 24 h. No se suman ni se encolan: solo aplica el porcentaje más alto. El rakeback se reclama cada 15 min sobre el total apostado. El Daily Reload se puede reclamar 3 veces por día (cada 8 h) y vence si no se reclama dentro de 24 h. Un reward sin reclamar vence cuando se desbloquea el siguiente. Es un boost al rakeback, no un porcentaje del depósito. Ese artículo no publica la tasa base de rakeback ni cómo se calcula el boost: no hay conversión a dólares. No reemplaza el chip de welcome.",
             "Brewers–Rays (página de la promo, captura 22 OCT 2026): si los Brewers ganan la serie en 5 juegos o menos, la ganancia extra se acredita como apuesta gratis (free bet), no en efectivo. Máximo 500 USD, cupón mínimo 5 USD, solo el mercado de la serie, sin combinadas. Cierra el sáb 31 OCT 2026 a las 17:00 hora Guatemala. No reemplaza el chip de welcome.",
             ],
-        "kyc": "KYC declarado: documento de identidad, selfie y prueba de domicilio. Sumsub está nombrado en el AML, no en Terms §20. Terms §20: pueden restringir la cuenta si el ID no se completa en 72 horas; la verificación puede tardar hasta 7 días hábiles; el equipo de KYC habla de 24 horas una vez Temporarily Approved. Fuente: Terms y AML, revisión de mesa 25 SEP 2026 / rechequeo 03 OCT 2026.",
+        "kyc": "KYC declarado: documento de identidad, selfie y prueba de domicilio. Sumsub está nombrado en el AML, no en Terms §20. Terms §20: pueden restringir la cuenta si el ID no se completa en 72 horas; la verificación puede tardar hasta 7 días hábiles; el equipo de KYC habla de 24 horas una vez Temporarily Approved. Fuente: Terms y AML, revisión de mesa 25 SEP 2026 / rechequeo 02 DIC 2026.",
         "offshore": "Rainbet publica una licencia de Anjouan. Una licencia offshore no es una licencia local de tu país. No convierte a esta página en un casino. No hay puntaje, no hay puesto y no hay instrucciones para saltar un bloqueo. +18.",
         "senales": [
             {
@@ -653,7 +671,7 @@ FICHAS = {
         "faqs": [
             (
                 "¿Qué licencia publica Rainbet?",
-                "En el registro de anjouangaming.com (revisado 10 nov 2026) figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com, con estado \"valid\" y vencimiento 13 jun 2027. Esta observación del registro no confirma su validez jurídica ni supone una licencia local de tu país. Los términos de rainbet.com (revisado 10 nov 2026) nombran a Rain Group Ltd, con registro de empresa 16077; el JSON-LD de su homepage (revisado 10 nov 2026) dice que RBGAMING N.V. opera Rainbet. No tenemos evidencia que aclare la relación entre ambas entidades. +18.",
+                "En el registro de anjouangaming.com (revisado 2 dic 2026) figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com, con estado \"valid\" y vencimiento 13 jun 2027. Esta observación del registro no confirma su validez jurídica ni supone una licencia local de tu país. Los términos de rainbet.com (revisado 2 dic 2026) nombran a Rain Group Ltd, con registro de empresa 16077; el JSON-LD de su homepage (revisado 2 dic 2026) dice que RBGAMING N.V. opera Rainbet. No tenemos evidencia que aclare la relación entre ambas entidades. +18.",
             ),
             (
                 "¿El bono de la ficha es el Daily Race, el torneo o los RakeBoosts?",
@@ -1272,7 +1290,7 @@ VISUAL = {
             },
         ],
         "paths_caveat": {
-            "strong": "Rainbet publica dos versiones (rechequeo 15 OCT 2026).",
+            "strong": "Rainbet publica dos versiones (rechequeo 02 DIC 2026).",
             "body": "Camino B: la homepage y su página \"Promotions Terms and Conditions\" muestran dos caminos de welcome (x40 y No Wager Lock); el artículo de ayuda \"First Deposit Promotion\" dice que hay uno solo, el x40. Apuesta máxima con el bono activo: \"Promotions Terms and Conditions\" y la homepage dicen 2% del depósito; el artículo de ayuda \"Deposit Bonus Terms and Conditions\" dice 1%. No sabemos cuál aplica a tu cuenta. Antes de depositar, revisa los T&C vigentes y lo que te muestre tu pestaña de promociones. Fuente: oficial (páginas de Rainbet).",
         },
         "hinge_n": "Qué desbloquea",
@@ -2034,6 +2052,8 @@ def ficha_nav(data: dict) -> tuple[str, str]:
 
 
 def render_ficha(slug: str) -> str:
+    if slug in MIGRATED:
+        return render_ficha_v2(slug)
     data = FICHAS[slug]
     path = f"/mesa/{slug}/"
     url = f"{HOST}{path}"
@@ -2156,6 +2176,232 @@ def render_ficha(slug: str) -> str:
     return page(title, description, path, graph, body, with_toc=True)
 
 
+# Redesign (navy/paper theme with a toggle). Fichas in MIGRATED use render_ficha_v2;
+# the other fichas keep the layout above, byte for byte.
+MIGRATED = {"rainbet"}
+PAGES_JSON = ROOT / "content" / "pages.json"
+THEME_INIT_JS = ROOT / "js" / "theme-init.js"
+
+
+def theme_init_code() -> str:
+    """js/theme-init.js from "(function" to the end, without its leading comment."""
+    text = THEME_INIT_JS.read_text(encoding="utf-8")
+    i = text.index("(function")
+    return text[i:]
+
+
+def reread_date(slug: str) -> str | None:
+    """reread.date from content/pages.json (R-BD(2)); None when the page has no logged re-read."""
+    data = json.loads(PAGES_JSON.read_text(encoding="utf-8"))
+    rec = data["pages"].get(f"/mesa/{slug}/")
+    if rec is None:
+        raise SystemExit(f"/mesa/{slug}/ is not in content/pages.json")
+    rr = rec.get("reread")
+    return rr["date"] if rr else None
+
+
+def reviewed_html(iso: str | None) -> str:
+    """The one visible review line, written only from reread.date (R-BD(2)). No re-read, no line."""
+    if not iso:
+        return ""
+    y, m, d = (int(x) for x in iso.split("-"))
+    months = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+    return f'<p class="fecha" data-reviewed><time datetime="{iso}">Revisado el {d} {months[m - 1]} {y}</time></p>'
+
+
+# Plain links added with the new layout (internal linking: calculators and withdrawal guides).
+V2_LINKS = {
+    "rainbet": {
+        "calc": '<p>Para hacer las cuentas con tus números: <a href="/guias/calculadora-rollover-bono/">calculadora de rollover</a> y <a href="/guias/calculadora-rakeback-cashback/">calculadora de rakeback vs cashback</a>.</p>',
+        "retiro": '<p>Si un retiro queda parado, el detalle de estados y de rollover está en <a href="/guias/retiro-pendiente-en-revision/">retiro pendiente o en revisión</a> y en <a href="/guias/antes-de-retirar-rollover-kyc/">antes de retirar: rollover y KYC</a>.</p>',
+    },
+}
+
+
+def v2_nav(data: dict) -> str:
+    items = [
+        ("bono", "Bono real vs marketing"),
+        ("juegos", "Juegos y jackpots"),
+        ("plata", data["plata_title"]),
+        ("riesgo", "Condiciones y riesgo"),
+        ("licencia", "Empresa y licencia"),
+        ("senales", "Señales observadas"),
+        ("faq", "Preguntas"),
+        ("comparacion-title", "Comparación declarada"),
+        ("otros", "Otros en la mesa"),
+    ]
+    lis = "\n".join(f'          <li><a href="#{a}">{e(label)}</a></li>' for a, label in items)
+    return (
+        '<aside class="toc" aria-label="En esta página">\n'
+        "        <p>En esta página</p>\n"
+        "        <ol>\n"
+        f"{lis}\n"
+        "        </ol>\n"
+        "      </aside>"
+    )
+
+
+def v2_rows(rows: list[tuple[str, str, str]]) -> str:
+    lis = []
+    for lab, val, em in rows:
+        tail = f" {e(em)}." if em else ""
+        lis.append(f"<li><strong>{e(lab)}.</strong> {e(val)}{tail}</li>")
+    return f'<ul class="plain">{"".join(lis)}</ul><p class="gap">{e(GAP)}</p>'
+
+
+def v2_caveat(caveat: dict | None) -> str:
+    if not caveat:
+        return ""
+    return f'<p><strong>{e(caveat["strong"])}</strong> {e(caveat["body"])}</p>'
+
+
+def v2_sheet(rows: list[tuple[str, str]], keys: tuple[str, ...]) -> str:
+    return "".join(f"<p><strong>{e(dt)}.</strong> {e(dd)}</p>" for dt, dd in rows if dt in keys)
+
+
+def v2_fuentes(links: list[tuple[str, str]]) -> str:
+    bits = [f'<a href="{e(href)}" target="_blank" rel="noopener">{e(label)}</a>' for label, href in links]
+    return f'<p class="fuentes">Fuentes: {", ".join(bits)}.</p>'
+
+
+def v2_faq(faqs: list[tuple]) -> str:
+    blocks = []
+    for item in faqs:
+        q, a = item[0], item[1]
+        blocks.append(f'<div class="qa"><h3>{e(q)}</h3><p>{e(a)}</p></div>')
+    return f'<div class="faq-open">{"".join(blocks)}</div>'
+
+
+def v2_signals(data: dict) -> str:
+    html_bits = timeline_html(data["senales"])
+    sub, ul = html_bits.split("</p>", 1)
+    folded = fold_html("senales-lista", "<h3>Señales del archivo</h3>", ul)
+    return (
+        '<section class="block" aria-labelledby="senales">\n'
+        '          <h2 id="senales">Señales observadas</h2>\n'
+        f"          {sub}</p>\n"
+        f"          {folded}\n"
+        "        </section>"
+    )
+
+
+def render_ficha_v2(slug: str) -> str:
+    """Answer-first layout on the theme tokens. Same copy as the ficha data; the display layer
+    (chips, seals, big numbers, flow and chain) is not rendered, because each of its figures is
+    already in the prose. Dates come from content/pages.json (R-BD(2))."""
+    data = FICHAS[slug]
+    visual = VISUAL[slug]
+    links = V2_LINKS[slug]
+    path = f"/mesa/{slug}/"
+    url = f"{HOST}{path}"
+    title = data["title"]
+    description = data["description"]
+    faqs = data["faqs"]
+    reread = reread_date(slug)
+    modified = reread or data["modified"]
+    graph = [
+        org(),
+        {
+            "@type": "WebPage",
+            "@id": f"{url}#webpage",
+            "url": url,
+            "name": title,
+            "description": description,
+            "inLanguage": "es",
+            "isPartOf": {"@type": "WebSite", "@id": f"{HOST}/#website", "name": "Planeta Ruleta", "url": f"{HOST}/"},
+            "about": {"@id": ORG_ID},
+            "publisher": {"@id": ORG_ID},
+            "breadcrumb": {"@id": f"{url}#breadcrumb"},
+            "mainEntity": {"@id": f"{url}#article"},
+            "dateModified": modified,
+        },
+        {
+            "@type": "Article",
+            "@id": f"{url}#article",
+            "headline": data["h1"],
+            "description": description,
+            "inLanguage": "es",
+            "datePublished": data.get("published", "2026-10-03"),
+            "dateModified": modified,
+            "image": f"{HOST}/logo-saturn.png",
+            "author": {"@id": ORG_ID},
+            "publisher": {"@id": ORG_ID},
+            "mainEntityOfPage": {"@id": f"{url}#webpage"},
+        },
+        breadcrumb_ld(
+            url,
+            [("Inicio", f"{HOST}/"), ("Mesa", f"{HOST}/mesa/"), (data["name"], url)],
+        ),
+        faq_ld(url, faqs),
+    ]
+    bono = data["bono"]
+    body = f"""
+      <div class="layout layout-wide">
+      {v2_nav(data)}
+      <div class="af-main">
+      {crumbs_html([("Inicio", "/"), ("Mesa", "/mesa/"), (data["name"], None)])}
+      <article class="ficha ficha-v2">
+        <header class="hero">
+          <h1>{e(data.get("h1_visible") or data["name"])}</h1>
+          {reviewed_html(reread)}
+          {lede_html(data["lede"])}
+        </header>
+        <section class="block" aria-labelledby="bono">
+          <h2 id="bono">Bono real vs marketing</h2>
+          <div class="prose">
+            <p>{e(bono[0])}</p>
+            {v2_caveat(visual.get("paths_caveat"))}
+            {"".join(f"<p>{e(p)}</p>" for p in bono[1:])}
+            {GUIDE_LINKS}
+            {links["calc"]}
+          </div>
+        </section>
+        <section class="block" aria-labelledby="juegos">
+          <h2 id="juegos">Juegos y jackpots</h2>
+          {v2_rows(visual["rows"])}
+        </section>
+        <section class="block" aria-labelledby="plata">
+          <h2 id="plata">{e(data["plata_title"])}</h2>
+          <div class="prose">
+            {"".join(f"<p>{e(p)}</p>" for p in data["plata"])}
+            {links["retiro"]}
+          </div>
+        </section>
+        <section class="block" aria-labelledby="riesgo">
+          <h2 id="riesgo">Condiciones y riesgo</h2>
+          {kyc_prose(data)}
+        </section>
+        <section class="block" aria-labelledby="licencia">
+          <h2 id="licencia">Empresa y licencia</h2>
+          <div class="prose">
+            {v2_sheet(data["sheet"], ("Empresa", "Licencia"))}
+            {data.get("licencia_note_html", "")}
+            <p>{e(data["offshore"])}</p>
+          </div>
+          {fold_html("anexo", "<h3>Monedas, idiomas y fuentes</h3>", '            <div class="prose">' + v2_sheet(data["sheet"], ("Monedas", "Idiomas", "Última revisión")) + v2_fuentes(data["fuentes"]) + "</div>")}
+          {affiliate_html()}
+        </section>
+        {v2_signals(data)}
+        <section class="block" id="faq" aria-labelledby="faq-title">
+          <h2 id="faq-title">Preguntas</h2>
+          {v2_faq(faqs)}
+        </section>
+      </article>
+      <section class="cmp-sec" aria-labelledby="comparacion-title">
+        {fold_html("comparacion", '<h2 id="comparacion-title">Comparación declarada</h2>', '''        <p class="cmp-note">La misma tabla que en <a href="/mesa/#comparacion">la comparación de las fichas</a>. Sin insignia de ganador.</p>
+''' + compare_table())}
+      </section>
+      <section class="block" aria-labelledby="otros">
+        {fold_html("", '<h2 id="otros">Otros en la mesa</h2>', otros_html(slug) + '''
+        <p class="after"><a href="/mesa/">Todas las fichas</a> · <a href="/#mesa">Tira corta en la home</a></p>''')}
+      </section>
+      {canal_cta_html("mesa-canal")}
+      </div>
+      </div>
+"""
+    return page(title, description, path, graph, body, with_toc=True, themed=True)
+
+
 class _OpenCopy(HTMLParser):
     """Count needles that occur outside every <details>."""
 
@@ -2229,6 +2475,13 @@ def main() -> None:
             raise SystemExit(f"missing soft canal CTA in {path}")
         if "href=\"" + SITE_CTA_TG_URL + "\"" not in text:
             raise SystemExit(f"canal CTA is not the public-channel fallback in {path}")
+        if path.parent.name in MIGRATED:
+            if text.count(f"<script>{theme_init_code()}</script>") != 1:
+                raise SystemExit(f"inline theme init differs from js/theme-init.js in {path}")
+            if text.count('name="theme-color"') != 1 or '<meta name="color-scheme" content="dark" />' not in text:
+                raise SystemExit(f"theme metas wrong in {path}")
+            if '<script src="/js/theme.js" defer></script>' not in text:
+                raise SystemExit(f"js/theme.js missing in {path}")
         path.write_text(text, encoding="utf-8")
         print(path.relative_to(ROOT))
 
