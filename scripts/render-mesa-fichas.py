@@ -106,7 +106,7 @@ ROWS = [
             "25 SEP 2026 (fila). Señales: RakeBoosts 05 OCT, Daily Race 03 OCT y 26 SEP, torneo Gates 30 SEP 2026.",
             "28 SEP 2026 (rakeback). Level Up: 02 OCT 2026.",
             "25 SEP 2026",
-            "23 NOV 2026 (bono, criptos, depósito y apuesta mínimos, retiros). KYC, métodos de pago y países: 04 NOV 2026. Licencia y sportsbook: 03 OCT 2026.",
+            "Paquete de bienvenida (Terms §8.4): 25 NOV 2026. Cobro del bono, giros, criptos, depósito y apuesta mínimos, retiros: 23 NOV 2026. KYC, métodos de pago y países: 04 NOV 2026. Licencia y sportsbook: 03 OCT 2026.",
             "30 SEP 2026 (bono, KYC, métodos). Sportsbook y licencia rechequeados: 31 OCT 2026.",
             "24 OCT 2026 (licencia, métodos, países, retiros). Bono de bienvenida y licencia de Anjouan en .io: fuente de terceros. · Plazo y mínimos de retiro: ayuda 16780663 y 16798784, 30 OCT 2026. · Rollover del depósito (§5.3) y plazos indicativos (§7.3): términos, 25 NOV 2026.",
         ],
