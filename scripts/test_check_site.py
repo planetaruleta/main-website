@@ -70,8 +70,14 @@ class Site:
         body = "".join(f"<url><loc>{ORIGIN}{p}</loc><lastmod>{m}</lastmod></url>" for p, m in mods.items())
         self.write("sitemap.xml", f'<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>')
 
-    def pages_json(self, pages):
-        self.write("content/pages.json", json.dumps({"schema": 1, "origin": ORIGIN, "pages": pages}, indent=1))
+    def pages_json(self, pages, extra=None):
+        f = self.root / "content/pages.json"
+        if extra is None and f.exists():  # keep top-level keys such as llms_txt
+            extra = {k: v for k, v in json.loads(f.read_text()).items() if k not in ("schema", "origin", "pages")}
+        self.write("content/pages.json", json.dumps({"schema": 1, "origin": ORIGIN, "pages": pages, **(extra or {})}, indent=1))
+
+    def llms(self, *lines):
+        self.write("llms.txt", "# Planeta Ruleta\n" + "\n".join(lines) + "\n")
 
     def load(self):
         return json.loads((self.root / "content/pages.json").read_text())
@@ -79,7 +85,7 @@ class Site:
     def run(self, **kw):
         args = Namespace(today=kw.get("today", "2026-12-02"), logs_root=kw.get("logs_root"), enforce_inlinks=False,
                          no_guillemets=kw.get("no_guillemets", False), no_generators=True, base=kw.get("base"),
-                         layout_only=kw.get("layout_only", False))
+                         layout_only=kw.get("layout_only", False), require_base=kw.get("require_base", False))
         return cs.run(self.root, args)
 
 
@@ -162,10 +168,82 @@ class CheckSite(unittest.TestCase):
         r = self.s.run()
         self.assertTrue(any("no reread" in m for c, m in r.fails if c == "dates"))
 
-    def test_hand_byline_without_marker_is_ignored(self):
-        self.s.write("guia/index.html", page_html("/guia/", modified="2026-11-04", links=["/"],
-                                                   body="<p>Revisado el 25 nov 2026. Editor</p>"))
+    def hand_byline(self, text="Revisado el 25 nov 2026. Editor"):
+        self.s.write("guia/index.html", page_html("/guia/", modified="2026-11-04", links=["/"], body=f"<p>{text}</p>"))
+
+    def test_hand_byline_equal_to_legacy_header_passes(self):
+        self.hand_byline()
+        pj = self.s.load()
+        pj["pages"]["/guia/"]["legacy_visible_header"] = "2026-11-25"
+        self.s.pages_json(pj["pages"])
         self.assertEqual(self.s.run().fails, [])
+
+    def test_hand_byline_moved_without_reread_fails(self):
+        self.hand_byline("Revisado el 2 dic 2026. Editor")
+        pj = self.s.load()
+        pj["pages"]["/guia/"]["legacy_visible_header"] = "2026-11-25"
+        self.s.pages_json(pj["pages"])
+        self.assertTrue(any("legacy_visible_header" in m for c, m in self.s.run().fails if c == "dates"))
+
+    def test_hand_byline_added_without_reread_fails(self):
+        self.hand_byline()
+        self.assertTrue(any("legacy_visible_header" in m for c, m in self.s.run().fails if c == "dates"))
+
+    def test_hand_byline_left_beside_other_reread_date_fails(self):
+        log, sha = self.make_log()
+        self.set_reread(sha=sha, log=log)
+        self.s.write("guia/index.html", page_html("/guia/", modified="2026-12-02", published="2026-10-01",
+                                                   reviewed=("2026-12-02", "Revisado el 2 dic 2026"),
+                                                   body="<p>Revisado el 25 nov 2026. Editor</p>", links=["/"]))
+        self.assertTrue(any("left beside" in m for c, m in self.s.run().fails if c == "dates"))
+
+    def test_hand_byline_equal_to_reread_passes(self):
+        log, sha = self.make_log()
+        self.set_reread(sha=sha, log=log)
+        self.s.write("guia/index.html", page_html("/guia/", modified="2026-12-02", published="2026-10-01",
+                                                   reviewed=("2026-12-02", "Revisado el 2 dic 2026"),
+                                                   body="<p>Revisado el 2 dic 2026. Editor</p>", links=["/"]))
+        self.assertEqual(self.s.run().fails, [])
+
+    def test_byline_after_first_h2_is_not_a_header(self):
+        self.s.write("guia/index.html", page_html("/guia/", modified="2026-11-04", links=["/"],
+                                                   body="<h2>S</h2><p>Revisado el 25 nov 2026</p>"))
+        self.assertEqual(self.s.run().fails, [])
+
+    def test_hidden_marker_fails(self):
+        log, sha = self.make_log()
+        self.set_reread(sha=sha, log=log)
+        f = self.s.root / "guia/index.html"
+        f.write_text(f.read_text(encoding="utf-8").replace("data-reviewed", "data-reviewed hidden"), encoding="utf-8")
+        self.assertTrue(any("hidden" in m for c, m in self.s.run().fails if c == "dates"))
+
+    def test_duplicate_sitemap_loc_fails(self):
+        f = self.s.root / "sitemap.xml"
+        f.write_text(f.read_text().replace("</urlset>", f"<url><loc>{ORIGIN}/guia/</loc><lastmod>2026-11-04</lastmod></url></urlset>"))
+        self.assertTrue(any("more than once" in m for c, m in self.s.run().fails if c == "sitemap"))
+
+    def test_seeded_reread_date_warns_and_log_contract_warns(self):
+        log, sha = self.make_log(text="Date: 2026-11-04\nanything\n")
+        self.set_reread(date="2026-11-04", sha=sha, log=log)
+        self.assertEqual(self.s.run().fails, [])
+        warns = [m for c, m in self.s.run().warns if c == "dates"]
+        self.assertTrue(any("legacy machine date" in m for m in warns))
+        self.assertTrue(any("'Page: /guia/'" in m for m in warns))
+        self.assertTrue(any("Scope: whole page" in m for m in warns))
+
+    def test_log_with_page_and_scope_has_no_log_warning(self):
+        log, sha = self.make_log(text="Date: 2026-12-02\nPage: /guia/\nScope: whole page, claim by claim\n")
+        self.set_reread(sha=sha, log=log)
+        self.assertEqual([m for c, m in self.s.run().warns if "log has no" in m], [])
+
+    def test_require_base_without_pages_json_at_base_fails(self):
+        self.git("init", "-q", "-b", "main")
+        (self.s.root / "x.txt").write_text("x")
+        self.git("add", "x.txt")
+        self.git("commit", "-q", "-m", "base without pages.json")
+        self.assertEqual(self.s.run(base="main").fails, [])
+        r = self.s.run(base="main", require_base=True)
+        self.assertTrue(any(c == "base" for c, _ in r.fails))
 
     def test_page_without_date_modified(self):
         pj = self.s.load()
@@ -307,6 +385,122 @@ class CheckSite(unittest.TestCase):
         pj["pages"]["/guia/"]["reread"]["date"] = "2026-12-01"
         self.s.pages_json(pj["pages"])
         self.assertTrue(any("without a new log" in m for c, m in self.s.run(base="with-reread").fails if c == "base"))
+
+    # ---- feed pages (Q3)
+    def make_feed(self, modified="2026-12-01", reviewed=None, lastmod=None, sitemap=True):
+        pj = self.s.load()
+        pj["pages"]["/guia/"]["type"] = "feed"
+        self.s.pages_json(pj["pages"])
+        self.s.write("guia/index.html", page_html("/guia/", modified=modified, published="2026-10-01", reviewed=reviewed,
+                                                   body='<h2 id="seccion">S</h2>', links=["/"]))
+        self.s.sitemap({"/": "2026-10-24", "/guia/": lastmod or modified})
+
+    def test_feed_date_moves_without_reread(self):
+        self.make_feed()
+        self.assertEqual(self.s.run().fails, [])
+
+    def test_feed_still_needs_equal_lastmod(self):
+        self.make_feed(lastmod="2026-11-30")
+        self.assertIn("dates", checks(self.s.run()))
+
+    def test_feed_visible_line_must_equal_date_modified(self):
+        self.make_feed(reviewed=("2026-12-01", "Revisado el 1 dic 2026"))
+        self.assertEqual(self.s.run().fails, [])
+        self.make_feed(reviewed=("2026-11-30", "Revisado el 30 nov 2026"))
+        self.assertTrue(any("visible line" in m or "<time" in m for c, m in self.s.run().fails))
+
+    def test_feed_carries_no_reread(self):
+        log, sha = self.make_log()
+        self.make_feed()
+        pj = self.s.load()
+        pj["pages"]["/guia/"]["reread"] = {"date": "2026-12-01", "log": log, "log_sha256": sha}
+        self.s.pages_json(pj["pages"])
+        self.assertTrue(any("feed page carries no reread" in m for c, m in self.s.run().fails))
+
+    def test_feed_date_in_future_or_before_published_fails(self):
+        self.make_feed(modified="2026-12-03")
+        self.assertTrue(any("after today" in m for c, m in self.s.run().fails))
+        self.make_feed(modified="2026-09-30")
+        self.assertTrue(any("before datePublished" in m for c, m in self.s.run().fails))
+
+    def test_unknown_page_type_fails(self):
+        pj = self.s.load()
+        pj["pages"]["/guia/"]["type"] = "blog"
+        self.s.pages_json(pj["pages"])
+        self.assertTrue(any("unknown type" in m for c, m in self.s.run().fails))
+
+    def test_type_cannot_change_against_base(self):
+        self.git("init", "-q", "-b", "main")
+        self.git("add", "-A")
+        self.git("commit", "-q", "-m", "base")
+        pj = self.s.load()
+        pj["pages"]["/guia/"]["type"] = "feed"
+        self.s.pages_json(pj["pages"])
+        self.assertTrue(any("type changed" in m for c, m in self.s.run(base="main").fails if c == "base"))
+
+    # ---- llms.txt dated lines (Q4)
+    PLINKO = "- [Guia](" + ORIGIN + "/guia/): Texto. Revisado el 30 oct 2026."
+    STAKE = "- [Home](" + ORIGIN + "/): Sus Terms (revisado 30 oct 2026) y el help (revisado 31 oct 2026)."
+
+    def freeze_llms(self):
+        pj = self.s.load()
+        self.s.pages_json(pj["pages"], {"llms_txt": [
+            {"url": "/guia/", "kind": "page", "dates": ["2026-10-30"]},
+            {"url": "/", "kind": "stamps", "dates": ["2026-10-30", "2026-10-31"]}]})
+        self.s.llms(self.PLINKO, self.STAKE)
+
+    def test_llms_frozen_lines_pass(self):
+        self.freeze_llms()
+        self.assertEqual(self.s.run().fails, [])
+
+    def test_llms_line_moved_without_reread_fails(self):
+        self.freeze_llms()
+        self.s.llms(self.PLINKO.replace("30 oct", "2 dic"), self.STAKE)
+        self.assertTrue(any("frozen" in m for c, m in self.s.run().fails if c == "llms"))
+        self.s.llms(self.PLINKO, self.STAKE.replace("31 oct", "2 dic"))
+        self.assertIn("llms", checks(self.s.run()))
+
+    def test_llms_new_dated_line_must_be_frozen(self):
+        self.freeze_llms()
+        self.s.llms(self.PLINKO, self.STAKE, "- [Otra](" + ORIGIN + "/otra/): Revisado el 1 dic 2026.")
+        self.assertTrue(any("does not freeze" in m for c, m in self.s.run().fails if c == "llms"))
+
+    def test_llms_dated_line_removed_without_reread_fails(self):
+        self.freeze_llms()
+        self.s.llms(self.PLINKO.replace("Revisado el 30 oct 2026.", ""), self.STAKE)
+        self.assertTrue(any("missing" in m for c, m in self.s.run().fails if c == "llms"))
+
+    def test_llms_page_line_follows_reread(self):
+        self.freeze_llms()
+        log, sha = self.make_log()
+        self.set_reread(sha=sha, log=log)
+        pj = self.s.load()
+        self.s.pages_json(pj["pages"], {"llms_txt": pj["llms_txt"]})
+        self.assertTrue(any("reread.date" in m for c, m in self.s.run().fails if c == "llms"))
+        self.s.llms(self.PLINKO.replace("30 oct", "2 dic"), self.STAKE)
+        self.assertEqual([f for f in self.s.run().fails if f[0] == "llms"], [])
+
+    def test_llms_stamps_change_with_reread_warns(self):
+        self.freeze_llms()
+        log, sha = self.make_log()
+        self.set_reread(path="/", sha=sha, log=log)
+        pj = self.s.load()
+        self.s.pages_json(pj["pages"], {"llms_txt": pj["llms_txt"]})
+        self.s.llms(self.PLINKO, self.STAKE.replace("31 oct", "1 dic"))
+        r = self.s.run()
+        self.assertEqual([f for f in r.fails if f[0] == "llms"], [])
+        self.assertIn("llms", checks(r, "warns"))
+
+    def test_llms_dates_cannot_change_against_base(self):
+        self.freeze_llms()
+        self.git("init", "-q", "-b", "main")
+        self.git("add", "-A")
+        self.git("commit", "-q", "-m", "base")
+        pj = self.s.load()
+        pj["llms_txt"][0]["dates"] = ["2026-12-02"]
+        self.s.pages_json(pj["pages"], {"llms_txt": pj["llms_txt"]})
+        self.s.llms(self.PLINKO.replace("30 oct", "2 dic"), self.STAKE)
+        self.assertTrue(any("llms_txt dates changed" in m for c, m in self.s.run(base="main").fails if c == "base"))
 
     def test_date_helpers(self):
         self.assertEqual(cs.visible_line(cs.parse_date("2026-12-02")), "Revisado el 2 dic 2026")

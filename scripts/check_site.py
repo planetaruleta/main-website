@@ -23,6 +23,20 @@ are all equal to reread.date. The log must exist, hash to log_sha256 and carry t
 The date is not after today and not before datePublished.
 Copying a legacy date into reread is not a re-read (R-BD(2)); only a logged whole-page
 re-read sets it.
+Hand-written review lines (no data-reviewed marker) are read too: the text block between the first
+<h1> and the first <h2> that starts with "Revisado el D mes AAAA" (or revisado / actualizado). Without a
+reread its date must equal legacy_visible_header (a frozen copy, null when the page has none); with a
+reread it must equal reread.date.
+
+Page types (optional "type" in pages.json, default "page"):
+  page  the rule above.
+  feed  a page whose date is written by a generator from its newest item (today /senales/, through
+        scripts/render_senales.py). It is exempt from the re-read rule: no reread, and its dateModified may
+        move with the feed. It is still checked for equality: JSON-LD dateModified, sitemap lastmod and any
+        visible review line (marked or hand-written) must all be the same date, not after today and not
+        before datePublished. render_senales.py --check (the generators check) confirms the generator wrote it.
+The two hand-dated lines in llms.txt are frozen in pages.json under "llms_txt" ({url, kind, dates}); see
+check_llms_txt below.
 
 The visible line is the one element marked data-reviewed, for example
   <p class="fecha" data-reviewed><time datetime="2026-12-02">Revisado el 2 dic 2026</time></p>
@@ -32,7 +46,7 @@ Usage:
   python3 scripts/check_site.py
   python3 scripts/check_site.py --base origin/main          # also compare pages.json with base
   python3 scripts/check_site.py --base origin/main --layout-only   # pages.json must not change
-  python3 scripts/check_site.py --no-guillemets --logs-root /workspace/growth
+  python3 scripts/check_site.py --base origin/main --require-base --no-guillemets --logs-root /workspace/growth   # merge gate
 Exit code 0 when nothing fails, 1 otherwise. Warnings never fail.
 """
 
@@ -65,6 +79,11 @@ for _i, _m in enumerate(["enero", "febrero", "marzo", "abril", "mayo", "junio", 
                          "septiembre", "octubre", "noviembre", "diciembre"], 1):
     MONTH_LOOKUP[_m] = _i
 VISIBLE_RE = re.compile(r"^Revisado el (\d{1,2}) (" + "|".join(MONTHS_ES) + r") (\d{4})$")
+HEADER_RE = re.compile(r"(?i)^(revisad[oa]s?|actualizad[oa])\s+(?:el\s+)?(\d{1,2}\s+(?:de\s+)?[a-zñ]+\.?\s+(?:de\s+)?\d{4})")
+PAGE_TYPES = {"page", "feed"}
+LLMS_KINDS = {"page", "stamps"}
+LLMS_DATE_RE = re.compile(r"(?i)\b(?:revisad[oa]s?|actualizad[oa]s?)\s+(?:el\s+)?(\d{1,2}\s+(?:de\s+)?[a-zñ]+\.?\s+(?:de\s+)?\d{4})")
+LLMS_URL_RE = re.compile(r"\(" + re.escape(ORIGIN) + r"(/[^)\s]*)\)")
 ISO_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 BLOCK = {"p", "div", "li", "ul", "ol", "br", "h1", "h2", "h3", "h4", "h5", "h6", "tr", "td", "th", "table",
          "thead", "tbody", "section", "article", "aside", "details", "summary", "header", "footer", "nav", "main",
@@ -134,6 +153,11 @@ class PageParser(HTMLParser):
         self._rev_depth: int | None = None
         self.title = ""
         self._in_title = False
+        self.zone_chunks: list[str] = []  # text blocks between the first <h1> and the first <h2>, outside data-reviewed
+        self._zone = False
+        self._zone_done = False
+        self._chunk = ""
+        self.marker_hidden: list[str] = []  # data-reviewed elements that are hidden from readers
 
     def _skip(self) -> bool:
         return any(t in ("script", "style", "noscript", "template", "head") for t in self.stack)
@@ -155,7 +179,16 @@ class PageParser(HTMLParser):
             self._in_title = True
         if tag == "script" and a.get("type", "").lower() == "application/ld+json":
             self._ld = []
+        if tag in BLOCK or tag == "h2":
+            self._flush_chunk()
+        if tag == "h1" and not self._zone_done:
+            self._zone = True
+        if tag == "h2" and self._zone:
+            self._zone, self._zone_done = False, True
         if "data-reviewed" in a and self._rev_depth is None:
+            if "hidden" in a or a.get("aria-hidden", "").lower() == "true" or re.search(
+                    r"display\s*:\s*none|visibility\s*:\s*hidden", a.get("style", ""), re.I):
+                self.marker_hidden.append(tag)
             self.reviewed.append({"text": "", "time": []})
             self._rev_depth = len(self.stack) + (0 if tag in VOID else 1)
         if tag == "time" and self._rev_depth is not None and self.reviewed:
@@ -166,6 +199,11 @@ class PageParser(HTMLParser):
             self.closed.append("open" not in a)
         if tag not in VOID:
             self.stack.append(tag)
+
+    def _flush_chunk(self) -> None:
+        if self._zone and self._chunk.strip():
+            self.zone_chunks.append(re.sub(r"\s+", " ", self._chunk).strip())
+        self._chunk = ""
 
     def _gap(self):
         if not self._skip():
@@ -183,6 +221,7 @@ class PageParser(HTMLParser):
             self.jsonld.append("".join(self._ld))
             self._ld = None
         if tag in BLOCK:
+            self._flush_chunk()
             self._gap()
         if tag == "details" and self.closed:
             self.closed.pop()
@@ -202,6 +241,8 @@ class PageParser(HTMLParser):
             self.title += data
         if self._rev_depth is not None and self.reviewed:
             self.reviewed[-1]["text"] += data
+        elif self._zone and not self._skip():
+            self._chunk += data
         if not self._skip():
             (self.folded_text if any(self.closed) else self.text).append(data)
 
@@ -258,6 +299,17 @@ class Page:
                 out.update(x for x in t if isinstance(x, str))
         return sorted(out)
 
+    def header_dates(self) -> list[str]:
+        """ISO dates of unmarked page-level review lines: a text block between the first h1 and the first h2
+        that starts with 'Revisado/Actualizado [el] D mes AAAA' (the hand-written bylines of the live site)."""
+        out = []
+        for c in self.p.zone_chunks:
+            m = HEADER_RE.match(c)
+            d = parse_date(m.group(2)) if m else None
+            if d:
+                out.append(d.isoformat())
+        return out
+
     def values(self, key: str) -> list[str]:
         return [str(n[key]) for n in self.nodes() if key in n and isinstance(n[key], (str, int))]
 
@@ -284,6 +336,9 @@ def path_to_file(root: Path, url_path: str) -> Path | None:
     return None
 
 
+DUP_LOCS: list[str] = []
+
+
 def sitemap_entries(root: Path) -> dict[str, str]:
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     tree = ET.parse(root / "sitemap.xml")
@@ -291,6 +346,8 @@ def sitemap_entries(root: Path) -> dict[str, str]:
     for u in tree.getroot().findall("s:url", ns):
         loc = (u.findtext("s:loc", default="", namespaces=ns) or "").strip()
         lm = (u.findtext("s:lastmod", default="", namespaces=ns) or "").strip()
+        if loc in out:
+            DUP_LOCS.append(loc)
         out[loc] = lm
     return out
 
@@ -304,6 +361,8 @@ def check_sitemap(root, rec, report, pages_json, entries):
             report.fail("sitemap", f"{loc}: not on {ORIGIN}")
             continue
         names.add(urlsplit(loc).path)
+    for loc in sorted(set(DUP_LOCS)):
+        report.fail("sitemap", f"{loc}: listed more than once in sitemap.xml")
     keys = set(pages_json["pages"])
     for extra in sorted(names - keys):
         report.fail("sitemap", f"{extra}: in sitemap.xml but not in content/pages.json")
@@ -335,6 +394,36 @@ def check_page_basics(page: Page, rec: dict, report: Report):
         report.warn("jsonld", f"{path}: JSON-LD has new types {sorted(have - base)} not in pages.json")
 
 
+def check_feed_dates(page: Page, rec: dict, lastmod: str, today: date, report: Report,
+                     dms: list[str], dps: list[str], marked: list, header: list[str]):
+    """A feed page: exempt from the re-read rule, but every date it shows must be the same date."""
+    path = page.path
+    if rec.get("reread"):
+        report.fail("dates", f"{path}: a feed page carries no reread; its date comes from the generator, not from a re-read")
+    if len(set(dms)) != 1:
+        report.fail("dates", f"{path}: a feed page needs exactly one dateModified value, found {sorted(set(dms)) or 'none'}")
+        return
+    dm = dms[0]
+    d = parse_date(dm) if ISO_RE.match(dm) else None
+    if d is None:
+        return
+    if d > today:
+        report.fail("dates", f"{path}: feed dateModified {dm} is after today {today}")
+    if dps and dm < max(dps):
+        report.fail("dates", f"{path}: feed dateModified {dm} is before datePublished {max(dps)}")
+    # lastmod == dateModified is already failed above (R-AW(1)) for every page type
+    for h in header:
+        if h != dm:
+            report.fail("dates", f"{path}: hand-written review line dated {h} != dateModified {dm}")
+    if len(marked) > 1:
+        report.fail("dates", f"{path}: want at most one data-reviewed line, found {len(marked)}")
+    for m in marked:
+        if norm(m["text"]) != visible_line(d):
+            report.fail("dates", f"{path}: visible line {norm(m['text'])!r} != {visible_line(d)!r}")
+        if m["time"] != [dm]:
+            report.fail("dates", f"{path}: <time datetime> {m['time']} != [{dm!r}]")
+
+
 def check_dates(page: Page, rec: dict, lastmod: str, today: date, report: Report, logs_root: Path):
     path = page.path
     dms = page.values("dateModified")
@@ -351,7 +440,21 @@ def check_dates(page: Page, rec: dict, lastmod: str, today: date, report: Report
 
     marked = page.p.reviewed
     reread = rec.get("reread")
+    for tag in page.p.marker_hidden:
+        report.fail("dates", f"{path}: the data-reviewed <{tag}> is hidden from readers")
+    header = sorted(set(page.header_dates()))
+    ptype = rec.get("type", "page")
+    if ptype not in PAGE_TYPES:
+        report.fail("dates", f"{path}: unknown type {ptype!r} in pages.json (want one of {sorted(PAGE_TYPES)})")
+        return
+    if ptype == "feed":
+        check_feed_dates(page, rec, lastmod, today, report, dms, dps, marked, header)
+        return
     if not reread:
+        want_hdr = [rec["legacy_visible_header"]] if rec.get("legacy_visible_header") else []
+        if header != want_hdr:
+            report.fail("dates", f"{path}: hand-written review line dated {header or 'none'} != legacy_visible_header "
+                                 f"{want_hdr or 'none'} and no reread is logged (R-BD(2), A1)")
         if marked:
             report.fail("dates", f"{path}: visible review line present but pages.json has no reread (R-BD(2))")
         if lastmod != rec.get("legacy_lastmod"):
@@ -370,6 +473,13 @@ def check_dates(page: Page, rec: dict, lastmod: str, today: date, report: Report
         report.fail("dates", f"{path}: reread.date {d_str!r} is not YYYY-MM-DD")
         return
     iso = d.isoformat()
+    for h in header:
+        if h != iso:
+            report.fail("dates", f"{path}: hand-written review line dated {h} left beside reread.date {iso}; "
+                                 "the header moves with the re-read (A1)")
+    if iso in (rec.get("legacy_date_modified"), rec.get("legacy_lastmod")):
+        report.warn("dates", f"{path}: reread.date {iso} equals a legacy machine date; Ed&Comp reads the log to confirm "
+                             "it is a real whole-page re-read and not a copy (R-BD(2))")
     if d > today:
         report.fail("dates", f"{path}: reread.date {iso} is after today {today}")
     if dps and iso < max(dps):
@@ -397,7 +507,13 @@ def check_dates(page: Page, rec: dict, lastmod: str, today: date, report: Report
         return
     if sha256_file(lf) != reread["log_sha256"]:
         report.fail("dates", f"{path}: log sha256 {sha256_file(lf)[:8]} != recorded {reread['log_sha256'][:8]}")
-    m = re.search(r"(?im)^\W*(?:date|fecha)\W*[:：]\s*(.+)$", lf.read_text(encoding="utf-8", errors="replace"))
+    log_text = lf.read_text(encoding="utf-8", errors="replace")
+    pm = re.search(r"(?im)^\W*page\W*[:：]\s*(\S+)", log_text)
+    if not pm or pm.group(1).strip("`*") != path:
+        report.warn("dates", f"{path}: log has no 'Page: {path}' line")
+    if not re.search(r"(?im)^\W*scope\W*[:：].*whole[- ]page", log_text):
+        report.warn("dates", f"{path}: log has no 'Scope: whole page' line")
+    m = re.search(r"(?im)^\W*(?:date|fecha)\W*[:：]\s*(.+)$", log_text)
     ld = parse_date(m.group(1)) if m else None
     if ld is None:
         report.fail("dates", f"{path}: log has no readable 'Date:' line")
@@ -535,6 +651,59 @@ def count_guillemets(root: Path, report: Report, enforce: bool):
             report.fail("guillemets", f"{name}: {n} guillemet marks")
 
 
+def llms_dated_lines(root: Path) -> dict[str, list[str]] | None:
+    """{page path: sorted ISO dates} for each llms.txt line that carries a 'revisado/actualizado D mes AAAA'."""
+    f = root / "llms.txt"
+    if not f.is_file():
+        return None
+    out: dict[str, list[str]] = {}
+    for n, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+        dates = sorted({d.isoformat() for m in LLMS_DATE_RE.finditer(line) if (d := parse_date(m.group(1)))})
+        if not dates:
+            continue
+        u = LLMS_URL_RE.search(line)
+        out[u.group(1) if u else f"line {n}"] = dates
+    return out
+
+
+def check_llms_txt(root: Path, pages_json: dict, report: Report):
+    """The hand-dated lines of llms.txt (Q4). Each is frozen in pages.json "llms_txt" as {url, kind, dates}.
+    kind "page": the line carries the page's review date. kind "stamps": the dates are per-claim capture stamps.
+    No reread on the page: the line's dates must equal the frozen dates. With a reread: a "page" line must
+    equal reread.date; a "stamps" line may change but warns (Ed&Comp reads the log). A dated line that is not
+    frozen, or a frozen line that has no date any more, fails when the page has no reread."""
+    actual = llms_dated_lines(root)
+    frozen = pages_json.get("llms_txt") or []
+    if actual is None:
+        if frozen:
+            report.fail("llms", "pages.json lists llms_txt lines but llms.txt does not exist")
+        return
+    recs = pages_json.get("pages", {})
+    seen = set()
+    for e in frozen:
+        url, kind, fdates = e.get("url"), e.get("kind"), e.get("dates")
+        if url in seen or kind not in LLMS_KINDS or not url or not isinstance(fdates, list) or not fdates:
+            report.fail("llms", f"llms_txt entry {e!r} is malformed (need url, kind in {sorted(LLMS_KINDS)}, dates)")
+            continue
+        seen.add(url)
+        reread = (recs.get(url) or {}).get("reread")
+        now = actual.get(url)
+        if now is None:
+            (report.warn if reread else report.fail)("llms", f"{url}: dated line missing from llms.txt (frozen {fdates})")
+        elif reread and kind == "page":
+            if now != [reread.get("date")]:
+                report.fail("llms", f"{url}: llms.txt line dated {now} != reread.date {reread.get('date')}")
+        elif reread:
+            if now != sorted(fdates):
+                report.warn("llms", f"{url}: llms.txt stamps changed {sorted(fdates)} -> {now}; Ed&Comp reads the log")
+        elif now != sorted(fdates):
+            report.fail("llms", f"{url}: llms.txt line dated {now} != frozen {sorted(fdates)} and no reread is logged")
+    for url, dates in actual.items():
+        if url not in seen:
+            report.fail("llms", f"{url}: llms.txt carries a dated line {dates} that pages.json llms_txt does not freeze")
+    report.note("llms", f"{len(actual)} dated llms.txt lines checked against pages.json")
+
+
 def check_generators(root: Path, report: Report):
     for script in ("render_senales.py", "render_novedades.py", "render_llms_full.py"):
         f = root / "scripts" / script
@@ -552,10 +721,11 @@ def git_show(root: Path, ref: str, rel: str) -> str | None:
     return r.stdout if r.returncode == 0 else None
 
 
-def check_base(root: Path, ref: str, pages_json: dict, layout_only: bool, report: Report):
+def check_base(root: Path, ref: str, pages_json: dict, layout_only: bool, report: Report, require: bool = False):
     raw = git_show(root, ref, "content/pages.json")
     if raw is None:
-        report.warn("base", f"{ref} has no content/pages.json (first version, nothing to compare)")
+        msg = f"{ref} has no content/pages.json (first version, nothing to compare)"
+        (report.fail if require else report.warn)("base", msg)
         return
     base = json.loads(raw)
     if layout_only and base != pages_json:
@@ -573,9 +743,20 @@ def check_base(root: Path, ref: str, pages_json: dict, layout_only: bool, report
                 report.fail("base", f"{path}: reread changed without a new log")
             else:
                 report.note("base", f"{path}: reread moved {old.get('date')} -> {new.get('date')} with a new log")
-        for k in ("legacy_date_modified", "legacy_lastmod"):
+        for k in ("legacy_date_modified", "legacy_lastmod", "legacy_visible_header"):
             if rec.get(k) != b.get(k):
                 report.fail("base", f"{path}: {k} changed {b.get(k)} -> {rec.get(k)}; legacy dates never move")
+        if rec.get("type", "page") != b.get("type", "page"):
+            report.fail("base", f"{path}: type changed {b.get('type', 'page')} -> {rec.get('type', 'page')}; "
+                                "a page cannot leave the re-read rule in a layout or content PR")
+    old_llms = {e.get("url"): e for e in base.get("llms_txt") or []}
+    for e in pages_json.get("llms_txt") or []:
+        o = old_llms.get(e.get("url"))
+        moved = (pages_json["pages"].get(e.get("url")) or {}).get("reread") != (base["pages"].get(e.get("url")) or {}).get("reread")
+        if o is None and base.get("llms_txt") is not None:
+            report.fail("base", f"{e.get('url')}: new llms_txt line frozen after the base")
+        elif o is not None and o != e and not moved:
+            report.fail("base", f"{e.get('url')}: llms_txt dates changed {o.get('dates')} -> {e.get('dates')} with no new reread")
 
 
 # ---------------------------------------------------------------- main
@@ -588,6 +769,7 @@ def run(root: Path, args) -> Report:
     except Exception as exc:  # noqa: BLE001
         report.fail("pages.json", f"cannot read content/pages.json: {exc}")
         return report
+    DUP_LOCS.clear()
     entries = sitemap_entries(root)
     check_sitemap(root, None, report, pages_json, entries)
     pages: dict[str, Page] = {}
@@ -605,12 +787,19 @@ def run(root: Path, args) -> Report:
         check_dates(page, rec, lastmod, today, report, logs_root)
         faq_total += check_faq(page, report)
     report.note("faq", f"{faq_total} FAQ questions checked against visible text")
+    check_llms_txt(root, pages_json, report)
     check_links(root, pages, report, args.enforce_inlinks)
     count_guillemets(root, report, args.no_guillemets)
     if not args.no_generators:
         check_generators(root, report)
-    if args.base:
-        check_base(root, args.base, pages_json, args.layout_only, report)
+    base = args.base
+    if not base and getattr(args, "require_base", False):
+        base = "origin/main"
+    if base:
+        check_base(root, base, pages_json, args.layout_only, report, getattr(args, "require_base", False))
+    elif (root / ".git").exists():
+        report.warn("base", "no --base given: legacy_* fields are not compared with the base branch; "
+                            "the merge gate runs with --base origin/main --require-base")
     return report
 
 
@@ -618,6 +807,8 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--root", default=str(ROOT), help="repository root (default: this repo)")
     ap.add_argument("--base", help="git ref to compare content/pages.json with, for example origin/main")
+    ap.add_argument("--require-base", action="store_true",
+                    help="merge gate: compare with --base (default origin/main) and fail when it cannot be read")
     ap.add_argument("--layout-only", action="store_true", help="fail if content/pages.json differs from --base")
     ap.add_argument("--today", help="YYYY-MM-DD, the latest date a re-read may carry (default: today)")
     ap.add_argument("--logs-root", help="folder that re-read log paths are relative to (default: repo root)")

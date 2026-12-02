@@ -1,5 +1,5 @@
 {
-  "_readme": "One record per page. legacy_* are the machine dates the site had on 2 Dec 2026 (main 28d35aa); they are a copy, not a re-read, and never move. reread is null until a logged whole-page re-read sets it: {date, log, log_sha256}. See the docstring of scripts/check_site.py and rulebook R-BD(2).",
+  "_readme": "One record per page. legacy_* are the machine dates the site had on 2 Dec 2026 (main 28d35aa); they are a copy, not a re-read, and never move. legacy_visible_header is the date of the hand-written review line at the top of the page (null when none); it is frozen too. reread is null until a logged whole-page re-read sets it: {date, log, log_sha256}. See the docstring of scripts/check_site.py and rulebook R-BD(2). type is \"page\" (default) or \"feed\". A feed page (/senales/) is written by a generator from its newest item, is exempt from the re-read rule, and is still checked for one equal date across the visible line, JSON-LD dateModified and lastmod. llms_txt freezes the two hand-dated lines of llms.txt (kind page: the page review date; kind stamps: per-claim capture stamps); a line moves only with its page's logged re-read.",
   "schema": 1,
   "origin": "https://www.planetaruleta.com",
   "pages": {
@@ -7,6 +7,7 @@
       "file": "index.html",
       "legacy_date_modified": null,
       "legacy_lastmod": "2026-10-24",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "ContactPoint",
@@ -19,6 +20,7 @@
       "file": "como-funciona/index.html",
       "legacy_date_modified": null,
       "legacy_lastmod": "2026-10-01",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "BreadcrumbList",
@@ -33,6 +35,7 @@
       "file": "faq/index.html",
       "legacy_date_modified": null,
       "legacy_lastmod": "2026-11-10",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -49,6 +52,7 @@
       "file": "guias/index.html",
       "legacy_date_modified": null,
       "legacy_lastmod": "2026-12-02",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "BreadcrumbList",
@@ -64,6 +68,7 @@
       "file": "guias/antes-de-retirar-rollover-kyc/index.html",
       "legacy_date_modified": "2026-11-25",
       "legacy_lastmod": "2026-11-25",
+      "legacy_visible_header": "2026-11-25",
       "reread": null,
       "jsonld_types": [
         "Article",
@@ -79,6 +84,7 @@
       "file": "guias/calculadora-rakeback-cashback/index.html",
       "legacy_date_modified": "2026-11-22",
       "legacy_lastmod": "2026-11-22",
+      "legacy_visible_header": "2026-11-22",
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -97,6 +103,7 @@
       "file": "guias/calculadora-rollover-bono/index.html",
       "legacy_date_modified": "2026-11-22",
       "legacy_lastmod": "2026-11-22",
+      "legacy_visible_header": "2026-11-22",
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -115,6 +122,7 @@
       "file": "guias/cashback-rakeback-lossback/index.html",
       "legacy_date_modified": "2026-11-10",
       "legacy_lastmod": "2026-11-10",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -133,6 +141,7 @@
       "file": "guias/cloudbet-registro-paises-kyc/index.html",
       "legacy_date_modified": "2026-10-30",
       "legacy_lastmod": "2026-10-30",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -151,6 +160,7 @@
       "file": "guias/como-leer-una-promo-casino/index.html",
       "legacy_date_modified": "2026-10-01",
       "legacy_lastmod": "2026-10-01",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "Article",
@@ -168,6 +178,7 @@
       "file": "guias/martingala-ruleta/index.html",
       "legacy_date_modified": "2026-12-02",
       "legacy_lastmod": "2026-12-02",
+      "legacy_visible_header": "2026-12-02",
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -186,6 +197,7 @@
       "file": "guias/max-bet-contribucion-bono/index.html",
       "legacy_date_modified": "2026-10-01",
       "legacy_lastmod": "2026-10-01",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "Article",
@@ -201,6 +213,7 @@
       "file": "guias/pagar-para-retirar-bono-falso/index.html",
       "legacy_date_modified": "2026-10-30",
       "legacy_lastmod": "2026-10-30",
+      "legacy_visible_header": "2026-10-30",
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -219,6 +232,7 @@
       "file": "guias/plinko-cloudbet/index.html",
       "legacy_date_modified": "2026-10-30",
       "legacy_lastmod": "2026-10-30",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -237,6 +251,7 @@
       "file": "guias/progresiones-ruleta/index.html",
       "legacy_date_modified": "2026-12-02",
       "legacy_lastmod": "2026-12-02",
+      "legacy_visible_header": "2026-12-02",
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -255,6 +270,7 @@
       "file": "guias/rainbet-que-se-puede-verificar/index.html",
       "legacy_date_modified": "2026-11-10",
       "legacy_lastmod": "2026-11-10",
+      "legacy_visible_header": "2026-11-10",
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -273,6 +289,7 @@
       "file": "guias/retiro-pendiente-en-revision/index.html",
       "legacy_date_modified": "2026-10-31",
       "legacy_lastmod": "2026-10-31",
+      "legacy_visible_header": "2026-10-31",
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -291,6 +308,7 @@
       "file": "guias/retiros-metodos-locales/index.html",
       "legacy_date_modified": "2026-11-04",
       "legacy_lastmod": "2026-11-04",
+      "legacy_visible_header": "2026-11-04",
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -309,6 +327,7 @@
       "file": "guias/rtp-ventaja-casa-ruleta/index.html",
       "legacy_date_modified": "2026-11-04",
       "legacy_lastmod": "2026-11-04",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -327,6 +346,7 @@
       "file": "guias/rtp-volatilidad/index.html",
       "legacy_date_modified": "2026-10-31",
       "legacy_lastmod": "2026-10-31",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "Article",
@@ -342,6 +362,7 @@
       "file": "guias/sistema-paroli-ruleta/index.html",
       "legacy_date_modified": "2026-11-09",
       "legacy_lastmod": "2026-11-09",
+      "legacy_visible_header": "2026-11-08",
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -360,6 +381,7 @@
       "file": "guias/stake-por-pais/index.html",
       "legacy_date_modified": "2026-11-09",
       "legacy_lastmod": "2026-11-09",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -378,6 +400,7 @@
       "file": "guias/usdt-vs-btc-bankroll/index.html",
       "legacy_date_modified": "2026-10-01",
       "legacy_lastmod": "2026-10-01",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "Article",
@@ -393,6 +416,7 @@
       "file": "juego-responsable/index.html",
       "legacy_date_modified": "2026-11-25",
       "legacy_lastmod": "2026-11-25",
+      "legacy_visible_header": "2026-11-25",
       "reread": null,
       "jsonld_types": [
         "BreadcrumbList",
@@ -407,6 +431,7 @@
       "file": "mesa/index.html",
       "legacy_date_modified": "2026-11-04",
       "legacy_lastmod": "2026-11-04",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -425,6 +450,7 @@
       "file": "mesa/cloudbet/index.html",
       "legacy_date_modified": "2026-11-23",
       "legacy_lastmod": "2026-11-23",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -443,6 +469,7 @@
       "file": "mesa/duelbits/index.html",
       "legacy_date_modified": "2026-11-04",
       "legacy_lastmod": "2026-11-04",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -461,6 +488,7 @@
       "file": "mesa/rainbet/index.html",
       "legacy_date_modified": "2026-11-04",
       "legacy_lastmod": "2026-11-04",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -479,6 +507,7 @@
       "file": "mesa/roobet/index.html",
       "legacy_date_modified": "2026-11-04",
       "legacy_lastmod": "2026-11-04",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -497,6 +526,7 @@
       "file": "mesa/shuffle/index.html",
       "legacy_date_modified": "2026-11-04",
       "legacy_lastmod": "2026-11-04",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -515,6 +545,7 @@
       "file": "mesa/stake/index.html",
       "legacy_date_modified": "2026-11-04",
       "legacy_lastmod": "2026-11-04",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "Answer",
@@ -533,6 +564,7 @@
       "file": "privacidad/index.html",
       "legacy_date_modified": "2026-11-25",
       "legacy_lastmod": "2026-11-25",
+      "legacy_visible_header": "2026-11-25",
       "reread": null,
       "jsonld_types": [
         "BreadcrumbList",
@@ -545,8 +577,10 @@
     },
     "/senales/": {
       "file": "senales/index.html",
+      "type": "feed",
       "legacy_date_modified": "2026-11-01",
       "legacy_lastmod": "2026-11-01",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "BreadcrumbList",
@@ -562,6 +596,7 @@
       "file": "sobre/index.html",
       "legacy_date_modified": null,
       "legacy_lastmod": "2026-10-24",
+      "legacy_visible_header": null,
       "reread": null,
       "jsonld_types": [
         "AboutPage",
@@ -572,5 +607,22 @@
         "WebSite"
       ]
     }
-  }
+  },
+  "llms_txt": [
+    {
+      "url": "/guias/plinko-cloudbet/",
+      "kind": "page",
+      "dates": [
+        "2026-10-30"
+      ]
+    },
+    {
+      "url": "/mesa/stake/",
+      "kind": "stamps",
+      "dates": [
+        "2026-10-30",
+        "2026-10-31"
+      ]
+    }
+  ]
 }
