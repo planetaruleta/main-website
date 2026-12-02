@@ -1,0 +1,97 @@
+/* Planeta Ruleta theme tokens: navy and paper.
+   Pages opt in when they are migrated.
+   Tokens are prefixed --pr- so they never clash with page variables (--ink means
+   different things in guias and mesa). */
+
+:root {
+  color-scheme: dark;
+  --pr-bg: #0b1520;
+  --pr-ink: #ebe6da;
+  --pr-muted: #8f98a6;
+  --pr-link: #d8935f;
+  --pr-line: #243040;
+  --pr-frame-1: #1b2a39;
+  --pr-frame-2: #15303a;
+  --pr-frame-3: #35271f;
+  --pr-mark-ink: #ebe6da;
+}
+
+:root[data-theme="navy"] {
+  color-scheme: dark;
+  --pr-bg: #0b1520;
+  --pr-ink: #ebe6da;
+  --pr-muted: #8f98a6;
+  --pr-link: #d8935f;
+  --pr-line: #243040;
+  --pr-frame-1: #1b2a39;
+  --pr-frame-2: #15303a;
+  --pr-frame-3: #35271f;
+  --pr-mark-ink: #ebe6da;
+}
+
+/* Paper. Link and muted text are a little darker than #a2551f and #586270, which gave
+   3.9 to 4.0:1 (links) and 4.4:1 (muted text) on the tinted frames, so these values
+   reach 4.5:1 on all three. */
+:root[data-theme="paper"] {
+  color-scheme: light;
+  --pr-bg: #f4f0e7;
+  --pr-ink: #0b1520;
+  --pr-muted: #505a68;
+  --pr-link: #8f4a19;
+  --pr-line: #d9d2c3;
+  --pr-frame-1: #e6dcc6;
+  --pr-frame-2: #d2e1dc;
+  --pr-frame-3: #efd5c1;
+  --pr-mark-ink: #0b1520;
+}
+
+/* Saturn mark: assets/saturn-exact.png is opaque, so it cannot sit on paper.
+   Draw the same mark as an ink-coloured mask instead, in both themes. No markup change. */
+.brand img {
+  display: none;
+}
+.brand::before {
+  content: "";
+  display: block;
+  flex: none;
+  width: 34px;
+  height: 26px;
+  background: var(--pr-mark-ink);
+  -webkit-mask: url("/assets/saturn-mask.png") center / contain no-repeat;
+  mask: url("/assets/saturn-mask.png") center / contain no-repeat;
+}
+
+/* Toggle button, added to the header by js/theme.js. */
+.theme-toggle {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin: 0 0 0 0.25rem;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--pr-ink);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.theme-toggle span {
+  display: block;
+  width: 18px;
+  height: 18px;
+  box-sizing: border-box;
+  border: 1.6px solid currentColor;
+  border-radius: 50%;
+  background: linear-gradient(90deg, currentColor 50%, transparent 50%);
+}
+.theme-toggle:hover span {
+  opacity: 0.75;
+}
+.theme-toggle:focus-visible,
+:root[data-theme] a:focus-visible {
+  outline: 2px solid var(--pr-link);
+  outline-offset: 2px;
+}

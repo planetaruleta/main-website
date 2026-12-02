@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#0b1520" />
+<title>Theme demo (not published: docs/ is excluded in _config.yml)</title>
+<script>
+(function () {
+  var follow = false, theme = null;
+  try { theme = localStorage.getItem("pr-theme"); } catch (e) {}
+  if (theme !== "paper" && theme !== "navy") {
+    theme = "navy";
+    try { if (follow && matchMedia("(prefers-color-scheme: light)").matches) theme = "paper"; } catch (e) {}
+  }
+  if (!follow) document.documentElement.setAttribute("data-pr-follow", "off");
+  document.documentElement.setAttribute("data-theme", theme);
+})();
+</script>
+<link rel="stylesheet" href="/css/fonts.css" />
+<link rel="stylesheet" href="/css/theme.css" />
+<style>
+  /* Demo layout only. A real page keeps its own layout and reads the --pr- tokens. */
+  html, body { margin: 0; background: var(--pr-bg); }
+  body { color: var(--pr-ink); font: 500 17px/1.62 "Schibsted Grotesk", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  header { display: flex; align-items: center; justify-content: space-between; padding: 14px 22px 0; }
+  .brand { display: flex; align-items: center; gap: 9px; font-weight: 600; color: var(--pr-ink); text-decoration: none; }
+  header nav { display: flex; align-items: center; }
+  header nav a { color: var(--pr-ink); text-decoration: none; margin-right: 12px; font-size: 15px; }
+  main { padding: 0 22px 40px; max-width: 40rem; }
+  h1 { font: 500 40px/1.06 "Ibarra Real Nova", Georgia, serif; letter-spacing: -.012em; margin: 48px 0 14px; }
+  h2 { font: 500 25px/1.15 "Ibarra Real Nova", Georgia, serif; margin: 40px 0 12px; }
+  .sub { color: var(--pr-muted); margin: 0; font-size: 16.5px; line-height: 1.5; }
+  .date { display: block; color: var(--pr-muted); font-size: 14.5px; margin-top: 6px; }
+  p { margin: 0 0 17px; }
+  a.link { color: var(--pr-link); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  .pill { display: inline-block; margin: 18px 0 0; border: 1.2px solid var(--pr-ink); border-radius: 999px; padding: 5px 14px; font-size: 14.5px; color: var(--pr-ink); text-decoration: none; }
+  .frame { border-radius: 11px; padding: 20px; margin: 22px 0 6px; }
+  .f1 { background: var(--pr-frame-1); } .f2 { background: var(--pr-frame-2); } .f3 { background: var(--pr-frame-3); }
+  .frame p { margin: 0 0 8px; }
+  .frame .cap { color: var(--pr-muted); font-size: 14.5px; margin: 10px 0 0; }
+  ul.plain { margin: 0; padding: 0; list-style: none; }
+  ul.plain li { padding: 11px 0; border-top: 1px solid var(--pr-line); }
+  ul.plain li:last-child { border-bottom: 1px solid var(--pr-line); }
+  .small { color: var(--pr-muted); font-size: 15px; line-height: 1.55; }
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="34" height="26" /><span>Planeta Ruleta</span></a>
+  <nav aria-label="Principal"><a href="/mesa/">Mesa</a><a href="/guias/">Guías</a></nav>
+</header>
+<main>
+  <h1>Título de ejemplo</h1>
+  <p class="sub">Subtítulo de ejemplo en texto secundario.</p>
+  <span class="date">Revisado el D mes AAAA (demo)</span>
+  <a class="pill" href="#">Enlace de ejemplo ↗</a>
+  <h2>Texto, enlace y marco</h2>
+  <p>Este texto sirve para ver los colores. Un <a class="link" href="#">enlace de ejemplo</a> y una línea en <span class="small">texto secundario</span>.</p>
+  <div class="frame f1"><p>Marco 1: texto de ejemplo.</p><p class="cap">Pie del marco con <a class="link" href="#">enlace</a>.</p></div>
+  <div class="frame f2"><p>Marco 2: texto de ejemplo.</p><p class="cap">Pie del marco con <a class="link" href="#">enlace</a>.</p></div>
+  <div class="frame f3"><p>Marco 3: texto de ejemplo.</p><p class="cap">Pie del marco con <a class="link" href="#">enlace</a>.</p></div>
+  <h2>Lista</h2>
+  <ul class="plain"><li>Primera línea</li><li>Segunda línea</li><li>Tercera línea</li></ul>
+</main>
+<script src="/js/theme.js" defer></script>
+</body>
+</html>
