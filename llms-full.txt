@@ -2,7 +2,7 @@
 
 > Copia en texto de las guías públicas de alfabetización. El wording es el de cada página. Este archivo no agrega cifras, licencias ni rankings. +18. No es consejo de apuesta ni un enlace de afiliado.
 
-Cada guía en el sitio cierra con la misma invitación al canal de Telegram @planetaruleta. Esa invitación no es un enlace de afiliado y no abre un depósito. Aquí se omite para no repetirla quince veces.
+Cada guía en el sitio cierra con la misma invitación al canal de Telegram @planetaruleta. Esa invitación no es un enlace de afiliado y no abre un depósito. Aquí se omite para no repetirla diecisiete veces.
 
 Alfabetización · +18
 
@@ -34,6 +34,12 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 - **[Sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/)**
 
   La progresión 1-2-4 con la cuenta a la vista: cuánto llega a 4 unidades, cuánto cierra el ciclo y por qué la ventaja sigue en 2,70 %.
+- **[Progresiones en la ruleta: no cambian la ventaja de la casa](https://www.planetaruleta.com/guias/progresiones-ruleta/)**
+
+  Martingala, Paroli, d'Alembert y Labouchère en ruleta europea: ninguna cambia la ventaja de 2,70 % por unidad apostada. +18.
+- **[Martingala en la ruleta: por qué doblar no vence a la casa](https://www.planetaruleta.com/guias/martingala-ruleta/)**
+
+  Martingala en ruleta europea: doblar tras perder no cambia la ventaja de 2,70 % por unidad apostada. Tope y fondos hipotéticos, con la cuenta. +18.
 - **[Cloudbet: registro, países restringidos y KYC](https://www.planetaruleta.com/guias/cloudbet-registro-paises-kyc/)**
 
   Registro, países restringidos, KYC por niveles, licencia y apuesta mínima, según la ayuda y los términos de Cloudbet.
@@ -720,7 +726,7 @@ El límite de una unidad es **por ciclo**, no por sesión. Repetir ciclos acumul
 | Qué riesgo no desaparece | Repetir ciclos puede acumular pérdidas | La progresión exige importes crecientes y encuentra límites de mesa o de fondos |
 | ¿Cambia la ventaja por unidad apostada? | No | No |
 
-No hay un ganador en esta comparación ni una recomendación de usar uno de los dos. El detalle de por qué una racha no cambia la cuenta está en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
+No hay un ganador en esta comparación ni una recomendación de usar uno de los dos. Un recuento de la martingala, el d'Alembert, la Labouchère y otras progresiones está en [progresiones en la ruleta](https://www.planetaruleta.com/guias/progresiones-ruleta/). El detalle de por qué una racha no cambia la cuenta está en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
 
 ## 5. Mitos que vas a leer
 
@@ -765,6 +771,217 @@ La progresión tampoco elimina la ventaja en una rueda de dos ceros. Para una ap
 Ningún número de esta guía predice tu sesión. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
 
 URL: https://www.planetaruleta.com/guias/sistema-paroli-ruleta/
+
+Guía · +18 · alfabetización
+
+# Progresiones en la ruleta: martingala, Paroli, d'Alembert y Labouchère, y por qué no cambian la ventaja de la casa
+
+revisado 2 dic 2026 — cálculo editorial y supuestos de esta guía. Editor senior · Planeta Ruleta
+
+**Respuesta corta:** No como forma de ganarle a la casa. Una progresión solo cambia el tamaño de las apuestas y la forma de los resultados; en ruleta europea, con una apuesta simple que pierde completa con el cero, la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. Lo que sí puede cambiar es el riesgo de chocar con un tope de mesa hipotético o con tus fondos.
+
+Si buscas saber si martingala, Paroli, d'Alembert o Labouchère «funcionan», la pregunta es qué cambian y qué sigue igual. Describimos el modelo, no una recomendación. Es alfabetización para mayores de 18, no consejo de apuesta ni una guía para aplicar un sistema.
+
+## 1. Qué es una progresión de apuestas
+
+**EDITORIAL — definición del modelo.** Una progresión, aquí, es una regla que sube o baja el tamaño de la apuesta después de un acierto o de una pérdida. No pronostica el siguiente giro. En el modelo se aplica a una apuesta simple (rojo/negro, par/impar o 1–18/19–36), que paga 1 a 1.
+
+- **Martingala:** duplica después de perder y vuelve a 1 después de ganar. Cuenta completa: [martingala en la ruleta](https://www.planetaruleta.com/guias/martingala-ruleta/).
+- **Paroli (1 → 2 → 4):** sube después de un acierto. Cuenta completa: [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/).
+- **D'Alembert:** suma 1 tras perder y resta 1 tras ganar. Sus cifras de 100 giros están en la sección 5.
+- **Labouchère:** tacha o agrega números en una lista. No tiene guía propia; se explica solo en esta página.
+- **Fibonacci:** también se usa como progresión. Esta guía no calcula sus sesiones.
+
+Una «unidad» es una medida abstracta de la cuenta, no una cantidad de dinero que te proponemos apostar. «Positiva» o «negativa» solo describe si el tamaño sube después de ganar o después de perder; no significa que la esperanza matemática sea positiva.
+
+## 2. La ventaja que no se mueve
+
+**EDITORIAL — matemática de manual. Los topes y los fondos que aparecen más abajo son ejemplos hipotéticos, no datos de una sala.** Supuestos de todo el modelo: rueda europea de un solo cero, 37 casillas (18 rojas, 18 negras y un cero); la apuesta simple paga 1 a 1; el cero hace perder toda esa apuesta, sin la partage ni en prison. Los giros son independientes: p = 18/37 de acertar y q = 19/37 de perder, en cada giro. El modelo no incluye bonos ni recompensas. Las reglas de las ruedas están en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
+
+Con esos supuestos, el resultado esperado de apostar 1 unidad es 1 × 18/37 − 1 × 19/37 = −1/37 ≈ **−2,70 %**. Es pérdida esperada, no garantizada. Una apuesta más grande no recibe una probabilidad mejor por venir después de un acierto o de una pérdida. Cualquier regla que solo elija el tamaño de la siguiente apuesta deja el resultado esperado de la sesión, dividido por lo apostado esperado, en −1/37. Lo que sí cambia es la forma de las rachas y cuándo un tope hipotético o un saldo finito cortan la secuencia.
+
+En una rueda americana de dos ceros, con una apuesta que paga 1 a 1 y pierde con cualquiera de los ceros, la ventaja es 2/38 ≈ **5,26 %**. Una progresión tampoco la elimina. Las reglas francesas la partage y en prison solo tocan las apuestas simples cuando sale el cero; su alcance está en la guía de RTP.
+
+## 3. Martingala: doblar después de perder
+
+**EDITORIAL — definición del modelo.** Apuestas 1 unidad; si pierdes, duplicas; si ganas, vuelves a 1. Un ciclo termina cuando ganas una vez o cuando ya no puedes seguir duplicando. Si se completa antes de chocar con el tope, el resultado neto es +1 unidad: las pérdidas 1 + 2 + … + 2^(k−2) = 2^(k−1) − 1 las cubre la apuesta ganadora de 2^(k−1), y sobra 1. El ciclo que no se puede completar deja una pérdida grande. Eso no convierte la esperanza en positiva.
+
+| Límite (hipotético; no es el de una sala) | Apuestas del ciclo | Pérdida si fallan todas | P por ciclo | P(al menos un ciclo perdido) en 10 / 50 / 100 ciclos | Resultado esperado por ciclo |
+| --- | --- | --- | --- | --- | --- |
+| Tope de mesa = 100 veces la mínima | 1 a 64 (siete: 1, 2, 4, 8, 16, 32, 64); 2^7 − 1 = 127 u | 127 u | (19/37)^7 ≈ 0,94 % | 9,03 % / 37,69 % / 61,17 % | −0,2052 u (lo apostado esperado: 7,5938 u; cociente −2,70 %) |
+
+El caso de fondos hipotéticos de 1.023 unidades, sin tope de mesa por debajo de 512, está en [martingala en la ruleta](https://www.planetaruleta.com/guias/martingala-ruleta/).
+
+En una rueda americana, con los mismos siete pasos (tope hipotético de 100 veces la mínima), siete pérdidas seguidas tienen probabilidad **1,12 %**; la ventaja por unidad, 5,26 %, no se mueve. «Solo hay que tener paciencia» choca con esos dos límites. Una mesa real puede cortar antes o después; eso no mejora la ventaja por unidad apostada.
+
+## 4. Paroli: subir después de un acierto
+
+**EDITORIAL.** El tamaño sube después de ganar, no después de perder. En la versión más común, 1 → 2 → 4, se vuelve al inicio tras cualquier pérdida o después de tres aciertos. La cuenta de cada final posible está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/). Con p = 18/37, llegar al paso de 4 unidades exige dos aciertos consecutivos: p² = 324/1.369 ≈ **23,67 %**. Completar el ciclo exige un tercero: p³ = 5.832/50.653 ≈ **11,51 %**, frente al 88,49 % de ciclos que terminan en −1, y la ventaja por unidad apostada sigue en 1/37 ≈ 2,70 %. Cada ciclo que no se completa termina en −1 unidad; el que se completa, en +1 + 2 + 4 = +7. Repetir ciclos puede acumular pérdidas: el límite de una unidad es por ciclo, no por sesión.
+
+## 5. D'Alembert: un paso arriba o abajo
+
+**EDITORIAL — definición del modelo.** Partes de 1 unidad, sumas 1 después de una pérdida, restas 1 después de un acierto, no bajas de 1 y no subes de un **tope hipotético de 100 unidades**. A veces se presenta como un «equilibrio»: las ganancias y las pérdidas «deberían» compensarse. Eso no lo sigue la rueda. Cada giro mantiene p = 18/37, con independencia de los anteriores. Para distinguir racha de predicción, también puedes leer [por qué el juego no «está por pagar»](https://www.planetaruleta.com/guias/rtp-volatilidad/).
+
+Los importes crecen más despacio que al duplicar. Eso cambia solo la forma de las pérdidas, no la ventaja. No hay aquí un sistema «más seguro» ni «más suave». Diez pérdidas seguidas desde 1 producen las apuestas 1 a 10 y una pérdida de 1 + 2 + … + 10 = 10 × 11 / 2 = **55 unidades**, con probabilidad q^10 = (19/37)^10 ≈ **0,13 %**. En 100 giros del modelo, el **41,03 %** de las sesiones termina abajo y el **23,28 %** pierde 50 unidades o más; el resultado esperado es **−17,64 unidades**, el **−2,70 %** de las **652,59** unidades apostadas en promedio. Es pérdida esperada, no garantizada.
+
+## 6. Labouchère: tachar números de una lista
+
+**EDITORIAL — definición del modelo. Ejemplo hipotético, no dato de una sala.** Partes de una lista de números cuya suma es la ganancia que el modelo se propone completar. En cada paso apuestas la suma del primero y del último (si queda uno solo, ese). Si ganas, tachas esos dos; si pierdes, agregas al final el importe que acabas de apostar. La lista vacía significa que se alcanzó la suma inicial; una racha de pérdidas alarga la lista y sube las apuestas, hasta que un tope hipotético o un saldo finito detiene la sesión.
+
+Ejemplo, lista inicial 1-2-3 (suma 6). La primera apuesta es 1 + 3 = 4. Si ganas, queda [2]; si también ganas la apuesta de 2, la lista se vacía y el neto es +6. La probabilidad de esos dos aciertos seguidos es p² = 324/1.369 ≈ 23,67 %; no es la probabilidad de completar la lista: con una pérdida la lista y las apuestas crecen, sin una pérdida máxima calculada en esta guía, y cada apuesta sigue con la ventaja de 1/37 ≈ 2,70 % por unidad apostada. Si pierdes la primera, la lista pasa a 1-2-3-4, el neto es −4 y la siguiente apuesta sería 1 + 4 = 5.
+
+No hay una guía propia prevista.
+
+## 7. Qué comparan (y qué no)
+
+**EDITORIAL.** Comparten la misma limitación: cambiar una progresión no cambia la ventaja de una apuesta con las mismas reglas. Lo que cambia es cómo se distribuyen las rachas y el tamaño de la exposición.
+
+| Aspecto | Martingala | Paroli (1-2-4) | D'Alembert | Labouchère |
+| --- | --- | --- | --- | --- |
+| Tras qué resultado aumenta la apuesta | Tras una pérdida (duplica) | Tras un acierto | Tras una pérdida (suma 1) | Tras una pérdida (se agrega el importe a la lista) |
+| Forma de los resultados, en el modelo | Ganancias pequeñas frecuentes y riesgo de una pérdida grande si se llega al tope hipotético | Pérdidas de 1 unidad frecuentes y un cierre de +7 menos frecuente | Importes que suben más despacio; en 100 giros, 41,03 % termina abajo y 23,28 % pierde 50 u o más, con promedio −2,70 % | Completar la lista deja la suma inicial; una racha alarga la lista y las apuestas |
+| ¿Cambia la ventaja por unidad apostada? | No (sigue en 1/37 ≈ 2,70 % en ruleta europea) | No | No | No |
+
+No hay un ganador en esta comparación ni una recomendación de usar uno de los cuatro. La martingala frente al Paroli, en cuatro filas, está en [Paroli vs martingala](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/). Por qué una racha no cambia la cuenta: [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
+
+## 8. Mitos que vas a leer
+
+**COMUNIDAD — idea para contrastar, no dato:** se suele decir que, con una martingala, «ya toca rojo» o que «con suficiente saldo nunca pierdes». **EDITORIAL:** en el modelo europeo, el siguiente giro mantiene p = 18/37, con independencia de los anteriores. Un reinicio en una hoja no es un reinicio de la rueda. Un saldo finito o un tope de mesa hipotético pueden cortar la duplicación, como en la sección 3.
+
+**COMUNIDAD:** también se oye que el d'Alembert es más prudente porque «equilibra» aciertos y pérdidas. **EDITORIAL:** los importes crecen más despacio que al duplicar, pero la ventaja por unidad apostada no se mueve. Las cifras de 100 giros están en la sección 5. No describimos ese sistema como «más seguro» ni «más suave».
+
+## 9. Antes de jugar con cualquier sistema
+
+**EDITORIAL — juego responsable.** No trates una secuencia como un plan para ganar dinero o recuperar pérdidas. Define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo; no lo amplíes por una racha ni por un ciclo incompleto. No perseguir un resultado también implica poder parar sin completar la secuencia.
+
+Ningún número de esta guía predice tu sesión. No garantizamos resultados. +18. Si estás persiguiendo pérdidas, detente y busca ayuda de juego responsable donde estés.
+
+## 10. Preguntas frecuentes
+
+### ¿Las progresiones de apuestas funcionan en la ruleta?
+
+No como forma de ganarle a la casa. En el modelo de ruleta europea de un cero, con apuestas que pagan 1 a 1 y pierden completas con el cero, la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. La progresión cambia la distribución de los resultados y el riesgo de chocar con un tope hipotético o con tus fondos, no esa ventaja.
+
+### ¿Qué progresiones cubre esta guía?
+
+Martingala, Paroli, d'Alembert y Labouchère, sobre una apuesta simple en el modelo europeo. El Paroli y la martingala tienen guía propia; la Labouchère se explica solo aquí. Ninguna cambia la ventaja de 2,70 % por unidad apostada.
+
+### ¿Una progresión más lenta elimina el riesgo?
+
+No. Los importes que crecen más despacio que al duplicar cambian solo la forma de las pérdidas. La ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 % en ruleta europea, con las reglas del modelo. En el d'Alembert de 100 giros, el 41,03 % de las sesiones termina abajo y el 23,28 % pierde 50 unidades o más; el promedio es −2,70 % de lo apostado. No hay aquí un sistema «más seguro».
+
+### ¿Sirven en ruleta americana?
+
+Tampoco eliminan la ventaja en una rueda de dos ceros. Para una apuesta que paga 1 a 1 y pierde con cualquiera de los ceros, la ventaja es 2/38 ≈ 5,26 %.
+
+Ningún número de esta guía predice tu sesión. No garantizamos resultados. Si se te va de las manos, busca ayuda de juego responsable donde estés. +18.
+
+## Fuentes
+
+Cálculo editorial del 20 nov 2026, con rueda europea de un cero y apuesta simple, sin la partage ni en prison. El detalle reproducible está en el script de la serie y en su salida (ver flags de revisión). Los topes de mesa y los fondos del modelo son hipotéticos, no límites de una sala. La cuenta de las ruedas está también en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). La cuenta 1-2-4 del Paroli está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/) (revisado 8 nov 2026); las probabilidades p² y p³ de la sección 4 son las mismas fracciones 324/1.369 y 5.832/50.653. No hay fuentes externas en esta guía.
+
+URL: https://www.planetaruleta.com/guias/progresiones-ruleta/
+
+Guía · +18 · alfabetización
+
+# Martingala en la ruleta: por qué doblar después de perder no vence a la casa
+
+revisado 2 dic 2026 — cálculo editorial y supuestos de esta guía. Editor senior · Planeta Ruleta
+
+**Respuesta corta:** No como forma de ganarle a la casa. La martingala duplica la apuesta después de una pérdida y vuelve a 1 después de un acierto; en ruleta europea, con una apuesta simple que pierde completa con el cero, la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. Con un tope de mesa hipotético de 100 veces la mínima, siete pérdidas seguidas dejan −127 unidades, y el resultado esperado por ciclo es negativo.
+
+Si buscas saber si doblar después de perder «funciona», la pregunta es qué cambia y qué sigue igual. Describimos el modelo, no una recomendación. Es alfabetización para mayores de 18, no consejo de apuesta ni una guía para aplicar un sistema. Un recuento de esta y otras progresiones está en [progresiones en la ruleta](https://www.planetaruleta.com/guias/progresiones-ruleta/).
+
+## 1. Qué es la martingala
+
+**EDITORIAL — definición del modelo.** En la martingala clásica, apuestas 1 unidad; si pierdes, duplicas; si ganas, vuelves a 1. Un ciclo termina cuando ganas una vez o cuando ya no puedes seguir duplicando. Una «unidad» es una medida abstracta de la cuenta, no una cantidad de dinero que te proponemos apostar.
+
+El modelo de toda esta guía es el mismo que el del hub y el de [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/): rueda europea de un solo cero, 37 casillas (18 rojas, 18 negras y un cero); apuesta simple (rojo/negro, par/impar o 1–18/19–36) que paga 1 a 1; el cero hace perder toda esa apuesta, sin la partage ni en prison. Los giros son independientes: p = 18/37 de acertar y q = 19/37 de perder, en cada giro. El modelo no incluye bonos ni recompensas. Las reglas de las ruedas están en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
+
+**EDITORIAL — matemática de manual. Ejemplo hipotético, no dato de una sala.** Con un **tope de mesa hipotético de 100 veces la apuesta mínima**, las apuestas posibles del ciclo son 1, 2, 4, 8, 16, 32 y 64 (siete pasos; 128 ya superaría ese tope).
+
+| Paso | Apuesta | Neto del ciclo si ganas en este paso | Acumulado si pierdes este paso |
+| --- | --- | --- | --- |
+| 1 | 1 | +1 | −1 |
+| 2 | 2 | +1 | −3 |
+| 3 | 4 | +1 | −7 |
+| 4 | 8 | +1 | −15 |
+| 5 | 16 | +1 | −31 |
+| 6 | 32 | +1 | −63 |
+| 7 | 64 | +1 | −127 |
+
+Si el ciclo se completa antes de chocar con el tope, el resultado neto es +1 unidad: las pérdidas 1 + 2 + … + 2^(k−2) = 2^(k−1) − 1 las cubre la apuesta ganadora de 2^(k−1), y sobra 1. El ciclo que no se puede completar, con este tope hipotético, deja −127 unidades (2^7 − 1). Eso no convierte la esperanza en positiva.
+
+## 2. Ganar 1 unidad muchas veces, perder 127 de una vez (tope hipotético de 100 veces la mínima)
+
+**EDITORIAL.** Con ese tope hipotético de 100 veces la mínima, si fallan las siete apuestas la pérdida es **127 unidades**, con probabilidad q^7 = (19/37)^7 ≈ **0,94 %**. El resultado esperado por ciclo es **−0,2052 unidades**; lo apostado esperado por ciclo, **7,5938 unidades**; el cociente es **−2,70 %**. Es pérdida esperada, no garantizada.
+
+La probabilidad de ver al menos un ciclo perdido en 10, 50 o 100 ciclos es **9,03 %**, **37,69 %** y **61,17 %**. La forma de los resultados es esa: cierres de +1 frecuentes y una pérdida de 127 unidades menos frecuente. La pérdida rara basta para dejar el promedio en −2,70 % de lo apostado. No usamos el complemento del 0,94 % como un porcentaje de ciclos «ganadores» aislado.
+
+## 3. El límite de mesa y el de tus fondos
+
+**EDITORIAL.** La idea de que «solo hay que tener paciencia» choca con dos límites, ambos hipotéticos en esta cuenta: el de la mesa y el de tus fondos. Una mesa real puede cortar antes o después; eso no mejora la ventaja por unidad apostada.
+
+| Límite (hipotético; no es el de una sala) | Apuestas del ciclo | Pérdida si fallan todas | P por ciclo | P(al menos un ciclo perdido) en 10 / 50 / 100 ciclos | Resultado esperado por ciclo |
+| --- | --- | --- | --- | --- | --- |
+| Tope de mesa = 100 veces la mínima | 1 a 64 (siete: 1, 2, 4, 8, 16, 32, 64); 2^7 − 1 = 127 u | 127 u | (19/37)^7 ≈ 0,94 % | 9,03 % / 37,69 % / 61,17 % | −0,2052 u (lo apostado esperado: 7,5938 u; cociente −2,70 %) |
+| Fondos hipotéticos de 1.023 u, sin tope de mesa por debajo de 512 | 1 a 512 (diez apuestas); 2^10 − 1 = 1.023 u | 1.023 u | ≈ 0,13 % | 1,27 % / 6,18 % / 11,98 % | −0,3056 u (lo apostado esperado: 11,3082 u; cociente −2,70 %) |
+
+En ambos casos, un ciclo que sí se completa deja +1 unidad. En ambos, el resultado esperado dividido por lo apostado esperado es −2,70 %. Con los fondos hipotéticos de 1.023 unidades, diez pérdidas seguidas bastan para agotarlos: la pérdida es **1.023 unidades**, con probabilidad ≈ **0,13 %**.
+
+## 4. Por qué la ventaja no se mueve
+
+**EDITORIAL — matemática de manual.** Con los supuestos de la sección 1, el resultado esperado de apostar 1 unidad es 1 × 18/37 − 1 × 19/37 = −1/37 ≈ **−2,70 %**. Una apuesta más grande no recibe una probabilidad mejor por venir después de una pérdida. Cualquier regla que solo elija el tamaño de la siguiente apuesta deja el resultado esperado de la sesión, dividido por lo apostado esperado, en −1/37.
+
+Se ve en las dos filas de la sección 3: el script da, en ambos casos, un cociente de −2,70 %, que es −1/37. Las cifras −0,2052 y 7,5938 (y −0,3056 y 11,3082) son el resultado esperado y lo apostado esperado por ciclo, redondeados a cuatro decimales; sin redondear, su cociente es exactamente −1/37. Duplicar no reinicia la rueda ni vuelve positiva la cuenta. El detalle de por qué una racha no cambia esa ventaja está en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
+
+## 5. Variantes: gran martingala y anti-martingala
+
+**EDITORIAL — definición del modelo, sin una cuenta propia.** En una variante que a veces se llama gran martingala, después de cada pérdida se apuesta el doble más una unidad (1, 3, 7, 15…). Un acierto después de una o más pérdidas deja algo más que +1 (+2 si se gana la segunda apuesta, de 3; +4 si se gana la cuarta, de 15), pero la misma racha de pérdidas cuesta más que en la clásica (−4, −11 y −26 tras dos, tres y cuatro pérdidas, frente a −3, −7 y −15), y con un mismo tope hipotético caben menos pasos antes de que se corte el ciclo. No calculamos esa variante aquí: también elige solo el tamaño de la siguiente apuesta, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 % en ruleta europea, con las reglas del modelo.
+
+La anti-martingala sube después de un acierto, no después de una pérdida. La versión 1 → 2 → 4, con la cuenta de cada final, está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/). Otras progresiones que no duplican, como el d'Alembert y la secuencia de Fibonacci, se comparan en [progresiones en la ruleta](https://www.planetaruleta.com/guias/progresiones-ruleta/). Ninguna de ellas cambia la ventaja de 2,70 % por unidad apostada.
+
+## 6. Mitos que vas a leer
+
+**COMUNIDAD — idea para contrastar, no dato:** se suele decir que «ya toca rojo» o que, con una martingala, «con suficiente saldo nunca pierdes». **EDITORIAL:** en el modelo europeo, el siguiente giro mantiene p = 18/37, con independencia de los anteriores. Un reinicio en una hoja no es un reinicio de la rueda. Para distinguir racha de predicción, también puedes leer [por qué el juego no «está por pagar»](https://www.planetaruleta.com/guias/rtp-volatilidad/). Un saldo finito o un tope de mesa hipotético pueden cortar la duplicación: con el tope hipotético de 100 veces la mínima, siete pérdidas seguidas dejan −127 unidades, con probabilidad 0,94 %, y el resultado esperado por ciclo sigue siendo −0,2052 unidades (−2,70 % de lo apostado).
+
+Tampoco se arregla el sistema por cambiar de paño. En una rueda americana de dos ceros, con una apuesta que paga 1 a 1 y pierde con cualquiera de los ceros, la ventaja es 2/38 ≈ **5,26 %**. Con los mismos siete pasos (tope hipotético de 100 veces la mínima), la probabilidad de siete pérdidas seguidas es **1,12 %**. La ventaja por unidad no se mueve.
+
+## 7. Antes de jugar con cualquier sistema
+
+**EDITORIAL — juego responsable.** No trates una secuencia como un plan para ganar dinero o recuperar pérdidas. Define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo; no lo amplíes por una racha ni por un ciclo incompleto. No perseguir un resultado también implica poder parar sin completar la secuencia.
+
+Ningún número de esta guía predice tu sesión. No garantizamos resultados. +18. Si estás persiguiendo pérdidas, detente y busca ayuda de juego responsable donde estés.
+
+## 8. Preguntas frecuentes
+
+### ¿La martingala funciona en la ruleta?
+
+No como forma de ganarle a la casa. En el modelo de ruleta europea de un cero, con apuestas que pagan 1 a 1 y pierden completas con el cero, la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. La progresión cambia la distribución de los resultados y el riesgo de chocar con un tope hipotético o con tus fondos, no esa ventaja.
+
+### ¿Qué pasa si llego al límite de la mesa?
+
+En el modelo, el ciclo se corta porque ya no puedes seguir duplicando. Con el tope hipotético de 100 veces la mínima, no se puede apostar 128: si fallan las siete apuestas (1 a 64), la pérdida es 127 unidades, con probabilidad 0,94 %, y el resultado esperado por ciclo es −0,2052 unidades (−2,70 % de lo apostado). Un tope real puede caer en otro sitio; eso no mejora la ventaja por unidad apostada.
+
+### ¿Cuántas pérdidas seguidas hacen falta para perderlo todo?
+
+Depende del límite hipotético que se use, no hay un número único. Con el tope hipotético de 100 veces la mínima, bastan siete (pérdida 127 unidades, probabilidad 0,94 %). Con fondos hipotéticos de 1.023 unidades y sin un tope de mesa por debajo de 512, bastan diez (pérdida 1.023 unidades, probabilidad ≈ 0,13 %). Son parámetros del modelo, no límites de una sala.
+
+### ¿Martingala o Paroli?
+
+Ninguno cambia la ventaja de cada apuesta, y no recomendamos ninguno. La comparación en cuatro filas está en la guía del [sistema Paroli, sección «Paroli vs martingala»](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/).
+
+### ¿Sirve en ruleta americana?
+
+Tampoco elimina la ventaja en una rueda de dos ceros. Para una apuesta que paga 1 a 1 y pierde con cualquiera de los ceros, la ventaja es 2/38 ≈ 5,26 %. En la martingala del modelo, siete pérdidas seguidas tienen probabilidad 1,12 %, frente a 0,94 % en la europea; el tope hipotético de 100 veces la mínima sigue dejando una pérdida de 127 unidades si se alcanza.
+
+Ningún número de esta guía predice tu sesión. No garantizamos resultados. Si se te va de las manos, busca ayuda de juego responsable donde estés. +18.
+
+## Fuentes
+
+Cálculo editorial del 20 nov 2026, con rueda europea de un cero y apuesta simple, sin la partage ni en prison. El detalle reproducible está en el mismo script de la serie que usa el hub (ver flags de revisión). Los topes de mesa y los fondos del modelo son hipotéticos, no límites de una sala. La cuenta de las ruedas está también en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). La anti-martingala 1-2-4 está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/) (revisado 8 nov 2026). No hay fuentes externas en esta guía.
+
+URL: https://www.planetaruleta.com/guias/martingala-ruleta/
 
 Guía · +18 · alfabetización
 
