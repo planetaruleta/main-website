@@ -15,7 +15,7 @@ A page opts in when it is migrated. Both themes come with a toggle.
 ## How a page opts in
 In `<head>`, in this order:
 ```html
-<meta name="color-scheme" content="dark light" />
+<meta name="color-scheme" content="dark" />
 <meta name="theme-color" content="#0b1520" />
 <script>/* the code of js/theme-init.js below its leading comment */</script>
 <link rel="stylesheet" href="/css/fonts.css" />

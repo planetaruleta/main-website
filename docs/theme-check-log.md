@@ -1,6 +1,6 @@
 # Theme check log
 
-Run 2 Dec 2026, headless Chrome 390 px, `python3 -m http.server` at the repo root, page `docs/theme-demo.html`, with `follow = false` (the value that ships). Three suites, 43 checks, all pass. Each line below is the output of one check.
+Run 2 Dec 2026, headless Chrome 390 px, `python3 -m http.server` at the repo root, page `docs/theme-demo.html`, with `follow = false` (the value that ships) and `<meta name="color-scheme" content="dark">`. Three suites, 43 checks, all pass. Each line below is the output of one check.
 
 ## Behaviour (22 / 22 passed)
 ```
