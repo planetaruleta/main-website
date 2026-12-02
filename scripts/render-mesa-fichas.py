@@ -569,7 +569,7 @@ FICHAS = {
         "modified": "2026-11-04",
         "lede": [
             "Rainbet está en la mesa como operador crypto/offshore: la casa declara licencia de Anjouan y un welcome con dos caminos.",
-            "Esta ficha no pone nota ni abre un depósito. Junta la fila, las señales y lo que sigue sin verificar.",
+            "Esta ficha no pone nota ni abre un depósito. Junta la fila, las señales y lo que sigue sin verificar. Revisar la ley local es responsabilidad tuya. +18.",
         ],
         "sheet": [
             ("Empresa", "Los términos de rainbet.com (revisado 10 nov 2026) nombran a Rain Group Ltd, con registro de empresa 16077; el JSON-LD de su homepage (revisado 10 nov 2026) dice que RBGAMING N.V. opera Rainbet. No tenemos evidencia que aclare la relación entre ambas entidades."),
@@ -677,7 +677,7 @@ FICHAS = {
         "modified": "2026-11-04",
         "lede": [
             "Shuffle está en la mesa como operador crypto/offshore, con licencia de Curaçao publicada a nombre de Natural Nine B.V.",
-            "El dato de bono que la fila defiende es rakeback de casino. El Level Up es otra señal, con números aproximados.",
+            "El dato de bono que la fila defiende es rakeback de casino. El Level Up es otra señal, con números aproximados. Revisar la ley local es responsabilidad tuya. +18.",
         ],
         "sheet": [
             ("Empresa", "Natural Nine B.V. (160998), Korporaalweg 10, Willemstad. Declarado en /info/license, Terms y homepage."),
@@ -774,7 +774,7 @@ FICHAS = {
         "modified": "2026-11-04",
         "lede": [
             "Stake está en la mesa como operador crypto/offshore. Los Terms de Stake.com (§14.3, revisado 30 oct 2026) listan a Argentina, Colombia, México y Perú, junto con otros países, como «Prohibited Jurisdictions»: desde ahí no se puede usar Stake.com.",
-            "La licencia que citamos sale de un certificado de la Curaçao Gaming Authority (CGA): el número de licencia no aparece en los Terms de Stake.com (revisado 30 oct 2026) ni en el texto del pie del sitio (revisado 31 oct 2026).",
+            "La licencia que citamos sale de un certificado de la Curaçao Gaming Authority (CGA): el número de licencia no aparece en los Terms de Stake.com (revisado 30 oct 2026) ni en el texto del pie del sitio (revisado 31 oct 2026). Revisar la ley local es responsabilidad tuya. +18.",
         ],
         "sheet": [
             ("Empresa", "Medium Rare N.V. (145353), en el certificado CGA de stake.com. Los Terms de Stake.com (§2.1, revisado 30 oct 2026) también dicen que, al registrarte, el contrato es con Medium Rare N.V.; el número de licencia no aparece en ese texto."),
@@ -1018,7 +1018,7 @@ FICHAS = {
         "modified": "2026-11-04",
         "lede": [
             "Roobet está en la mesa como operador crypto/offshore. El help declara instant rakeback y, al registrarse, un boost de +10% durante 24 horas.",
-            "Esta ficha no pone nota ni abre un depósito. La licencia sale de sus términos (§1) y del pie de su home; el sportsbook, de su home (revisados 31 oct 2026). No tenemos captura del registro del regulador de Curaçao para ese número.",
+            "Esta ficha no pone nota ni abre un depósito. La licencia sale de sus términos (§1) y del pie de su home; el sportsbook, de su home (revisados 31 oct 2026). No tenemos captura del registro del regulador de Curaçao para ese número. Revisar la ley local es responsabilidad tuya. +18.",
         ],
         "sheet": [
             ("Empresa", "Raw Entertainment B.V., Reg No 157205, según sus términos y el pie de su home (31 OCT 2026)."),
@@ -1087,7 +1087,7 @@ FICHAS = {
         "published": "2026-10-24",
         "lede": [
             "Duelbits es un casino cripto con licencia de Curaçao. El certificado de la Curaçao Gaming Authority muestra la licencia OGL/2024/1507/0838 como activa, a nombre de Liquid Entertainment N.V. No es una licencia de México ni de Argentina.",
-            "Depósitos y retiros en cripto; no hay método en pesos mexicanos ni argentinos. Sin nota y sin enlace de afiliado. +18.",
+            "Depósitos y retiros en cripto; no hay método en pesos mexicanos ni argentinos. Sin nota y sin enlace de afiliado. Revisar la ley local es responsabilidad tuya. +18.",
         ],
         "sheet": [
             ("Empresa", "Liquid Entertainment N.V., Curaçao, número 153298. Centro de ayuda del operador, artículo «Fast Facts» (help.duelbits.io, 16780663), 24 OCT 2026."),
@@ -2085,7 +2085,7 @@ def render_ficha(slug: str) -> str:
       <article class="ficha">
         <header class="hero">
           <div>
-            <p class="eyebrow">En la mesa</p>
+            <p class="eyebrow">En la mesa · +18</p>
             <h1>{e(data.get("h1_visible") or data["name"])}</h1>
             {lede_html(data["lede"])}
             {meta_html(visual["meta"])}
