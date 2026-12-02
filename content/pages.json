@@ -1,0 +1,576 @@
+{
+  "_readme": "One record per page. legacy_* are the machine dates the site had on 2 Dec 2026 (main 28d35aa); they are a copy, not a re-read, and never move. reread is null until a logged whole-page re-read sets it: {date, log, log_sha256}. See the docstring of scripts/check_site.py and rulebook R-BD(2).",
+  "schema": 1,
+  "origin": "https://www.planetaruleta.com",
+  "pages": {
+    "/": {
+      "file": "index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": "2026-10-24",
+      "reread": null,
+      "jsonld_types": [
+        "ContactPoint",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/como-funciona/": {
+      "file": "como-funciona/index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": "2026-10-01",
+      "reread": null,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ContactPoint",
+        "ListItem",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/faq/": {
+      "file": "faq/index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": "2026-11-10",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebSite"
+      ]
+    },
+    "/guias/": {
+      "file": "guias/index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": "2026-12-02",
+      "reread": null,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "ContactPoint",
+        "ItemList",
+        "ListItem",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    "/guias/antes-de-retirar-rollover-kyc/": {
+      "file": "guias/antes-de-retirar-rollover-kyc/index.html",
+      "legacy_date_modified": "2026-11-25",
+      "legacy_lastmod": "2026-11-25",
+      "reread": null,
+      "jsonld_types": [
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "ListItem",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/calculadora-rakeback-cashback/": {
+      "file": "guias/calculadora-rakeback-cashback/index.html",
+      "legacy_date_modified": "2026-11-22",
+      "legacy_lastmod": "2026-11-22",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/calculadora-rollover-bono/": {
+      "file": "guias/calculadora-rollover-bono/index.html",
+      "legacy_date_modified": "2026-11-22",
+      "legacy_lastmod": "2026-11-22",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/cashback-rakeback-lossback/": {
+      "file": "guias/cashback-rakeback-lossback/index.html",
+      "legacy_date_modified": "2026-11-10",
+      "legacy_lastmod": "2026-11-10",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/cloudbet-registro-paises-kyc/": {
+      "file": "guias/cloudbet-registro-paises-kyc/index.html",
+      "legacy_date_modified": "2026-10-30",
+      "legacy_lastmod": "2026-10-30",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/como-leer-una-promo-casino/": {
+      "file": "guias/como-leer-una-promo-casino/index.html",
+      "legacy_date_modified": "2026-10-01",
+      "legacy_lastmod": "2026-10-01",
+      "reread": null,
+      "jsonld_types": [
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "HowTo",
+        "HowToStep",
+        "ListItem",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/martingala-ruleta/": {
+      "file": "guias/martingala-ruleta/index.html",
+      "legacy_date_modified": "2026-12-02",
+      "legacy_lastmod": "2026-12-02",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/max-bet-contribucion-bono/": {
+      "file": "guias/max-bet-contribucion-bono/index.html",
+      "legacy_date_modified": "2026-10-01",
+      "legacy_lastmod": "2026-10-01",
+      "reread": null,
+      "jsonld_types": [
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "ListItem",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/pagar-para-retirar-bono-falso/": {
+      "file": "guias/pagar-para-retirar-bono-falso/index.html",
+      "legacy_date_modified": "2026-10-30",
+      "legacy_lastmod": "2026-10-30",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/plinko-cloudbet/": {
+      "file": "guias/plinko-cloudbet/index.html",
+      "legacy_date_modified": "2026-10-30",
+      "legacy_lastmod": "2026-10-30",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/progresiones-ruleta/": {
+      "file": "guias/progresiones-ruleta/index.html",
+      "legacy_date_modified": "2026-12-02",
+      "legacy_lastmod": "2026-12-02",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/rainbet-que-se-puede-verificar/": {
+      "file": "guias/rainbet-que-se-puede-verificar/index.html",
+      "legacy_date_modified": "2026-11-10",
+      "legacy_lastmod": "2026-11-10",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/retiro-pendiente-en-revision/": {
+      "file": "guias/retiro-pendiente-en-revision/index.html",
+      "legacy_date_modified": "2026-10-31",
+      "legacy_lastmod": "2026-10-31",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/retiros-metodos-locales/": {
+      "file": "guias/retiros-metodos-locales/index.html",
+      "legacy_date_modified": "2026-11-04",
+      "legacy_lastmod": "2026-11-04",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/rtp-ventaja-casa-ruleta/": {
+      "file": "guias/rtp-ventaja-casa-ruleta/index.html",
+      "legacy_date_modified": "2026-11-04",
+      "legacy_lastmod": "2026-11-04",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/rtp-volatilidad/": {
+      "file": "guias/rtp-volatilidad/index.html",
+      "legacy_date_modified": "2026-10-31",
+      "legacy_lastmod": "2026-10-31",
+      "reread": null,
+      "jsonld_types": [
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "ListItem",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/sistema-paroli-ruleta/": {
+      "file": "guias/sistema-paroli-ruleta/index.html",
+      "legacy_date_modified": "2026-11-09",
+      "legacy_lastmod": "2026-11-09",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/stake-por-pais/": {
+      "file": "guias/stake-por-pais/index.html",
+      "legacy_date_modified": "2026-11-09",
+      "legacy_lastmod": "2026-11-09",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/usdt-vs-btc-bankroll/": {
+      "file": "guias/usdt-vs-btc-bankroll/index.html",
+      "legacy_date_modified": "2026-10-01",
+      "legacy_lastmod": "2026-10-01",
+      "reread": null,
+      "jsonld_types": [
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "ListItem",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/juego-responsable/": {
+      "file": "juego-responsable/index.html",
+      "legacy_date_modified": "2026-11-25",
+      "legacy_lastmod": "2026-11-25",
+      "reread": null,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ContactPoint",
+        "ListItem",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/mesa/": {
+      "file": "mesa/index.html",
+      "legacy_date_modified": "2026-11-04",
+      "legacy_lastmod": "2026-11-04",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ItemList",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/mesa/cloudbet/": {
+      "file": "mesa/cloudbet/index.html",
+      "legacy_date_modified": "2026-11-23",
+      "legacy_lastmod": "2026-11-23",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/mesa/duelbits/": {
+      "file": "mesa/duelbits/index.html",
+      "legacy_date_modified": "2026-11-04",
+      "legacy_lastmod": "2026-11-04",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/mesa/rainbet/": {
+      "file": "mesa/rainbet/index.html",
+      "legacy_date_modified": "2026-11-04",
+      "legacy_lastmod": "2026-11-04",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/mesa/roobet/": {
+      "file": "mesa/roobet/index.html",
+      "legacy_date_modified": "2026-11-04",
+      "legacy_lastmod": "2026-11-04",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/mesa/shuffle/": {
+      "file": "mesa/shuffle/index.html",
+      "legacy_date_modified": "2026-11-04",
+      "legacy_lastmod": "2026-11-04",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/mesa/stake/": {
+      "file": "mesa/stake/index.html",
+      "legacy_date_modified": "2026-11-04",
+      "legacy_lastmod": "2026-11-04",
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/privacidad/": {
+      "file": "privacidad/index.html",
+      "legacy_date_modified": "2026-11-25",
+      "legacy_lastmod": "2026-11-25",
+      "reread": null,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ContactPoint",
+        "ListItem",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/senales/": {
+      "file": "senales/index.html",
+      "legacy_date_modified": "2026-11-01",
+      "legacy_lastmod": "2026-11-01",
+      "reread": null,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "ContactPoint",
+        "ItemList",
+        "ListItem",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    "/sobre/": {
+      "file": "sobre/index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": "2026-10-24",
+      "reread": null,
+      "jsonld_types": [
+        "AboutPage",
+        "BreadcrumbList",
+        "ContactPoint",
+        "ListItem",
+        "Organization",
+        "WebSite"
+      ]
+    }
+  }
+}
