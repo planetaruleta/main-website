@@ -326,8 +326,8 @@ SITE_CTA_TG_URL = "https://t.me/planetaruleta"
 def canal_cta_html(location: str) -> str:
     return f"""<aside class="canal-cta" aria-labelledby="canal-cta-title">
         <p class="canal-kicker">Canal · +18</p>
-        <h2 id="canal-cta-title">El dato queda en la página. El aviso, en el canal.</h2>
-        <p>Cuando hay juice o una alerta con fuente, sale en Telegram. Esta invitación no es un enlace de afiliado y no abre un depósito.</p>
+        <p class="canal-title" id="canal-cta-title">El dato queda en la página. El aviso, en el canal.</p>
+        <p>Cuando hay una alerta con fuente, sale en Telegram. Esta invitación no es un enlace de afiliado y no abre un depósito.</p>
         <p class="canal-cta-action"><a href="{SITE_CTA_TG_URL}" data-site-cta-tg target="_blank" rel="noopener" data-cta="telegram" data-cta-location="{e(location)}">Súmate al canal</a></p>
       </aside>"""
 
@@ -1225,10 +1225,10 @@ INDEX_LINES = [
     ),
 ]
 
-GAP = "Huecos marcados a propósito — juice solo con fuente"
+GAP = "Huecos marcados a propósito: sin fuente, no hay dato."
 
 # Display layer only. Every figure is already in the ficha prose or the mesa cell.
-# Missing juice stays a hueco. Do not add a number here that the prose does not state.
+# A missing figure stays a hueco. Do not add a number here that the prose does not state.
 VISUAL = {
     "rainbet": {
         "meta": [
