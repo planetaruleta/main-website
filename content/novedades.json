@@ -2,6 +2,13 @@
   "note": "The 3–4 most recent things actually shipped, newest first. Aviv's rule (22 Nov 2026): the homepage must not go more than 4 days without a visible update. After editing this file, run: python3 scripts/render_novedades.py && python3 scripts/render_novedades.py --check",
   "items": [
     {
+      "date": "2026-12-02",
+      "title": "Progresiones en la ruleta: no cambian la ventaja de la casa",
+      "href": "/guias/progresiones-ruleta/",
+      "line": "También está Martingala en la ruleta: por qué doblar no vence a la casa.",
+      "source": "Live hub and martingala guide (HTTP 200 on 2 Dec 2026 08:56 IST, Asia/Jerusalem): https://www.planetaruleta.com/guias/progresiones-ruleta/ and https://www.planetaruleta.com/guias/martingala-ruleta/. Both are in origin/main 36fb56957050a70b2878fe5e0945590f21c92d24 (PR #90, merge 2026-12-01T21:41:19-08:00 = 2 Dec 2026 07:41 IST). HTTP Last-Modified on both, and on the homepage, is Wed, 02 Dec 2026 05:41:55 GMT = 2 Dec 2026 07:41 IST. JSON-LD datePublished and dateModified are 2026-12-02 on both; sitemap lastmod is 2026-12-02 on both. Visible byline on both: revisado 2 dic 2026 — cálculo editorial y supuestos de esta guía. Hub title and og:title: Progresiones en la ruleta: no cambian la ventaja de la casa (no site suffix). Hub h1: Progresiones en la ruleta: martingala, Paroli, d'Alembert y Labouchère, y por qué no cambian la ventaja de la casa. Strip title uses the title/og:title, same as the 25 NOV and 23 NOV rows (R-AK). Martingala title and og:title: Martingala en la ruleta: por qué doblar no vence a la casa. Martingala h1: Martingala en la ruleta: por qué doblar después de perder no vence a la casa. The renderer allows one href per row, so the row links the hub and the line names the martingala guide by its exact title, without guillemets (Aviv, 2 Dec: no guillemets in public copy). No amounts, no CTA, no new claims. To stay at the 3–4 item cap, the 22 NOV Calculadora: rollover de un bono row is dropped; the three kept rows are byte-for-byte from origin/main, source fields included."
+    },
+    {
       "date": "2026-11-25",
       "title": "Antes de retirar: rollover y KYC",
       "href": "/guias/antes-de-retirar-rollover-kyc/",
@@ -21,13 +28,6 @@
       "href": "/guias/calculadora-rakeback-cashback/",
       "line": "Compara rakeback y cashback con el volumen, la ventaja de la casa y los porcentajes de los términos.",
       "source": "Live page (HTTP 200 on 22 Nov 2026 13:27 IST, Asia/Jerusalem): JSON-LD datePublished 2026-11-22 and «Revisado el 22 nov 2026.» Merge 95dc4afc (PR #75) 2026-11-22T00:55:34-08:00 = 22 Nov 2026 10:55 IST."
-    },
-    {
-      "date": "2026-11-22",
-      "title": "Calculadora: rollover de un bono",
-      "href": "/guias/calculadora-rollover-bono/",
-      "line": "Calcula cuánto hay que apostar según el rollover, la contribución y la ventaja de la casa.",
-      "source": "Live page (HTTP 200 on 22 Nov 2026 13:27 IST, Asia/Jerusalem): JSON-LD datePublished 2026-11-22 and «Revisado el 22 nov 2026.» Same merge 95dc4afc (PR #75) as the rakeback calculator."
     }
   ]
 }
