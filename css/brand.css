@@ -37,6 +37,17 @@
   color: #e6e1d6;
   text-wrap: balance;
 }
+.canal-cta .canal-title {
+  margin: 0;
+  max-width: 18ch;
+  font-family: "Ibarra Real Nova", Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  font-size: clamp(1.45rem, 3vw, 1.85rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: #e6e1d6;
+  text-wrap: balance;
+}
 .canal-cta p {
   margin: 0.75rem 0 0;
   max-width: 38rem;
