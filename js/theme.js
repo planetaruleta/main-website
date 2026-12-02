@@ -1,6 +1,6 @@
 /* Planeta Ruleta theme toggle. Load with defer on migrated pages only.
    Adds a button to the header, saves the choice in localStorage (key pr-theme) on click,
-   and keeps theme-color in step. No cookie, nothing is sent anywhere. */
+   and keeps theme-color in step. This file sets no cookie and sends nothing. */
 (function () {
   var KEY = "pr-theme", root = document.documentElement;
   var COLORS = { navy: "#0b1520", paper: "#f4f0e7" };
