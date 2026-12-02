@@ -64,6 +64,7 @@ class Site:
         })
 
     def write(self, rel, text):
+        (self.root / rel).parent.mkdir(parents=True, exist_ok=True)
         (self.root / rel).write_text(text, encoding="utf-8")
 
     def sitemap(self, mods):
@@ -364,6 +365,53 @@ class CheckSite(unittest.TestCase):
         self.s.write("guia/index.html", page_html("/guia/", modified="2026-11-04", links=["/"], body="<p>\u00abhola\u00bb</p>"))
         self.assertEqual(self.s.run().fails, [])
         self.assertIn("guillemets", checks(self.s.run(no_guillemets=True)))
+
+    def guillemet_fails(self):
+        return [f for f in self.s.run(no_guillemets=True).fails if f[0] == "guillemets"]
+
+    def test_guillemets_novedades_source_field_is_not_output(self):
+        """R-BB(4): render_novedades.py never prints "source", so marks there do not fail the sweep gate."""
+        item = {"date": "2026-11-01", "title": "T", "href": "/", "line": "L", "source": "\u00abfuente\u00bb"}
+        self.s.write("content/novedades.json", json.dumps({"note": "\u00abn\u00bb", "items": [item]}))
+        self.assertEqual(self.guillemet_fails(), [])
+
+    def test_guillemets_novedades_output_fields_fail(self):
+        """R-BB(4): date, title, href and line are printed, so a mark in any of them fails."""
+        for key in ("title", "line", "href", "date"):
+            item = {"date": "2026-11-01", "title": "T", "href": "/", "line": "L", "source": "s"}
+            item[key] = "\u00abx\u00bb"
+            self.s.write("content/novedades.json", json.dumps({"items": [item]}))
+            self.assertTrue(self.guillemet_fails(), key)
+
+    def test_guillemets_intel_json_is_not_output(self):
+        """R-BB(4): the intel pack is read only for an assert, so its marks do not fail the sweep gate."""
+        self.s.write("content/intel/pack.json", json.dumps({"note": "\u00abx\u00bb"}))
+        self.assertEqual(self.guillemet_fails(), [])
+
+    def test_guillemets_senales_and_unclassified_content_json_count_whole(self):
+        """R-BB(4): senales.json is rendered; an unclassified content json counts until it is listed."""
+        self.s.write("content/senales.json", json.dumps({"senales": [{"id": "a", "resumen": "\u00abx\u00bb"}]}))
+        self.assertTrue(self.guillemet_fails())
+        self.s.write("content/senales.json", json.dumps({"senales": []}))
+        self.assertEqual(self.guillemet_fails(), [])
+        self.s.write("content/new.json", json.dumps({"a": "\u00abx\u00bb"}))
+        self.assertTrue(self.guillemet_fails())
+
+    def test_guillemets_escaped_in_json_are_counted(self):
+        """R-BB(4): a mark written as a json escape in a field that reaches output is the same mark."""
+        self.s.write("content/novedades.json", '{"items": [{"title": "\\u00abx\\u00bb", "source": "s"}]}')
+        self.assertTrue(self.guillemet_fails())
+
+    def test_guillemets_novedades_bad_json_counts_whole(self):
+        """R-BB(4): json that cannot be read cannot be narrowed, so it counts whole."""
+        self.s.write("content/novedades.json", "{ \u00abbroken")
+        self.assertTrue(self.guillemet_fails())
+
+    def test_guillemets_public_html_still_fails_beside_excluded_fields(self):
+        """R-BB(4): excluding source fields does not relax html."""
+        self.s.write("content/novedades.json", json.dumps({"items": [{"source": "\u00ab\u00bb"}]}))
+        self.s.write("guia/index.html", page_html("/guia/", modified="2026-11-04", links=["/"], body="<p>\u00abhola\u00bb</p>"))
+        self.assertTrue(self.guillemet_fails())
 
     # ---- base comparison
     def git(self, *a):

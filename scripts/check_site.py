@@ -9,7 +9,7 @@ What it checks (each check has an id, shown in the report):
   dates       the date rules of R-AW(1), R-BD(2) and R-AH(3), see "Dates" below
   faq         FAQPage questions and answers appear in the visible text of the page
   links       internal links and #anchors resolve; inlink counts are reported
-  guillemets  counts of the guillemet marks in public files (fails only with --no-guillemets)
+  guillemets  counts of the guillemet marks in public files and in content json fields that reach output (fails only with --no-guillemets)
   generators  the --check mode of the render scripts that have one (--no-generators skips)
 
 Dates (content/pages.json). Each page has:
@@ -653,6 +653,46 @@ def check_links(root, pages: dict[str, Page], report: Report, enforce: bool):
         report.note("links", f"  {body_n:>2} / {all_n:>2}  {path}{flag}")
 
 
+# R-BB(4): the sweep counts content json only where the text reaches public output.
+# Fields that render_novedades.py reads; its "source" fields and any other key are never printed.
+NOVEDADES_OUTPUT_KEYS = ("date", "title", "href", "line")
+# Content json that never reaches public output (pages.json is this script's own config;
+# the intel pack is read only by render_senales.py for an assert on dates and expiry).
+NON_OUTPUT_CONTENT = ("content/pages.json",)
+NON_OUTPUT_CONTENT_DIRS = ("content/intel/",)
+
+
+def _marks(text: str) -> int:
+    return text.count(OPEN_GUILLEMET) + text.count(CLOSE_GUILLEMET)
+
+
+def _strings(node) -> str:
+    if isinstance(node, str):
+        return node
+    if isinstance(node, dict):
+        return "\n".join(_strings(v) for v in node.values())
+    if isinstance(node, list):
+        return "\n".join(_strings(v) for v in node)
+    return ""
+
+
+def output_marks(rel: str, text: str) -> int:
+    """Guillemet marks in a content json file that reach public output.
+
+    content/novedades.json: only the fields render_novedades.py prints. content/intel/ and
+    content/pages.json: none. Any other content json (senales.json, a new file) counts whole,
+    so a new content file is public until it is classified here. Unparseable json counts whole."""
+    if rel in NON_OUTPUT_CONTENT or rel.startswith(NON_OUTPUT_CONTENT_DIRS):
+        return 0
+    try:
+        data = json.loads(text)  # decoded, so a mark written as a \u00ab escape is counted too
+        if rel == "content/novedades.json":
+            return sum(_marks(_strings(it.get(k, ""))) for it in data.get("items", []) if isinstance(it, dict) for k in NOVEDADES_OUTPUT_KEYS)
+        return _marks(_strings(data))
+    except (ValueError, AttributeError):
+        return _marks(text)
+
+
 def count_guillemets(root: Path, report: Report, enforce: bool):
     public, internal = [], []
     for f in sorted(root.rglob("*")):
@@ -664,7 +704,7 @@ def count_guillemets(root: Path, report: Report, enforce: bool):
         if f.suffix not in (".html", ".txt", ".xml", ".css", ".js", ".json", ".py", ".md"):
             continue
         text = f.read_text(encoding="utf-8", errors="replace")
-        n = text.count(OPEN_GUILLEMET) + text.count(CLOSE_GUILLEMET)
+        n = output_marks(rel.as_posix(), text) if rel.parts[0] == "content" and f.suffix == ".json" else _marks(text)
         if n == 0:
             continue
         (internal if rel.parts[0] in ("scripts", "content") or f.suffix in (".py", ".json", ".md") else public).append((rel.as_posix(), n))
@@ -847,7 +887,7 @@ def main(argv=None) -> int:
     ap.add_argument("--layout-only", action="store_true", help="fail if content/pages.json differs from --base")
     ap.add_argument("--today", help="YYYY-MM-DD, the latest date a re-read may carry (default: today)")
     ap.add_argument("--logs-root", help="folder that re-read log paths are relative to (default: repo root)")
-    ap.add_argument("--no-guillemets", action="store_true", help="fail on any guillemet mark in the repo")
+    ap.add_argument("--no-guillemets", action="store_true", help="fail on any guillemet mark in public output (R-BB(4): content json only where it reaches output)")
     ap.add_argument("--enforce-inlinks", action="store_true", help="fail when a page is below the inlink target")
     ap.add_argument("--no-generators", action="store_true", help="skip the render scripts' --check")
     ap.add_argument("--quiet", action="store_true", help="print only failures and warnings")
