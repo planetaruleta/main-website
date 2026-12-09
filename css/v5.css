@@ -145,19 +145,28 @@ html body header.pr-mast {
   border: 0 !important;
   background: var(--bg) !important;
 }
+html body .wrap,
 html body .pr-top.wrap,
-html body .pr-masthead.wrap {
-  width: min(1240px, calc(100% - 2 * clamp(20px, 4vw, 56px)));
-  max-width: none;
-  margin-inline: auto;
+html body .pr-masthead.wrap,
+html body main .article,
+html body main.article,
+html body .site-footer {
+  width: min(1240px, calc(100% - 2 * clamp(20px, 4vw, 56px))) !important;
+  max-width: none !important;
+  margin-inline: auto !important;
+  box-sizing: border-box;
 }
 html body .pr-top {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas: "brand nav tools";
   align-items: center;
   gap: 12px 20px;
   padding: 16px 0 4px;
 }
+html body .pr-top .brand { grid-area: brand; }
+html body .pr-top nav { grid-area: nav; }
+html body .pr-right { grid-area: tools; justify-self: end; }
 html body .pr-top .brand {
   display: inline-flex;
   align-items: center;
@@ -367,9 +376,6 @@ html body .chips {
   border-radius: 0 !important;
   padding: 12px 0 0 !important;
   margin: 18px 0 0 !important;
-}
-@media (min-width: 1180px) {
-  html body .chips { display: none !important; }
 }
 html body .chips a {
   flex: 0 1 auto;
@@ -805,6 +811,251 @@ html body .warn-note {
   border-top: 1px solid var(--line);
 }
 
+/* One newspaper body. Rules and rows, the same column as the masthead.
+   Shipped sections stay; the old sidebar, pills and rounded cards do not. */
+html body main {
+  padding-top: clamp(18px, 2.4vw, 36px);
+}
+html body main h1 {
+  font-family: "Gambarino", Georgia, serif !important;
+  font-weight: 400 !important;
+  font-size: clamp(40px, 5.4vw, 76px) !important;
+  line-height: .98 !important;
+  letter-spacing: -0.025em !important;
+  margin: 0 0 14px !important;
+  max-width: 16em;
+}
+html body main h2 {
+  font-family: "Gambarino", Georgia, serif !important;
+  font-weight: 400 !important;
+  font-size: clamp(28px, 3.2vw, 44px) !important;
+  line-height: 1.05 !important;
+  letter-spacing: -0.02em !important;
+}
+html body .guide-card h2,
+html body .hub-list h2,
+html body .hub-list h3,
+html body summary h2,
+html body summary h3 {
+  font-size: clamp(22px, 2.2vw, 30px) !important;
+}
+html body main h3 {
+  font-family: "Gambarino", Georgia, serif !important;
+  font-weight: 400 !important;
+}
+html body .article,
+html body main.article,
+html body .af-main,
+html body .ficha,
+html body .archivo {
+  max-width: none !important;
+}
+html body .article,
+html body main.article {
+  padding-top: 4px !important;
+  padding-bottom: 48px !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+html body .article p,
+html body .article li,
+html body .prose p,
+html body .lede,
+html body .lede-next,
+html body .resumen,
+html body .deck,
+html body .intro,
+html body .lead {
+  max-width: 42em;
+}
+html body .lead,
+html body .intro,
+html body .lede {
+  font-family: "Gambarino", Georgia, serif !important;
+  font-size: clamp(22px, 2.2vw, 30px) !important;
+  line-height: 1.28 !important;
+  font-weight: 400 !important;
+  color: var(--text) !important;
+}
+html body .kicker,
+html body .eyebrow,
+html body .crumbs,
+html body .meta {
+  font-family: "Switzer", system-ui, sans-serif !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  font-size: 15px !important;
+  color: var(--copper) !important;
+}
+html body .crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 8px;
+  list-style: none;
+  margin: 0 0 18px;
+  padding: 0;
+  font-size: 14px;
+}
+html body .layout,
+html body .layout.layout-wide {
+  display: block !important;
+  grid-template-columns: none !important;
+  max-width: none !important;
+  margin: 0 !important;
+  gap: 0 !important;
+}
+html body .toc { display: none !important; }
+html body .hero {
+  display: block !important;
+  grid-template-columns: none !important;
+  min-height: 0 !important;
+  padding: 0 0 8px !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+html body .hero-art,
+html body .hero-object,
+html body .seal .ring { display: none !important; }
+html body .facts,
+html body .paths,
+html body .flow,
+html body .kyc-grid,
+html body .sig-grid,
+html body .asym {
+  display: block !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+html body .fact,
+html body .path,
+html body .stage,
+html body .stat,
+html body .row {
+  display: block !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  border-bottom: 1px solid var(--line) !important;
+  text-align: left !important;
+  padding: 12px 0 !important;
+  box-shadow: none !important;
+}
+html body .op-line {
+  border: 0 !important;
+  border-bottom: 1px solid var(--line) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  padding: 16px 0 !important;
+}
+html body .op-line .name {
+  font-family: "Gambarino", Georgia, serif !important;
+  font-weight: 400 !important;
+  font-size: clamp(28px, 3vw, 40px) !important;
+}
+html body details,
+html body details.fold,
+html body details.faq,
+html body .panel,
+html body .card,
+html body .box,
+html body .guide-card {
+  background: transparent !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+html body details,
+html body details.fold,
+html body details.faq {
+  border: 0 !important;
+  border-top: 1px solid var(--line) !important;
+  margin: 0 !important;
+  overflow: visible !important;
+}
+html body .faq-list,
+html body .faq-list details { gap: 0 !important; }
+html body summary {
+  background: transparent !important;
+  padding: 14px 0 !important;
+  font-family: "Gambarino", Georgia, serif !important;
+  font-weight: 400 !important;
+  font-size: clamp(22px, 2.2vw, 28px) !important;
+  line-height: 1.15 !important;
+  color: var(--text) !important;
+}
+html body summary h2,
+html body summary h3 {
+  font: inherit !important;
+  color: inherit !important;
+}
+html body .panel,
+html body .type,
+html body .eval-list,
+html body .contact-block,
+html body .join,
+html body .box,
+html body .table-wrap {
+  border: 0 !important;
+  border-top: 1px solid var(--line) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  text-align: left !important;
+}
+html body .types {
+  display: block !important;
+  gap: 0 !important;
+}
+html body .panel {
+  border-top: 2px solid var(--rule) !important;
+  padding: 22px 0 !important;
+  margin: 0 !important;
+}
+html body .timeline {
+  list-style: none;
+  margin: 22px 0 0;
+  padding: 0;
+  border-top: 2px solid var(--rule);
+}
+html body .timeline > li {
+  display: grid !important;
+  grid-template-columns: 128px minmax(0, 1fr) !important;
+  gap: 8px 36px !important;
+  padding: 22px 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-top: 1px solid var(--line) !important;
+  background: transparent !important;
+}
+html body .timeline time {
+  font-family: "Gambarino", Georgia, serif !important;
+  font-size: 46px !important;
+  font-weight: 400 !important;
+  letter-spacing: -0.03em !important;
+  line-height: .9 !important;
+  color: var(--text) !important;
+  text-transform: none !important;
+}
+html body .timeline h2,
+html body .timeline h3 {
+  font-size: clamp(24px, 2.4vw, 33px) !important;
+  line-height: 1.12 !important;
+  margin: 0 0 10px !important;
+}
+html body .timeline .kicker,
+html body .timeline .fuentes {
+  font-family: "Switzer", system-ui, sans-serif !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+html body .mesa-scroll,
+html body .cmp-scroll,
+html body .table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
 @media (min-width: 901px) {
   html body .nov-front { padding-top: 28px; padding-bottom: 48px; }
   html body .lead-story .hl { font-size: clamp(48px, 5.4vw, 72px); }
@@ -812,13 +1063,15 @@ html body .warn-note {
 
 @media (max-width: 900px) {
   html body .pr-top {
-    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "brand tools"
+      "nav nav";
   }
   html body .pr-right {
     justify-self: end;
   }
   html body .pr-top nav {
-    grid-column: 1 / -1;
     justify-content: flex-start;
     gap: 8px 16px;
   }
@@ -867,4 +1120,10 @@ html body .warn-note {
   html body .older h3 { font-size: 20px; }
   html body .pr-join,
   html body .mast-tg { padding: 10px 14px !important; }
+  html body main h1 { font-size: clamp(34px, 10vw, 44px) !important; }
+  html body .timeline > li {
+    grid-template-columns: 72px minmax(0, 1fr) !important;
+    gap: 8px 14px !important;
+  }
+  html body .timeline time { font-size: 28px !important; }
 }
