@@ -104,9 +104,11 @@ URL: https://www.planetaruleta.com/calculadoras/
 
 No decimos si Rainbet es legal donde vives. Por ahora esta página cubre Colombia: lo que dice la ley, lo que dice el casino y lo que todavía no sabemos. Información para mayores de 18. Una licencia de Anjouan no es una licencia de tu país. Revisar la ley local es responsabilidad tuya. Esta guía no explica cómo evitar un bloqueo. Sin botón para jugar.
 
-Colombia tiene un régimen estatal que administra Coljuegos. En su balance del 6 de agosto de 2026, Coljuegos informó 58.916 órdenes de bloqueo contra sitios que operan o promocionan apuestas ilegales, entre ellas 437 contra perfiles de redes sociales. Rainbet, en su ayuda, lista AstroPay para retirar en Colombia (revisada el 15 de octubre de 2026). Eso es un método de pago, no una licencia. Todavía no consultamos la lista de Coljuegos para ver si Rainbet aparece. Hasta entonces, para nosotros la pregunta legal sigue abierta.
+Colombia tiene un régimen estatal que administra Coljuegos. En su balance del 6 de agosto de 2026, Coljuegos informó 58.916 órdenes de bloqueo contra sitios que operan o promocionan apuestas ilegales, entre ellas 437 contra perfiles de redes sociales. Rainbet, en su ayuda, lista AstroPay para retirar en Colombia (revisada el 15 de octubre de 2026). Eso es un método de pago, no una licencia.
 
-Fuente: [documento de Coljuegos, Boletín No. 030 del 6 de agosto de 2026](https://www.coljuegos.gov.co/publicaciones/307367), revisado el 9 de diciembre de 2026. No es una fuente del operador.
+Revisamos el 9 de diciembre de 2026 la lista de operadores de juegos online autorizados por Coljuegos. Rainbet no aparece en esa lista. Para nosotros la pregunta legal sigue abierta.
+
+Fuente: [documento de Coljuegos, Boletín No. 030 del 6 de agosto de 2026](https://www.coljuegos.gov.co/publicaciones/307367), revisado el 9 de diciembre de 2026, y la [lista de operadores de juegos online autorizados por Coljuegos](https://www.coljuegos.gov.co/publicaciones/301841), revisada el 9 de diciembre de 2026. No son fuentes del operador.
 
 Revisado el 9 dic 2026.
 
