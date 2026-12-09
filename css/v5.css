@@ -676,8 +676,13 @@ html body .older p {
 }
 
 html body .calc {
+  border: 0 !important;
   border-top: 2px solid var(--rule) !important;
+  border-left: 0 !important;
+  border-right: 0 !important;
   border-bottom: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
   padding: 18px 0 8px !important;
 }
 html body .calc label,
@@ -906,12 +911,30 @@ html body .layout.layout-wide {
 }
 html body .toc { display: none !important; }
 html body .hero {
-  display: block !important;
-  grid-template-columns: none !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.55fr) minmax(16rem, 0.78fr) !important;
+  gap: 12px 48px;
+  align-items: start;
   min-height: 0 !important;
   padding: 0 0 8px !important;
   border: 0 !important;
   background: transparent !important;
+}
+html body .hero h1,
+html body .hero .lede,
+html body .hero .lede-next {
+  max-width: none !important;
+}
+html body .hero .hub-side {
+  border-top: 2px solid var(--rule);
+  padding-top: 4px;
+}
+html body .hero .fact .n,
+html body .hero .op-line .n {
+  font-family: "Gambarino", Georgia, serif;
+  font-size: clamp(42px, 5vw, 64px);
+  line-height: .9;
+  color: var(--text);
 }
 html body .hero-art,
 html body .hero-object,
@@ -1084,6 +1107,7 @@ html body .table-wrap {
     grid-template-columns: 1fr;
   }
   html body .hub-side { margin-top: 8px; }
+  html body .hero { grid-template-columns: 1fr !important; }
   html body .lead-story {
     padding-right: 0;
     border-right: 0;
