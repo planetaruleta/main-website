@@ -26,3 +26,10 @@ One curly apostrophe inside a quoted English sentence on the Cloudbet ficha was 
 The menu Mesa, Retiros, Seguridad, Señales, Guías, Calculadoras is the principal nav on all 38 public pages. Cómo funciona, Sobre and FAQ stay in the footer.
 
 Rainbet por país says it does not decide whether Rainbet is legal where you live. AstroPay in Colombia is described as a payment method, not a licence, matching the ficha. The Coljuegos figure 58.916 (Boletín 030, 6 Aug 2026) and the country buckets (marco regulado, pregunta abierta, restringido o prohibido) come from the reviewed mockup. They are not on another page of the site. The page does not say Rainbet is licensed, legal or available in those countries.
+
+## Wording and openings (follow-up)
+
+- `/mesa/` visible H1 is now "Seis casinos, lo que declaran". Title, meta description, canonical, Open Graph and JSON-LD names were not edited. The two lead paragraphs stay word for word. The right-rail status line is "Seis operadores · Sin puntaje · Afiliado no activo" (same facts, natural order).
+- `/guias/retiro-pendiente-en-revision/`: the existing answer that starts "Un retiro pendiente o en revisión suele significar..." and the four-item checklist now sit directly under the H1 and the review line. The long lead that starts "Depositar suele tardar segundos" follows them. No sentence was removed.
+- Every other guide already opened with its answer or with a "Respuesta corta". Their order was left as shipped.
+- Homepage: Novedades stays first. The community paragraph, the channel button and the "2 dominios" signal stay, laid out as one full-width row. The later homepage sections were not replaced.
