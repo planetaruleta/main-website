@@ -10,9 +10,10 @@ Alfabetización · +18
 
 Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bono, el cashback y cómo leer una promo. No inventamos porcentajes de operador. No es consejo de apuesta y no abre una puerta de depósito. +18.
 
-- **[RTP y volatilidad en slots](https://www.planetaruleta.com/guias/rtp-volatilidad/)**
+## Bonos y rollover
 
-  Por qué el juego no está por pagar. RTP y volatilidad son diseño, no pronóstico de la noche.
+5 guías
+
 - **[Max bet y contribución al rollover](https://www.planetaruleta.com/guias/max-bet-contribucion-bono/)**
 
   Tope de apuesta bajo bono y qué juegos cuentan para el wagering. El número está en el T&C.
@@ -22,12 +23,48 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 - **[Cómo leer una promo de casino](https://www.planetaruleta.com/guias/como-leer-una-promo-casino/)**
 
   Opt-in, ventana, juegos excluidos y timezone. El método de lectura, no el calendario de una promo viva.
-- **[USDT vs BTC para un depósito crypto](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/)**
+- **[Calculadora: rollover de un bono](https://www.planetaruleta.com/guias/calculadora-rollover-bono/)**
 
-  Custodia, fees, velocidad y volatilidad del activo. No es consejo financiero.
+  Calcula cuánto hay que apostar según el rollover, la contribución y la ventaja de la casa.
+- **[Calculadora: rakeback vs cashback](https://www.planetaruleta.com/guias/calculadora-rakeback-cashback/)**
+
+  Compara rakeback y cashback con el volumen, la ventaja de la casa y los porcentajes de los términos.
+
+## Retiros y KYC
+
+4 guías
+
 - **[Antes de retirar: rollover del depósito y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/)**
 
   Qué dicen las páginas de Rainbet, Shuffle, Cloudbet, Stake, Roobet y Duelbits sobre apostar el depósito y verificar identidad antes de retirar. En Duelbits, citamos sus términos (§5.3 y §7.3) y su centro de ayuda.
+- **[Retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/)**
+
+  Qué significa un retiro pendiente, en proceso o en revisión, cuánto dicen tardar las salas, qué es normal, qué es señal de alerta y qué guardar.
+- **[Retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/)**
+
+  Retiro en Stake Colombia y Perú: Efecty, Nequi, Bre-B, Yape/Plin, mínimos, topes por día y plazos según su ayuda, y qué frena un retiro.
+- **[USDT vs BTC para un depósito crypto](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/)**
+
+  Custodia, fees, velocidad y volatilidad del activo. No es consejo financiero.
+
+## Seguridad
+
+2 guías
+
+- **[Depositar para retirar: bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/)**
+
+  Si te piden por mensaje depositar o pagar para liberar un retiro, no sigas. El patrón del bono falso, los sitios clon y cómo revisar el dominio.
+- **[Rainbet: qué se puede verificar y qué no](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/)**
+
+  Qué publica Rainbet sobre su empresa, su licencia y sus retiros, qué aparece en páginas de terceros, y qué no pudimos confirmar.
+
+## Juegos y RTP
+
+6 guías
+
+- **[RTP y volatilidad en slots](https://www.planetaruleta.com/guias/rtp-volatilidad/)**
+
+  Por qué el juego no está por pagar. RTP y volatilidad son diseño, no pronóstico de la noche.
 - **[RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/)**
 
   Europea, americana y francesa: la cuenta de la ventaja de la casa y del RTP, qué publican Shuffle y Rainbet, y cómo leer esos números en una promo.
@@ -40,33 +77,23 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 - **[Martingala en la ruleta: por qué doblar no vence a la casa](https://www.planetaruleta.com/guias/martingala-ruleta/)**
 
   Martingala en ruleta europea: doblar tras perder no cambia la ventaja de 2,70 % por unidad apostada. Tope y fondos hipotéticos, con la cuenta. +18.
-- **[Cloudbet: registro, países restringidos y KYC](https://www.planetaruleta.com/guias/cloudbet-registro-paises-kyc/)**
-
-  Registro, países restringidos, KYC por niveles, licencia y apuesta mínima, según la ayuda y los términos de Cloudbet.
-- **[Depositar para retirar: bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/)**
-
-  Si te piden por mensaje depositar o pagar para liberar un retiro, no sigas. El patrón del bono falso, los sitios clon y cómo revisar el dominio.
 - **[Cloudbet Plinko: RTP y provably fair](https://www.planetaruleta.com/guias/plinko-cloudbet/)**
 
   Filas, niveles, BOOST con recargo del 20 %, RTP declarado de 99 % y cómo verificar una tirada, según las páginas de Cloudbet.
-- **[Retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/)**
 
-  Qué significa un retiro pendiente, en proceso o en revisión, cuánto dicen tardar las salas, qué es normal, qué es señal de alerta y qué guardar.
-- **[Retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/)**
+## Por país
 
-  Retiro en Stake Colombia y Perú: Efecty, Nequi, Bre-B, Yape/Plin, mínimos, topes por día y plazos según su ayuda, y qué frena un retiro.
+3 guías
+
 - **[Stake por país](https://www.planetaruleta.com/guias/stake-por-pais/)**
 
   Qué dicen los términos de Stake.com y de sus sitios locales, y qué publican los reguladores de cada país.
-- **[Rainbet: qué se puede verificar y qué no](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/)**
+- **[Cloudbet: registro, países restringidos y KYC](https://www.planetaruleta.com/guias/cloudbet-registro-paises-kyc/)**
 
-  Qué publica Rainbet sobre su empresa, su licencia y sus retiros, qué aparece en páginas de terceros, y qué no pudimos confirmar.
-- **[Calculadora: rakeback vs cashback](https://www.planetaruleta.com/guias/calculadora-rakeback-cashback/)**
+  Registro, países restringidos, KYC por niveles, licencia y apuesta mínima, según la ayuda y los términos de Cloudbet.
+- **[Rainbet en Colombia](https://www.planetaruleta.com/guias/rainbet-por-pais/)**
 
-  Compara rakeback y cashback con el volumen, la ventaja de la casa y los porcentajes de los términos.
-- **[Calculadora: rollover de un bono](https://www.planetaruleta.com/guias/calculadora-rollover-bono/)**
-
-  Calcula cuánto hay que apostar según el rollover, la contribución y la ventaja de la casa.
+  Qué dice la ley de Colombia, qué dice Rainbet y qué todavía no sabemos. Primero la ley, sin botón para jugar.
 
 Versión corta en el [FAQ de alfabetización](https://www.planetaruleta.com/faq/#alfabetizacion).
 
@@ -651,14 +678,14 @@ Guía · +18 · alfabetización
 
 revisado 8 nov 2026. Cálculo editorial y supuestos de esta guía. Editor senior · Planeta Ruleta
 
-El Paroli cambia el tamaño de las apuestas después de un acierto, pero no cambia el cero de la ruleta. Si buscas saber si esta progresión funciona, la pregunta es qué cambia y qué sigue igual. Aquí desarmamos la versión 1-2-4 con la cuenta a la vista. Es alfabetización para mayores de 18, no consejo de apuesta ni una guía para aplicar un sistema.
-
 ## Lo corto
 
 - **En la versión más común, 1 → 2 → 4:** la progresión aumenta después de un acierto y vuelve al inicio tras una pérdida o tres aciertos. Describimos el modelo, no una recomendación.
 - **En ruleta europea**, con las reglas del modelo de abajo, llegar al paso de 4 unidades tiene una probabilidad de **23,67 %**; completar los tres aciertos, **11,51 %**. Son eventos distintos.
 - **Cada ciclo que pierde termina en −1 unidad; el que se completa, en +7.** Esto no limita a una unidad lo que puedes perder al repetir ciclos.
 - **La ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %.** Reiniciar una secuencia no reinicia la probabilidad ni vuelve positiva la cuenta.
+
+El Paroli cambia el tamaño de las apuestas después de un acierto, pero no cambia el cero de la ruleta. Si buscas saber si esta progresión funciona, la pregunta es qué cambia y qué sigue igual. Aquí desarmamos la versión 1-2-4 con la cuenta a la vista. Es alfabetización para mayores de 18, no consejo de apuesta ni una guía para aplicar un sistema.
 
 ## 1. Qué es el sistema Paroli
 
@@ -1113,8 +1140,6 @@ Guía · +18 · alfabetización
 
 Revisado el 30 oct 2026. Editor senior · Planeta Ruleta
 
-Te llega un mensaje con un bono enorme o un premio, el saldo crece rápido y, cuando quieres retirar, aparece una condición nueva: deposita primero para verificar, para liberar o para pagar el impuesto. Esta guía explica ese patrón, cómo se ve una dirección copiada y qué revisar antes de poner más dinero. Es alfabetización para mayores de 18, no consejo de apuesta ni recomendación de ninguna sala. Lo marcado EDITORIAL es lectura nuestra; lo demás cita a reguladores y a las propias salas, con fuente y fecha.
-
 ## Lo corto
 
 - **Si para cobrar un premio que te llegó por mensaje tienes que pagar, no es un bono.**
@@ -1122,6 +1147,8 @@ Te llega un mensaje con un bono enorme o un premio, el saldo crece rápido y, cu
 - Entra a tu sala solo desde un favorito que guardaste tú, y revisa el dominio letra por letra.
 - Si la sala tiene direcciones alternativas oficiales, compáralas con su propia lista, abierta desde tu favorito.
 - Si ya pagaste, no pagues más. Guarda capturas y comprobantes.
+
+Te llega un mensaje con un bono enorme o un premio, el saldo crece rápido y, cuando quieres retirar, aparece una condición nueva: deposita primero para verificar, para liberar o para pagar el impuesto. Esta guía explica ese patrón, cómo se ve una dirección copiada y qué revisar antes de poner más dinero. Es alfabetización para mayores de 18, no consejo de apuesta ni recomendación de ninguna sala. Lo marcado EDITORIAL es lectura nuestra; lo demás cita a reguladores y a las propias salas, con fuente y fecha.
 
 ## 1. Cómo suele empezar (EDITORIAL)
 
@@ -1389,14 +1416,14 @@ Guía · +18 · alfabetización
 
 Revisado el 31 oct 2026 · cada sala con su fecha de revisión en cada línea. Editor senior · Planeta Ruleta
 
-Depositar suele tardar segundos. Retirar tiene más pasos, y en cada uno el retiro puede quedar quieto: confirmación por email, cola de pagos, revisión de seguridad, verificación de identidad (KYC) y, al final, la red de la cripto. Esta guía explica qué suele significar cada estado, qué plazos publican las propias salas y qué revisar antes de preocuparte. Lo que sigue sale de las páginas de ayuda y los términos de cada sala, con la fecha en que lo revisamos; lo nuestro va marcado EDITORIAL. Los nombres de los estados cambian de una sala a otra: guíate por lo que diga la tuya. Es alfabetización para mayores de 18, no asesoría legal ni consejo de apuesta, y no podemos decirte cómo va a terminar un caso concreto. Si todavía no pediste el retiro, empieza por [antes de retirar: rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
-
 Un retiro pendiente o en revisión suele significar que la sala todavía no lo envió a la blockchain: está en cola, en una revisión de seguridad o esperando un paso tuyo, como confirmar por email o mandar documentos (KYC). Si ya tienes TXID, depende de la red. Si tu sala publica un plazo y ya pasó, escribe a soporte con tu ID de retiro. +18.
 
 1. ¿Confirmaste el retiro (por ejemplo, con el link del email)?
 2. ¿Hay TXID?
 3. ¿Pasó el plazo que publica tu sala, si publica uno?
 4. Escribe a soporte con tu ID de retiro.
+
+Depositar suele tardar segundos. Retirar tiene más pasos, y en cada uno el retiro puede quedar quieto: confirmación por email, cola de pagos, revisión de seguridad, verificación de identidad (KYC) y, al final, la red de la cripto. Esta guía explica qué suele significar cada estado, qué plazos publican las propias salas y qué revisar antes de preocuparte. Lo que sigue sale de las páginas de ayuda y los términos de cada sala, con la fecha en que lo revisamos; lo nuestro va marcado EDITORIAL. Los nombres de los estados cambian de una sala a otra: guíate por lo que diga la tuya. Es alfabetización para mayores de 18, no asesoría legal ni consejo de apuesta, y no podemos decirte cómo va a terminar un caso concreto. Si todavía no pediste el retiro, empieza por [antes de retirar: rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
 
 Si estás en Latinoamérica, sigue en [métodos de retiro locales en Latinoamérica](https://www.planetaruleta.com/guias/retiros-metodos-locales/). La ayuda de retiros de Cloudbet (artículo 103213, revisada el 25 nov 2026) describe retiros en cripto.
 
@@ -1553,8 +1580,6 @@ Guía · +18 · alfabetización
 
 Revisado el 4 nov 2026 · cada dato con su fecha de revisión. Editor senior · Planeta Ruleta
 
-Efecty, Nequi, Bre-B, Yape, Plin: cada método tiene un mínimo, un tope por retiro, un tope por día y un plazo. Esos números los fija el sitio, no el método, y cambian según el país y el dominio. Esta guía junta lo que publican las páginas de ayuda de los sitios de Stake para Colombia y Perú, revisadas el 4 nov 2026. Antes de seguir: los términos de Stake.com (§14.3, revisado 30 oct 2026) listan a Argentina, Colombia, México y Perú, entre otros países, como "Prohibited Jurisdictions"; stake.com.co y stake.pe son sitios distintos, con sus propios términos. Es alfabetización para mayores de 18, no una recomendación de ninguna sala ni una invitación a depositar. Lo que viene de las páginas del operador va marcado OFICIAL; nuestra lectura, EDITORIAL. Planeta Ruleta no es un casino: no procesamos retiros ni podemos acelerarlos.
-
 ## Lo corto
 
 - **El sitio decide las reglas, no el método.** stake.com.co, stake.pe y Stake.com son sitios distintos, con sus propios términos.
@@ -1563,6 +1588,8 @@ Efecty, Nequi, Bre-B, Yape, Plin: cada método tiene un mínimo, un tope por ret
 - **Perú (stake.pe, según su ayuda del 1 oct 2026):** transferencia por CCI a una cuenta a tu nombre; hasta 3 días hábiles. Yape y Plin van por el CCI de la cuenta vinculada según un artículo del 3 jun 2026, anterior al cambio de plataforma.
 - **Antes de retirar:** stake.com.co y stake.pe piden cuenta verificada; los tres sitios piden apostar el 100 % de lo depositado (en Stake.com, para moneda local; en stake.pe, según el artículo del 3 jun 2026).
 - **Ningún plazo es una garantía.** Son máximos que publica cada sitio.
+
+Efecty, Nequi, Bre-B, Yape, Plin: cada método tiene un mínimo, un tope por retiro, un tope por día y un plazo. Esos números los fija el sitio, no el método, y cambian según el país y el dominio. Esta guía junta lo que publican las páginas de ayuda de los sitios de Stake para Colombia y Perú, revisadas el 4 nov 2026. Antes de seguir: los términos de Stake.com (§14.3, revisado 30 oct 2026) listan a Argentina, Colombia, México y Perú, entre otros países, como "Prohibited Jurisdictions"; stake.com.co y stake.pe son sitios distintos, con sus propios términos. Es alfabetización para mayores de 18, no una recomendación de ninguna sala ni una invitación a depositar. Lo que viene de las páginas del operador va marcado OFICIAL; nuestra lectura, EDITORIAL. Planeta Ruleta no es un casino: no procesamos retiros ni podemos acelerarlos.
 
 ## 1. Primero: qué sitio de Stake aplica donde estás
 
@@ -2011,8 +2038,6 @@ Guía · +18 · alfabetización
 
 revisado 10 nov 2026. Lecturas de términos, validador del sello, página de registro, ayuda y pie del sitio. Editor senior · Planeta Ruleta
 
-Si buscas si Rainbet es confiable, esta guía no responde con un sí ni con un no. Junta lo que Rainbet publica sobre su empresa, su licencia y sus retiros, lo que aparece en páginas de terceros que pudimos leer, y lo que no pudimos confirmar. Es alfabetización para mayores de 18, no una recomendación de sala, no un puntaje y no una conclusión sobre si es legal apostar donde vives. OFICIAL identifica la publicación de una fuente nombrada, no una garantía nuestra; EDITORIAL es nuestra lectura. Cuando falta evidencia, lo decimos.
-
 ## Lo corto
 
 - **Según sus términos (leídos el 10 nov 2026),** el servicio es propiedad de Rain Group Ltd, una sociedad registrada en Anjouan con número de registro de empresa 16077, y el texto afirma que está licenciada en Anjouan para juegos de azar en línea. Es lo que declara el operador, no una confirmación nuestra. El JSON-LD de su página de inicio nombra además a RBGAMING N.V.; no tenemos evidencia que aclare la relación entre ambas entidades.
@@ -2020,6 +2045,8 @@ Si buscas si Rainbet es confiable, esta guía no responde con un sí ni con un n
 - **16077 es el número de registro de la empresa, no el número de licencia.** El número de licencia que publican el validador del sello y esa página de registro es ALSI-152406029-FI2.
 - **Sobre retiros y KYC, los términos fijan** un mínimo de 15 USD (o equivalente), la ausencia de comisión de retiro si el depósito se apuesta al menos una vez (el doble si hay una promo), un "1x wager lock" en depósitos cripto, y verificaciones de identidad que pueden pedirse antes de un retiro o en cualquier momento. El plazo de 5–15 minutos de su ayuda no es un plazo garantizado: el mismo pasaje admite revisiones de seguridad.
 - **Usa solo los sitios que figuren en la lista de direcciones oficiales del pie del propio sitio de Rainbet, partiendo de un favorito que hayas guardado.** Un final distinto o una palabra de más no basta, por sí solo, para probar que una dirección es una copia.
+
+Si buscas si Rainbet es confiable, esta guía no responde con un sí ni con un no. Junta lo que Rainbet publica sobre su empresa, su licencia y sus retiros, lo que aparece en páginas de terceros que pudimos leer, y lo que no pudimos confirmar. Es alfabetización para mayores de 18, no una recomendación de sala, no un puntaje y no una conclusión sobre si es legal apostar donde vives. OFICIAL identifica la publicación de una fuente nombrada, no una garantía nuestra; EDITORIAL es nuestra lectura. Cuando falta evidencia, lo decimos.
 
 ## 1. Qué publica Rainbet sobre sí misma (OFICIAL, términos)
 
@@ -2118,7 +2145,7 @@ Planeta Ruleta no es un casino: no procesamos retiros ni podemos acelerarlos. So
 
 Las respuestas largas están en las guías: [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/) (31 oct 2026), [antes de retirar, rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/) (25 nov 2026), [retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/) (4 nov 2026) y [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/) (30 oct 2026).
 
-Lo que cada ficha ya dice antes de retirar: Rainbet, mínimo 15 USD y sin comisión si el depósito se apostó al menos una vez (home y términos §8.2, 14 oct 2026). Shuffle, identificación por niveles antes del primer retiro. Stake, apostar el 100 % de cada depósito antes de retirar o hacer tip (ayuda, 8 oct 2026). Cloudbet, apostar al menos el total de los depósitos (términos §8.8, releídos el 23 nov 2026). Roobet, apostar al menos el 100 % del depósito en cripto (ayuda, 8 y 14 oct 2026). Duelbits, apostar al menos el 10 % y retiros solo en cripto (términos §5.3, 25 nov 2026).
+Lo que cada ficha ya dice antes de retirar: Rainbet, mínimo 15 USD y sin comisión si el depósito se apostó al menos una vez; si tomaste una promoción, tienes que apostar el doble (home y términos §8.2, 14 oct 2026). Shuffle, antes de retirar hay que apostar 1x el depósito. Puede pedir documento oficial de identidad, y en cualquier caso antes del primer retiro (ayuda de coin-mixing, 28 jul 2026; términos §5.2 y §5.5, 8 oct 2026). Stake, apostar el 100 % de cada depósito antes de retirar o hacer tip (ayuda, 8 oct 2026). Cloudbet, apostar al menos el total de los depósitos, y Cloudbet puede reducir ese requisito a su criterio (términos §8.8, releídos el 23 nov 2026). Roobet, apostar al menos el 100 % del depósito en cripto (ayuda, 8 y 14 oct 2026). Duelbits, apostar al menos el 10 % y retiros solo en cripto (términos §5.3, 25 nov 2026; ayuda, 30 oct 2026).
 
 Actualizado el 25 nov 2026.
 
@@ -2128,9 +2155,11 @@ URL: https://www.planetaruleta.com/retiros/
 
 Nunca pagues ni deposites para desbloquear un retiro que te prometieron por mensaje. Entra a tu sala solo desde un favorito que guardaste tú, y revisa el dominio letra por letra. Si ya pagaste, no pagues más. Guarda capturas y comprobantes. Solo para mayores de 18.
 
-Señal del 1 nov 2026: dos copias falsas con el nombre "rainbet". No publicamos las direcciones ni decimos quién está detrás. Fuentes: PhishDestroy, Scam Detective, VirusTotal y urlscan (30 oct 2026), y Telegram, post n.º 37.
+Señal del 1 nov 2026 (Editorial · Comunidad, confianza media en uno de los dos dominios): dos copias falsas con el nombre "rainbet". No publicamos las direcciones ni decimos quién está detrás. Fuentes: PhishDestroy, Scam Detective, VirusTotal y urlscan (30 oct 2026), y Telegram, post n.º 37.
 
 Guía publicada: [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/), revisada el 30 oct 2026.
+
+Guía publicada: [Rainbet: qué se puede verificar y qué no](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/), revisada el 10 nov 2026.
 
 Actualizado el 1 nov 2026.
 
@@ -2145,15 +2174,13 @@ URL: https://www.planetaruleta.com/seguridad/
 
 URL: https://www.planetaruleta.com/calculadoras/
 
-# Rainbet por país
+# Rainbet en Colombia
 
-No decimos si Rainbet es legal donde vives. Aquí va lo que dice la ley de cada país, lo que dice el casino y lo que todavía no sabemos. Información para mayores de 18. Una licencia de Anjouan no es una licencia de tu país. Revisar la ley local es responsabilidad tuya. Sin botón para jugar.
+No decimos si Rainbet es legal donde vives. Por ahora esta página cubre Colombia: lo que dice la ley, lo que dice el casino y lo que todavía no sabemos. Información para mayores de 18. Una licencia de Anjouan no es una licencia de tu país. Revisar la ley local es responsabilidad tuya. Esta guía no explica cómo evitar un bloqueo. Sin botón para jugar.
 
-Con marco regulado, según esta página: Colombia, México, Perú, Panamá, República Dominicana y Paraguay. Con la pregunta legal abierta: Chile y Costa Rica. Argentina tiene reglas por provincia y una ley nacional nueva. Restringido o prohibido: Ecuador, Uruguay y Brasil.
+Colombia tiene un régimen estatal que administra Coljuegos. En su balance del 6 de agosto de 2026, Coljuegos informó 58.916 órdenes de bloqueo contra sitios que operan o promocionan apuestas ilegales, entre ellas 437 contra perfiles de redes sociales. Rainbet, en su ayuda, lista AstroPay para retirar en Colombia (revisada el 15 de octubre de 2026). Eso es un método de pago, no una licencia. Todavía no consultamos la lista de Coljuegos para ver si Rainbet aparece. Hasta entonces, para nosotros la pregunta legal sigue abierta.
 
-Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.
-
-Colombia tiene un régimen estatal que administra Coljuegos. En su balance del 6 de agosto de 2026, Coljuegos informó 58.916 órdenes de bloqueo contra sitios que operan o promocionan apuestas ilegales, entre ellas 437 contra perfiles de redes sociales. Rainbet, en su ayuda, lista AstroPay para retirar en Colombia (leída el 15 de octubre de 2026). Eso es un método de pago, no una licencia. Todavía no consultamos la lista de Coljuegos para ver si Rainbet aparece. Hasta entonces, para nosotros la pregunta legal sigue abierta.
+Fuente: [documento de Coljuegos, Boletín No. 030 del 6 de agosto de 2026](https://www.coljuegos.gov.co/publicaciones/307367), revisado el 9 de diciembre de 2026. No es una fuente del operador.
 
 Actualizado el 25 nov 2026.
 

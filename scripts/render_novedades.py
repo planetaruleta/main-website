@@ -29,6 +29,10 @@ MONTHS = {
     1: "JAN", 2: "FEB", 3: "MAR", 4: "APR", 5: "MAY", 6: "JUN",
     7: "JUL", 8: "AUG", 9: "SEP", 10: "OCT", 11: "NOV", 12: "DEC",
 }
+MONTHS_ES = {
+    1: "enero", 2: "febrero", 3: "marzo", 4: "abril", 5: "mayo", 6: "junio",
+    7: "julio", 8: "agosto", 9: "septiembre", 10: "octubre", 11: "noviembre", 12: "diciembre",
+}
 MIN_ITEMS = 3
 MAX_ITEMS = 4
 
@@ -63,7 +67,15 @@ def load_items() -> list[dict]:
     return parsed
 
 
-def format_visible(day: date) -> str:
+def format_lead(day: date) -> str:
+    return f"{day.day} de {MONTHS_ES[day.month]} de {day.year}"
+
+
+def format_older_label(day: date) -> str:
+    return f"{MONTHS_ES[day.month]} de {day.year}"
+
+
+def format_stamp(day: date) -> str:
     return f"{day.day:02d} {MONTHS[day.month]}"
 
 
@@ -73,17 +85,30 @@ def attr(url: str) -> str:
 
 
 def render_items(items: list[dict]) -> str:
-    lines = [START]
-    for item in items:
-        visible = format_visible(item["date"])
+    """Newspaper strip: the newest item is the lead, the rest are the older list."""
+    lead, *older = items
+    lines = [
+        START,
+        '        <div class="nv-grid">',
+        '          <article class="lead-story">',
+        f'            <p class="kick"><time datetime="{lead["date"].isoformat()}">{format_lead(lead["date"])}</time></p>',
+        f'            <h3 class="hl"><a {attr(lead["href"])}>{html.escape(lead["title"])}</a></h3>',
+        f'            <p class="deck">{html.escape(lead["line"])}</p>',
+        "          </article>",
+        '          <ol class="older">',
+    ]
+    for item in older:
         iso = item["date"].isoformat()
-        title = html.escape(item["title"])
-        line = html.escape(item["line"])
         lines.append(
-            f'        <p class="mesa-aside"><time datetime="{iso}">{visible}</time>'
-            f' · <strong><a {attr(item["href"])}>{title}</a>.</strong> {line}</p>'
+            f'            <li><p class="d">{item["date"].day}<small>{format_older_label(item["date"])}</small></p>'
+            f'<div><h3><a {attr(item["href"])}>{html.escape(item["title"])}</a></h3>'
+            f'<p><time datetime="{iso}">{format_stamp(item["date"])}</time>. {html.escape(item["line"])}</p></div></li>'
         )
-    lines.append(f"        {END}")
+    lines.extend([
+        "          </ol>",
+        "        </div>",
+        f"        {END}",
+    ])
     return "\n".join(lines)
 
 

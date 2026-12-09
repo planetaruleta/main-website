@@ -8,7 +8,7 @@ Every public page loads the mint ground `#D5E9DE` (text `#10241F`) and the optio
 
 ## Shipped content kept
 
-Titles, canonicals, descriptions, Open Graph and `dateModified` on existing pages were not rewritten. Spotify (`Ganarle a la Casa en Spotify`, the same show URL) stays in every footer. Homepage Novedades still leads with progresiones (2 Dec 2026) and then 25, 23 and 22 Nov. The six fichas keep their sections, including Juegos y jackpots, Comparación declarada, Señales observadas and Otros en la mesa. Mesa keeps the long comparison. Guides keep their bodies. Calculators still run at `/guias/calculadora-rollover-bono/` and `/guias/calculadora-rakeback-cashback/`. The Brazil warning (25 nov 2026, MP 1.394/2026) is still on the pages that had it, and Brazil stays in the accepted-country sentence on Duelbits. `robots.txt` is unchanged and still allows the AI crawlers. No `noindex` was added.
+Titles, canonicals, descriptions, Open Graph and `dateModified` on existing pages were not rewritten. Spotify (`Ganarle a la Casa en Spotify`, the same show URL) stays in every footer. Homepage Novedades still leads with progresiones (2 Dec 2026) and then 25, 23 and 22 Nov. The six fichas keep their sections, including Juegos y jackpots, Comparación declarada, Señales observadas and Otros en la mesa. Mesa keeps the long comparison. Guides keep their bodies. Calculators still run at `/guias/calculadora-rollover-bono/` and `/guias/calculadora-rakeback-cashback/`. The Brazil warning (25 nov 2026, MP 1.394/2026) stays on the pages that shipped it, and Brazil stays in the accepted-country sentence on Duelbits. It was removed from the Colombia page with the unsourced country buckets. `robots.txt` is unchanged and still allows the AI crawlers. No `noindex` was added.
 
 The footer and the Telegram band keep the live strings: Cómo funciona, FAQ, and "El dato queda en la página. El aviso, en el canal." The homepage band was already "El sitio no reemplaza al canal." and was left as shipped.
 
@@ -21,11 +21,11 @@ One curly apostrophe inside a quoted English sentence on the Cloudbet ficha was 
 | `/retiros/` | 25 nov 2026, the newest cited source (Duelbits §5.3 and the rollover guide) | The mockup date 2 Dec 2026 |
 | `/seguridad/` | 1 nov 2026, the copias falsas signal | "Dominios oficiales por casino" and "Soporte falso en Telegram" (placeholder, no published answer) |
 | `/calculadoras/` | 22 nov 2026, the review date of both calculators | Nothing moved; the tools stay on their `/guias/` URLs |
-| `/guias/rainbet-por-pais/` | 25 nov 2026, the Brazil warning | No play button. The standing line does not repeat +18 |
+| `/guias/rainbet-por-pais/` | 25 nov 2026, page date left unchanged. The page now covers Colombia. | No play button. The standing line does not repeat +18 |
 
 The menu Mesa, Retiros, Seguridad, Señales, Guías, Calculadoras is the principal nav on all 38 public pages. Cómo funciona, Sobre and FAQ stay in the footer.
 
-Rainbet por país says it does not decide whether Rainbet is legal where you live. AstroPay in Colombia is described as a payment method, not a licence, matching the ficha. The Coljuegos figure 58.916 (Boletín 030, 6 Aug 2026) and the country buckets (marco regulado, pregunta abierta, restringido o prohibido) come from the reviewed mockup. They are not on another page of the site. The page does not say Rainbet is licensed, legal or available in those countries.
+Rainbet en Colombia does not decide whether Rainbet is legal where you live. AstroPay in Colombia is described as a payment method, not a licence, matching the ficha. The unsourced country buckets and the Argentina sentence were removed. The page now covers Colombia, with the Coljuegos source line for Boletín No. 030 (6 Aug 2026) and the figure 58.916. The page date stays 25 nov 2026. The page does not say Rainbet is licensed, legal or available in Colombia.
 
 ## Wording and openings (follow-up)
 

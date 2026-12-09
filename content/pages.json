@@ -16,6 +16,20 @@
         "WebSite"
       ]
     },
+    "/calculadoras/": {
+      "file": "calculadoras/index.html",
+      "type": "page",
+      "legacy_date_modified": null,
+      "legacy_lastmod": null,
+      "legacy_visible_header": null,
+      "reread": null,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "ItemList",
+        "ListItem"
+      ]
+    },
     "/como-funciona/": {
       "file": "como-funciona/index.html",
       "legacy_date_modified": null,
@@ -264,6 +278,19 @@
         "Question",
         "WebPage",
         "WebSite"
+      ]
+    },
+    "/guias/rainbet-por-pais/": {
+      "file": "guias/rainbet-por-pais/index.html",
+      "type": "page",
+      "legacy_date_modified": null,
+      "legacy_lastmod": null,
+      "legacy_visible_header": null,
+      "reread": null,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage"
       ]
     },
     "/guias/rainbet-que-se-puede-verificar/": {
@@ -573,6 +600,32 @@
         "Organization",
         "WebPage",
         "WebSite"
+      ]
+    },
+    "/retiros/": {
+      "file": "retiros/index.html",
+      "type": "page",
+      "legacy_date_modified": null,
+      "legacy_lastmod": null,
+      "legacy_visible_header": null,
+      "reread": null,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "ListItem"
+      ]
+    },
+    "/seguridad/": {
+      "file": "seguridad/index.html",
+      "type": "page",
+      "legacy_date_modified": null,
+      "legacy_lastmod": null,
+      "legacy_visible_header": null,
+      "reread": null,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "ListItem"
       ]
     },
     "/senales/": {
