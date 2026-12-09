@@ -22,7 +22,7 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": null,
+      "reread": {"date": "2026-12-09", "log": "calculadoras-2026-12-09.md", "log_sha256": "75144afc6f56e1d52e0c6828f460564fdb720dfb287d453748e8dc6ad138887a"},
       "jsonld_types": [
         "BreadcrumbList",
         "CollectionPage",
@@ -286,7 +286,7 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": null,
+      "reread": {"date": "2026-12-09", "log": "guias-rainbet-por-pais-2026-12-09.md", "log_sha256": "bf7e7dc52145b1e7cfc785855c83b011aa1b2b713fa87f03afa3463e34854fe9"},
       "jsonld_types": [
         "BreadcrumbList",
         "ListItem",
@@ -608,7 +608,7 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": null,
+      "reread": {"date": "2026-12-09", "log": "retiros-2026-12-09.md", "log_sha256": "71fbe3c3dc3212ddac1f71e8e750d947f350b308817a39d1e3ff15dc62bf32aa"},
       "jsonld_types": [
         "BreadcrumbList",
         "CollectionPage",
@@ -621,7 +621,7 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": null,
+      "reread": {"date": "2026-12-09", "log": "seguridad-2026-12-09.md", "log_sha256": "8349b07485569d0cb3bb5d0187195c0bdaa97148bb18a77f76eedfd9e49401b1"},
       "jsonld_types": [
         "BreadcrumbList",
         "CollectionPage",

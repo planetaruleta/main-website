@@ -16,23 +16,23 @@ One curly apostrophe inside a quoted English sentence on the Cloudbet ficha was 
 
 ## New URLs
 
-| URL | Visible date, also `dateModified` | What was left out |
+| URL | Visible date, `dateModified` and `lastmod` | What was left out |
 |---|---|---|
-| `/retiros/` | 25 nov 2026, the newest cited source (Duelbits §5.3 and the rollover guide) | The mockup date 2 Dec 2026 |
-| `/seguridad/` | 1 nov 2026, the copias falsas signal | "Dominios oficiales por casino" and "Soporte falso en Telegram" (placeholder, no published answer) |
-| `/calculadoras/` | 22 nov 2026, the review date of both calculators | Nothing moved; the tools stay on their `/guias/` URLs |
-| `/guias/rainbet-por-pais/` | 25 nov 2026, page date left unchanged. The page now covers Colombia. | No play button. The standing line does not repeat +18 |
+| `/retiros/` | Publish day, from a logged whole-page re-read ("Revisado el") | Nothing |
+| `/seguridad/` | Publish day, from a logged whole-page re-read ("Revisado el") | "Dominios oficiales por casino" and "Soporte falso en Telegram" (placeholder, no published answer) |
+| `/calculadoras/` | Publish day, from a logged whole-page re-read ("Revisado el") | Nothing moved; the tools stay on their `/guias/` URLs |
+| `/guias/rainbet-por-pais/` | Publish day, from a logged whole-page re-read ("Revisado el"). The page now covers Colombia. | No play button. The standing line does not repeat +18 |
 
 The menu Mesa, Retiros, Seguridad, Señales, Guías, Calculadoras is the principal nav on all 38 public pages. Cómo funciona, Sobre and FAQ stay in the footer.
 
-Rainbet en Colombia does not decide whether Rainbet is legal where you live. AstroPay in Colombia is described as a payment method, not a licence, matching the ficha. The unsourced country buckets and the Argentina sentence were removed. The page now covers Colombia, with the Coljuegos source line for Boletín No. 030 (6 Aug 2026) and the figure 58.916. The page date stays 25 nov 2026. The page does not say Rainbet is licensed, legal or available in Colombia.
+Rainbet en Colombia does not decide whether Rainbet is legal where you live. AstroPay in Colombia is described as a payment method, not a licence, matching the ficha. The unsourced country buckets and the Argentina sentence were removed. The page now covers Colombia, with the Coljuegos source line for Boletín No. 030 (6 Aug 2026) and the figure 58.916. The page does not say Rainbet is licensed, legal or available in Colombia.
 
 ## Wording and openings (follow-up)
 
 - `/mesa/` visible H1 is now "Seis casinos, lo que declaran". Title, meta description, canonical, Open Graph and JSON-LD names were not edited. The two lead paragraphs stay word for word. The right-rail status line is "Seis operadores · Sin puntaje · Afiliado no activo" (same facts, natural order).
 - `/guias/retiro-pendiente-en-revision/`: the existing answer that starts "Un retiro pendiente o en revisión suele significar..." and the four-item checklist now sit directly under the H1 and the review line. The long lead that starts "Depositar suele tardar segundos" follows them. No sentence was removed.
 - Every other guide already opened with its answer or with a "Respuesta corta". Their order was left as shipped.
-- Four guides still had an existing "Lo corto" list under the longer intro. That heading and its list now sit directly after the H1 and the small review line. The longer intro follows. No sentence was rewritten or removed. Titles, canonicals, descriptions, dates and schema were not edited.
+- Four guides still had an existing "Lo corto" list under the longer intro. That heading and its list now sit directly after the H1 and the small review line. The longer intro follows. No sentence was rewritten or removed. Titles, canonicals, descriptions, dates and schema were not edited. Each of these guides, and the retiro-pendiente guide, also repeats its existing standing line directly under the review line.
   - `/guias/pagar-para-retirar-bono-falso/`
   - `/guias/rainbet-que-se-puede-verificar/`
   - `/guias/retiros-metodos-locales/`

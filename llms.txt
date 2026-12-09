@@ -39,10 +39,10 @@ El texto de las guías, sin el menú del sitio, está en [llms-full.txt](https:/
 
 ## Retiros, seguridad y calculadoras
 
-- [Retiros y pagos](https://www.planetaruleta.com/retiros/): Ningún plazo es una garantía. Junta las guías de retiro pendiente, rollover y KYC, métodos locales y bono falso, y lo que cada ficha dice antes de retirar. No procesamos retiros. Actualizado el 25 nov 2026.
-- [Seguridad y estafas](https://www.planetaruleta.com/seguridad/): No pagues ni deposites para desbloquear un retiro prometido por mensaje. Incluye la señal del 1 nov 2026 sobre copias falsas con el nombre "rainbet" y la guía del bono falso. No publica direcciones.
-- [Calculadoras](https://www.planetaruleta.com/calculadoras/): Índice de las dos calculadoras que ya están en Guías. No las mueve. Rollover de un bono, y rakeback contra cashback. Revisadas el 22 nov 2026. +18.
-- [Rainbet en Colombia](https://www.planetaruleta.com/guias/rainbet-por-pais/): Primero la ley. No dice si Rainbet es legal donde vives. Por ahora cubre Colombia, con la cifra de Coljuegos del 6 ago 2026 y AstroPay como método de pago, no como licencia. Sin botón para jugar. +18.
+- [Retiros y pagos](https://www.planetaruleta.com/retiros/): Ningún plazo es una garantía. Junta las guías de retiro pendiente, rollover y KYC, métodos locales y bono falso, y lo que cada ficha dice antes de retirar. No procesamos retiros.
+- [Seguridad y estafas](https://www.planetaruleta.com/seguridad/): No pagues ni deposites para desbloquear un retiro prometido por mensaje. Incluye la señal del canal (Editorial · Comunidad, confianza media en uno de los dos dominios) sobre copias falsas con el nombre "rainbet", la guía del bono falso y la guía de qué se puede verificar de Rainbet. No publica direcciones.
+- [Calculadoras](https://www.planetaruleta.com/calculadoras/): Índice de las dos calculadoras que ya están en Guías. No las mueve. Rollover de un bono, y rakeback contra cashback. +18.
+- [Rainbet en Colombia](https://www.planetaruleta.com/guias/rainbet-por-pais/): Primero la ley. No dice si Rainbet es legal donde vives. Por ahora cubre Colombia, con la cifra de Coljuegos y AstroPay como método de pago, no como licencia. Sin botón para jugar. +18.
 
 ## Mesa
 

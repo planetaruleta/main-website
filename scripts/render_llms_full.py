@@ -73,7 +73,7 @@ Las respuestas largas están en las guías: [retiro pendiente o en revisión](ht
 
 Lo que cada ficha ya dice antes de retirar: Rainbet, mínimo 15 USD y sin comisión si el depósito se apostó al menos una vez; si tomaste una promoción, tienes que apostar el doble (home y términos §8.2, 14 oct 2026). Shuffle, antes de retirar hay que apostar 1x el depósito. Puede pedir documento oficial de identidad, y en cualquier caso antes del primer retiro (ayuda de coin-mixing, 28 jul 2026; términos §5.2 y §5.5, 8 oct 2026). Stake, apostar el 100 % de cada depósito antes de retirar o hacer tip (ayuda, 8 oct 2026). Cloudbet, apostar al menos el total de los depósitos, y Cloudbet puede reducir ese requisito a su criterio (términos §8.8, releídos el 23 nov 2026). Roobet, apostar al menos el 100 % del depósito en cripto (ayuda, 8 y 14 oct 2026). Duelbits, apostar al menos el 10 % y retiros solo en cripto (términos §5.3, 25 nov 2026; ayuda, 30 oct 2026).
 
-Actualizado el 25 nov 2026.
+Revisado el 9 dic 2026.
 
 URL: https://www.planetaruleta.com/retiros/
 
@@ -87,7 +87,7 @@ Guía publicada: [depositar para retirar, bono falso y clones](https://www.plane
 
 Guía publicada: [Rainbet: qué se puede verificar y qué no](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/), revisada el 10 nov 2026.
 
-Actualizado el 1 nov 2026.
+Revisado el 9 dic 2026.
 
 URL: https://www.planetaruleta.com/seguridad/
 
@@ -108,7 +108,7 @@ Colombia tiene un régimen estatal que administra Coljuegos. En su balance del 6
 
 Fuente: [documento de Coljuegos, Boletín No. 030 del 6 de agosto de 2026](https://www.coljuegos.gov.co/publicaciones/307367), revisado el 9 de diciembre de 2026. No es una fuente del operador.
 
-Actualizado el 25 nov 2026.
+Revisado el 9 dic 2026.
 
 URL: https://www.planetaruleta.com/guias/rainbet-por-pais/
 """
