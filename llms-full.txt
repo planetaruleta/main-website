@@ -2109,3 +2109,52 @@ Parte de un favorito que hayas guardado y comprueba que la dirección figure en 
 Esta guía no califica a ninguna sala: junta lo que se puede revisar y lo que no, con fecha. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
 
 URL: https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/
+
+# Retiros y pagos
+
+Ningún plazo es una garantía. Antes de que corra el reloj del retiro suele haber dos pasos: apostar el depósito una cantidad de veces (rollover) y verificar tu identidad (KYC).
+
+Planeta Ruleta no es un casino: no procesamos retiros ni podemos acelerarlos. Solo para mayores de 18.
+
+Las respuestas largas están en las guías: [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/) (31 oct 2026), [antes de retirar, rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/) (25 nov 2026), [retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/) (4 nov 2026) y [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/) (30 oct 2026).
+
+Lo que cada ficha ya dice antes de retirar: Rainbet, mínimo 15 USD y sin comisión si el depósito se apostó al menos una vez (home y términos §8.2, 14 oct 2026). Shuffle, identificación por niveles antes del primer retiro. Stake, apostar el 100 % de cada depósito antes de retirar o hacer tip (ayuda, 8 oct 2026). Cloudbet, apostar al menos el total de los depósitos (términos §8.8, releídos el 23 nov 2026). Roobet, apostar al menos el 100 % del depósito en cripto (ayuda, 8 y 14 oct 2026). Duelbits, apostar al menos el 10 % y retiros solo en cripto (términos §5.3, 25 nov 2026).
+
+Actualizado el 25 nov 2026.
+
+URL: https://www.planetaruleta.com/retiros/
+
+# Seguridad y estafas
+
+Nunca pagues ni deposites para desbloquear un retiro que te prometieron por mensaje. Entra a tu sala solo desde un favorito que guardaste tú, y revisa el dominio letra por letra. Si ya pagaste, no pagues más. Guarda capturas y comprobantes. Solo para mayores de 18.
+
+Señal del 1 nov 2026: dos copias falsas con el nombre "rainbet". No publicamos las direcciones ni decimos quién está detrás. Fuentes: PhishDestroy, Scam Detective, VirusTotal y urlscan (30 oct 2026), y Telegram, post n.º 37.
+
+Guía publicada: [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/), revisada el 30 oct 2026.
+
+Actualizado el 1 nov 2026.
+
+URL: https://www.planetaruleta.com/seguridad/
+
+# Calculadoras
+
+Índice de las dos calculadoras que siguen en Guías. Corren en el navegador y no guardan nada. No usan ni recomiendan el bono ni el porcentaje de ninguna sala.
+
+- [Calculadora: rollover de un bono](https://www.planetaruleta.com/guias/calculadora-rollover-bono/). Revisada el 22 nov 2026. +18.
+- [Calculadora: rakeback vs cashback](https://www.planetaruleta.com/guias/calculadora-rakeback-cashback/). Revisada el 22 nov 2026. +18.
+
+URL: https://www.planetaruleta.com/calculadoras/
+
+# Rainbet por país
+
+No decimos si Rainbet es legal donde vives. Aquí va lo que dice la ley de cada país, lo que dice el casino y lo que todavía no sabemos. Información para mayores de 18. Una licencia de Anjouan no es una licencia de tu país. Revisar la ley local es responsabilidad tuya. Sin botón para jugar.
+
+Con marco regulado, según esta página: Colombia, México, Perú, Panamá, República Dominicana y Paraguay. Con la pregunta legal abierta: Chile y Costa Rica. Argentina tiene reglas por provincia y una ley nacional nueva. Restringido o prohibido: Ecuador, Uruguay y Brasil.
+
+Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.
+
+Colombia tiene un régimen estatal que administra Coljuegos. En su balance del 6 de agosto de 2026, Coljuegos informó 58.916 órdenes de bloqueo contra sitios que operan o promocionan apuestas ilegales, entre ellas 437 contra perfiles de redes sociales. Rainbet, en su ayuda, lista AstroPay para retirar en Colombia (leída el 15 de octubre de 2026). Eso es un método de pago, no una licencia. Todavía no consultamos la lista de Coljuegos para ver si Rainbet aparece. Hasta entonces, para nosotros la pregunta legal sigue abierta.
+
+Actualizado el 25 nov 2026.
+
+URL: https://www.planetaruleta.com/guias/rainbet-por-pais/

@@ -1,6 +1,19 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<script>
+(function () {
+  var t = null;
+  try {
+    var q = new URLSearchParams(location.search).get("tono");
+    if (q === "claro" || q === "oscuro") t = q;
+    else t = localStorage.getItem("pr-tono-v5");
+  } catch (e) {}
+  if (t !== "oscuro" && t !== "claro") t = "claro";
+  document.documentElement.setAttribute("data-tone", t);
+})();
+</script>
+
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Cómo leer una promo de casino y el T&amp;C del bono</title>
@@ -497,25 +510,35 @@
     }
 
   </style>
+<meta name="theme-color" content="#D5E9DE" />
+<link rel="preload" href="/assets/fonts/Gambarino-Regular.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/Switzer-Variable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/css/fonts-v5.css" />
+<link rel="stylesheet" href="/css/v5.css" />
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
-  <header class="mast">
-    <div class="mast-inner">
-      <a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="34" height="26" /><span class="brand-name">Planeta Ruleta</span></a>
-      <nav aria-label="Principal">
-        <a href="/#senales">Señales</a>
+  <header class="mast pr-mast">
+  <div class="pr-top wrap">
+    <a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="36" height="26" /><span class="brand-name">Planeta Ruleta</span></a>
+    <nav aria-label="Principal">
         <a href="/mesa/">Mesa</a>
-        <a href="/como-funciona/">Cómo funciona</a>
-        <a href="/sobre/">Sobre</a>
+        <a href="/retiros/">Retiros</a>
+        <a href="/seguridad/">Seguridad</a>
+        <a href="/senales/">Señales</a>
         <a href="/guias/" aria-current="page">Guías</a>
-        <a href="/faq/">FAQ</a>
+        <a href="/calculadoras/">Calculadoras</a>
       </nav>
-      <p class="mast-end">
-        <a class="mast-tg" href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Súmate al canal</a>
-      </p>
+    <div class="pr-right">
+      <button class="tone" type="button" aria-label="Cambiar tono: oscuro o claro"><span class="lbl o" data-t="oscuro">Oscuro</span><span class="sw" aria-hidden="true"></span><span class="lbl o" data-t="claro">Claro</span></button>
+      <a class="mast-tg pr-join" href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Súmate al canal</a>
     </div>
-  </header>
+  </div>
+  <div class="pr-masthead wrap">
+    <p class="wordmark home" aria-hidden="true">Planeta Ruleta</p>
+    <div class="dateline"><span>Guías, <time datetime="2026-10-01">1 de octubre de 2026</time></span><p class="motto">El mundo de los casinos, sin rodeos</p><span>En español, para Latinoamérica</span></div>
+  </div>
+</header>
 
   <main id="contenido" class="article">
     <p class="kicker">Guía · +18 · alfabetización</p>
@@ -605,5 +628,6 @@
       document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = String(year); });
     })();
   </script>
+<script src="/js/tone.js" defer></script>
 </body>
 </html>
