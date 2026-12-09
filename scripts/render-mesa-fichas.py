@@ -106,7 +106,7 @@ ROWS = [
             "25 SEP 2026 (fila). Señales: RakeBoosts 05 OCT, Daily Race 03 OCT y 26 SEP, torneo Gates 30 SEP 2026.",
             "28 SEP 2026 (rakeback). Level Up: 02 OCT 2026.",
             "25 SEP 2026",
-            "23 NOV 2026 (bono, criptos, depósito y apuesta mínimos, retiros). KYC, métodos de pago y países: 04 NOV 2026. Licencia y sportsbook: 03 OCT 2026.",
+            "Paquete de bienvenida (Terms §8.4): 25 NOV 2026. Cobro del bono, giros, criptos, depósito y apuesta mínimos, retiros: 23 NOV 2026. KYC, métodos de pago y países: 04 NOV 2026. Licencia y sportsbook: 03 OCT 2026.",
             "30 SEP 2026 (bono, KYC, métodos). Sportsbook y licencia rechequeados: 31 OCT 2026.",
             "24 OCT 2026 (licencia, métodos, países, retiros). Bono de bienvenida y licencia de Anjouan en .io: fuente de terceros. · Plazo y mínimos de retiro: ayuda 16780663 y 16798784, 30 OCT 2026. · Rollover del depósito (§5.3) y plazos indicativos (§7.3): términos, 25 NOV 2026.",
         ],
@@ -872,7 +872,7 @@ FICHAS = {
             ("Licencia", "Curaçao Gaming Authority, OGL/2024/328/0599, Halcyon Super Holdings B.V. (148526). Help, 03 OCT 2026. Una licencia offshore no es una licencia local de tu país."),
             ("Monedas", "Clase crypto · buy card (Swapped). La ayuda lista 29 criptomonedas con sus redes; BTC y BCH por su mainnet y por BNB Smart Chain (23 NOV 2026). No copiamos el catálogo completo."),
             ("Idiomas", "no verificado · 03 OCT 2026. Esta ficha está en español de Latinoamérica; eso no dice qué idiomas publica el operador."),
-            ("Última revisión", "Licencia y sportsbook: 03 OCT 2026. Monster Mash: 22 OCT 2026. Bono (paquete y giros), criptos, depósito y apuesta mínimos, y retiros (paso a paso): 23 NOV 2026. KYC, métodos de pago (Swapped) y países restringidos: 04 NOV 2026."),
+            ("Última revisión", "Licencia y sportsbook: 03 OCT 2026. Monster Mash: 22 OCT 2026. Paquete de bienvenida (Terms §8.4): 25 NOV 2026. Cobro del bono, giros, criptos, depósito y apuesta mínimos, y retiros (paso a paso): 23 NOV 2026. KYC, métodos de pago (Swapped) y países restringidos: 04 NOV 2026."),
         ],
         "fuentes": [
             ("cloudbet.com/en", "https://www.cloudbet.com/en"),
@@ -1477,14 +1477,15 @@ VISUAL = {
     "cloudbet": {
         "meta": [
             ("Operador", "crypto/offshore"),
-            ("Bono y retiro", "23 NOV 2026"),
+            ("Paquete de bienvenida", "25 NOV 2026"),
+            ("Cobro del bono y retiro", "23 NOV 2026"),
             ("KYC y métodos", "04 NOV 2026"),
             ("Licencia", "03 OCT 2026"),
             ("Países", "25 NOV 2026"),
         ],
         "seals": [
             ("Licencia", ["CGA · OGL/2024/328/0599", "Una licencia offshore no es una licencia local de tu país."]),
-            ("Revisión", ["Bono y retiro 23 NOV 2026", "KYC 04 NOV · licencia 03 OCT"]),
+            ("Revisión", ["Paquete 25 NOV 2026", "Cobro y retiro 23 NOV 2026", "KYC 04 NOV · licencia 03 OCT"]),
         ],
         "facts": [
             ("Welcome", "$2.5k", "tope · 30 días"),
