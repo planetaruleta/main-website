@@ -32,4 +32,10 @@ Rainbet por país says it does not decide whether Rainbet is legal where you liv
 - `/mesa/` visible H1 is now "Seis casinos, lo que declaran". Title, meta description, canonical, Open Graph and JSON-LD names were not edited. The two lead paragraphs stay word for word. The right-rail status line is "Seis operadores · Sin puntaje · Afiliado no activo" (same facts, natural order).
 - `/guias/retiro-pendiente-en-revision/`: the existing answer that starts "Un retiro pendiente o en revisión suele significar..." and the four-item checklist now sit directly under the H1 and the review line. The long lead that starts "Depositar suele tardar segundos" follows them. No sentence was removed.
 - Every other guide already opened with its answer or with a "Respuesta corta". Their order was left as shipped.
+- Four guides still had an existing "Lo corto" list under the longer intro. That heading and its list now sit directly after the H1 and the small review line. The longer intro follows. No sentence was rewritten or removed. Titles, canonicals, descriptions, dates and schema were not edited.
+  - `/guias/pagar-para-retirar-bono-falso/`
+  - `/guias/rainbet-que-se-puede-verificar/`
+  - `/guias/retiros-metodos-locales/`
+  - `/guias/sistema-paroli-ruleta/`
+- `/seguridad/` adds a second published row, using the title and description already on `/guias/`: "Rainbet: qué se puede verificar y qué no", linking to `/guias/rainbet-que-se-puede-verificar/`. The row says "Revisada el 10 nov 2026", the date already visible on that guide. The unpublished proposals "Dominios oficiales por casino" and "Soporte falso en Telegram" were not added.
 - Homepage: Novedades stays first. The community paragraph, the channel button and the "2 dominios" signal stay, laid out as one full-width row. The later homepage sections were not replaced.
