@@ -2157,7 +2157,7 @@ Las respuestas largas están en las guías: [retiro pendiente o en revisión](ht
 
 Lo que cada ficha ya dice antes de retirar: Rainbet, mínimo 15 USD y sin comisión si el depósito se apostó al menos una vez; si tomaste una promoción, tienes que apostar el doble (home y términos §8.2, 14 oct 2026). Shuffle, antes de retirar hay que apostar 1x el depósito. Puede pedir documento oficial de identidad, y en cualquier caso antes del primer retiro (ayuda de coin-mixing, 28 jul 2026; términos §5.2 y §5.5, 8 oct 2026). Stake, apostar el 100 % de cada depósito antes de retirar o hacer tip (ayuda, 8 oct 2026). Cloudbet, apostar al menos el total de los depósitos, y Cloudbet puede reducir ese requisito a su criterio (términos §8.8, releídos el 23 nov 2026). Roobet, apostar al menos el 100 % del depósito en cripto (ayuda, 8 y 14 oct 2026). Duelbits, apostar al menos el 10 % y retiros solo en cripto (términos §5.3, 25 nov 2026; ayuda, 30 oct 2026).
 
-Revisado el 9 dic 2026.
+Revisado el 10 dic 2026.
 
 URL: https://www.planetaruleta.com/retiros/
 
@@ -2171,7 +2171,7 @@ Guía publicada: [depositar para retirar, bono falso y clones](https://www.plane
 
 Guía publicada: [Rainbet: qué se puede verificar y qué no](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/), revisada el 10 nov 2026.
 
-Revisado el 9 dic 2026.
+Revisado el 10 dic 2026.
 
 URL: https://www.planetaruleta.com/seguridad/
 
@@ -2188,9 +2188,9 @@ URL: https://www.planetaruleta.com/calculadoras/
 
 No decimos si Rainbet es legal donde vives. Por ahora esta página cubre Colombia: lo que dice la ley, lo que dice el casino y lo que todavía no sabemos. Información para mayores de 18. Una licencia de Anjouan no es una licencia de tu país. Revisar la ley local es responsabilidad tuya. Esta guía no explica cómo evitar un bloqueo. Sin botón para jugar.
 
-Colombia tiene un régimen estatal que administra Coljuegos. En su balance del 6 de agosto de 2026, Coljuegos informó 58.916 órdenes de bloqueo contra sitios que operan o promocionan apuestas ilegales, entre ellas 437 contra perfiles de redes sociales. Rainbet, en su ayuda, lista AstroPay para retirar en Colombia (revisada el 15 de octubre de 2026). Eso es un método de pago, no una licencia.
+Colombia tiene un régimen estatal que administra Coljuegos. En su balance del 6 de agosto de 2026, Coljuegos informó 58.916 órdenes de bloqueo contra sitios que operan o promocionan apuestas ilegales, entre ellas 437 contra perfiles de redes sociales. Rainbet, en su ayuda, lista AstroPay para retirar en Colombia (revisada el 10 de diciembre de 2026). Eso es un método de pago, no una licencia.
 
-Revisamos el 9 de diciembre de 2026 la lista de operadores de juegos online autorizados por Coljuegos. Rainbet no aparece en esa lista. Para nosotros la pregunta legal sigue abierta.
+Revisamos el 10 de diciembre de 2026 la lista de operadores de juegos online autorizados por Coljuegos. Rainbet no aparece en esa lista. Para nosotros la pregunta legal sigue abierta.
 
 ## Retirar desde Colombia
 
@@ -2202,10 +2202,10 @@ Según la ayuda de Rainbet, [How to Make a Fiat Withdraw](https://help.rainbet.c
 
 La misma fila está en la [ficha de Rainbet](https://www.planetaruleta.com/mesa/rainbet/).
 
-Fuente: [How to Make a Fiat Withdraw](https://help.rainbet.com/en/articles/15254950-how-to-make-a-fiat-withdraw), ayuda de Rainbet, fuente oficial del operador, revisada el 15 de octubre de 2026.
+Fuente: [How to Make a Fiat Withdraw](https://help.rainbet.com/en/articles/15254950-how-to-make-a-fiat-withdraw), ayuda de Rainbet, fuente oficial del operador, revisada el 10 de diciembre de 2026.
 
-Fuente: [documento de Coljuegos, Boletín No. 030 del 6 de agosto de 2026](https://www.coljuegos.gov.co/publicaciones/307367), revisado el 9 de diciembre de 2026, y la [lista de operadores de juegos online autorizados por Coljuegos](https://www.coljuegos.gov.co/publicaciones/301841), revisada el 9 de diciembre de 2026. No son fuentes del operador.
+Fuente: [documento de Coljuegos, Boletín No. 030 del 6 de agosto de 2026](https://www.coljuegos.gov.co/publicaciones/307367), revisado el 10 de diciembre de 2026, y la [lista de operadores de juegos online autorizados por Coljuegos](https://www.coljuegos.gov.co/publicaciones/301841), revisada el 10 de diciembre de 2026. No son fuentes del operador.
 
-Revisado el 9 dic 2026.
+Revisado el 10 dic 2026.
 
 URL: https://www.planetaruleta.com/guias/rainbet-por-pais/

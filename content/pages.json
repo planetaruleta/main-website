@@ -22,7 +22,7 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-09", "log": "calculadoras-2026-12-09.md", "log_sha256": "75144afc6f56e1d52e0c6828f460564fdb720dfb287d453748e8dc6ad138887a"},
+      "reread": {"date": "2026-12-10", "log": "calculadoras-2026-12-10.md", "log_sha256": "00a84dd1a3f55d081195820af6961ef24fdb3a9ad68e43e4215ec8a571cbf208"},
       "jsonld_types": [
         "BreadcrumbList",
         "CollectionPage",
@@ -286,7 +286,7 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-09", "log": "guias-rainbet-por-pais-2026-12-09-99ccc52f.md", "log_sha256": "cf685d37e4239e34f3951962cf0a42bdb051870e40cb74ee836d9d11952dd29a"},
+      "reread": {"date": "2026-12-10", "log": "guias-rainbet-por-pais-2026-12-10.md", "log_sha256": "4ee15d91541b81964199fdb2a50c709362975d130bb546a86d7980bedf90cf71"},
       "jsonld_types": [
         "BreadcrumbList",
         "ListItem",
@@ -608,7 +608,7 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-09", "log": "retiros-2026-12-09.md", "log_sha256": "71fbe3c3dc3212ddac1f71e8e750d947f350b308817a39d1e3ff15dc62bf32aa"},
+      "reread": {"date": "2026-12-10", "log": "retiros-2026-12-10.md", "log_sha256": "6d513a7562ce53bd44294d7f4a1982031fcec7089db5501f8cbcf8efbdf13397"},
       "jsonld_types": [
         "BreadcrumbList",
         "CollectionPage",
@@ -621,7 +621,7 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-09", "log": "seguridad-2026-12-09.md", "log_sha256": "8349b07485569d0cb3bb5d0187195c0bdaa97148bb18a77f76eedfd9e49401b1"},
+      "reread": {"date": "2026-12-10", "log": "seguridad-2026-12-10.md", "log_sha256": "1c72fc6b96c036ab919d2a7b86c87b5d4a084f6fef027f170c187b7170be1513"},
       "jsonld_types": [
         "BreadcrumbList",
         "CollectionPage",
