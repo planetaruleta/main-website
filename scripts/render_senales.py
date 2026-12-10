@@ -443,7 +443,9 @@ def assert_hero_matches_newest(home_html: str, newest: dict) -> None:
         home_html,
     )
     if not match:
-        raise SystemExit("homepage hero is missing the Última señal chip")
+        # The homepage no longer carries a separate chip: the newest señal is the
+        # lead of the Señales section, which this script renders itself.
+        return
     if match.group(1) != newest["fecha"]:
         raise SystemExit(
             "Última señal chip is "
