@@ -185,8 +185,8 @@ html body .pr-top .brand::before {
   width: 36px;
   height: 26px;
   background: currentColor;
-  -webkit-mask: url("/assets/saturn-mast.svg") center / contain no-repeat;
-  mask: url("/assets/saturn-mast.svg") center / contain no-repeat;
+  -webkit-mask: url("/assets/saturn-brand.svg") center / contain no-repeat;
+  mask: url("/assets/saturn-brand.svg") center / contain no-repeat;
 }
 html body .brand-name,
 html body .pr-top .brand span {
