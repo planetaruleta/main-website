@@ -108,19 +108,18 @@ Colombia tiene un régimen estatal que administra Coljuegos. En su balance del 6
 
 Revisamos el 10 de diciembre de 2026 la lista de operadores de juegos online autorizados por Coljuegos. Rainbet no aparece en esa lista. Para nosotros la pregunta legal sigue abierta.
 
+Fuente: [documento de Coljuegos, Boletín No. 030 del 6 de agosto de 2026](https://www.coljuegos.gov.co/publicaciones/307367), revisado el 10 de diciembre de 2026, y la [lista de operadores de juegos online autorizados por Coljuegos](https://www.coljuegos.gov.co/publicaciones/301841), revisada el 10 de diciembre de 2026. No son fuentes del operador.
+
 ## Retirar desde Colombia
 
-Según la ayuda de Rainbet, [How to Make a Fiat Withdraw](https://help.rainbet.com/en/articles/15254950-how-to-make-a-fiat-withdraw) (29 MAY 2026), AstroPay figura como método de retiro en Colombia (y en Argentina, Chile, Ecuador, México y Uruguay).
+Según la ayuda de Rainbet, [How to Make a Fiat Withdraw](https://help.rainbet.com/en/articles/15254950-how-to-make-a-fiat-withdraw) (29 MAY 2026), AstroPay figura como método de retiro en Colombia. En Latinoamérica, la lista de la ayuda también incluye a Argentina, Chile, Ecuador, México y Uruguay.
 
 - Mínimo de retiro con AstroPay: $50; la ayuda no aclara la moneda. Comisión: 0,5% de la operación.
 - Necesitas una cuenta activa de AstroPay y estar en una región donde AstroPay opere.
-- Pagar o cobrar en moneda local no es una licencia local.
 
-La misma fila está en la [ficha de Rainbet](https://www.planetaruleta.com/mesa/rainbet/).
+La [ficha de Rainbet](https://www.planetaruleta.com/mesa/rainbet/) tiene estos mismos datos, con su propia fecha de revisión.
 
-Fuente: [How to Make a Fiat Withdraw](https://help.rainbet.com/en/articles/15254950-how-to-make-a-fiat-withdraw), ayuda de Rainbet, fuente oficial del operador, revisada el 10 de diciembre de 2026.
-
-Fuente: [documento de Coljuegos, Boletín No. 030 del 6 de agosto de 2026](https://www.coljuegos.gov.co/publicaciones/307367), revisado el 10 de diciembre de 2026, y la [lista de operadores de juegos online autorizados por Coljuegos](https://www.coljuegos.gov.co/publicaciones/301841), revisada el 10 de diciembre de 2026. No son fuentes del operador.
+Fuente: lo que dice Rainbet en su ayuda, artículo 15254950 ([How to Make a Fiat Withdraw](https://help.rainbet.com/en/articles/15254950-how-to-make-a-fiat-withdraw)), revisado el 10 de diciembre de 2026.
 
 Revisado el 10 dic 2026.
 
