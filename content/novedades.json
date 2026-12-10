@@ -2,6 +2,13 @@
   "note": "The 3–4 most recent things actually shipped, newest first. Aviv's rule (22 Nov 2026): the homepage must not go more than 4 days without a visible update. After editing this file, run: python3 scripts/render_novedades.py && python3 scripts/render_novedades.py --check",
   "items": [
     {
+      "date": "2026-12-10",
+      "title": "Retiros y pagos en casinos online",
+      "href": "/retiros/",
+      "line": "Ningún plazo es una garantía. Antes de retirar suele haber dos pasos: el rollover del depósito y la verificación KYC.",
+      "source": "Draft hub /retiros/ in PR #101 (head e05f25a4, not yet live). Title and og:title: Retiros y pagos en casinos online | Planeta Ruleta; strip title drops the site suffix (R-AK). Line restates the hub answer: Ningún plazo es una garantía. Antes de que corra el reloj del retiro suele haber dos pasos: apostar el depósito una cantidad de veces (rollover) y verificar tu identidad (KYC). Date is the publish day of the new hub (R-AI(2)); valid only if PR #101 merges on 10 Dec 2026 (R-AK(3)). To stay at the 4-item cap, the 22 NOV Calculadora: rakeback vs cashback row is dropped; the 2 Dec lead moves into the older list unchanged."
+    },
+    {
       "date": "2026-12-02",
       "title": "Progresiones en la ruleta: no cambian la ventaja de la casa",
       "href": "/guias/progresiones-ruleta/",
@@ -21,13 +28,6 @@
       "href": "/mesa/cloudbet/",
       "line": "Según su ayuda y sus términos: el retiro paso a paso, los mínimos y el paquete de bienvenida.",
       "source": "Live ficha (HTTP 200 on 25 Nov 2026 10:09 IST, Asia/Jerusalem): https://www.planetaruleta.com/mesa/cloudbet/ JSON-LD WebPage/Article dateModified 2026-11-23; visible «Última revisión»: «Bono (paquete y giros), criptos, depósito y apuesta mínimos, y retiros (paso a paso): 23 NOV 2026.» Sitemap lastmod 2026-11-23. Merges same calendar day in Asia/Jerusalem: PR #72 (a2628e8f) 2026-11-23T06:11:58Z = 23 Nov 2026 08:11 IST; PR #73 (de057c76) 2026-11-23T06:31:48Z = 23 Nov 2026 08:31 IST. Title is the live <title>/og:title (h1 is «Bono Cloudbet y ficha de la mesa: paquete, KYC y retiro»). Line restates what the 23 Nov block covers; no amounts, no CTA, no new claims."
-    },
-    {
-      "date": "2026-11-22",
-      "title": "Calculadora: rakeback vs cashback",
-      "href": "/guias/calculadora-rakeback-cashback/",
-      "line": "Compara rakeback y cashback con el volumen, la ventaja de la casa y los porcentajes de los términos.",
-      "source": "Live page (HTTP 200 on 22 Nov 2026 13:27 IST, Asia/Jerusalem): JSON-LD datePublished 2026-11-22 and «Revisado el 22 nov 2026.» Merge 95dc4afc (PR #75) 2026-11-22T00:55:34-08:00 = 22 Nov 2026 10:55 IST."
     }
   ]
 }

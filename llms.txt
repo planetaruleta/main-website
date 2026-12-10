@@ -37,6 +37,13 @@ El texto de las guías, sin el menú del sitio, está en [llms-full.txt](https:/
 - [Calculadora: rakeback vs cashback](https://www.planetaruleta.com/guias/calculadora-rakeback-cashback/): Compara rakeback y cashback en valor esperado con tu volumen, la ventaja de la casa y los porcentajes. Con la fórmula y los supuestos a la vista. +18.
 - [Calculadora: rollover de un bono](https://www.planetaruleta.com/guias/calculadora-rollover-bono/): Calcula cuánto hay que apostar para liberar un bono, la pérdida esperada y su valor esperado neto según rollover, contribución y ventaja de la casa. +18.
 
+## Retiros, seguridad y calculadoras
+
+- [Retiros y pagos](https://www.planetaruleta.com/retiros/): Ningún plazo es una garantía. Junta las guías de retiro pendiente, rollover y KYC, métodos locales y bono falso, y lo que cada ficha dice antes de retirar. No procesamos retiros.
+- [Seguridad y estafas](https://www.planetaruleta.com/seguridad/): No pagues ni deposites para desbloquear un retiro prometido por mensaje. Incluye la señal del canal (Editorial · Comunidad, confianza media en uno de los dos dominios) sobre copias falsas con el nombre "rainbet", la guía del bono falso y la guía de qué se puede verificar de Rainbet. No publica direcciones.
+- [Calculadoras](https://www.planetaruleta.com/calculadoras/): Índice de las dos calculadoras que ya están en Guías. No las mueve. Rollover de un bono, y rakeback contra cashback. +18.
+- [Rainbet en Colombia](https://www.planetaruleta.com/guias/rainbet-por-pais/): Primero la ley. No dice si Rainbet es legal donde vives. Por ahora cubre Colombia, con la cifra de Coljuegos y AstroPay como método de pago, no como licencia. Sin botón para jugar. +18.
+
 ## Mesa
 
 - [Mesa de fichas](https://www.planetaruleta.com/mesa/): Comparación declarada de Rainbet, Shuffle, Stake, Cloudbet, Roobet y Duelbits sobre licencia, KYC y bono. Sin puntaje y con el enlace de afiliado inactivo.

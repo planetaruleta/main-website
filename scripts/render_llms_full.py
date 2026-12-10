@@ -60,6 +60,72 @@ Cada guía en el sitio cierra con la misma invitación al canal de Telegram @pla
 
 """
 
+# Hub pages are not guide articles. Their sections stay here so a regen keeps
+# them, including the editorial fixes, instead of dropping the hand-appended copy.
+HUB_SECTIONS = """
+# Retiros y pagos
+
+Ningún plazo es una garantía. Antes de que corra el reloj del retiro suele haber dos pasos: apostar el depósito una cantidad de veces (rollover) y verificar tu identidad (KYC).
+
+Planeta Ruleta no es un casino: no procesamos retiros ni podemos acelerarlos. Solo para mayores de 18.
+
+Las respuestas largas están en las guías: [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/) (31 oct 2026), [antes de retirar, rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/) (25 nov 2026), [retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/) (4 nov 2026) y [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/) (30 oct 2026).
+
+Lo que cada ficha ya dice antes de retirar: Rainbet, mínimo 15 USD y sin comisión si el depósito se apostó al menos una vez; si tomaste una promoción, tienes que apostar el doble (home y términos §8.2, 14 oct 2026). Shuffle, antes de retirar hay que apostar 1x el depósito. Puede pedir documento oficial de identidad, y en cualquier caso antes del primer retiro (ayuda de coin-mixing, 28 jul 2026; términos §5.2 y §5.5, 8 oct 2026). Stake, apostar el 100 % de cada depósito antes de retirar o hacer tip (ayuda, 8 oct 2026). Cloudbet, apostar al menos el total de los depósitos, y Cloudbet puede reducir ese requisito a su criterio (términos §8.8, releídos el 23 nov 2026). Roobet, apostar al menos el 100 % del depósito en cripto (ayuda, 8 y 14 oct 2026). Duelbits, apostar al menos el 10 % y retiros solo en cripto (términos §5.3, 25 nov 2026; ayuda, 30 oct 2026).
+
+Revisado el 10 dic 2026.
+
+URL: https://www.planetaruleta.com/retiros/
+
+# Seguridad y estafas
+
+Nunca pagues ni deposites para desbloquear un retiro que te prometieron por mensaje. Entra a tu sala solo desde un favorito que guardaste tú, y revisa el dominio letra por letra. Si ya pagaste, no pagues más. Guarda capturas y comprobantes. Solo para mayores de 18.
+
+Señal del 1 nov 2026 (Editorial · Comunidad, confianza media en uno de los dos dominios): dos copias falsas con el nombre "rainbet". No publicamos las direcciones ni decimos quién está detrás. Fuentes: PhishDestroy, Scam Detective, VirusTotal y urlscan (30 oct 2026), y Telegram, post n.º 37.
+
+Guía publicada: [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/), revisada el 30 oct 2026.
+
+Guía publicada: [Rainbet: qué se puede verificar y qué no](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/), revisada el 10 nov 2026.
+
+Revisado el 10 dic 2026.
+
+URL: https://www.planetaruleta.com/seguridad/
+
+# Calculadoras
+
+Índice de las dos calculadoras que siguen en Guías. Corren en el navegador y no guardan nada. No usan ni recomiendan el bono ni el porcentaje de ninguna sala.
+
+- [Calculadora: rollover de un bono](https://www.planetaruleta.com/guias/calculadora-rollover-bono/). Revisada el 22 nov 2026. +18.
+- [Calculadora: rakeback vs cashback](https://www.planetaruleta.com/guias/calculadora-rakeback-cashback/). Revisada el 22 nov 2026. +18.
+
+URL: https://www.planetaruleta.com/calculadoras/
+
+# Rainbet en Colombia
+
+No decimos si Rainbet es legal donde vives. Por ahora esta página cubre Colombia: lo que dice la ley, lo que dice el casino y lo que todavía no sabemos. Información para mayores de 18. Una licencia de Anjouan no es una licencia de tu país. Revisar la ley local es responsabilidad tuya. Esta guía no explica cómo evitar un bloqueo. Sin botón para jugar.
+
+Colombia tiene un régimen estatal que administra Coljuegos. En su balance del 6 de agosto de 2026, Coljuegos informó 58.916 órdenes de bloqueo contra sitios que operan o promocionan apuestas ilegales, entre ellas 437 contra perfiles de redes sociales. Rainbet, en su ayuda, lista AstroPay para retirar en Colombia (revisada el 10 de diciembre de 2026). Eso es un método de pago, no una licencia.
+
+Revisamos el 10 de diciembre de 2026 la lista de operadores de juegos online autorizados por Coljuegos. Rainbet no aparece en esa lista. Para nosotros la pregunta legal sigue abierta.
+
+Fuente: [documento de Coljuegos, Boletín No. 030 del 6 de agosto de 2026](https://www.coljuegos.gov.co/publicaciones/307367), revisado el 10 de diciembre de 2026, y la [lista de operadores de juegos online autorizados por Coljuegos](https://www.coljuegos.gov.co/publicaciones/301841), revisada el 10 de diciembre de 2026. No son fuentes del operador.
+
+## Retirar desde Colombia
+
+Según la ayuda de Rainbet, [How to Make a Fiat Withdraw](https://help.rainbet.com/en/articles/15254950-how-to-make-a-fiat-withdraw) (29 MAY 2026), AstroPay figura como método de retiro en Colombia. En Latinoamérica, la lista de la ayuda también incluye a Argentina, Chile, Ecuador, México y Uruguay.
+
+- Mínimo de retiro con AstroPay: $50; la ayuda no aclara la moneda. Comisión: 0,5% de la operación.
+- Necesitas una cuenta activa de AstroPay y estar en una región donde AstroPay opere.
+
+La [ficha de Rainbet](https://www.planetaruleta.com/mesa/rainbet/) tiene estos mismos datos, con su propia fecha de revisión.
+
+Fuente: lo que dice Rainbet en su ayuda, artículo 15254950 ([How to Make a Fiat Withdraw](https://help.rainbet.com/en/articles/15254950-how-to-make-a-fiat-withdraw)), revisado el 10 de diciembre de 2026.
+
+Revisado el 10 dic 2026.
+
+URL: https://www.planetaruleta.com/guias/rainbet-por-pais/
+"""
+
 
 class Node:
     def __init__(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
@@ -352,6 +418,25 @@ def render() -> str:
         raise SystemExit("guide extract dropped or rewrote published wording:\n- " + "\n- ".join(missing))
     if "- ## " in text or " ( return to player ) " in text:
         raise SystemExit("guide extract still splits inline markup")
+    # The four hub sections are part of this file. They stay after the guide
+    # extracts, with the editorial wording fixed on the hub pages.
+    text = text.rstrip() + "\n\n" + HUB_SECTIONS.strip() + "\n"
+    hub_required = [
+        "si tomaste una promoción, tienes que apostar el doble",
+        "antes de retirar hay que apostar 1x el depósito. Puede pedir documento oficial de identidad, y en cualquier caso antes del primer retiro (ayuda de coin-mixing, 28 jul 2026; términos §5.2 y §5.5, 8 oct 2026)",
+        "y Cloudbet puede reducir ese requisito a su criterio",
+        "términos §5.3, 25 nov 2026; ayuda, 30 oct 2026",
+        'Señal del 1 nov 2026 (Editorial · Comunidad, confianza media en uno de los dos dominios): dos copias falsas con el nombre "rainbet".',
+        "Por ahora esta página cubre Colombia: lo que dice la ley, lo que dice el casino y lo que todavía no sabemos.",
+        "## Retiros y KYC",
+        "# Retiros y pagos",
+        "# Seguridad y estafas",
+        "# Calculadoras",
+        "# Rainbet en Colombia",
+    ]
+    missing_hubs = [snippet for snippet in hub_required if snippet not in text]
+    if missing_hubs:
+        raise SystemExit("llms-full dropped a hub section or a required fix:\n- " + "\n- ".join(missing_hubs))
     return text
 
 

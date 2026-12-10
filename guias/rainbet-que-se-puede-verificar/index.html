@@ -1,6 +1,19 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<script>
+(function () {
+  var t = null;
+  try {
+    var q = new URLSearchParams(location.search).get("tono");
+    if (q === "claro" || q === "oscuro") t = q;
+    else t = localStorage.getItem("pr-tono-v5");
+  } catch (e) {}
+  if (t !== "oscuro" && t !== "claro") t = "claro";
+  document.documentElement.setAttribute("data-tone", t);
+})();
+</script>
+
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Rainbet: licencia, dueño y retiros, qué se puede verificar</title>
@@ -520,31 +533,41 @@
     }
 
   </style>
+<meta name="theme-color" content="#D5E9DE" />
+<link rel="preload" href="/assets/fonts/Gambarino-Regular.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/Switzer-Variable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/css/fonts-v5.css" />
+<link rel="stylesheet" href="/css/v5.css" />
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
-  <header class="mast">
-    <div class="mast-inner">
-      <a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="34" height="26" /><span class="brand-name">Planeta Ruleta</span></a>
-      <nav aria-label="Principal">
-        <a href="/#senales">Señales</a>
+  <header class="mast pr-mast">
+  <div class="pr-top wrap">
+    <a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="36" height="26" /><span class="brand-name">Planeta Ruleta</span></a>
+    <nav aria-label="Principal">
         <a href="/mesa/">Mesa</a>
-        <a href="/como-funciona/">Cómo funciona</a>
-        <a href="/sobre/">Sobre</a>
+        <a href="/retiros/">Retiros</a>
+        <a href="/seguridad/">Seguridad</a>
+        <a href="/senales/">Señales</a>
         <a href="/guias/" aria-current="page">Guías</a>
-        <a href="/faq/">FAQ</a>
+        <a href="/calculadoras/">Calculadoras</a>
       </nav>
-      <p class="mast-end">
-        <a class="mast-tg" href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Súmate al canal</a>
-      </p>
+    <div class="pr-right">
+      <button class="tone" type="button" aria-label="Cambiar tono: oscuro o claro"><span class="lbl o" data-t="oscuro">Oscuro</span><span class="sw" aria-hidden="true"></span><span class="lbl o" data-t="claro">Claro</span></button>
+      <a class="mast-tg pr-join" href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Súmate al canal</a>
     </div>
-  </header>
+  </div>
+  <div class="pr-masthead wrap">
+    <p class="wordmark home" aria-hidden="true">Planeta Ruleta</p>
+    <div class="dateline"><span>Guías, <time datetime="2026-11-10">10 de noviembre de 2026</time></span><p class="motto">El mundo de los casinos, sin rodeos</p><span>En español, para Latinoamérica</span></div>
+  </div>
+</header>
 
   <main id="contenido" class="article">
     <p class="kicker">Guía · +18 · alfabetización</p>
     <h1>Rainbet: qué se puede verificar sobre su empresa, licencia, retiros y sitios oficiales, y qué no</h1>
     <p>revisado 10 nov 2026. Lecturas de términos, validador del sello, página de registro, ayuda y pie del sitio. Editor senior · Planeta Ruleta</p>
-    <p class="lead">Si buscas si Rainbet es confiable, esta guía no responde con un sí ni con un no. Junta lo que Rainbet publica sobre su empresa, su licencia y sus retiros, lo que aparece en páginas de terceros que pudimos leer, y lo que no pudimos confirmar. Es alfabetización para mayores de 18, no una recomendación de sala, no un puntaje y no una conclusión sobre si es legal apostar donde vives. OFICIAL identifica la publicación de una fuente nombrada, no una garantía nuestra; EDITORIAL es nuestra lectura. Cuando falta evidencia, lo decimos.</p>
+    <p>Es alfabetización para mayores de 18, no una recomendación de sala, no un puntaje y no una conclusión sobre si es legal apostar donde vives.</p>
     <h2>Lo corto</h2>
     <ul>
       <li><strong>Según sus términos (leídos el 10 nov 2026),</strong> el servicio es propiedad de Rain Group Ltd, una sociedad registrada en Anjouan con número de registro de empresa 16077, y el texto afirma que está licenciada en Anjouan para juegos de azar en línea. Es lo que declara el operador, no una confirmación nuestra. El JSON-LD de su página de inicio nombra además a RBGAMING N.V.; no tenemos evidencia que aclare la relación entre ambas entidades.</li>
@@ -553,6 +576,7 @@
       <li><strong>Sobre retiros y KYC, los términos fijan</strong> un mínimo de 15 USD (o equivalente), la ausencia de comisión de retiro si el depósito se apuesta al menos una vez (el doble si hay una promo), un "1x wager lock" en depósitos cripto, y verificaciones de identidad que pueden pedirse antes de un retiro o en cualquier momento. El plazo de 5–15 minutos de su ayuda no es un plazo garantizado: el mismo pasaje admite revisiones de seguridad.</li>
       <li><strong>Usa solo los sitios que figuren en la lista de direcciones oficiales del pie del propio sitio de Rainbet, partiendo de un favorito que hayas guardado.</strong> Un final distinto o una palabra de más no basta, por sí solo, para probar que una dirección es una copia.</li>
     </ul>
+    <p class="lead">Si buscas si Rainbet es confiable, esta guía no responde con un sí ni con un no. Junta lo que Rainbet publica sobre su empresa, su licencia y sus retiros, lo que aparece en páginas de terceros que pudimos leer, y lo que no pudimos confirmar. Es alfabetización para mayores de 18, no una recomendación de sala, no un puntaje y no una conclusión sobre si es legal apostar donde vives. OFICIAL identifica la publicación de una fuente nombrada, no una garantía nuestra; EDITORIAL es nuestra lectura. Cuando falta evidencia, lo decimos.</p>
     <h2>1. Qué publica Rainbet sobre sí misma (OFICIAL, términos)</h2>
     <p><strong>OFICIAL: términos de Rainbet, leídos el 10 nov 2026.</strong> El preámbulo identifica al titular y declara una licencia en Anjouan. Conservamos la grafía y los errores tipográficos del original en la cita en inglés.</p>
     <blockquote>
@@ -630,5 +654,6 @@
       document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = String(year); });
     })();
   </script>
+<script src="/js/tone.js" defer></script>
 </body>
 </html>

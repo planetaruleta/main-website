@@ -1,6 +1,19 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<script>
+(function () {
+  var t = null;
+  try {
+    var q = new URLSearchParams(location.search).get("tono");
+    if (q === "claro" || q === "oscuro") t = q;
+    else t = localStorage.getItem("pr-tono-v5");
+  } catch (e) {}
+  if (t !== "oscuro" && t !== "claro") t = "claro";
+  document.documentElement.setAttribute("data-tone", t);
+})();
+</script>
+
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Roobet: licencia, KYC y rakeback (ficha) | Planeta Ruleta</title>
@@ -161,7 +174,7 @@
   ]
 }
   </script>
-  <meta name="theme-color" content="#0B1520" />
+  <meta name="theme-color" content="#D5E9DE" />
   <link rel="preload" href="/assets/fonts/ibarra-real-nova-600-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/assets/fonts/ibarra-real-nova-500-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/css/fonts.css" />
@@ -170,24 +183,34 @@
   <script src="/js/config.js"></script>
   <script src="/js/canal-cta.js"></script>
   <script src="/js/analytics.min.js"></script>
+<link rel="preload" href="/assets/fonts/Gambarino-Regular.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/Switzer-Variable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/css/fonts-v5.css" />
+<link rel="stylesheet" href="/css/v5.css" />
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
-  <header class="mast">
-    <div class="wrap mast-inner">
-      <a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="34" height="26" /><span>Planeta Ruleta</span></a>
-      <span class="tag">Inteligencia en casinos</span>
+  <header class="mast pr-mast">
+  <div class="pr-top wrap">
+    <a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="36" height="26" /><span class="brand-name">Planeta Ruleta</span></a>
+    <nav aria-label="Principal">
+        <a href="/mesa/" aria-current="page">Mesa</a>
+        <a href="/retiros/">Retiros</a>
+        <a href="/seguridad/">Seguridad</a>
+        <a href="/senales/">Señales</a>
+        <a href="/guias/">Guías</a>
+        <a href="/calculadoras/">Calculadoras</a>
+      </nav>
+    <div class="pr-right">
+      <button class="tone" type="button" aria-label="Cambiar tono: oscuro o claro"><span class="lbl o" data-t="oscuro">Oscuro</span><span class="sw" aria-hidden="true"></span><span class="lbl o" data-t="claro">Claro</span></button>
+      <a class="pr-join" href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Súmate al canal</a>
     </div>
-    <nav class="mast-nav wrap" aria-label="Principal">
-      <a href="/#senales">Señales</a>
-      <a href="/mesa/" aria-current="page">Mesa</a>
-      <a href="/como-funciona/">Cómo funciona</a>
-      <a href="/sobre/">Sobre</a>
-      <a href="/guias/">Guías</a>
-      <a href="/faq/">FAQ</a>
-      <a href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Canal</a>
-    </nav>
-  </header>
+  </div>
+  <div class="pr-masthead wrap">
+    <p class="wordmark home" aria-hidden="true">Planeta Ruleta</p>
+    <div class="dateline"><span>La mesa: Roobet, <time datetime="2026-11-04">4 de noviembre de 2026</time></span><p class="motto">El mundo de los casinos, sin rodeos</p><span>En español, para Latinoamérica</span></div>
+  </div>
+</header>
   <main id="contenido">
     <div class="wrap with-toc">
       
@@ -209,60 +232,21 @@
       <div class="af-main">
       <nav class="crumbs" aria-label="Migas"><ol><li><a href="/">Inicio</a></li><li><a href="/mesa/">Mesa</a></li><li><span aria-current="page">Roobet</span></li></ol></nav>
       <article class="ficha">
-        <header class="hero">
+        <header class="hero hub-split">
           <div>
+
             <p class="eyebrow">En la mesa · +18</p>
             <h1>Roobet</h1>
             <p class="lede">Roobet está en la mesa como operador crypto/offshore. El help declara instant rakeback y, al registrarse, un boost de +10% durante 24 horas.</p><p class="lede lede-next">Esta ficha no pone nota ni abre un depósito. La licencia sale de sus términos (§1) y del pie de su home; el sportsbook, de su home (revisados 31 oct 2026). No tenemos captura del registro del regulador de Curaçao para ese número. Revisar la ley local es responsabilidad tuya. +18.</p>
-            <p class="meta"><b>Operador</b> crypto/offshore · <b>Revisión fila</b> 30 SEP 2026 · <b>Licencia</b> Curaçao · según su home</p>
-            <div class="seals"><div class="seal"><span class="ring" aria-hidden="true"></span><span><b>Licencia</b>Curaçao · según su home<br>Una licencia offshore no es una licencia local de tu país.</span></div><div class="seal"><span class="ring" aria-hidden="true"></span><span><b>Revisión</b>Fila 30 SEP 2026<br>rechequeo 31 OCT 2026</span></div></div>
           </div>
-          <div class="hero-art" aria-hidden="true">
-      <svg viewBox="0 0 560 460" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <radialGradient id="glow" cx="62%" cy="46%" r="52%">
-            <stop offset="0%" stop-color="#C47A4A" stop-opacity="0.14"/>
-            <stop offset="70%" stop-color="#C47A4A" stop-opacity="0.03"/>
-            <stop offset="100%" stop-color="#0B1520" stop-opacity="0"/>
-          </radialGradient>
-        </defs>
-        <rect width="560" height="460" fill="url(#glow)"/>
-        <g fill="none" stroke="#C47A4A" stroke-width="1" opacity=".42">
-          <ellipse cx="348" cy="228" rx="228" ry="86" transform="rotate(-16 348 228)"/>
-          <ellipse cx="348" cy="228" rx="176" ry="62" transform="rotate(-16 348 228)" stroke="#E6E1D6" opacity=".55"/>
-          <ellipse cx="348" cy="228" rx="128" ry="40" transform="rotate(-16 348 228)"/>
-        </g>
-        <circle cx="348" cy="228" r="108" fill="none" stroke="#E6E1D6" stroke-width="1" opacity=".22"/>
-        <circle cx="348" cy="228" r="74" fill="none" stroke="#C47A4A" stroke-width="1" opacity=".4"/>
-        <g transform="translate(268 168)">
-          <circle r="58" fill="#0B1520" stroke="#E6E1D6" stroke-width="1.2" opacity=".9"/>
-          <circle r="44" fill="none" stroke="#C47A4A" stroke-width="8" stroke-dasharray="3.2 6" opacity=".72"/>
-          <circle r="30" fill="none" stroke="#E6E1D6" stroke-width=".9" opacity=".4"/>
-        </g>
-        <g transform="translate(392 268)">
-          <circle r="46" fill="#0B1520" stroke="#E6E1D6" stroke-width="1.15" opacity=".92"/>
-          <circle r="34" fill="none" stroke="#C47A4A" stroke-width="6.5" stroke-dasharray="2.8 5.2" opacity=".78"/>
-          <circle r="22" fill="none" stroke="#E6E1D6" stroke-width=".8" opacity=".45"/>
-        </g>
-        <g transform="translate(214 292)">
-          <circle r="24" fill="#0B1520" stroke="#C47A4A" stroke-width="1.15"/>
-          <circle r="15" fill="none" stroke="#E6E1D6" stroke-width=".8" opacity=".45"/>
-        </g>
-        <g transform="translate(418 78) rotate(14)">
-          <rect width="108" height="148" rx="7" fill="#0B1520" stroke="#E6E1D6" stroke-width="1.15" opacity=".88"/>
-          <circle cx="18" cy="20" r="2.4" fill="#C47A4A"/>
-          <circle cx="90" cy="128" r="2.4" fill="#C47A4A"/>
-          <path d="M54 50 L72 76 L54 102 L36 76 Z" fill="none" stroke="#C47A4A" stroke-width="1.15"/>
-        </g>
-        <path d="M120 360 H500" stroke="#243040" stroke-width="1"/>
-      </svg>
-    </div>
+          <aside class="hub-side">
+<h2 id="importa">Lo que importa en la mesa</h2>
+<div class="facts"><div class="fact"><div class="k">Welcome</div><div class="n">+10%</div><div class="s">instant RB · 24 h</div></div><div class="fact"><div class="k">Ritmo</div><div class="n">30 min</div><div class="s">reclamo · sin vencimiento</div></div><div class="fact"><div class="k">Retiro</div><div class="n">Sin dato</div><div class="s">sin dato en la fila</div></div><div class="fact"><div class="k">KYC</div><div class="n">L2</div><div class="s">pasaporte, licencia o gobierno</div></div></div>
+<p class="meta"><b>Operador</b> crypto/offshore · <b>Revisión fila</b> 30 SEP 2026 · <b>Licencia</b> Curaçao · según su home</p>
+            <div class="seals"><div class="seal"><span class="ring" aria-hidden="true"></span><span><b>Licencia</b>Curaçao · según su home<br>Una licencia offshore no es una licencia local de tu país.</span></div><div class="seal"><span class="ring" aria-hidden="true"></span><span><b>Revisión</b>Fila 30 SEP 2026<br>rechequeo 31 OCT 2026</span></div></div>
+          </aside>
         </header>
         <nav class="chips" aria-label="En esta página"><a href="#importa">Importa</a><a href="#bono">Bono</a><a href="#juegos">Juegos</a><a href="#plata">Dinero</a><a href="#riesgo">Riesgo</a><a href="#senales">Señales</a><a href="#faq">Preguntas</a><a href="#comparacion-title">Comparación</a><a href="#otros">Otros</a></nav>
-        <section class="know" aria-labelledby="importa">
-          <h2 id="importa">Lo que importa en la mesa</h2>
-          <div class="facts"><div class="fact"><div class="k">Welcome</div><div class="n">+10%</div><div class="s">instant RB · 24 h</div></div><div class="fact"><div class="k">Ritmo</div><div class="n">30 min</div><div class="s">reclamo · sin vencimiento</div></div><div class="fact"><div class="k">Retiro</div><div class="n">Sin dato</div><div class="s">sin dato en la fila</div></div><div class="fact"><div class="k">KYC</div><div class="n">L2</div><div class="s">pasaporte, licencia o gobierno</div></div></div>
-        </section>
         <section class="bonus" aria-labelledby="bono">
           <h2 id="bono">Bono real vs marketing</h2>
           <p class="sub">Instant rakeback y un boost de 24 h. No es un match. No hay un Nx publicado.</p>
@@ -476,5 +460,6 @@
   </script>
     </div>
   </main>
+<script src="/js/tone.js" defer></script>
 </body>
 </html>
