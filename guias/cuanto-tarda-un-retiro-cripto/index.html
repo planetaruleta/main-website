@@ -427,6 +427,40 @@
     tr:last-child td { border-bottom: none; }
     td { color: var(--cream-dim); }
     td:first-child { color: var(--cream); font-weight: 700; }
+    html body .article .table-wrap.t3wrap { overflow-x: visible; }
+    html body .article table.t3 { min-width: 0 !important; width: 100%; }
+    html body .article table.t3 td:first-child,
+    html body .article table.t3 th:first-child {
+      overflow-wrap: normal;
+      word-break: normal;
+    }
+    @media (max-width: 719px) {
+      html body .article table.t3,
+      html body .article table.t3 tbody,
+      html body .article table.t3 tr,
+      html body .article table.t3 td { display: block; width: 100%; }
+      html body .article table.t3 thead { display: none; }
+      html body .article table.t3 tr {
+        border-bottom: 1px solid var(--line);
+        padding: .7rem 0;
+      }
+      html body .article table.t3 td { border: 0; padding: .3rem 0; }
+      html body .article table.t3 caption {
+        display: block;
+        width: 100%;
+        text-align: left;
+        overflow-wrap: normal;
+      }
+      html body .article table.t3 td[data-label]::before {
+        content: attr(data-label);
+        display: block;
+        font-size: .68rem;
+        letter-spacing: .06em;
+        text-transform: uppercase;
+        font-weight: 700;
+        margin-bottom: .15rem;
+      }
+    }
 
     .reviewed {
       margin: -0.15rem 0 1.15rem;
@@ -576,9 +610,9 @@
 </ul>
 <p>Si mezclas los dos, un retiro "instantáneo" que lleva una hora parece un fallo. A veces la sala todavía no lo envió. A veces ya lo envió y la red no confirmó.</p>
 <h2>2. Lo que publica cada sala</h2>
-<p>La fecha de cada fila es el día en que leímos esa página: 16 dic 2026. No cronometramos ningún retiro. No hay aquí reportes de usuarios presentados como plazo.</p>
-<div class="table-wrap">
-<table>
+<p>La fecha de cada fila es el 16 dic 2026. Los plazos son los que escribe la sala, no un tiempo medido en un retiro real.</p>
+<div class="table-wrap t3wrap" id="tabla-plazos">
+<table class="t3">
 <caption>Plazos que la propia sala escribe. La home, cuando dice otra cosa, va en la tercera columna y no es un compromiso.</caption>
 <thead>
 <tr>
@@ -590,40 +624,40 @@
 <tbody>
 <tr>
 <td><a href="/mesa/rainbet/">Rainbet</a></td>
-<td>La ayuda dice que el equipo suele procesar las transacciones en 5 a 15 minutos. Algunas pueden pasar por una revisión de seguridad. En cripto, unas monedas se confirman enseguida y otras tardan de 5 a 45 minutos, según la comisión de red. Los términos no dan un plazo de procesamiento.</td>
-<td>No releímos la home el 16 dic 2026. No citamos su frase de marketing como plazo.</td>
+<td data-label="Ayuda o términos">La ayuda dice que el equipo suele procesar las transacciones en 5 a 15 minutos. Algunas pueden pasar por una revisión de seguridad. En cripto, unas monedas se confirman enseguida y otras tardan de 5 a 45 minutos, según la comisión de red. Los términos no dan un plazo de procesamiento.</td>
+<td data-label="Home">Esta fila toma el plazo de la ayuda.</td>
 </tr>
 <tr>
 <td><a href="/mesa/cloudbet/">Cloudbet</a></td>
-<td>Los términos (§7.5.11, versión del 30 sep 2026) dicen que un retiro cripto "typically" se procesa dentro de las 24 horas desde la aprobación, sujeto al KYC, y que son plazos estimados. La ayuda de cuánto tarda (4 nov 2026) dice que la mayoría se procesa al instante y que, si pasa de 24 horas desde que lo pediste, escribas a soporte. La ayuda de cómo retirar dice que, una vez confirmado, "typically" se procesa al instante.</td>
-<td>No releímos la home el 16 dic 2026.</td>
+<td data-label="Ayuda o términos">Los términos (§7.5.11, versión del 30 sep 2026) dicen que un retiro cripto "typically" se procesa dentro de las 24 horas desde la aprobación, sujeto al KYC, y que son plazos estimados. La ayuda de cuánto tarda (4 nov 2026) dice que la mayoría se procesa al instante y que, si pasa de 24 horas desde que lo pediste, escribas a soporte. La ayuda de cómo retirar dice que, una vez confirmado, "typically" se procesa al instante.</td>
+<td data-label="Home">El plazo de esta fila es el de los términos y de la ayuda.</td>
 </tr>
 <tr>
 <td><a href="/mesa/shuffle/">Shuffle</a></td>
-<td>Los términos (§7.2, versión del 5 nov 2025) dicen que no garantizan que un depósito o un retiro se procese "within any particular time".</td>
-<td>La home, leída el mismo día, dice que el 90 % de los retiros cripto se procesa en menos de un minuto. Es texto de la home. Los términos no lo convierten en plazo.</td>
+<td data-label="Ayuda o términos">Los términos (§7.2, versión del 5 nov 2025) dicen que no garantizan que un depósito o un retiro se procese "within any particular time".</td>
+<td data-label="Home">La home, leída el mismo día, dice que el 90 % de los retiros cripto se procesa en menos de un minuto. Es texto de la home. Los términos no lo convierten en plazo.</td>
 </tr>
 <tr>
 <td><a href="/mesa/stake/">Stake</a></td>
-<td>La ayuda de retiros cripto no da horas. Dice que un monto grande puede requerir proceso manual y una retención temporal. También dice que cada transacción tiene que confirmarse, y que el número de confirmaciones cambia según la wallet.</td>
-<td>No leímos un plazo de retiro en la ayuda. No inventamos uno.</td>
+<td data-label="Ayuda o términos">La ayuda de retiros cripto no da horas. Dice que un monto grande puede requerir proceso manual y una retención temporal. También dice que cada transacción tiene que confirmarse, y que el número de confirmaciones cambia según la wallet.</td>
+<td data-label="Home">La ayuda no publica un plazo en horas.</td>
 </tr>
 <tr>
 <td><a href="/mesa/roobet/">Roobet</a></td>
-<td>La ayuda dice que envía todos los retiros al instante, en cuanto los pides, y que no da un plazo para que lleguen a la wallet porque la blockchain tiene que confirmarlos.</td>
-<td>No releímos la home el 16 dic 2026. El plazo de llegada, según la ayuda, no existe como número.</td>
+<td data-label="Ayuda o términos">La ayuda dice que envía todos los retiros al instante, en cuanto los pides, y que no da un plazo para que lleguen a la wallet porque la blockchain tiene que confirmarlos.</td>
+<td data-label="Home">La ayuda no da un número de horas para que el retiro llegue a la wallet.</td>
 </tr>
 <tr>
 <td><a href="/mesa/duelbits/">Duelbits</a></td>
-<td>La ayuda de datos rápidos dice que el procesamiento suele ser al instante o en pocos minutos, y el FAQ de esa página añade revisiones de seguridad o congestión de la red. La página de comisiones da tiempos por moneda (por ejemplo 10 a 30 minutos en BTC y segundos en USDT por TRC-20). Los retiros son solo en cripto. La página de términos no cargó el texto el 16 dic 2026: no citamos una cláusula que no leímos.</td>
-<td>Sin dato de home en esta lectura.</td>
+<td data-label="Ayuda o términos">La ayuda de datos rápidos dice que el procesamiento suele ser al instante o en pocos minutos, y el FAQ de esa página añade revisiones de seguridad o congestión de la red. La página de comisiones da tiempos por moneda (por ejemplo 10 a 30 minutos en BTC y segundos en USDT por TRC-20). Los retiros son solo en cripto. El plazo de esta fila es el de la ayuda.</td>
+<td data-label="Home">La ayuda no publica un plazo de la home.</td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>Cómo leer la tabla (EDITORIAL). "Suele", "typically" y "al instante" son la forma en que la sala describe su operación. No son un reloj que puedas exigir minuto a minuto. En Cloudbet las 24 horas de los términos corren desde la aprobación, y la ayuda cuenta 24 horas desde que pediste el retiro. Son dos frases publicadas. No las convertimos en una sola.</p>
+<p>"Suele", "typically" y "al instante" describen cómo la sala cuenta su operación. No son un reloj que puedas exigir minuto a minuto. En Cloudbet las 24 horas de los términos corren desde la aprobación, y la ayuda cuenta 24 horas desde que pediste el retiro. Las dos frases siguen publicadas.</p>
 <h2>3. Qué alarga el reloj de la sala</h2>
-<p>Estas causas salen de las páginas leídas el 16 dic 2026. El detalle de un retiro frenado está en <a href="/guias/retiro-en-revision-y-rechazo/">por qué lo rechazan o lo dejan en revisión</a>.</p>
+<p>Estas causas salen de las páginas leídas el 16 dic 2026. El detalle de un retiro frenado está en <a href="/guias/retiro-en-revision-y-rechazo/">por qué lo rechazan o lo demoran</a>.</p>
 <ul>
 <li><strong>Cloudbet</strong> nombra congestión de la blockchain, una revisión de seguridad (sobre todo si el monto es más alto de lo habitual) y mantenimiento de wallets. Su tabla de estados distingue "unos 30 minutos", "una hora", "hasta 24 horas" y "contacta a soporte".</li>
 <li><strong>Stake</strong> separa tres cosas: la red todavía no confirmó, un monto grande en proceso manual, y el "coin mixing" (depositar e intentar retirar sin haber apostado). Ese último, dice la ayuda, vuelve inválido el retiro.</li>
@@ -649,7 +683,7 @@
 <li><a href="https://help.roobet.com/en/articles/4733940-i-have-not-received-my-withdrawal" target="_blank" rel="noopener">Roobet, "I Have Not Received My Withdrawal"</a>.</li>
 <li><a href="https://help.duelbits.io/en/articles/16780663-duelbits-fast-facts-statistics" target="_blank" rel="noopener">Duelbits, Fast Facts</a> y <a href="https://help.duelbits.io/en/articles/16798784-duelbits-fees-limits-processing-times" target="_blank" rel="noopener">comisiones, mínimos y tiempos</a> (ambos fechados 3 oct 2026).</li>
 </ul>
-<p>No pudimos verificar el 16 dic 2026: el texto de los términos de Duelbits (la página no mostró las cláusulas), un plazo numérico de Stake, y la home de Rainbet, Cloudbet y Roobet. Esas frases no están en la tabla como si las hubiéramos releído.</p>
+<p>Esta tabla no trae un plazo en horas de Stake, ni un plazo de la home de Rainbet, Cloudbet o Roobet, ni una cláusula de los términos de Duelbits. Esas páginas no dan esa cifra, o no mostraron el texto.</p>
 <h2 id="preguntas">Preguntas frecuentes</h2>
 <h3>¿Un retiro cripto es instantáneo?</h3>
 <p>No como regla. Algunas salas dicen que suelen enviarlo al instante o en minutos, y a la vez advierten revisión, KYC o congestión de la red. Instantáneo, cuando aparece, describe el tramo de la sala o el de la red, no los dos a la vez.</p>

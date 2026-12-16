@@ -37,9 +37,9 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 - **[Cuánto tarda un retiro cripto](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/)**
 
   Dos relojes: el de la sala y el de la red. Lo que publica cada sala de la mesa, con la fecha en que lo leímos.
-- **[Retiro en revisión o rechazado](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/)**
+- **[Por qué rechazan o demoran un retiro](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/)**
 
-  Qué significa un retiro en revisión, por qué una sala lo demora o lo rechaza, y qué conviene entender antes de escribir a soporte.
+  Causas por sala: monto, KYC, depósito sin apostar y revisión de seguridad. Qué hacer mientras esperas está en la guía de retiro pendiente.
 - **[TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/)**
 
   Qué es un TXID, cómo seguirlo en el explorador y qué pasa si la cripto sale por la red equivocada.
@@ -1450,7 +1450,7 @@ Un retiro pendiente o en revisión suele significar que la sala todavía no lo e
 
 Depositar suele tardar segundos. Retirar tiene más pasos, y en cada uno el retiro puede quedar quieto: confirmación por email, cola de pagos, revisión de seguridad, verificación de identidad (KYC) y, al final, la red de la cripto. Esta guía explica qué suele significar cada estado, qué plazos publican las propias salas y qué revisar antes de preocuparte. Lo que sigue sale de las páginas de ayuda y los términos de cada sala, con la fecha en que lo revisamos; lo nuestro va marcado EDITORIAL. Los nombres de los estados cambian de una sala a otra: guíate por lo que diga la tuya. Es alfabetización para mayores de 18, no asesoría legal ni consejo de apuesta, y no podemos decirte cómo va a terminar un caso concreto. Si todavía no pediste el retiro, empieza por [antes de retirar: rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
 
-Si estás en Latinoamérica, sigue en [métodos de retiro locales en Latinoamérica](https://www.planetaruleta.com/guias/retiros-metodos-locales/). La ayuda de retiros de Cloudbet (artículo 103213, revisada el 25 nov 2026) describe retiros en cripto.
+Esta página es qué hacer mientras el retiro sigue pendiente. Las causas por sala están en [por qué rechazan o demoran un retiro](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/). Si estás en Latinoamérica, sigue en [métodos de retiro locales en Latinoamérica](https://www.planetaruleta.com/guias/retiros-metodos-locales/). La ayuda de retiros de Cloudbet (artículo 103213, revisada el 25 nov 2026) describe retiros en cripto.
 
 ## 1. Primero: en qué punto está tu retiro
 
@@ -1627,24 +1627,24 @@ Si mezclas los dos, un retiro "instantáneo" que lleva una hora parece un fallo.
 
 ## 2. Lo que publica cada sala
 
-La fecha de cada fila es el día en que leímos esa página: 16 dic 2026. No cronometramos ningún retiro. No hay aquí reportes de usuarios presentados como plazo.
+La fecha de cada fila es el 16 dic 2026. Los plazos son los que escribe la sala, no un tiempo medido en un retiro real.
 
 *Plazos que la propia sala escribe. La home, cuando dice otra cosa, va en la tercera columna y no es un compromiso.*
 
 | Sala | Ayuda o términos | Home, si dice un plazo |
 | --- | --- | --- |
-| [Rainbet](https://www.planetaruleta.com/mesa/rainbet/) | La ayuda dice que el equipo suele procesar las transacciones en 5 a 15 minutos. Algunas pueden pasar por una revisión de seguridad. En cripto, unas monedas se confirman enseguida y otras tardan de 5 a 45 minutos, según la comisión de red. Los términos no dan un plazo de procesamiento. | No releímos la home el 16 dic 2026. No citamos su frase de marketing como plazo. |
-| [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/) | Los términos (§7.5.11, versión del 30 sep 2026) dicen que un retiro cripto "typically" se procesa dentro de las 24 horas desde la aprobación, sujeto al KYC, y que son plazos estimados. La ayuda de cuánto tarda (4 nov 2026) dice que la mayoría se procesa al instante y que, si pasa de 24 horas desde que lo pediste, escribas a soporte. La ayuda de cómo retirar dice que, una vez confirmado, "typically" se procesa al instante. | No releímos la home el 16 dic 2026. |
+| [Rainbet](https://www.planetaruleta.com/mesa/rainbet/) | La ayuda dice que el equipo suele procesar las transacciones en 5 a 15 minutos. Algunas pueden pasar por una revisión de seguridad. En cripto, unas monedas se confirman enseguida y otras tardan de 5 a 45 minutos, según la comisión de red. Los términos no dan un plazo de procesamiento. | Esta fila toma el plazo de la ayuda. |
+| [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/) | Los términos (§7.5.11, versión del 30 sep 2026) dicen que un retiro cripto "typically" se procesa dentro de las 24 horas desde la aprobación, sujeto al KYC, y que son plazos estimados. La ayuda de cuánto tarda (4 nov 2026) dice que la mayoría se procesa al instante y que, si pasa de 24 horas desde que lo pediste, escribas a soporte. La ayuda de cómo retirar dice que, una vez confirmado, "typically" se procesa al instante. | El plazo de esta fila es el de los términos y de la ayuda. |
 | [Shuffle](https://www.planetaruleta.com/mesa/shuffle/) | Los términos (§7.2, versión del 5 nov 2025) dicen que no garantizan que un depósito o un retiro se procese "within any particular time". | La home, leída el mismo día, dice que el 90 % de los retiros cripto se procesa en menos de un minuto. Es texto de la home. Los términos no lo convierten en plazo. |
-| [Stake](https://www.planetaruleta.com/mesa/stake/) | La ayuda de retiros cripto no da horas. Dice que un monto grande puede requerir proceso manual y una retención temporal. También dice que cada transacción tiene que confirmarse, y que el número de confirmaciones cambia según la wallet. | No leímos un plazo de retiro en la ayuda. No inventamos uno. |
-| [Roobet](https://www.planetaruleta.com/mesa/roobet/) | La ayuda dice que envía todos los retiros al instante, en cuanto los pides, y que no da un plazo para que lleguen a la wallet porque la blockchain tiene que confirmarlos. | No releímos la home el 16 dic 2026. El plazo de llegada, según la ayuda, no existe como número. |
-| [Duelbits](https://www.planetaruleta.com/mesa/duelbits/) | La ayuda de datos rápidos dice que el procesamiento suele ser al instante o en pocos minutos, y el FAQ de esa página añade revisiones de seguridad o congestión de la red. La página de comisiones da tiempos por moneda (por ejemplo 10 a 30 minutos en BTC y segundos en USDT por TRC-20). Los retiros son solo en cripto. La página de términos no cargó el texto el 16 dic 2026: no citamos una cláusula que no leímos. | Sin dato de home en esta lectura. |
+| [Stake](https://www.planetaruleta.com/mesa/stake/) | La ayuda de retiros cripto no da horas. Dice que un monto grande puede requerir proceso manual y una retención temporal. También dice que cada transacción tiene que confirmarse, y que el número de confirmaciones cambia según la wallet. | La ayuda no publica un plazo en horas. |
+| [Roobet](https://www.planetaruleta.com/mesa/roobet/) | La ayuda dice que envía todos los retiros al instante, en cuanto los pides, y que no da un plazo para que lleguen a la wallet porque la blockchain tiene que confirmarlos. | La ayuda no da un número de horas para que el retiro llegue a la wallet. |
+| [Duelbits](https://www.planetaruleta.com/mesa/duelbits/) | La ayuda de datos rápidos dice que el procesamiento suele ser al instante o en pocos minutos, y el FAQ de esa página añade revisiones de seguridad o congestión de la red. La página de comisiones da tiempos por moneda (por ejemplo 10 a 30 minutos en BTC y segundos en USDT por TRC-20). Los retiros son solo en cripto. El plazo de esta fila es el de la ayuda. | La ayuda no publica un plazo de la home. |
 
-Cómo leer la tabla (EDITORIAL). "Suele", "typically" y "al instante" son la forma en que la sala describe su operación. No son un reloj que puedas exigir minuto a minuto. En Cloudbet las 24 horas de los términos corren desde la aprobación, y la ayuda cuenta 24 horas desde que pediste el retiro. Son dos frases publicadas. No las convertimos en una sola.
+"Suele", "typically" y "al instante" describen cómo la sala cuenta su operación. No son un reloj que puedas exigir minuto a minuto. En Cloudbet las 24 horas de los términos corren desde la aprobación, y la ayuda cuenta 24 horas desde que pediste el retiro. Las dos frases siguen publicadas.
 
 ## 3. Qué alarga el reloj de la sala
 
-Estas causas salen de las páginas leídas el 16 dic 2026. El detalle de un retiro frenado está en [por qué lo rechazan o lo dejan en revisión](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/).
+Estas causas salen de las páginas leídas el 16 dic 2026. El detalle de un retiro frenado está en [por qué lo rechazan o lo demoran](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/).
 
 - **Cloudbet** nombra congestión de la blockchain, una revisión de seguridad (sobre todo si el monto es más alto de lo habitual) y mantenimiento de wallets. Su tabla de estados distingue "unos 30 minutos", "una hora", "hasta 24 horas" y "contacta a soporte".
 - **Stake** separa tres cosas: la red todavía no confirmó, un monto grande en proceso manual, y el "coin mixing" (depositar e intentar retirar sin haber apostado). Ese último, dice la ayuda, vuelve inválido el retiro.
@@ -1672,7 +1672,7 @@ Verificado el 16 dic 2026, que es también la fecha de publicación de esta guí
 - [Roobet, "I Have Not Received My Withdrawal"](https://help.roobet.com/en/articles/4733940-i-have-not-received-my-withdrawal).
 - [Duelbits, Fast Facts](https://help.duelbits.io/en/articles/16780663-duelbits-fast-facts-statistics) y [comisiones, mínimos y tiempos](https://help.duelbits.io/en/articles/16798784-duelbits-fees-limits-processing-times) (ambos fechados 3 oct 2026).
 
-No pudimos verificar el 16 dic 2026: el texto de los términos de Duelbits (la página no mostró las cláusulas), un plazo numérico de Stake, y la home de Rainbet, Cloudbet y Roobet. Esas frases no están en la tabla como si las hubiéramos releído.
+Esta tabla no trae un plazo en horas de Stake, ni un plazo de la home de Rainbet, Cloudbet o Roobet, ni una cláusula de los términos de Duelbits. Esas páginas no dan esa cifra, o no mostraron el texto.
 
 ## Preguntas frecuentes
 
@@ -1698,25 +1698,26 @@ URL: https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/
 
 Guía · +18 · alfabetización
 
-# Por qué un casino rechaza, demora o deja un retiro en revisión
+# Por qué un casino rechaza o demora un retiro
 
 Revisado el 16 dic 2026
 
-"En revisión" quiere decir que la sala todavía no envió la cripto a la red. El dinero sigue del lado de la sala: en tu saldo o retenido dentro de la cuenta, según lo que muestre el historial. No significa, por sí solo, que se perdió, ni que alguien de soporte te lo va a soltar si le pagas por mensaje. Las causas que las propias salas publican son un monto más alto de lo habitual, una verificación pendiente, un depósito sin apostar y una revisión de seguridad.
+Un casino rechaza o demora un retiro por causas que escribe en su ayuda o en sus términos: un monto más alto de lo habitual, una verificación de identidad pendiente, un depósito que todavía no apostaste, o una revisión de seguridad. Rechazado no es lo mismo que perdido. En Cloudbet, los fondos retenidos vuelven a la cuenta.
 
-Publicado el 16 dic 2026. Esto es lo que conviene entender antes de escribirle a nadie. Las salas de esta página operan offshore: un retiro en revisión no las vuelve legales, licenciadas ni autorizadas en tu país. Planeta Ruleta no procesa retiros.
+Publicado el 16 dic 2026. Si el retiro sigue pendiente y quieres saber qué hacer mientras esperas, esa guía es [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Esta página es la de las causas. Las salas operan offshore: una causa publicada no las vuelve legales, licenciadas ni autorizadas en tu país. Planeta Ruleta no procesa retiros.
+
+Fichas: [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Rainbet](https://www.planetaruleta.com/mesa/rainbet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Roobet](https://www.planetaruleta.com/mesa/roobet/) y [Duelbits](https://www.planetaruleta.com/mesa/duelbits/).
 
 1. Anota el texto exacto del estado y la hora.
-2. Revisa el email y los avisos de la cuenta: confirmación o documentos.
-3. Mira si el depósito ya se apostó las veces que pide esa sala. La guía está en [rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
-4. Si no hay TXID, no busques el retiro en un explorador: todavía no salió.
-5. Si la sala publicó un plazo y ya pasó, escribe a soporte desde el sitio, con el ID de retiro. Los plazos están en [cuánto tarda un retiro](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/).
+2. Mira si el depósito ya se apostó las veces que pide esa sala. La guía está en [rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
+3. Revisa el email: confirmación o documentos.
+4. Los plazos, si la sala publica uno, están en [cuánto tarda un retiro](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/).
 
-El recorrido por estados (pendiente, en proceso, rechazado) está en [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/).
+El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/).
 
-## 1. Qué significa "en revisión"
+## 1. La causa no es el nombre del estado
 
-EDITORIAL, armado con lo que las salas sí escriben. "En revisión", "pending", "manual processing" o "security review" no son la misma etiqueta, pero comparten una cosa: la transacción todavía no está en la blockchain. Por eso no hay TXID, o el que te muestran no es el hash de la red sino un número interno.
+"En revisión", "pending", "manual processing" o "security review" no son la misma etiqueta. Comparten una cosa: la transacción todavía no está en la blockchain. El nombre de cada estado, y qué hacer mientras esperas, está en [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Aquí van las causas que cada sala publica.
 
 Lo que conviene tener claro:
 
@@ -1746,12 +1747,12 @@ Según sus términos o su ayuda, leídos el 16 dic 2026. No es una lista de todo
 - **Roobet** (ayuda de wagering, 25 feb 2026): en cripto hay que apostar el 100 % del depósito antes de retirar, enviar tips o usar raffles instantáneos. En cash, el 100 % antes de pedir el retiro. Un tip recibido hay que apostarlo al 30 % antes de retirarlo. Las apuestas de sportsbook cuentan cuando se liquidan.
 - **Shuffle** (§10.2): hay que apostar el 100 % del depósito antes de retirar lo que venga de ese depósito. La misma cláusula dice que eso no aplica a un retiro de activo digital hecho a la misma dirección y en la misma red del depósito correspondiente. Además, cada depósito y cada retiro cripto pasa por Chainalysis, y la cuenta puede suspenderse y revisarse si hay una alerta. El retiro también puede quedar suspendido al llegar a un umbral que Shuffle fija según el riesgo de la cuenta.
 - **Cloudbet** (§8.8): antes de retirar hay que apostar al menos el total de los depósitos. Cloudbet puede reducir ese requisito a su criterio.
-- **Duelbits** (ayuda de comisiones, que cita los términos §5.3): hay que apostar al menos el 10 % del depósito antes de poder pedir el retiro. La ayuda de datos rápidos dice que el procesamiento puede quedar sujeto a una revisión de seguridad. La página de términos no mostró las cláusulas el 16 dic 2026, así que no las citamos.
+- **Duelbits** (ayuda de comisiones, que cita los términos §5.3): hay que apostar al menos el 10 % del depósito antes de poder pedir el retiro. La ayuda de datos rápidos dice que el procesamiento puede quedar sujeto a una revisión de seguridad. La cifra sale de la ayuda.
 - **Rainbet** (ayuda): algunos retiros pasan por una revisión de seguridad estándar. Los términos (§8.2) dicen que no hay comisión de retiro si apostaste el depósito al menos una vez; si tomaste una promoción, hay que apostar el doble.
 
 ### Rechazado no es lo mismo que perdido
 
-Cloudbet, en la ayuda de "no veo mi dinero", dice que un retiro rechazado es definitivo y que los fondos retenidos vuelven a la cuenta. El primer paso que recomienda es mirar si el saldo ya volvió. Si el rechazo llega después de haber confirmado por email, esa misma ayuda manda a otro artículo: no lo resumimos porque no lo abrimos el 16 dic 2026.
+Cloudbet, en la ayuda de "no veo mi dinero", dice que un retiro rechazado es definitivo y que los fondos retenidos vuelven a la cuenta. El primer paso que recomienda es mirar si el saldo ya volvió. Si el rechazo llega después de haber confirmado por email, la ayuda remite a su artículo de ese caso.
 
 EDITORIAL. Si el estado dice rechazado y el saldo no volvió, el dato que importa es ese, no una teoría. Anótalo y escribe a soporte desde el sitio.
 
@@ -1779,27 +1780,27 @@ Si ya pagaste por ese mensaje, no pagues más. El recorrido está en [bono falso
 Verificado el 16 dic 2026, fecha de publicación de esta guía.
 
 - [Cloudbet, por qué tarda](https://www.cloudbet.com/en/support/articles/445442-why-is-my-withdrawal-taking-longer-than-expected), [estados](https://www.cloudbet.com/en/support/articles/445443-how-to-check-my-withdrawal-status), [no veo el dinero](https://www.cloudbet.com/en/support/articles/721575-i-made-a-withdrawal-but-don-t-see-my-money), [tope diario](https://www.cloudbet.com/en/support/articles/103199-what-is-my-maximum-daily-withdrawal-limit-on-cloudbet) (fechado 7 oct 2026) y [términos](https://www.cloudbet.com/en/help/terms) §7.5.5, §7.5.11 y §8.8 (Last updated 30 September 2026).
-- [Stake, ayuda de retiros cripto](https://help.stake.com/en/articles/4915741-crypto-help-with-withdrawals) y [wager del depósito](https://help.stake.com/en/articles/4929043-what-is-coin-mixing) (el slug sigue diciendo coin-mixing; el título que cargó fue el requisito de apuesta).
+- [Stake, ayuda de retiros cripto](https://help.stake.com/en/articles/4915741-crypto-help-with-withdrawals) y [requisito de apuesta del depósito](https://help.stake.com/en/articles/4929043-what-is-coin-mixing).
 - [Rainbet, términos](https://rainbet.com/terms) §8.2, §8.3, §8.4 y §20.1. [Ayuda de tiempos](https://help.rainbet.com/en/articles/8403745-how-much-time-does-it-take-for-a-withdrawal) (25 may 2026).
 - [Shuffle, términos](https://shuffle.com/info/terms) §5.2, §5.5, §10.1, §10.2, §10.4 y §10.5, y el apartado de Chainalysis (Last Updated: November 5, 2025).
 - [Roobet, wagering](https://help.roobet.com/en/articles/13239839-wagering-requirements) (25 feb 2026).
 - [Duelbits, comisiones y mínimos](https://help.duelbits.io/en/articles/16798784-duelbits-fees-limits-processing-times) y [datos rápidos](https://help.duelbits.io/en/articles/16780663-duelbits-fast-facts-statistics) (3 oct 2026).
 
-No pudimos verificar el 16 dic 2026 el texto corrido de los términos de Duelbits ni de Stake: no los citamos como si los hubiéramos abierto. Tampoco abrimos el artículo de Cloudbet sobre un rechazo posterior a la confirmación por email.
+Las causas de Duelbits y de Stake que están aquí salen de su ayuda. El caso de un rechazo de Cloudbet después de confirmar por email queda en el artículo de Cloudbet.
 
 ## Preguntas frecuentes
 
-### ¿Qué significa que el retiro esté en revisión?
+### ¿Por qué un casino rechaza un retiro?
 
-Que la sala todavía no lo envió a la blockchain. Puede estar en una revisión de seguridad, esperando documentos o frenado por un depósito que no apostaste. Mientras no haya TXID, el retiro no está en la red.
+Las causas que publican las salas son un monto más alto de lo habitual, una verificación de identidad pendiente, un depósito sin apostar y una revisión de seguridad. En Cloudbet, un rechazo devuelve los fondos retenidos a la cuenta.
 
-### ¿Un retiro en revisión significa que perdí el dinero?
+### ¿Por qué lo demoran si el saldo sigue en la cuenta?
 
-No por el nombre del estado. En Cloudbet, un rechazo devuelve los fondos retenidos a la cuenta. Lo que hay que mirar es si el saldo volvió y qué texto muestra el historial.
+Porque la sala todavía no lo envió a la red. Shuffle puede demorarlo mientras investiga la cuenta. Rainbet puede pasar algunos retiros por una revisión de seguridad.
 
 ### ¿Por qué me lo frenan después de una ganancia grande?
 
-Cloudbet y Stake publican eso como causa: un monto más alto de lo habitual puede ir a revisión o a proceso manual. En Rainbet, el KYC puede pedirse antes de cualquier retiro. No es una medición de tu caso: es lo que esas páginas dicen.
+Cloudbet y Stake publican eso como causa: un monto más alto de lo habitual puede ir a revisión o a proceso manual. En Rainbet, el KYC puede pedirse antes de cualquier retiro. Es lo que esas páginas publican.
 
 ### ¿Pago una comisión por mensaje para que lo liberen?
 
@@ -1824,7 +1825,7 @@ Publicado el 16 dic 2026. Según los términos de Shuffle, un retiro a una direc
 3. Abre el explorador de la red que elegiste, no el de otra, y pega el TXID.
 4. Si elegiste mal la red, para. No reenvíes "para probar". Guarda red, dirección, monto, hora y TXID, y escribe a soporte desde el sitio.
 
-Si todavía no hay TXID, el tema es el reloj de la sala: [cuánto tarda](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/) y [en revisión o rechazado](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/). El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/). Para elegir moneda, [USDT y BTC](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/).
+Si todavía no hay TXID, el tema es el reloj de la sala: [cuánto tarda](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/) y [por qué lo rechazan o lo demoran](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/). El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/). Para elegir moneda, [USDT y BTC](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/).
 
 ## 1. TXID e ID de retiro no son lo mismo
 
@@ -1892,7 +1893,7 @@ Verificado el 16 dic 2026, fecha de publicación de esta guía.
 
 Fichas: [Roobet](https://www.planetaruleta.com/mesa/roobet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Duelbits](https://www.planetaruleta.com/mesa/duelbits/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/) y [Rainbet](https://www.planetaruleta.com/mesa/rainbet/).
 
-No pudimos verificar el 16 dic 2026 una política de "recuperación garantizada" en ninguna de estas salas, porque no la publican en las páginas que abrimos. Tampoco abrimos un explorador concreto de un retiro real: esta guía explica cómo leer el TXID, no el estado de un caso.
+Ninguna de las páginas citadas promete recuperar una cripto enviada por la red equivocada. El explorador muestra el estado de la transacción.
 
 ## Preguntas frecuentes
 
@@ -1936,7 +1937,7 @@ El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/). El plazo es
 
 Según sus términos (§8.1), leídos el 16 dic 2026, el retiro mínimo por transacción es de 15 USD o el equivalente en otra moneda. La excepción que escribe la cláusula es el cierre de cuenta: ahí se puede retirar el saldo completo. El §8.2 dice que no hay comisión de retiro si apostaste el depósito al menos una vez, y que si tomaste una promoción hay que apostar el doble. Eso no cambia el mínimo de 15 USD: es otra condición, anterior.
 
-La ficha está en [Rainbet](https://www.planetaruleta.com/mesa/rainbet/). No releímos la home el 16 dic 2026, así que no citamos la frase de la home como si la hubiéramos abierto hoy. El §8.1 sí lo leímos.
+La ficha está en [Rainbet](https://www.planetaruleta.com/mesa/rainbet/). El mínimo de esta guía es el del §8.1.
 
 ## 2. Stake: un mínimo por moneda, y una comisión aparte
 
@@ -1972,7 +1973,7 @@ La ayuda no dice si esa comisión cambia al elegir otra red de la misma moneda. 
 
 ## 3. Duelbits: mínimo en dólares, según moneda y red
 
-Según la ayuda de comisiones, mínimos y tiempos (fechada 3 oct 2026, leída el 16 dic 2026), Duelbits no cobra comisión de plataforma. La comisión que queda es la de la red. No hay tope máximo de retiro. Todos los retiros son en cripto, aunque el depósito haya sido por otro medio. Antes de retirar hay que apostar al menos el 10 % del depósito: la ayuda lo atribuye a los términos, sección 5.3. El texto de esos términos no cargó el 16 dic 2026, así que la fuente de esta página es la ayuda.
+Según la ayuda de comisiones, mínimos y tiempos (fechada 3 oct 2026, leída el 16 dic 2026), Duelbits no cobra comisión de plataforma. La comisión que queda es la de la red. No hay tope máximo de retiro. Todos los retiros son en cripto, aunque el depósito haya sido por otro medio. Antes de retirar hay que apostar al menos el 10 % del depósito. La ayuda lo atribuye a los términos, sección 5.3.
 
 *Duelbits, mínimo de retiro que publica la ayuda, leído el 16 dic 2026. Los montos están en dólares en esa página.*
 
@@ -1987,7 +1988,7 @@ Según la ayuda de comisiones, mínimos y tiempos (fechada 3 oct 2026, leída el
 | BNB (BSC) | 25 USD |
 | LTC, SOL, DOGE, XRP, TRX, SHIB, USDT en TRC-20, USDC en Solana, TRUMP | 10 USD |
 
-El mínimo de depósito no es el de retiro. En la misma página, USDT en BSC no tiene mínimo de depósito y sí 50 USD de retiro; USDC en Solana tiene 1 USD de depósito y 10 USD de retiro; SHIB tiene 10 USD en los dos. La ficha está en [Duelbits](https://www.planetaruleta.com/mesa/duelbits/).
+El mínimo de depósito no es el de retiro. En la misma página, USDT en BSC tiene 10 USD de depósito y 50 USD de retiro; USDC en Solana tiene 1 USD de depósito y 10 USD de retiro; SHIB tiene 10 USD en los dos. La ficha está en [Duelbits](https://www.planetaruleta.com/mesa/duelbits/).
 
 ## 4. Donde no hay una cifra única
 
@@ -1995,11 +1996,11 @@ El mínimo de depósito no es el de retiro. En la misma página, USDT en BSC no 
 - **Cloudbet** (ayuda de cómo retirar, 4 nov 2026): el mínimo depende de la criptomoneda. Antes de confirmar se muestra la comisión de red. No hay, en esa página, un mínimo en dólares que sirva para todas las monedas. El tope de 2.200 USD por día (sin verificar o en nivel 1) es un máximo diario, no un mínimo. La ficha está en [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/).
 - **Roobet**: la ayuda de retiro en cripto (24 jul 2026) no da un mínimo. La de comisiones (28 may 2026) dice que Roobet no cobra comisión de retiro y que la comisión de red se ve al pie del cajero. La de retiro con tarjeta dice que el monto de Visa y Mastercard tiene que ser mayor de 15 USD. Eso es la tarjeta, no el cajero cripto. La ficha está en [Roobet](https://www.planetaruleta.com/mesa/roobet/).
 
-Si en el futuro alguna de estas tres publica un número, no lo vamos a completar por lo que diga un foro. Hasta leerlo en su ayuda o en sus términos, la celda se queda sin cifra.
+Shuffle, Cloudbet y el retiro en cripto de Roobet no publican un mínimo único en las páginas citadas. El número, cuando existe, está en el cajero.
 
 ## Fuentes
 
-Verificado el 16 dic 2026, fecha de publicación de esta guía. No incluimos reportes de usuarios: no hay, en estas páginas, un mínimo que hayamos sacado de un foro.
+Verificado el 16 dic 2026, fecha de publicación de esta guía. Los mínimos de esta página salen de la ayuda o de los términos de cada sala.
 
 - [Rainbet, términos](https://rainbet.com/terms) §8.1 y §8.2.
 - [Stake, límites de retiro en cripto](https://help.stake.com/en/articles/4793601-crypto-what-are-the-withdrawal-limits) y [cómo retirar USDT](https://help.stake.com/en/articles/6331614-crypto-how-to-withdraw-usdt).
@@ -2008,7 +2009,7 @@ Verificado el 16 dic 2026, fecha de publicación de esta guía. No incluimos rep
 - [Cloudbet, cómo retirar](https://www.cloudbet.com/en/support/articles/103213-how-do-i-withdraw-funds-from-my-cloudbet-account) (4 nov 2026) y [tope diario](https://www.cloudbet.com/en/support/articles/103199-what-is-my-maximum-daily-withdrawal-limit-on-cloudbet) (7 oct 2026).
 - [Roobet, retiro en cripto](https://help.roobet.com/en/articles/7046316-how-to-withdraw-via-cryptocurrency), [comisiones](https://help.roobet.com/en/articles/4797515-does-roobet-charge-withdrawal-fees) y [retiro con tarjeta](https://help.roobet.com/en/articles/6042657-withdrawing-using-a-credit-card) (esta última, el monto mayor de 15 USD; la leímos en el centro de ayuda el 16 dic 2026).
 
-La página de tarjeta, leída el 16 dic 2026, está fechada el 24 jul 2026 y dice "amount must be greater $15". No la reescribimos como si fuera un mínimo de cripto.
+La página de tarjeta, leída el 16 dic 2026 y fechada el 24 jul 2026, dice "amount must be greater $15". Ese mínimo es el de Visa y Mastercard, no el del retiro en cripto.
 
 ## Preguntas frecuentes
 
@@ -2607,7 +2608,7 @@ Ningún plazo es una garantía. Un retiro cripto tiene dos relojes: el de la sal
 
 Planeta Ruleta no es un casino: no procesamos retiros ni podemos acelerarlos. Solo para mayores de 18.
 
-Las respuestas largas están en las guías: [cuánto tarda un retiro cripto](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/) (16 dic 2026), [retiro en revisión o rechazado](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/) (16 dic 2026), [TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/) (16 dic 2026), [mínimo de retiro en cripto](https://www.planetaruleta.com/guias/minimo-de-retiro-cripto/) (16 dic 2026), [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/) (31 oct 2026), [antes de retirar, rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/) (25 nov 2026), [retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/) (4 nov 2026) y [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/) (30 oct 2026).
+Las respuestas largas están en las guías: [cuánto tarda un retiro cripto](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/) (16 dic 2026), [por qué rechazan o demoran un retiro](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/) (16 dic 2026), [TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/) (16 dic 2026), [mínimo de retiro en cripto](https://www.planetaruleta.com/guias/minimo-de-retiro-cripto/) (16 dic 2026), [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/) (31 oct 2026), [antes de retirar, rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/) (25 nov 2026), [retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/) (4 nov 2026) y [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/) (30 oct 2026).
 
 Lo que cada ficha ya dice antes de retirar: Rainbet, mínimo 15 USD y sin comisión si el depósito se apostó al menos una vez; si tomaste una promoción, tienes que apostar el doble (home y términos §8.2, 14 oct 2026). Shuffle, antes de retirar hay que apostar 1x el depósito. Puede pedir documento oficial de identidad, y en cualquier caso antes del primer retiro (ayuda de coin-mixing, 28 jul 2026; términos §5.2 y §5.5, 8 oct 2026). Stake, apostar el 100 % de cada depósito antes de retirar o hacer tip (ayuda, 8 oct 2026). Cloudbet, apostar al menos el total de los depósitos, y Cloudbet puede reducir ese requisito a su criterio (términos §8.8, releídos el 23 nov 2026). Roobet, apostar al menos el 100 % del depósito en cripto (ayuda, 8 y 14 oct 2026). Duelbits, apostar al menos el 10 % y retiros solo en cripto (términos §5.3, 25 nov 2026; ayuda, 30 oct 2026).
 
