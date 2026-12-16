@@ -2,6 +2,13 @@
   "note": "The 3–4 most recent things actually shipped, newest first. Aviv's rule (22 Nov 2026): the homepage must not go more than 4 days without a visible update. After editing this file, run: python3 scripts/render_novedades.py && python3 scripts/render_novedades.py --check",
   "items": [
     {
+      "date": "2026-12-16",
+      "title": "Si para cobrar un premio que te llegó por mensaje tienes que pagar, no es un bono.",
+      "href": "https://t.me/planetaruleta/48",
+      "line": "Telegram, post n.º 48: las señales de este patrón y por qué nunca hay que pagar ni depositar para desbloquear un retiro prometido por mensaje.",
+      "source": "Public Telegram preview https://t.me/s/planetaruleta fetched 16 Dec 2026 13:09 IL (Asia/Jerusalem): data-post planetaruleta/48, time datetime=2026-12-16T06:01:08+00:00 = 16 Dec 2026 08:01 IL. Public link https://t.me/planetaruleta/48 (HTTP 200 on 16 Dec 2026). First line of the post, quoted exactly (R-AK(2)): Si para cobrar un premio que te llegó por mensaje tienes que pagar, no es un bono. The link opens the Telegram post itself (R-AK(1)); the line says so in visible text. Date is the post datetime converted to IL (R-AK(3)), not the date of the related guide /guias/pagar-para-retirar-bono-falso/ (datePublished and sitemap lastmod 2026-10-30). Line restates the post: Señales que se repiten en este patrón; Nunca pagues ni deposites para desbloquear un retiro que te prometieron por mensaje. No amounts, no operator names, no CTA, no new claims. Precedent: the 21 NOV row in the first strip (PR #77) linked https://t.me/planetaruleta/45 the same way. To stay at the 4-item cap, the 23 NOV Bono Cloudbet row is dropped; the 10 Dec lead moves into the older list unchanged, and the 2 Dec and 25 Nov rows stay byte-for-byte from origin/main 1abc192, source fields included. Homepage masthead dateline set to 16 de diciembre de 2026 to equal the newest Novedades date (Peter's written ruling 10 Dec 2026, rulebook v1.92)."
+    },
+    {
       "date": "2026-12-10",
       "title": "Retiros y pagos en casinos online",
       "href": "/retiros/",
@@ -21,13 +28,6 @@
       "href": "/guias/antes-de-retirar-rollover-kyc/",
       "line": "Según las páginas oficiales de seis salas: el rollover del depósito y la verificación KYC antes de retirar.",
       "source": "Live guide (HTTP 200 on 26 Nov 2026 ~10:08 IST, Asia/Jerusalem): https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/ JSON-LD WebPage/Article dateModified 2026-11-25, datePublished 2026-10-14; visible header «Revisado el 25 nov 2026 · cada dato con su fecha de revisión.» Sitemap lastmod 2026-11-25 (one of three URLs dated 2026-11-25; the other two are /privacidad/ and /juego-responsable/, not used as the lead row). Title and og:title are «Antes de retirar: rollover y KYC | Planeta Ruleta»; the strip title drops the site suffix so it matches the other internal rows. h1 is «Antes de retirar: rollover del depósito y verificación KYC, según las páginas oficiales». The file is in PR #84 (squash 876744c2, merged 2026-11-25T15:05:41Z = 25 Nov 2026 17:05 IST); PR #83 also touched it earlier the same day. Line restates the live lead (the guide collects what six operators' official pages say about deposit rollover and KYC before withdrawal). No amounts, no CTA, no new claims."
-    },
-    {
-      "date": "2026-11-23",
-      "title": "Bono Cloudbet: paquete de bienvenida, KYC y retiro",
-      "href": "/mesa/cloudbet/",
-      "line": "Según su ayuda y sus términos: el retiro paso a paso, los mínimos y el paquete de bienvenida.",
-      "source": "Live ficha (HTTP 200 on 25 Nov 2026 10:09 IST, Asia/Jerusalem): https://www.planetaruleta.com/mesa/cloudbet/ JSON-LD WebPage/Article dateModified 2026-11-23; visible «Última revisión»: «Bono (paquete y giros), criptos, depósito y apuesta mínimos, y retiros (paso a paso): 23 NOV 2026.» Sitemap lastmod 2026-11-23. Merges same calendar day in Asia/Jerusalem: PR #72 (a2628e8f) 2026-11-23T06:11:58Z = 23 Nov 2026 08:11 IST; PR #73 (de057c76) 2026-11-23T06:31:48Z = 23 Nov 2026 08:31 IST. Title is the live <title>/og:title (h1 is «Bono Cloudbet y ficha de la mesa: paquete, KYC y retiro»). Line restates what the 23 Nov block covers; no amounts, no CTA, no new claims."
     }
   ]
 }
