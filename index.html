@@ -503,10 +503,19 @@
     a.op:hover { color: var(--copper-2); }
     .mesa-fresh {
       margin: 1.15rem 0 0;
-      font-family: var(--mono);
-      font-size: .72rem;
-      letter-spacing: .08em;
-      color: var(--copper-2);
+      max-width: 46rem;
+      color: var(--dim);
+      font-size: .92rem;
+      line-height: 1.4;
+    }
+    .row-date {
+      display: block;
+      margin-top: .4rem;
+      max-width: 18rem;
+      color: var(--dim);
+      font-size: .78rem;
+      font-weight: 450;
+      line-height: 1.35;
     }
     .layer {
       display: block;
@@ -739,7 +748,7 @@
   </div>
   <div class="pr-masthead wrap">
     <p class="wordmark home" aria-hidden="true">Planeta Ruleta</p>
-    <div class="dateline"><span>Actualizado el <time datetime="2026-12-16">16 de diciembre de 2026</time></span><h1 class="motto" id="hero-title">El mundo de los casinos, <em>sin rodeos.</em></h1><span>En español, para Latinoamérica</span></div>
+    <div class="dateline"><span>Última publicación, <time datetime="2026-12-16">16 de diciembre de 2026</time></span><h1 class="motto" id="hero-title">El mundo de los casinos, <em>sin rodeos.</em></h1><span>En español, para Latinoamérica</span></div>
   </div>
 </header>
 
@@ -777,7 +786,7 @@
         <p class="folio">Datos en mesa</p>
         <h2 id="mesa-title">Lo que la mesa puede defender.</h2>
         <p class="mesa-note">Seis filas declaradas, con fuente. No es un ranking. <a href="/mesa/rainbet/">Rainbet</a>, <a href="/mesa/shuffle/">Shuffle</a>, <a href="/mesa/stake/">Stake</a>, <a href="/mesa/cloudbet/">Cloudbet</a>, <a href="/mesa/roobet/">Roobet</a> y <a href="/mesa/duelbits/">Duelbits</a> tienen ficha. <a href="/mesa/">Abrir la mesa</a>.</p>
-        <p class="mesa-fresh"><time datetime="2026-10">Actualizado · SEP–OCT 2026</time> · retiro de <a href="/mesa/cloudbet/#como-retirar">Cloudbet</a>, <time datetime="2026-11-23">23 NOV 2026</time></p>
+        <p class="mesa-fresh">Cada fila trae la fecha de lo que muestra. No hay una verificación de toda la tabla. Cómo retirar en <a href="/mesa/cloudbet/#como-retirar">Cloudbet</a> se leyó el <time datetime="2026-11-23">23 nov 2026</time>.</p>
         <p class="scroll-hint">Desliza para ver KYC, bono y métodos</p>
         <div class="mesa-scroll">
           <table>
@@ -795,6 +804,7 @@
                 <td>
                   <a class="op" href="/mesa/rainbet/">Rainbet</a>
                   <span class="layer">Declarado</span>
+                  <span class="row-date">Fila leída el 25 sep 2026. El KYC se releyó el 3 oct 2026.</span>
                 </td>
                 <td><span class="datum"><i class="dot dot-warn" aria-hidden="true"></i><span>ID+selfie+PoA (Sumsub)</span></span></td>
                 <td><span class="datum"><i class="dot dot-warn" aria-hidden="true"></i><span>x40 · D+B (alt: no WR)</span></span></td>
@@ -804,6 +814,7 @@
                 <td>
                   <a class="op" href="/mesa/shuffle/">Shuffle</a>
                   <span class="layer">Declarado</span>
+                  <span class="row-date">KYC 25 sep 2026. Bono releído el 28 sep 2026. Catálogo de métodos: no verificado (hueco del 3 oct 2026).</span>
                 </td>
                 <td><span class="datum"><i class="dot dot-warn" aria-hidden="true"></i><span>Niveles · ID antes 1er retiro</span></span></td>
                 <td><span class="datum"><i class="dot dot-pos" aria-hidden="true"></i><span>Rakeback 5% HE (Bronze)</span></span></td>
@@ -813,6 +824,7 @@
                 <td>
                   <a class="op" href="/mesa/stake/">Stake</a>
                   <span class="layer">Declarado</span>
+                  <span class="row-date">Welcome leído el 25 sep 2026. El help está fechado el 24 ago 2026. Cuándo piden el KYC: no verificado (25 sep 2026). Catálogo de métodos: no verificado (3 oct 2026).</span>
                 </td>
                 <td><span class="datum"><i class="dot dot-warn" aria-hidden="true"></i><span>ID foto (passport/ID/DL)</span></span></td>
                 <td><span class="datum"><i class="dot dot-pos" aria-hidden="true"></i><span>Rakeback 3.5% HE (welcome)</span></span></td>
@@ -822,6 +834,7 @@
                 <td>
                   <a class="op" href="/mesa/cloudbet/">Cloudbet</a>
                   <span class="layer">Declarado</span>
+                  <span class="row-date">Bono: la celda dice 25 nov 2026 y la fila Última revisión dice 23 nov 2026. Métodos 4 nov 2026. Lista de criptos 23 nov 2026. La fecha más vieja de estas celdas es el 4 nov 2026.</span>
                 </td>
                 <td><span class="datum"><i class="dot dot-warn" aria-hidden="true"></i><span>Niveles · L2 ID+PoA+face (Sumsub)</span></span></td>
                 <td><span class="datum"><i class="dot dot-pos" aria-hidden="true"></i><span>≤$2.5k/30d · 10% RB</span></span></td>
@@ -831,6 +844,7 @@
                 <td>
                   <a class="op" href="/mesa/roobet/">Roobet</a>
                   <span class="layer">Declarado</span>
+                  <span class="row-date">Bono, KYC y métodos: 30 sep 2026.</span>
                 </td>
                 <td><span class="datum"><i class="dot dot-warn" aria-hidden="true"></i><span>L2 ID (passport/DL/gov)</span></span></td>
                 <td><span class="datum"><i class="dot dot-pos" aria-hidden="true"></i><span>Instant RB · +10% welcome 24h</span></span></td>
@@ -840,6 +854,7 @@
                 <td>
                   <a class="op" href="/mesa/duelbits/">Duelbits</a>
                   <span class="layer">Declarado</span>
+                  <span class="row-date">KYC, bono y métodos: 24 oct 2026. El rollover de los términos (25 nov 2026) está en la ficha, no en estas celdas.</span>
                 </td>
                 <td><span class="datum"><i class="dot dot-warn" aria-hidden="true"></i><span>Controles ~2.000 EUR</span></span></td>
                 <td><span class="datum"><i class="dot dot-warn" aria-hidden="true"></i><span>Rakeback sin cifra única</span></span></td>
@@ -898,14 +913,15 @@
       <div class="wrap">
         <p class="folio">Señales</p>
         <h2 id="senales-title">Del banner a la base.</h2>
+        <p class="key">Señal más reciente: <time datetime="2026-11-01">1 nov 2026</time>. No es la fecha de la tabla.</p>
 
         <!-- senales:home -->
         <article class="lead" id="senal-lead">
           <div class="lead-body" id="copias-falsas-rainbet-2026-11-01">
-            <p class="kicker"><time datetime="2026-11-01">01 NOV</time> · Copias falsas · Rainbet · Editorial · Comunidad</p>
+            <p class="kicker"><time datetime="2026-11-01">01 NOV</time> · <a href="/mesa/rainbet/">Rainbet</a> · Copias falsas</p>
             <h3>Dos copias falsas con el nombre "rainbet": revisa el dominio antes de iniciar sesión</h3>
-            <p class="resumen">Nota del canal (Telegram n.º 37, 1 NOV 2026; fuentes consultadas el 30 OCT 2026): dos dominios con el nombre "rainbet" tienen dos fuentes o más cada uno. Uno usa el mismo nombre con una terminación poco común, fuera de la lista oficial; lo señalan urlscan, VirusTotal y PhishDestroy (COMUNIDAD). Otro pega una palabra al nombre, sin guion, con una terminación poco común; confianza media (Scam Detective y urlscan). No publicamos las direcciones ni decimos quién está detrás.</p>
-            <p class="resumen">Antes de iniciar sesión: entra solo desde un favorito que guardaste tú, revisa el dominio letra por letra y nunca entres desde un link que te mandaron. Un operador puede tener varias direcciones oficiales: míralas en su lista "Official Sites", desde tu favorito.</p>
+            <p class="resumen">Nota del canal (Telegram n.º 37, 1 nov 2026; fuentes consultadas el 30 oct 2026): dos dominios con el nombre "rainbet" tienen dos fuentes o más cada uno. Uno usa el mismo nombre con una terminación poco común, fuera de la lista oficial; lo señalan urlscan, VirusTotal y PhishDestroy. Otro pega una palabra al nombre, sin guion, con una terminación poco común; confianza media (Scam Detective y urlscan). No publicamos las direcciones ni decimos quién está detrás.</p>
+            <p class="resumen">Antes de iniciar sesión, entra solo desde un favorito que guardaste tú, revisa el dominio letra por letra y nunca entres desde un enlace que te mandaron. Un operador puede tener varias direcciones oficiales: míralas en su lista "Official Sites", desde tu favorito.</p>
             <p class="fuentes">Fuentes · PhishDestroy · Scam Detective · VirusTotal · urlscan (30 OCT 2026) · <a href="https://t.me/planetaruleta/37" target="_blank" rel="noopener">Telegram · post n.º 37</a> · 1 NOV 2026</p>
           </div>
         </article>
@@ -914,18 +930,18 @@
           <li id="terminos-stake-paises-excluidos-2026-10-30">
             <time datetime="2026-10-30">30 OCT</time>
             <div>
-              <p class="kicker"><a href="/mesa/stake/">Stake</a> · offshore · Términos · Declarado</p>
+              <p class="kicker"><a href="/mesa/stake/">Stake</a> · Términos</p>
               <h3>Stake: sus términos excluyen a Argentina, Colombia, México y Perú</h3>
-              <p class="resumen">Texto de Stake (Terms §14.3, revisado 30 OCT 2026): sus términos listan a Argentina, Colombia, México y Perú, entre otros países, como "Prohibited Jurisdictions". Una licencia offshore no es una licencia local de tu país.</p>
+              <p class="resumen">Texto de Stake (Terms §14.3, revisado el 30 oct 2026): sus términos listan a Argentina, Colombia, México y Perú, entre otros países, como "Prohibited Jurisdictions". Una licencia offshore no es una licencia local de tu país.</p>
               <p class="fuentes">Fuente · <a href="https://stake.com/policies/terms" target="_blank" rel="noopener">stake.com · Terms §14.3</a> · 30 OCT 2026</p>
             </div>
           </li>
           <li id="kyc-cloudbet-2200-usd-2026-10-22">
             <time datetime="2026-10-22">22 OCT</time>
             <div>
-              <p class="kicker"><a href="/mesa/cloudbet/">Cloudbet</a> · offshore · KYC · Declarado</p>
+              <p class="kicker"><a href="/mesa/cloudbet/">Cloudbet</a> · KYC</p>
               <h3>Cloudbet: verificación de identidad al llegar a 2.200 USD depositados</h3>
-              <p class="resumen">Texto de Cloudbet (términos §21.1.5, versión del 30 SEP 2026, y ayuda; captura 22 OCT 2026): según sus términos, Cloudbet pide verificar tu identidad cuando tus depósitos acumulados llegan a 2.200 USD o los superan; hasta completar la verificación, depósitos y retiros pueden quedar restringidos y los fondos, bloqueados. También puede pedir documentos en cualquier momento.</p>
+              <p class="resumen">Texto de Cloudbet (términos §21.1.5, versión del 30 sep 2026, y ayuda; captura del 22 oct 2026): pide verificar tu identidad cuando tus depósitos acumulados llegan a 2.200 USD o los superan. Hasta completar la verificación, depósitos y retiros pueden quedar restringidos y los fondos, bloqueados. También puede pedir documentos en cualquier momento.</p>
               <p class="resumen">Su ayuda dice que verificar es opcional y que, hasta completar el nivel 2 (documento, prueba de domicilio y rostro), aplica un tope de 2.200 USD en depósitos acumulados de por vida y de 2.200 USD por día en retiros. Con los documentos en revisión, el tope de retiro sigue.</p>
               <p class="fuentes">Fuentes · <a href="https://www.cloudbet.com/en/help/terms" target="_blank" rel="noopener">cloudbet.com · términos §21.1.5</a> · <a href="https://www.cloudbet.com/en/support/articles/415596-what-are-cloudbet-s-verification-levels" target="_blank" rel="noopener">ayuda de Cloudbet · niveles de verificación</a> · <a href="https://www.cloudbet.com/en/support/articles/103199-what-is-my-maximum-daily-withdrawal-limit-on-cloudbet" target="_blank" rel="noopener">ayuda de Cloudbet · límite diario de retiro</a> · 22 OCT 2026</p>
             </div>

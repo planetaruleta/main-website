@@ -100,9 +100,12 @@ def load_feed() -> list[dict]:
         raise SystemExit("content/senales.json has no señales")
     seen = set()
     for item in items:
-        for key in ("id", "fecha", "kicker", "titulo", "resumen", "fuentes_html"):
+        for key in ("id", "fecha", "kicker", "operador", "categoria", "titulo", "resumen", "fuentes_html"):
             if not item.get(key):
                 raise SystemExit(f"{item.get('id', '?')} missing {key}")
+        built = f"{item['operador']} · {item['categoria']}"
+        if item["kicker"] != built:
+            raise SystemExit(f"{item['id']} kicker {item['kicker']!r} != {built!r}")
         if item["id"] in seen:
             raise SystemExit(f"duplicate id {item['id']}")
         seen.add(item["id"])

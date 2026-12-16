@@ -731,7 +731,7 @@ FICHAS = {
                 "date": "2026-10-02",
                 "when": "02 OCT 2026 · Bono",
                 "title": "Level Up ≠ solo rakeback: paquete aprox",
-                "line": "Help y promo oficiales. Números aproximados en el escalón 1. No es el rakeback 5% HE. Peter QC PASS 02 OCT 2026.",
+                "line": "Help y promo oficiales. Números aproximados en el escalón 1. No es el rakeback 5% HE. Leído el 02 OCT 2026.",
             },
             {
                 "id": "bono-shuffle-rakeback-5pct-he-2026-09-25",
