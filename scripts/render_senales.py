@@ -332,8 +332,8 @@ def itemlist_rows(items: list[dict]) -> list[dict]:
 
 def render_jsonld(items: list[dict]) -> str:
     description = (
-        "Todas las señales publicadas, de la más nueva a la más vieja. "
-        "Declarado sale del texto del operador. +18. No somos un casino."
+        "Alertas con fecha sobre términos, KYC, bonos y copias falsas de casinos cripto. "
+        "Lo declarado sale del texto del operador. No es un ranking ni publica códigos. +18."
     )
     listed = itemlist_rows(items)
     graph = {
@@ -360,7 +360,7 @@ def render_jsonld(items: list[dict]) -> str:
                 "@type": "CollectionPage",
                 "@id": "https://www.planetaruleta.com/senales/#webpage",
                 "url": "https://www.planetaruleta.com/senales/",
-                "name": "Archivo de señales | Planeta Ruleta",
+                "name": "Alertas de casinos cripto: KYC y clones | Planeta Ruleta",
                 "description": description,
                 "inLanguage": "es",
                 "dateModified": collection_fecha(items),
@@ -401,7 +401,7 @@ def render_jsonld(items: list[dict]) -> str:
                     {
                         "@type": "ListItem",
                         "position": 2,
-                        "name": "Archivo de señales",
+                        "name": "Alertas",
                         "item": "https://www.planetaruleta.com/senales/",
                     },
                 ],

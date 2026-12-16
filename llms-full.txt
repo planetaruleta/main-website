@@ -6,13 +6,13 @@ Cada guía en el sitio cierra con la misma invitación al canal de Telegram @pla
 
 Alfabetización · +18
 
-# Guías de alfabetización
+# Guías de casinos cripto: RTP, bonos y retiros
 
 Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bono, el cashback y cómo leer una promo. No inventamos porcentajes de operador. No es consejo de apuesta y no abre una puerta de depósito. +18.
 
 ## Bonos y rollover
 
-5 guías
+5 guías. Las dos cuentas, juntas, están en [calculadoras](https://www.planetaruleta.com/calculadoras/).
 
 - **[Max bet y contribución al rollover](https://www.planetaruleta.com/guias/max-bet-contribucion-bono/)**
 
@@ -32,7 +32,7 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 
 ## Retiros y KYC
 
-4 guías
+3 guías. El mapa de plazos, rollover y KYC está en [retiros](https://www.planetaruleta.com/retiros/).
 
 - **[Antes de retirar: rollover del depósito y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/)**
 
@@ -43,13 +43,18 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 - **[Retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/)**
 
   Retiro en Stake Colombia y Perú: Efecty, Nequi, Bre-B, Yape/Plin, mínimos, topes por día y plazos según su ayuda, y qué frena un retiro.
+
+## Depósito en cripto
+
+1 guía
+
 - **[USDT vs BTC para un depósito crypto](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/)**
 
   Custodia, fees, velocidad y volatilidad del activo. No es consejo financiero.
 
 ## Seguridad
 
-2 guías
+2 guías. El mapa de clones y bonos falsos está en [seguridad](https://www.planetaruleta.com/seguridad/).
 
 - **[Depositar para retirar: bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/)**
 
@@ -60,7 +65,7 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 
 ## Juegos y RTP
 
-6 guías
+6 guías. El RTP de Gates, Sweet Bonanza y Joker's Jewels está en [slots](https://www.planetaruleta.com/guias/slots/).
 
 - **[RTP y volatilidad en slots](https://www.planetaruleta.com/guias/rtp-volatilidad/)**
 
@@ -95,7 +100,7 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 
   Qué dice la ley de Colombia, qué dice Rainbet y qué todavía no sabemos. Primero la ley, sin botón para jugar.
 
-Versión corta en el [FAQ de alfabetización](https://www.planetaruleta.com/faq/#alfabetizacion).
+Versión corta en el [FAQ de alfabetización](https://www.planetaruleta.com/faq/#alfabetizacion). Fichas en [casinos cripto](https://www.planetaruleta.com/mesa/). Alertas con fecha en [alertas](https://www.planetaruleta.com/senales/).
 
 URL: https://www.planetaruleta.com/guias/
 
@@ -157,7 +162,7 @@ Un slot con buen RTP no compensa un [wagering](https://www.planetaruleta.com/faq
 
 En Planeta Ruleta trabajamos lectura de mecánicas y T&C, no puertas de "juega aquí". Si quieres revisar dudas de RTP o volatilidad, pasa por la mesa en [www.planetaruleta.com](https://www.planetaruleta.com/) o [TG @planetaruleta](https://t.me/planetaruleta). +18.
 
-Versión corta en el [FAQ: qué es el RTP y la volatilidad](https://www.planetaruleta.com/faq/#rtp-volatilidad). Ruleta: [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
+Versión corta en el [FAQ: qué es el RTP y la volatilidad](https://www.planetaruleta.com/faq/#rtp-volatilidad). Ruleta: [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). Los RTP que publica el proveedor de Gates of Olympus, Sweet Bonanza y Joker's Jewels están en [slots](https://www.planetaruleta.com/guias/slots/).
 
 URL: https://www.planetaruleta.com/guias/rtp-volatilidad/
 
@@ -791,7 +796,7 @@ Con la ruleta europea y las reglas del modelo, la probabilidad es (18/37)³ = 5.
 
 ### ¿Paroli o martingala?
 
-Ninguno cambia la ventaja de cada apuesta. Paroli aumenta después de un acierto; la martingala, después de una pérdida. Cambian la exposición y la forma de las rachas, no convierten la esperanza negativa en positiva. No recomendamos ninguno.
+Ninguno cambia la ventaja de cada apuesta. Paroli aumenta después de un acierto; la [martingala](https://www.planetaruleta.com/guias/martingala-ruleta/), después de una pérdida. Cambian la exposición y la forma de las rachas, no convierten la esperanza negativa en positiva. No recomendamos ninguno.
 
 ### ¿Sirve en ruleta americana?
 
@@ -1266,6 +1271,8 @@ No pagues más. Guarda capturas, la dirección exacta, los mensajes y los datos 
 Porque una lista de dominios envejece rápido y, copiada, lleva a la gente justo a esos sitios. Publicamos los patrones y los chequeos, que sirven para cualquier dirección. No decimos quién está detrás de ningún sitio.
 
 Los términos cambian: revisa la versión vigente en la web oficial de tu sala, desde tu favorito. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
+
+El mapa corto está en [seguridad](https://www.planetaruleta.com/seguridad/). Si el retiro figura pendiente dentro de tu cuenta, es otro caso: [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/).
 
 URL: https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/
 
@@ -2145,9 +2152,11 @@ Parte de un favorito que hayas guardado y comprueba que la dirección figure en 
 
 Esta guía no califica a ninguna sala: junta lo que se puede revisar y lo que no, con fecha. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
 
+La ficha está en [Rainbet](https://www.planetaruleta.com/mesa/rainbet/). Lo que dice la ley en Colombia, sin decir si puedes jugar: [Rainbet en Colombia](https://www.planetaruleta.com/guias/rainbet-por-pais/).
+
 URL: https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/
 
-# Retiros y pagos
+# Retiros en casinos cripto
 
 Ningún plazo es una garantía. Antes de que corra el reloj del retiro suele haber dos pasos: apostar el depósito una cantidad de veces (rollover) y verificar tu identidad (KYC).
 
@@ -2161,7 +2170,7 @@ Revisado el 10 dic 2026.
 
 URL: https://www.planetaruleta.com/retiros/
 
-# Seguridad y estafas
+# Estafas en casinos cripto: clones y bonos falsos
 
 Nunca pagues ni deposites para desbloquear un retiro que te prometieron por mensaje. Entra a tu sala solo desde un favorito que guardaste tú, y revisa el dominio letra por letra. Si ya pagaste, no pagues más. Guarda capturas y comprobantes. Solo para mayores de 18.
 
@@ -2175,7 +2184,7 @@ Revisado el 10 dic 2026.
 
 URL: https://www.planetaruleta.com/seguridad/
 
-# Calculadoras
+# Calculadoras de rollover y de rakeback
 
 Índice de las dos calculadoras que siguen en Guías. Corren en el navegador y no guardan nada. No usan ni recomiendan el bono ni el porcentaje de ninguna sala.
 

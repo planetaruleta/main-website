@@ -63,7 +63,7 @@ Cada guía en el sitio cierra con la misma invitación al canal de Telegram @pla
 # Hub pages are not guide articles. Their sections stay here so a regen keeps
 # them, including the editorial fixes, instead of dropping the hand-appended copy.
 HUB_SECTIONS = """
-# Retiros y pagos
+# Retiros en casinos cripto
 
 Ningún plazo es una garantía. Antes de que corra el reloj del retiro suele haber dos pasos: apostar el depósito una cantidad de veces (rollover) y verificar tu identidad (KYC).
 
@@ -77,7 +77,7 @@ Revisado el 10 dic 2026.
 
 URL: https://www.planetaruleta.com/retiros/
 
-# Seguridad y estafas
+# Estafas en casinos cripto: clones y bonos falsos
 
 Nunca pagues ni deposites para desbloquear un retiro que te prometieron por mensaje. Entra a tu sala solo desde un favorito que guardaste tú, y revisa el dominio letra por letra. Si ya pagaste, no pagues más. Guarda capturas y comprobantes. Solo para mayores de 18.
 
@@ -91,7 +91,7 @@ Revisado el 10 dic 2026.
 
 URL: https://www.planetaruleta.com/seguridad/
 
-# Calculadoras
+# Calculadoras de rollover y de rakeback
 
 Índice de las dos calculadoras que siguen en Guías. Corren en el navegador y no guardan nada. No usan ni recomiendan el bono ni el porcentaje de ninguna sala.
 
@@ -429,9 +429,9 @@ def render() -> str:
         'Señal del 1 nov 2026 (Editorial · Comunidad, confianza media en uno de los dos dominios): dos copias falsas con el nombre "rainbet".',
         "Por ahora esta página cubre Colombia: lo que dice la ley, lo que dice el casino y lo que todavía no sabemos.",
         "## Retiros y KYC",
-        "# Retiros y pagos",
-        "# Seguridad y estafas",
-        "# Calculadoras",
+        "# Retiros en casinos cripto",
+        "# Estafas en casinos cripto: clones y bonos falsos",
+        "# Calculadoras de rollover y de rakeback",
         "# Rainbet en Colombia",
     ]
     missing_hubs = [snippet for snippet in hub_required if snippet not in text]

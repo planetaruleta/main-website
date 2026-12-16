@@ -1,6 +1,6 @@
 # Planeta Ruleta
 
-> Planeta Ruleta es un proyecto de inteligencia y alfabetización de casino, en español y para Latinoamérica, dirigido a mayores de 18 años. El canal de Telegram @planetaruleta publica la matemática de las promociones; el sitio reúne guías de RTP, volatilidad, rakeback y términos de bono, y un archivo de señales. Las páginas llevan datos estructurados (schema.org) y cada dato público va con fecha y fuente. No es un sitio genérico de afiliados.
+> Planeta Ruleta es un sitio en español para Latinoamérica, para mayores de 18 años, sobre casinos cripto offshore: fichas de operadores, retiros, bonos, estafas, alertas, guías de RTP y calculadoras. El canal de Telegram @planetaruleta publica el día a día. Las páginas llevan datos estructurados (schema.org) y cada dato público va con fecha y fuente. No es un casino ni un sitio de afiliados.
 
 Planeta Ruleta no opera un casino, no toma apuestas y no maneja dinero de nadie. Las fichas dejan el enlace de afiliado inactivo: no hay botón de juego ni códigos para cargar. La etiqueta Declarado significa que el dato sale del texto del operador, con fecha. Si no hay fuente, no hay fila. Las señales y las fichas se actualizan cuando hay un rechequeo; una celda vacía no se completa por suposición.
 
@@ -12,11 +12,12 @@ El texto de las guías, sin el menú del sitio, está en [llms-full.txt](https:/
 
 ## Inicio
 
-- [Inicio](https://www.planetaruleta.com/): Portada con las señales recientes, la mesa de seis operadores y el acceso al canal. Declarado sale del texto del operador. No es un ranking ni un casino.
+- [Inicio](https://www.planetaruleta.com/): Portada de casinos cripto offshore: fichas, retiros, bonos, estafas y alertas, más el canal. No es un ranking ni un casino.
 
 ## Guías
 
-- [Guías de alfabetización](https://www.planetaruleta.com/guias/): Índice de las guías de mecánicas de casino. No inventa porcentajes de operador y no abre un depósito.
+- [Guías de casinos cripto](https://www.planetaruleta.com/guias/): Índice para leer un casino cripto: RTP, rollover, rakeback, promos y retiros. No inventa porcentajes y no abre un depósito.
+- [RTP de slots](https://www.planetaruleta.com/guias/slots/): RTP de Pragmatic Play para Gates of Olympus, Sweet Bonanza y Joker's Jewels, y el 99 % que Cloudbet declara en su Plinko. No es un ranking.
 - [RTP y volatilidad en slots](https://www.planetaruleta.com/guias/rtp-volatilidad/): Qué es el RTP y la volatilidad de un slot, y por qué ninguno dice que el juego está por pagar.
 - [Max bet y contribución al rollover](https://www.planetaruleta.com/guias/max-bet-contribucion-bono/): Tope de apuesta bajo un bono y qué porcentaje de cada juego cuenta para el rollover. El número lo fijan los términos y condiciones.
 - [Cashback, rakeback y lossback](https://www.planetaruleta.com/guias/cashback-rakeback-lossback/): Qué es el rakeback, en qué se diferencia del cashback y el lossback, y qué publica cada sala. El porcentaje, cuando la sala lo publica, está en sus términos o en su ayuda.
@@ -39,14 +40,14 @@ El texto de las guías, sin el menú del sitio, está en [llms-full.txt](https:/
 
 ## Retiros, seguridad y calculadoras
 
-- [Retiros y pagos](https://www.planetaruleta.com/retiros/): Ningún plazo es una garantía. Junta las guías de retiro pendiente, rollover y KYC, métodos locales y bono falso, y lo que cada ficha dice antes de retirar. No procesamos retiros.
-- [Seguridad y estafas](https://www.planetaruleta.com/seguridad/): No pagues ni deposites para desbloquear un retiro prometido por mensaje. Incluye la señal del canal (Editorial · Comunidad, confianza media en uno de los dos dominios) sobre copias falsas con el nombre "rainbet", la guía del bono falso y la guía de qué se puede verificar de Rainbet. No publica direcciones.
-- [Calculadoras](https://www.planetaruleta.com/calculadoras/): Índice de las dos calculadoras que ya están en Guías. No las mueve. Rollover de un bono, y rakeback contra cashback. +18.
+- [Retiros en casinos cripto](https://www.planetaruleta.com/retiros/): Qué mirar antes de retirar: rollover del depósito, verificación KYC y los plazos que publica la sala. Ningún plazo es una garantía. No procesamos retiros.
+- [Estafas en casinos cripto](https://www.planetaruleta.com/seguridad/): Si un mensaje te pide pagar para liberar un retiro, no es un bono. Incluye la alerta del canal (Editorial · Comunidad, confianza media en uno de los dos dominios) sobre copias falsas con el nombre "rainbet", la guía del bono falso y la guía de qué se puede verificar de Rainbet. No publica direcciones.
+- [Calculadoras de rollover y rakeback](https://www.planetaruleta.com/calculadoras/): Dos calculadoras en el navegador: rollover de un bono, y rakeback contra cashback. No guardan datos y no recomiendan una sala. +18.
 - [Rainbet en Colombia](https://www.planetaruleta.com/guias/rainbet-por-pais/): Primero la ley. No dice si Rainbet es legal donde vives. Por ahora cubre Colombia, con la cifra de Coljuegos y AstroPay como método de pago, no como licencia. Sin botón para jugar. +18.
 
-## Mesa
+## Casinos
 
-- [Mesa de fichas](https://www.planetaruleta.com/mesa/): Comparación declarada de Rainbet, Shuffle, Stake, Cloudbet, Roobet y Duelbits sobre licencia, KYC y bono. Sin puntaje y con el enlace de afiliado inactivo.
+- [Casinos cripto: 6 fichas](https://www.planetaruleta.com/mesa/): Fichas de Rainbet, Shuffle, Stake, Cloudbet, Roobet y Duelbits: licencia que declaran, KYC y bono. Comparación sin puntaje y con el enlace de afiliado inactivo.
 - [Ficha de Rainbet](https://www.planetaruleta.com/mesa/rainbet/): Licencia de Anjouan que Rainbet declara, welcome x40 o un camino sin ese rollover (la ayuda muestra solo el x40; la ficha no resuelve cuál aplica) y KYC con documento, selfie y domicilio. Sin puntaje. Una licencia offshore no es una licencia local de tu país.
 - [Ficha de Shuffle](https://www.planetaruleta.com/mesa/shuffle/): Rakeback de casino y licencia de Curaçao que Shuffle publica, y KYC antes del primer retiro. Sin puntaje. Una licencia offshore no es una licencia local de tu país.
 - [Ficha de Stake](https://www.planetaruleta.com/mesa/stake/): El help publica el welcome como rakeback, y la licencia se cita desde un certificado de Curaçao porque el pie del sitio no muestra el número de licencia (revisado 31 oct 2026). Sin puntaje. Una licencia offshore no es una licencia local de tu país. Sus Terms (§14.3, revisado 30 oct 2026) excluyen a Argentina, Colombia, México y Perú, entre otros países.
@@ -54,9 +55,9 @@ El texto de las guías, sin el menú del sitio, está en [llms-full.txt](https:/
 - [Ficha de Roobet](https://www.planetaruleta.com/mesa/roobet/): Rakeback instantáneo y un boost de 24 horas al registrarse, según el help. Sus términos y su home declaran una licencia de Curaçao (OGL/2024/687/0427) y su home lista un sportsbook; no tenemos captura del registro del regulador para ese número. Sin puntaje.
 - [Ficha de Duelbits](https://www.planetaruleta.com/mesa/duelbits/): Licencia CGA OGL/2024/1507/0838, Liquid Entertainment N.V. Sin método fiat de México ni Argentina; retiros solo en cripto. Sin puntaje. El enlace de afiliado no está activo.
 
-## Señales
+## Alertas
 
-- [Archivo de señales](https://www.planetaruleta.com/senales/): Todas las señales publicadas, de la más nueva a la más vieja. Declarado sale del texto del operador. No es un ranking y no publica códigos.
+- [Alertas de casinos cripto](https://www.planetaruleta.com/senales/): Alertas con fecha sobre términos, KYC, bonos y copias falsas. Lo declarado sale del texto del operador. No es un ranking y no publica códigos.
 
 ## El proyecto
 
