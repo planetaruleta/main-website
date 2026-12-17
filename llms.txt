@@ -57,7 +57,7 @@ El texto de las guías, sin el menú del sitio, está en [llms-full.txt](https:/
 
 ## Actualidad
 
-- [Actualidad de casinos cripto](https://www.planetaruleta.com/senales/): Feed con fecha de promos, términos de bono, cambios de lobby, KYC y avisos de sitios falsos. No es un pronóstico ni un tip. No publica códigos.
+- [Actualidad de casinos cripto](https://www.planetaruleta.com/senales/): Lo último de los casinos cripto, con fecha: promos, términos de bono, cambios de lobby, KYC y sitios falsos. No es un pronóstico ni un tip. No publica códigos.
 
 ## El proyecto
 
