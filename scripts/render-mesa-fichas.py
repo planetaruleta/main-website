@@ -347,7 +347,7 @@ def mast() -> str:
       <span class="tag">Inteligencia en casinos</span>
     </div>
     <nav class="mast-nav wrap" aria-label="Principal">
-      <a href="/#senales">Alertas</a>
+      <a href="/#senales">Actualidad</a>
       <a href="/mesa/" aria-current="page">Casinos</a>
       <a href="/como-funciona/">Cómo funciona</a>
       <a href="/sobre/">Sobre</a>
@@ -364,7 +364,7 @@ def footer() -> str:
     <span>+18 · sin puntaje · Una licencia offshore no es una licencia local de tu país.</span>
     <p class="foot-links">
       <a href="/mesa/">Casinos</a> ·
-      <a href="/#senales">Alertas</a> ·
+      <a href="/#senales">Actualidad</a> ·
       <a href="/como-funciona/">Cómo funciona</a> ·
       <a href="/sobre/">Sobre</a> ·
       <a href="/guias/">Guías</a> ·

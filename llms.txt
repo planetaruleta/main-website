@@ -1,6 +1,6 @@
 # Planeta Ruleta
 
-> Planeta Ruleta es un sitio en español para Latinoamérica, para mayores de 18 años, sobre casinos cripto offshore: fichas de operadores, retiros, bonos, estafas, alertas, guías de RTP y calculadoras. El canal de Telegram @planetaruleta publica el día a día. Las páginas llevan datos estructurados (schema.org) y cada dato público va con fecha y fuente. No es un casino ni un sitio de afiliados.
+> Planeta Ruleta es un sitio en español para Latinoamérica, para mayores de 18 años, sobre casinos cripto offshore: fichas de operadores, retiros, bonos, estafas, actualidad, guías de RTP y calculadoras. El canal de Telegram @planetaruleta publica el día a día. Las páginas llevan datos estructurados (schema.org) y cada dato público va con fecha y fuente. No es un casino ni un sitio de afiliados.
 
 Planeta Ruleta no opera un casino, no toma apuestas y no maneja dinero de nadie. Las fichas dejan el enlace de afiliado inactivo: no hay botón de juego ni códigos para cargar. La etiqueta Declarado significa que el dato sale del texto del operador, con fecha. Si no hay fuente, no hay fila. Las señales y las fichas se actualizan cuando hay un rechequeo; una celda vacía no se completa por suposición.
 
@@ -12,7 +12,7 @@ El texto de las guías, sin el menú del sitio, está en [llms-full.txt](https:/
 
 ## Inicio
 
-- [Inicio](https://www.planetaruleta.com/): Portada de casinos cripto offshore: fichas, retiros, bonos, estafas y alertas, más el canal. No es un ranking ni un casino.
+- [Inicio](https://www.planetaruleta.com/): Portada de casinos cripto offshore: fichas, retiros, bonos, estafas y actualidad, más el canal. No es un ranking ni un casino.
 
 ## Guías
 
@@ -55,9 +55,9 @@ El texto de las guías, sin el menú del sitio, está en [llms-full.txt](https:/
 - [Ficha de Roobet](https://www.planetaruleta.com/mesa/roobet/): Rakeback instantáneo y un boost de 24 horas al registrarse, según el help. Sus términos y su home declaran una licencia de Curaçao (OGL/2024/687/0427) y su home lista un sportsbook; no tenemos captura del registro del regulador para ese número. Sin puntaje.
 - [Ficha de Duelbits](https://www.planetaruleta.com/mesa/duelbits/): Licencia CGA OGL/2024/1507/0838, Liquid Entertainment N.V. Sin método fiat de México ni Argentina; retiros solo en cripto. Sin puntaje. El enlace de afiliado no está activo.
 
-## Alertas
+## Actualidad
 
-- [Alertas de casinos cripto](https://www.planetaruleta.com/senales/): Alertas con fecha sobre términos, KYC, bonos y copias falsas. Lo declarado sale del texto del operador. No es un ranking y no publica códigos.
+- [Actualidad de casinos cripto](https://www.planetaruleta.com/senales/): Feed con fecha de promos, términos de bono, cambios de lobby, KYC y avisos de sitios falsos. No es un pronóstico ni un tip. No publica códigos.
 
 ## El proyecto
 
