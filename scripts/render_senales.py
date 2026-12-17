@@ -332,8 +332,8 @@ def itemlist_rows(items: list[dict]) -> list[dict]:
 
 def render_jsonld(items: list[dict]) -> str:
     description = (
-        "Todas las señales publicadas, de la más nueva a la más vieja. "
-        "Declarado sale del texto del operador. +18. No somos un casino."
+        "Lo último de los casinos cripto en Latinoamérica, con fecha: promos, términos de bono, "
+        "cambios de lobby, KYC y sitios falsos. No es un pronóstico ni un tip. +18."
     )
     listed = itemlist_rows(items)
     graph = {
@@ -360,7 +360,7 @@ def render_jsonld(items: list[dict]) -> str:
                 "@type": "CollectionPage",
                 "@id": "https://www.planetaruleta.com/senales/#webpage",
                 "url": "https://www.planetaruleta.com/senales/",
-                "name": "Archivo de señales | Planeta Ruleta",
+                "name": "Actualidad de casinos cripto: promos y KYC | Planeta Ruleta",
                 "description": description,
                 "inLanguage": "es",
                 "dateModified": collection_fecha(items),
@@ -401,7 +401,7 @@ def render_jsonld(items: list[dict]) -> str:
                     {
                         "@type": "ListItem",
                         "position": 2,
-                        "name": "Archivo de señales",
+                        "name": "Actualidad",
                         "item": "https://www.planetaruleta.com/senales/",
                     },
                 ],
@@ -549,6 +549,14 @@ def build() -> tuple[str, str, list[dict], list[dict]]:
         raise SystemExit("expired señal counted toward the homepage")
     home_html = HOME_PATH.read_text()
     archive_html = ARCHIVE_PATH.read_text()
+    # The hub eyebrow and deck sit outside the generated archive. A re-render
+    # must not put the old section name back, and it refuses to run if they drift.
+    if '<p class="eyebrow">Actualidad · +18</p>' not in archive_html:
+        raise SystemExit("senales hub eyebrow must stay Actualidad · +18")
+    if "Todo lo que publicamos sobre casinos cripto, de lo más nuevo a lo más viejo." not in archive_html:
+        raise SystemExit("senales hub intro drifted")
+    if "Declarado sale del texto del operador. No es un ranking." in archive_html.split("<!-- senales:archive -->", 1)[0]:
+        raise SystemExit("senales hub intro still uses the old Declarado line")
     assert_hero_matches_newest(home_html, home_items[0])
     home_html = replace_marked(home_html, HOME_START, HOME_END, render_home(home_items), "homepage")
     archive_html = replace_marked(

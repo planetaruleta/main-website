@@ -347,8 +347,8 @@ def mast() -> str:
       <span class="tag">Inteligencia en casinos</span>
     </div>
     <nav class="mast-nav wrap" aria-label="Principal">
-      <a href="/#senales">Señales</a>
-      <a href="/mesa/" aria-current="page">Mesa</a>
+      <a href="/#senales">Actualidad</a>
+      <a href="/mesa/" aria-current="page">Casinos</a>
       <a href="/como-funciona/">Cómo funciona</a>
       <a href="/sobre/">Sobre</a>
       <a href="/guias/">Guías</a>
@@ -363,8 +363,8 @@ def footer() -> str:
     {brand()}
     <span>+18 · sin puntaje · Una licencia offshore no es una licencia local de tu país.</span>
     <p class="foot-links">
-      <a href="/mesa/">Mesa</a> ·
-      <a href="/#senales">Señales</a> ·
+      <a href="/mesa/">Casinos</a> ·
+      <a href="/#senales">Actualidad</a> ·
       <a href="/como-funciona/">Cómo funciona</a> ·
       <a href="/sobre/">Sobre</a> ·
       <a href="/guias/">Guías</a> ·
@@ -479,7 +479,7 @@ def fichas_item_list(url: str) -> dict:
     return {
         "@type": "ItemList",
         "@id": f"{url}#fichas",
-        "name": "Fichas de la mesa",
+        "name": "Fichas de casinos cripto",
         "inLanguage": "es",
         "itemListOrder": "https://schema.org/ItemListOrderAscending",
         "numberOfItems": len(OPS),
@@ -498,10 +498,10 @@ def fichas_item_list(url: str) -> dict:
 def render_index() -> str:
     path = "/mesa/"
     url = f"{HOST}{path}"
-    title = "Mesa: Rainbet, Shuffle, Stake, Cloudbet, Roobet y Duelbits"
+    title = "Casinos cripto: 6 fichas, sin ranking | Planeta Ruleta"
     description = (
-        "Fichas de Rainbet, Shuffle, Stake, Cloudbet, Roobet y Duelbits: licencia, KYC y bono "
-        "en una comparación declarada. Sin puntaje. Afiliado no activo. +18."
+        "Seis fichas de casinos cripto offshore: Rainbet, Shuffle, Stake, Cloudbet, Roobet y Duelbits. "
+        "Licencia que declaran, KYC y bono. Comparación sin puntaje. +18."
     )
     graph = [
         org(),
@@ -520,15 +520,15 @@ def render_index() -> str:
             "dateModified": "2026-11-04",
         },
         fichas_item_list(url),
-        breadcrumb_ld(url, [("Inicio", f"{HOST}/"), ("Mesa", url)]),
+        breadcrumb_ld(url, [("Inicio", f"{HOST}/"), ("Casinos", url)]),
         faq_ld(url, INDEX_FAQS),
     ]
     body = f"""
-      {crumbs_html([("Inicio", "/"), ("Mesa", None)])}
+      {crumbs_html([("Inicio", "/"), ("Casinos", None)])}
       <header class="hero">
         <div>
           <p class="eyebrow">En la mesa</p>
-          <h1>Fichas</h1>
+          <h1>Casinos cripto: lo que declara cada ficha</h1>
           <p class="lede">Seis fichas: Rainbet, Shuffle, Stake, Cloudbet, Roobet y Duelbits. La comparación repite lo declarado. Sin puntaje.</p>
           <p class="lede lede-next">El enlace de afiliado no está activo. Una licencia offshore no es una licencia local de tu país. +18.</p>
           <p class="meta"><b>Operadores</b> seis · <b>Sin puntaje</b> · <b>Afiliado</b> no activo</p>
@@ -2072,7 +2072,7 @@ def render_ficha(slug: str) -> str:
         },
         breadcrumb_ld(
             url,
-            [("Inicio", f"{HOST}/"), ("Mesa", f"{HOST}/mesa/"), (data["name"], url)],
+            [("Inicio", f"{HOST}/"), ("Casinos", f"{HOST}/mesa/"), (data["name"], url)],
         ),
         faq_ld(url, faqs),
     ]
@@ -2082,7 +2082,7 @@ def render_ficha(slug: str) -> str:
       <div class="layout layout-wide">
       {toc}
       <div class="af-main">
-      {crumbs_html([("Inicio", "/"), ("Mesa", "/mesa/"), (data["name"], None)])}
+      {crumbs_html([("Inicio", "/"), ("Casinos", "/mesa/"), (data["name"], None)])}
       <article class="ficha">
         <header class="hero">
           <div>
