@@ -39,6 +39,10 @@ PAGES: list[tuple[str, str]] = [
     ("guias/pagar-para-retirar-bono-falso/index.html", f"{ORIGIN}/guias/pagar-para-retirar-bono-falso/"),
     ("guias/plinko-cloudbet/index.html", f"{ORIGIN}/guias/plinko-cloudbet/"),
     ("guias/retiro-pendiente-en-revision/index.html", f"{ORIGIN}/guias/retiro-pendiente-en-revision/"),
+    ("guias/cuanto-tarda-un-retiro-cripto/index.html", f"{ORIGIN}/guias/cuanto-tarda-un-retiro-cripto/"),
+    ("guias/retiro-en-revision-y-rechazo/index.html", f"{ORIGIN}/guias/retiro-en-revision-y-rechazo/"),
+    ("guias/txid-y-red-equivocada/index.html", f"{ORIGIN}/guias/txid-y-red-equivocada/"),
+    ("guias/minimo-de-retiro-cripto/index.html", f"{ORIGIN}/guias/minimo-de-retiro-cripto/"),
     ("guias/retiros-metodos-locales/index.html", f"{ORIGIN}/guias/retiros-metodos-locales/"),
     ("guias/stake-por-pais/index.html", f"{ORIGIN}/guias/stake-por-pais/"),
     ("guias/rainbet-que-se-puede-verificar/index.html", f"{ORIGIN}/guias/rainbet-que-se-puede-verificar/"),
@@ -56,7 +60,7 @@ HEADER = """# Planeta Ruleta: texto de las guías
 
 > Copia en texto de las guías públicas de alfabetización. El wording es el de cada página. Este archivo no agrega cifras, licencias ni rankings. +18. No es consejo de apuesta ni un enlace de afiliado.
 
-Cada guía en el sitio cierra con la misma invitación al canal de Telegram @planetaruleta. Esa invitación no es un enlace de afiliado y no abre un depósito. Aquí se omite para no repetirla diecisiete veces.
+Cada guía en el sitio cierra con la misma invitación al canal de Telegram @planetaruleta. Esa invitación no es un enlace de afiliado y no abre un depósito. Aquí se omite para no repetirla en cada guía.
 
 """
 
@@ -65,15 +69,15 @@ Cada guía en el sitio cierra con la misma invitación al canal de Telegram @pla
 HUB_SECTIONS = """
 # Retiros en casinos cripto
 
-Ningún plazo es una garantía. Antes de que corra el reloj del retiro suele haber dos pasos: apostar el depósito una cantidad de veces (rollover) y verificar tu identidad (KYC).
+Ningún plazo es una garantía. Un retiro cripto tiene dos relojes: el de la sala, hasta que existe un TXID, y el de la red, después. Antes de que corra el primero suele haber dos pasos: apostar el depósito una cantidad de veces (rollover) y verificar tu identidad (KYC).
 
 Planeta Ruleta no es un casino: no procesamos retiros ni podemos acelerarlos. Solo para mayores de 18.
 
-Las respuestas largas están en las guías: [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/) (31 oct 2026), [antes de retirar, rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/) (25 nov 2026), [retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/) (4 nov 2026) y [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/) (30 oct 2026).
+Las respuestas largas están en las guías: [cuánto tarda un retiro cripto](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/) (16 dic 2026), [por qué rechazan o demoran un retiro](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/) (16 dic 2026), [TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/) (16 dic 2026), [mínimo de retiro en cripto](https://www.planetaruleta.com/guias/minimo-de-retiro-cripto/) (16 dic 2026), [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/) (31 oct 2026), [antes de retirar, rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/) (25 nov 2026), [retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/) (4 nov 2026) y [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/) (30 oct 2026).
 
 Lo que cada ficha ya dice antes de retirar: Rainbet, mínimo 15 USD y sin comisión si el depósito se apostó al menos una vez; si tomaste una promoción, tienes que apostar el doble (home y términos §8.2, 14 oct 2026). Shuffle, antes de retirar hay que apostar 1x el depósito. Puede pedir documento oficial de identidad, y en cualquier caso antes del primer retiro (ayuda de coin-mixing, 28 jul 2026; términos §5.2 y §5.5, 8 oct 2026). Stake, apostar el 100 % de cada depósito antes de retirar o hacer tip (ayuda, 8 oct 2026). Cloudbet, apostar al menos el total de los depósitos, y Cloudbet puede reducir ese requisito a su criterio (términos §8.8, releídos el 23 nov 2026). Roobet, apostar al menos el 100 % del depósito en cripto (ayuda, 8 y 14 oct 2026). Duelbits, apostar al menos el 10 % y retiros solo en cripto (términos §5.3, 25 nov 2026; ayuda, 30 oct 2026).
 
-Revisado el 10 dic 2026.
+Revisado el 16 dic 2026.
 
 URL: https://www.planetaruleta.com/retiros/
 
