@@ -51,7 +51,7 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
   Qué dicen las páginas de Rainbet, Shuffle, Cloudbet, Stake, Roobet y Duelbits sobre apostar el depósito y verificar identidad antes de retirar. En Duelbits, citamos sus términos (§5.3 y §7.3) y su centro de ayuda.
 - **[Qué significa un retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/)**
 
-  Qué significa pendiente, en proceso o en revisión, qué revisar mientras esperas y cuándo escribir a soporte. Las causas están en la otra guía.
+  Qué significa pendiente, en proceso o en revisión, qué revisar mientras esperas y cuándo escribir a soporte. Por qué rechazan o demoran está en otra guía.
 - **[Retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/)**
 
   Retiro en Stake Colombia y Perú: Efecty, Nequi, Bre-B, Yape/Plin, mínimos, topes por día y plazos según su ayuda, y qué frena un retiro.
@@ -251,7 +251,7 @@ El rakeback suele ser una devolución de una parte de la ventaja de la casa sobr
 
 ## Qué es el rakeback
 
-**definición.** El término nace en el póker: devolución de una parte del **rake**, la comisión que la casa saca del pozo. En casino, se usa a menudo para una devolución ligada a la ventaja de la casa sobre lo apostado, no a lo perdido. La definición exacta la fija cada sala: no todas calculan sobre la misma base ni pagan del mismo modo.
+**Definición.** El término nace en el póker: devolución de una parte del **rake**, la comisión que la casa saca del pozo. En casino, se usa a menudo para una devolución ligada a la ventaja de la casa sobre lo apostado, no a lo perdido. La definición exacta la fija cada sala: no todas calculan sobre la misma base ni pagan del mismo modo.
 
 **Ejemplo hipotético (no es dato de una sala).** Supón que ya cumples la condición de la sala para recibir rakeback y apuestas 1.000 en un juego con ventaja de la casa de 2,70 %. La pérdida esperada sobre ese volumen es 27, esperada y no garantizada. Con una tasa hipotética del 4 % de esa ventaja, el rakeback esperado sería 1,08. En este ejemplo sigues con un costo esperado de 25,92: el rakeback no elimina la ventaja de la casa. Los 1.000, el 2,70 % y el 4 % son cifras redondas del ejemplo, no un porcentaje publicado por un operador.
 
@@ -563,7 +563,7 @@ El RTP de la ruleta (return to player) no es un número que alguien elige: sale 
 
 RTP = 100 % − ventaja de la casa. Si una apuesta tiene una ventaja de 2,70 %, su RTP es 97,30 %. Los dos son promedios teóricos sobre muchísimas apuestas. En ruleta la ventaja sale de un lugar concreto: el cero (o los ceros). Si no existieran, cada apuesta pagaría exactamente lo justo y el RTP sería 100 %.
 
-## 2. La cuenta (cálculo matemática de manual)
+## 2. La cuenta (matemática de manual)
 
 Esto no es una cifra de ningún operador. Es la cuenta con las reglas estándar de cada rueda.
 
@@ -695,7 +695,7 @@ Guía · +18 · alfabetización
 
 # Sistema Paroli en la ruleta: cómo funciona la progresión 1-2-4 y por qué no cambia la ventaja de la casa
 
-revisado 8 nov 2026. Cálculo editorial y supuestos de esta guía. Editor senior · Planeta Ruleta
+revisado 8 nov 2026. Nuestro cálculo y los supuestos de esta guía. Editor senior · Planeta Ruleta
 
 Es alfabetización para mayores de 18, no consejo de apuesta ni una guía para aplicar un sistema.
 
@@ -710,13 +710,13 @@ El Paroli cambia el tamaño de las apuestas después de un acierto, pero no camb
 
 ## 1. Qué es el sistema Paroli
 
-**definición del modelo.** Es una progresión positiva: la versión más común se representa como 1 → 2 → 4 unidades, con reinicio tras cualquier pérdida o después del tercer acierto. Hay variantes que terminan después de otra cantidad de aciertos; aquí no las mezclamos.
+**Definición del modelo.** Es una progresión positiva: la versión más común se representa como 1 → 2 → 4 unidades, con reinicio tras cualquier pérdida o después del tercer acierto. Hay variantes que terminan después de otra cantidad de aciertos; aquí no las mezclamos.
 
 Una unidad es una medida abstracta de la cuenta, no una cantidad de dinero que te proponemos apostar. El nombre positiva describe que el tamaño sube después de ganar; no significa que la esperanza matemática sea positiva.
 
 ## 2. La cuenta, paso a paso
 
-**matemática de manual. Ejemplo hipotético (no es dato de una sala).** Supuestos: rueda europea de un solo cero, 37 casillas (18 rojas, 18 negras y un cero); una apuesta simple paga 1 a 1; el cero hace perder toda esa apuesta, sin la partage ni en prison. Los giros son independientes. El modelo no encuentra un límite de mesa dentro de 1-2-4 y termina tras una pérdida o tres aciertos. No incluye bonos ni recompensas. Para las reglas de las ruedas, consulta [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
+**Matemática de manual. Ejemplo hipotético (no es dato de una sala).** Supuestos: rueda europea de un solo cero, 37 casillas (18 rojas, 18 negras y un cero); una apuesta simple paga 1 a 1; el cero hace perder toda esa apuesta, sin la partage ni en prison. Los giros son independientes. El modelo no encuentra un límite de mesa dentro de 1-2-4 y termina tras una pérdida o tres aciertos. No incluye bonos ni recompensas. Para las reglas de las ruedas, consulta [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
 
 ### 2.1 Llegar al tercer paso no es completarlo
 
@@ -782,7 +782,7 @@ No hay un ganador en esta comparación ni una recomendación de usar uno de los 
 
 Otra idea es que ya toca rojo. En el modelo europeo, el siguiente giro mantiene p = 18/37, con independencia de los anteriores. Un reinicio en una hoja no es un reinicio de la rueda. Para distinguir racha de predicción, también puedes leer [por qué el juego no está por pagar](https://www.planetaruleta.com/guias/rtp-volatilidad/).
 
-Tampoco se arregla el sistema por cambiar de paño. **rueda americana de dos ceros:** con una apuesta que paga 1 a 1 y pierde con ambos ceros, p = 18/38; la ventaja es 2/38 ≈ **5,26 %**, y llegar al paso de 4 unidades tiene probabilidad (18/38)² ≈ **22,44 %**. Las reglas francesas la partage y en prison cambian la cuenta de las apuestas simples cuando sale el cero; no son una propiedad del Paroli. Su alcance está en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
+Tampoco se arregla el sistema por cambiar de paño. **Rueda americana de dos ceros:** con una apuesta que paga 1 a 1 y pierde con ambos ceros, p = 18/38; la ventaja es 2/38 ≈ **5,26 %**, y llegar al paso de 4 unidades tiene probabilidad (18/38)² ≈ **22,44 %**. Las reglas francesas la partage y en prison cambian la cuenta de las apuestas simples cuando sale el cero; no son una propiedad del Paroli. Su alcance está en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
 
 ## 6. Qué publican las salas
 
@@ -790,7 +790,7 @@ Las declaraciones de operadores están reunidas, con sus propias fuentes y fecha
 
 ## 7. Antes de jugar con cualquier sistema
 
-**juego responsable.** No trates una secuencia como un plan para ganar dinero o recuperar pérdidas. Define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo; no lo amplíes por una racha ni por un ciclo incompleto. No perseguir un resultado también implica poder parar sin completar la secuencia.
+**Juego responsable.** No trates una secuencia como un plan para ganar dinero o recuperar pérdidas. Define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo; no lo amplíes por una racha ni por un ciclo incompleto. No perseguir un resultado también implica poder parar sin completar la secuencia.
 
 Ningún número de esta guía predice tu sesión. No garantizamos resultados. +18. Si estás persiguiendo pérdidas, detente y [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés.
 
@@ -824,7 +824,7 @@ Guía · +18 · alfabetización
 
 # Progresiones en la ruleta: martingala, Paroli, d'Alembert y Labouchère, y por qué no cambian la ventaja de la casa
 
-revisado 2 dic 2026. Cálculo editorial y supuestos de esta guía. Editor senior · Planeta Ruleta
+revisado 2 dic 2026. Nuestro cálculo y los supuestos de esta guía. Editor senior · Planeta Ruleta
 
 **Respuesta corta:** No como forma de ganarle a la casa. Una progresión solo cambia el tamaño de las apuestas y la forma de los resultados; en ruleta europea, con una apuesta simple que pierde completa con el cero, la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. Lo que sí puede cambiar es el riesgo de chocar con un tope de mesa hipotético o con tus fondos.
 
@@ -832,7 +832,7 @@ Si buscas saber si martingala, Paroli, d'Alembert o Labouchère funcionan, la pr
 
 ## 1. Qué es una progresión de apuestas
 
-**definición del modelo.** Una progresión, aquí, es una regla que sube o baja el tamaño de la apuesta después de un acierto o de una pérdida. No pronostica el siguiente giro. En el modelo se aplica a una apuesta simple (rojo/negro, par/impar o 1–18/19–36), que paga 1 a 1.
+**Definición del modelo.** Una progresión, aquí, es una regla que sube o baja el tamaño de la apuesta después de un acierto o de una pérdida. No pronostica el siguiente giro. En el modelo se aplica a una apuesta simple (rojo/negro, par/impar o 1–18/19–36), que paga 1 a 1.
 
 - **Martingala:** duplica después de perder y vuelve a 1 después de ganar. Cuenta completa: [martingala en la ruleta](https://www.planetaruleta.com/guias/martingala-ruleta/).
 - **Paroli (1 → 2 → 4):** sube después de un acierto. Cuenta completa: [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/).
@@ -844,7 +844,7 @@ Una unidad es una medida abstracta de la cuenta, no una cantidad de dinero que t
 
 ## 2. La ventaja que no se mueve
 
-**matemática de manual. Los topes y los fondos que aparecen más abajo son ejemplos hipotéticos, no datos de una sala.** Supuestos de todo el modelo: rueda europea de un solo cero, 37 casillas (18 rojas, 18 negras y un cero); la apuesta simple paga 1 a 1; el cero hace perder toda esa apuesta, sin la partage ni en prison. Los giros son independientes: p = 18/37 de acertar y q = 19/37 de perder, en cada giro. El modelo no incluye bonos ni recompensas. Las reglas de las ruedas están en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
+**Matemática de manual. Los topes y los fondos que aparecen más abajo son ejemplos hipotéticos, no datos de una sala.** Supuestos de todo el modelo: rueda europea de un solo cero, 37 casillas (18 rojas, 18 negras y un cero); la apuesta simple paga 1 a 1; el cero hace perder toda esa apuesta, sin la partage ni en prison. Los giros son independientes: p = 18/37 de acertar y q = 19/37 de perder, en cada giro. El modelo no incluye bonos ni recompensas. Las reglas de las ruedas están en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
 
 Con esos supuestos, el resultado esperado de apostar 1 unidad es 1 × 18/37 − 1 × 19/37 = −1/37 ≈ **−2,70 %**. Es pérdida esperada, no garantizada. Una apuesta más grande no recibe una probabilidad mejor por venir después de un acierto o de una pérdida. Cualquier regla que solo elija el tamaño de la siguiente apuesta deja el resultado esperado de la sesión, dividido por lo apostado esperado, en −1/37. Lo que sí cambia es la forma de las rachas y cuándo un tope hipotético o un saldo finito cortan la secuencia.
 
@@ -852,7 +852,7 @@ En una rueda americana de dos ceros, con una apuesta que paga 1 a 1 y pierde con
 
 ## 3. Martingala: doblar después de perder
 
-**definición del modelo.** Apuestas 1 unidad; si pierdes, duplicas; si ganas, vuelves a 1. Un ciclo termina cuando ganas una vez o cuando ya no puedes seguir duplicando. Si se completa antes de chocar con el tope, el resultado neto es +1 unidad: las pérdidas 1 + 2 + … + 2^(k−2) = 2^(k−1) − 1 las cubre la apuesta ganadora de 2^(k−1), y sobra 1. El ciclo que no se puede completar deja una pérdida grande. Eso no convierte la esperanza en positiva.
+**Definición del modelo.** Apuestas 1 unidad; si pierdes, duplicas; si ganas, vuelves a 1. Un ciclo termina cuando ganas una vez o cuando ya no puedes seguir duplicando. Si se completa antes de chocar con el tope, el resultado neto es +1 unidad: las pérdidas 1 + 2 + … + 2^(k−2) = 2^(k−1) − 1 las cubre la apuesta ganadora de 2^(k−1), y sobra 1. El ciclo que no se puede completar deja una pérdida grande. Eso no convierte la esperanza en positiva.
 
 | Límite (hipotético; no es el de una sala) | Apuestas del ciclo | Pérdida si fallan todas | P por ciclo | P(al menos un ciclo perdido) en 10 / 50 / 100 ciclos | Resultado esperado por ciclo |
 | --- | --- | --- | --- | --- | --- |
@@ -868,13 +868,13 @@ El tamaño sube después de ganar, no después de perder. En la versión más co
 
 ## 5. D'Alembert: un paso arriba o abajo
 
-**definición del modelo.** Partes de 1 unidad, sumas 1 después de una pérdida, restas 1 después de un acierto, no bajas de 1 y no subes de un **tope hipotético de 100 unidades**. A veces se presenta como un equilibrio: las ganancias y las pérdidas deberían compensarse. Eso no lo sigue la rueda. Cada giro mantiene p = 18/37, con independencia de los anteriores. Para distinguir racha de predicción, también puedes leer [por qué el juego no está por pagar](https://www.planetaruleta.com/guias/rtp-volatilidad/).
+**Definición del modelo.** Partes de 1 unidad, sumas 1 después de una pérdida, restas 1 después de un acierto, no bajas de 1 y no subes de un **tope hipotético de 100 unidades**. A veces se presenta como un equilibrio: las ganancias y las pérdidas deberían compensarse. Eso no lo sigue la rueda. Cada giro mantiene p = 18/37, con independencia de los anteriores. Para distinguir racha de predicción, también puedes leer [por qué el juego no está por pagar](https://www.planetaruleta.com/guias/rtp-volatilidad/).
 
 Los importes crecen más despacio que al duplicar. Eso cambia solo la forma de las pérdidas, no la ventaja. No hay aquí un sistema más seguro ni más suave. Diez pérdidas seguidas desde 1 producen las apuestas 1 a 10 y una pérdida de 1 + 2 + … + 10 = 10 × 11 / 2 = **55 unidades**, con probabilidad q^10 = (19/37)^10 ≈ **0,13 %**. En 100 giros del modelo, el **41,03 %** de las sesiones termina abajo y el **23,28 %** pierde 50 unidades o más; el resultado esperado es **−17,64 unidades**, el **−2,70 %** de las **652,59** unidades apostadas en promedio. Es pérdida esperada, no garantizada.
 
 ## 6. Labouchère: tachar números de una lista
 
-**definición del modelo. Ejemplo hipotético, no dato de una sala.** Partes de una lista de números cuya suma es la ganancia que el modelo se propone completar. En cada paso apuestas la suma del primero y del último (si queda uno solo, ese). Si ganas, tachas esos dos; si pierdes, agregas al final el importe que acabas de apostar. La lista vacía significa que se alcanzó la suma inicial; una racha de pérdidas alarga la lista y sube las apuestas, hasta que un tope hipotético o un saldo finito detiene la sesión.
+**Definición del modelo. Ejemplo hipotético, no dato de una sala.** Partes de una lista de números cuya suma es la ganancia que el modelo se propone completar. En cada paso apuestas la suma del primero y del último (si queda uno solo, ese). Si ganas, tachas esos dos; si pierdes, agregas al final el importe que acabas de apostar. La lista vacía significa que se alcanzó la suma inicial; una racha de pérdidas alarga la lista y sube las apuestas, hasta que un tope hipotético o un saldo finito detiene la sesión.
 
 Ejemplo, lista inicial 1-2-3 (suma 6). La primera apuesta es 1 + 3 = 4. Si ganas, queda [2]; si también ganas la apuesta de 2, la lista se vacía y el neto es +6. La probabilidad de esos dos aciertos seguidos es p² = 324/1.369 ≈ 23,67 %; no es la probabilidad de completar la lista: con una pérdida la lista y las apuestas crecen, sin una pérdida máxima calculada en esta guía, y cada apuesta sigue con la ventaja de 1/37 ≈ 2,70 % por unidad apostada. Si pierdes la primera, la lista pasa a 1-2-3-4, el neto es −4 y la siguiente apuesta sería 1 + 4 = 5.
 
@@ -900,7 +900,7 @@ También se oye que el d'Alembert es más prudente porque equilibra aciertos y p
 
 ## 9. Antes de jugar con cualquier sistema
 
-**juego responsable.** No trates una secuencia como un plan para ganar dinero o recuperar pérdidas. Define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo; no lo amplíes por una racha ni por un ciclo incompleto. No perseguir un resultado también implica poder parar sin completar la secuencia.
+**Juego responsable.** No trates una secuencia como un plan para ganar dinero o recuperar pérdidas. Define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo; no lo amplíes por una racha ni por un ciclo incompleto. No perseguir un resultado también implica poder parar sin completar la secuencia.
 
 Ningún número de esta guía predice tu sesión. No garantizamos resultados. +18. Si estás persiguiendo pérdidas, detente y [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés.
 
@@ -922,7 +922,7 @@ Ningún número de esta guía predice tu sesión. No garantizamos resultados. Si
 
 ## Fuentes
 
-Cálculo editorial del 20 nov 2026, con rueda europea de un cero y apuesta simple, sin la partage ni en prison. Los topes de mesa y los fondos del modelo son hipotéticos, no límites de una sala. La cuenta de las ruedas está también en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). La cuenta 1-2-4 del Paroli está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/) (revisado 8 nov 2026); las probabilidades p² y p³ de la sección 4 son las mismas fracciones 324/1.369 y 5.832/50.653. No hay fuentes externas en esta guía.
+Nuestro cálculo del 20 nov 2026, con rueda europea de un cero y apuesta simple, sin la partage ni en prison. Los topes de mesa y los fondos del modelo son hipotéticos, no límites de una sala. La cuenta de las ruedas está también en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). La cuenta 1-2-4 del Paroli está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/) (revisado 8 nov 2026); las probabilidades p² y p³ de la sección 4 son las mismas fracciones 324/1.369 y 5.832/50.653. No hay fuentes externas en esta guía.
 
 URL: https://www.planetaruleta.com/guias/progresiones-ruleta/
 
@@ -930,7 +930,7 @@ Guía · +18 · alfabetización
 
 # Martingala en la ruleta: por qué doblar después de perder no vence a la casa
 
-revisado 2 dic 2026. Cálculo editorial y supuestos de esta guía. Editor senior · Planeta Ruleta
+revisado 2 dic 2026. Nuestro cálculo y los supuestos de esta guía. Editor senior · Planeta Ruleta
 
 **Respuesta corta:** No como forma de ganarle a la casa. La martingala duplica la apuesta después de una pérdida y vuelve a 1 después de un acierto; en ruleta europea, con una apuesta simple que pierde completa con el cero, la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. Con un tope de mesa hipotético de 100 veces la mínima, siete pérdidas seguidas dejan −127 unidades, y el resultado esperado por ciclo es negativo.
 
@@ -938,11 +938,11 @@ Si buscas saber si doblar después de perder funciona, la pregunta es qué cambi
 
 ## 1. Qué es la martingala
 
-**definición del modelo.** En la martingala clásica, apuestas 1 unidad; si pierdes, duplicas; si ganas, vuelves a 1. Un ciclo termina cuando ganas una vez o cuando ya no puedes seguir duplicando. Una unidad es una medida abstracta de la cuenta, no una cantidad de dinero que te proponemos apostar.
+**Definición del modelo.** En la martingala clásica, apuestas 1 unidad; si pierdes, duplicas; si ganas, vuelves a 1. Un ciclo termina cuando ganas una vez o cuando ya no puedes seguir duplicando. Una unidad es una medida abstracta de la cuenta, no una cantidad de dinero que te proponemos apostar.
 
 El modelo de toda esta guía es el mismo que el del hub y el de [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/): rueda europea de un solo cero, 37 casillas (18 rojas, 18 negras y un cero); apuesta simple (rojo/negro, par/impar o 1–18/19–36) que paga 1 a 1; el cero hace perder toda esa apuesta, sin la partage ni en prison. Los giros son independientes: p = 18/37 de acertar y q = 19/37 de perder, en cada giro. El modelo no incluye bonos ni recompensas. Las reglas de las ruedas están en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
 
-**matemática de manual. Ejemplo hipotético, no dato de una sala.** Con un **tope de mesa hipotético de 100 veces la apuesta mínima**, las apuestas posibles del ciclo son 1, 2, 4, 8, 16, 32 y 64 (siete pasos; 128 ya superaría ese tope).
+**Matemática de manual. Ejemplo hipotético, no dato de una sala.** Con un **tope de mesa hipotético de 100 veces la apuesta mínima**, las apuestas posibles del ciclo son 1, 2, 4, 8, 16, 32 y 64 (siete pasos; 128 ya superaría ese tope).
 
 | Paso | Apuesta | Neto del ciclo si ganas en este paso | Acumulado si pierdes este paso |
 | --- | --- | --- | --- |
@@ -975,13 +975,13 @@ En ambos casos, un ciclo que sí se completa deja +1 unidad. En ambos, el result
 
 ## 4. Por qué la ventaja no se mueve
 
-**matemática de manual.** Con los supuestos de la sección 1, el resultado esperado de apostar 1 unidad es 1 × 18/37 − 1 × 19/37 = −1/37 ≈ **−2,70 %**. Una apuesta más grande no recibe una probabilidad mejor por venir después de una pérdida. Cualquier regla que solo elija el tamaño de la siguiente apuesta deja el resultado esperado de la sesión, dividido por lo apostado esperado, en −1/37.
+**Matemática de manual.** Con los supuestos de la sección 1, el resultado esperado de apostar 1 unidad es 1 × 18/37 − 1 × 19/37 = −1/37 ≈ **−2,70 %**. Una apuesta más grande no recibe una probabilidad mejor por venir después de una pérdida. Cualquier regla que solo elija el tamaño de la siguiente apuesta deja el resultado esperado de la sesión, dividido por lo apostado esperado, en −1/37.
 
 Se ve en las dos filas de la sección 3: en ambos casos, un cociente de −2,70 %, que es −1/37. Las cifras −0,2052 y 7,5938 (y −0,3056 y 11,3082) son el resultado esperado y lo apostado esperado por ciclo, redondeados a cuatro decimales; sin redondear, su cociente es exactamente −1/37. Duplicar no reinicia la rueda ni vuelve positiva la cuenta. El detalle de por qué una racha no cambia esa ventaja está en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
 
 ## 5. Variantes: gran martingala y anti-martingala
 
-**definición del modelo, sin una cuenta propia.** En una variante que a veces se llama gran martingala, después de cada pérdida se apuesta el doble más una unidad (1, 3, 7, 15…). Un acierto después de una o más pérdidas deja algo más que +1 (+2 si se gana la segunda apuesta, de 3; +4 si se gana la cuarta, de 15), pero la misma racha de pérdidas cuesta más que en la clásica (−4, −11 y −26 tras dos, tres y cuatro pérdidas, frente a −3, −7 y −15), y con un mismo tope hipotético caben menos pasos antes de que se corte el ciclo. No calculamos esa variante aquí: también elige solo el tamaño de la siguiente apuesta, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 % en ruleta europea, con las reglas del modelo.
+**Definición del modelo, sin una cuenta propia.** En una variante que a veces se llama gran martingala, después de cada pérdida se apuesta el doble más una unidad (1, 3, 7, 15…). Un acierto después de una o más pérdidas deja algo más que +1 (+2 si se gana la segunda apuesta, de 3; +4 si se gana la cuarta, de 15), pero la misma racha de pérdidas cuesta más que en la clásica (−4, −11 y −26 tras dos, tres y cuatro pérdidas, frente a −3, −7 y −15), y con un mismo tope hipotético caben menos pasos antes de que se corte el ciclo. No calculamos esa variante aquí: también elige solo el tamaño de la siguiente apuesta, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 % en ruleta europea, con las reglas del modelo.
 
 La anti-martingala sube después de un acierto, no después de una pérdida. La versión 1 → 2 → 4, con la cuenta de cada final, está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/). Otras progresiones que no duplican, como el d'Alembert y la secuencia de Fibonacci, se comparan en [progresiones en la ruleta](https://www.planetaruleta.com/guias/progresiones-ruleta/). Ninguna de ellas cambia la ventaja de 2,70 % por unidad apostada.
 
@@ -993,7 +993,7 @@ Tampoco se arregla el sistema por cambiar de paño. En una rueda americana de do
 
 ## 7. Antes de jugar con cualquier sistema
 
-**juego responsable.** No trates una secuencia como un plan para ganar dinero o recuperar pérdidas. Define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo; no lo amplíes por una racha ni por un ciclo incompleto. No perseguir un resultado también implica poder parar sin completar la secuencia.
+**Juego responsable.** No trates una secuencia como un plan para ganar dinero o recuperar pérdidas. Define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo; no lo amplíes por una racha ni por un ciclo incompleto. No perseguir un resultado también implica poder parar sin completar la secuencia.
 
 Ningún número de esta guía predice tu sesión. No garantizamos resultados. +18. Si estás persiguiendo pérdidas, detente y [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés.
 
@@ -1015,7 +1015,7 @@ Ningún número de esta guía predice tu sesión. No garantizamos resultados. Si
 
 ## Fuentes
 
-Cálculo editorial del 20 nov 2026, con rueda europea de un cero y apuesta simple, sin la partage ni en prison. Los topes de mesa y los fondos del modelo son hipotéticos, no límites de una sala. La cuenta de las ruedas está también en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). La anti-martingala 1-2-4 está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/) (revisado 8 nov 2026). No hay fuentes externas en esta guía.
+Nuestro cálculo del 20 nov 2026, con rueda europea de un cero y apuesta simple, sin la partage ni en prison. Los topes de mesa y los fondos del modelo son hipotéticos, no límites de una sala. La cuenta de las ruedas está también en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). La anti-martingala 1-2-4 está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/) (revisado 8 nov 2026). No hay fuentes externas en esta guía.
 
 URL: https://www.planetaruleta.com/guias/martingala-ruleta/
 
@@ -2288,7 +2288,7 @@ Esta guía no dice si apostar online es legal donde vives. Una licencia de Curaz
 
 [Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude)
 
-**Traducción editorial del extracto anterior (no oficial):**
+**Nuestra traducción del extracto anterior:**
 
 Las personas que se encuentren en […] Argentina, […] Brasil, […] Colombia, […] Cuba, […] México, […] Perú, […] o residan en esas jurisdicciones (las Jurisdicciones Prohibidas) no tienen permitido utilizar el Servicio.
 
@@ -2314,7 +2314,7 @@ Fuente de cita y traducción: términos de Stake.com, https://stake.com/policies
 
 **Regulador (IPLyC y resolución del 12 may 2026; revisado 8 nov 2026):** la **RESO-2026-668-GDEBA-IPLYCMGGP** autoriza a **DYNAMO TYCHE – HOTEL CASINO TANDIL SA – UT** a usar la marca Stake y a cambiar el dominio en la zona .bet.ar. La resolución identifica el dominio anterior easybet.bet.ar. La página de juego online del IPLyC incluye a Stake y una referencia a pba.stake.bet.ar. Cada fuente se conserva con la denominación empresarial que publica.
 
-**Alcance (términos PBA §3.3; revisado 8 nov 2026):** el texto limita el acceso con dinero real a cuando el usuario se encuentra físicamente dentro de la Provincia de Buenos Aires. Es un ámbito provincial, no una licencia nacional. Stake.com es otro contrato y su §14.3 incluye a Argentina entre las jurisdicciones desde donde no se permite usar su servicio.
+**Alcance (términos PBA §3.3; revisado 8 nov 2026):** el texto limita el acceso con dinero real a cuando el usuario se encuentra físicamente dentro de la Provincia de Buenos Aires. Nuestra lectura: es un ámbito provincial, no una licencia nacional. Stake.com es otro contrato y su §14.3 incluye a Argentina entre las jurisdicciones desde donde no se permite usar su servicio.
 
 **Condiciones leídas (términos PBA §6.3, §7.1 y §17; revisado 8 nov 2026):** todos los fondos depositados deben apostarse en su totalidad antes de ser elegibles para retiro; los retiros están sujetos a verificar identidad y titularidad del medio de pago. El acuerdo remite a la normativa de PBA y a sus tribunales competentes, sin perjuicio de las facultades del IPLyC.
 
@@ -2517,11 +2517,11 @@ Si buscas si Rainbet es confiable, esta guía no responde con un sí ni con un n
 
 ## 1. Qué publica Rainbet sobre sí misma (términos)
 
-**términos de Rainbet, leídos el 10 nov 2026.** El preámbulo identifica al titular y declara una licencia en Anjouan. Conservamos la grafía y los errores tipográficos del original en la cita en inglés.
+**Términos de Rainbet, leídos el 10 nov 2026.** El preámbulo identifica al titular y declara una licencia en Anjouan. Conservamos la grafía y los errores tipográficos del original en la cita en inglés.
 
 > The Service is owned by Rain Group Ltd, a limited liability company registered in Anjouan with company registration number 16077, with registered address atHamchako, Mustamudu, Antonomous Island of Anjouan Union of Comoros, licensed in Anjouan for the provision of online games of chance.
 
-**Traducción editorial (no oficial):** el Servicio es propiedad de Rain Group Ltd, una sociedad de responsabilidad limitada registrada en Anjouan con número de registro de empresa 16077, con domicilio en Hamchako, Mustamudu, isla autónoma de Anjouan, Unión de las Comoras, licenciada en Anjouan para la prestación de juegos de azar en línea.
+**Nuestra traducción, no el texto del operador:** el Servicio es propiedad de Rain Group Ltd, una sociedad de responsabilidad limitada registrada en Anjouan con número de registro de empresa 16077, con domicilio en Hamchako, Mustamudu, isla autónoma de Anjouan, Unión de las Comoras, licenciada en Anjouan para la prestación de juegos de azar en línea.
 
 Ese 16077 es, según el mismo párrafo, el número de registro de la empresa. No es el número de licencia.
 
@@ -2533,13 +2533,13 @@ La [ficha de Rainbet](https://www.planetaruleta.com/mesa/rainbet/) reúne la fil
 
 ### 2.1 El validador del sello
 
-**página de validación del sello de Anjouan, leída el 10 nov 2026.** Muestra "Rain Group Ltd", el sitio registrado rainbet.com, "Operating status: VALID" y "License No. ALSI-152406029-FI2, issued by the Offshore Finance Authority of the State of Anjouan". Arriba, la misma página muestra el aviso "This seal validation page has expired since it was generated on: Jun 11, 2025" y, en la línea siguiente, dice que ese mensaje puede deberse a un intento de validación desde una página cargada hace más de 20 minutos.
+**Página de validación del sello de Anjouan, leída el 10 nov 2026.** Muestra "Rain Group Ltd", el sitio registrado rainbet.com, "Operating status: VALID" y "License No. ALSI-152406029-FI2, issued by the Offshore Finance Authority of the State of Anjouan". Arriba, la misma página muestra el aviso "This seal validation page has expired since it was generated on: Jun 11, 2025" y, en la línea siguiente, dice que ese mensaje puede deberse a un intento de validación desde una página cargada hace más de 20 minutos.
 
 Citamos "VALID" solo junto con ese aviso de caducidad de la página de validación. **No leemos "VALID" como una confirmación nuestra de que la licencia está vigente**, ni el aviso de junio de 2025 como una prueba de que la licencia haya vencido. Son textos de esa página, no un veredicto nuestro. El vencimiento que aparece en la página de registro (apartado 2.2) es un dato distinto; no los mezclamos.
 
 ### 2.2 La página de registro
 
-**observación de una página de registro en anjouangaming.com, leída el 10 nov 2026.** En el registro embebido figura Rain Group Ltd, estado "valid", número ALSI-152406029-FI2, tipo b2c, emisión 14 jun 2024, vencimiento 13 jun 2027, dominio asociado rainbet.com. El estado se cita en minúsculas, tal como aparece ahí.
+**Observación de una página de registro en anjouangaming.com, leída el 10 nov 2026.** En el registro embebido figura Rain Group Ltd, estado "valid", número ALSI-152406029-FI2, tipo b2c, emisión 14 jun 2024, vencimiento 13 jun 2027, dominio asociado rainbet.com. El estado se cita en minúsculas, tal como aparece ahí.
 
 Pudimos comprobar que esa fila está publicada en esa página. Esta observación del registro no confirma la validez jurídica de la licencia: muestra lo que esa página publica, no un dictamen nuestro ni de una autoridad de tu país.
 
@@ -2549,7 +2549,7 @@ Aunque se confirmara su validez jurídica, una licencia de Anjouan no es una lic
 
 ## 3. Retiros y KYC según sus términos
 
-**términos de Rainbet, §8 y §20.1, leídos el 10 nov 2026.** Condiciones contractuales descritas, no una recomendación de apostar para desbloquear fondos ni un plazo que te podamos garantizar.
+**Términos de Rainbet, §8 y §20.1, leídos el 10 nov 2026.** Condiciones contractuales descritas, no una recomendación de apostar para desbloquear fondos ni un plazo que te podamos garantizar.
 
 - **§8.1.** El retiro mínimo por operación es de 15 USD (o el equivalente en otra moneda), salvo cierre de cuenta, en cuyo caso el texto permite retirar el saldo completo.
 - **§8.2.** No hay comisiones de retiro si se apuesta (rollover) el depósito al menos una vez. Si se opta por una de las promociones, el texto exige apostar el doble de esa cantidad habitual.
@@ -2558,13 +2558,13 @@ Aunque se confirmara su validez jurídica, una licencia de Anjouan no es una lic
 - **§8.7.** Todos los depósitos cripto quedan sujetos a un "1x wager lock".
 - **§20.1 (KYC).** Pueden pedir documentación para determinar identidad y ubicación en cualquier momento. Si la verificación de identidad no se completa en 72 horas, se reservan restringir el servicio, los pagos, los retiros y el acceso a fondos. El análisis puede tardar hasta 7 días hábiles. El texto lista, entre los documentos a cargar, una identificación oficial con foto, una selfie con ese documento y un extracto bancario o factura de servicios. Con estado "Temporarily Approved", el tope de depósito agregado es de 500 EUR y no se pueden completar retiros. El mismo apartado dice que no superar la verificación de identidad conlleva la confiscación de los fondos, y que no superar el proceso KYC o presentar documentos falsificados conlleva el cierre permanente de la cuenta y la pérdida de todos los fondos.
 
-**ayuda "How much time does it take for a withdrawal?", 25 may 2026, leída el 10 nov 2026.** El artículo dice: "Our team typically processes all transactions within 5–15 minutes. While certain withdrawals may occasionally undergo a standard security review, rest assured that these are handled promptly and will still be completed within moments." En cripto, añade que la confirmación en red puede tardar de 5 a 45 minutos, según la red y la comisión. **Ese "typically" no es un plazo garantizado:** el mismo pasaje admite revisiones de seguridad. La homepage repite la franja de 5 a 15 minutos; no la usamos como un compromiso más firme que el de la ayuda.
+**Ayuda "How much time does it take for a withdrawal?", 25 may 2026, leída el 10 nov 2026.** El artículo dice: "Our team typically processes all transactions within 5–15 minutes. While certain withdrawals may occasionally undergo a standard security review, rest assured that these are handled promptly and will still be completed within moments." En cripto, añade que la confirmación en red puede tardar de 5 a 45 minutos, según la red y la comisión. **Ese "typically" no es un plazo garantizado:** el mismo pasaje admite revisiones de seguridad. La homepage repite la franja de 5 a 15 minutos; no la usamos como un compromiso más firme que el de la ayuda.
 
 Si un retiro queda parado, el detalle de estados y de rollover está en [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/) y en [antes de retirar: rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
 
 ## 4. Sitios oficiales y copias
 
-**pie de la página de inicio de Rainbet, leído el 10 nov 2026.** El pie incluye un enlace "Official Sites" que lleva a una lista de direcciones oficiales. **No reproducimos esa lista ni enlazamos esa página.** El modo de usarla es partir de un favorito que hayas guardado tú y comprobar que la dirección en la que estás figura en esa lista.
+**Pie de la página de inicio de Rainbet, leído el 10 nov 2026.** El pie incluye un enlace "Official Sites" que lleva a una lista de direcciones oficiales. **No reproducimos esa lista ni enlazamos esa página.** El modo de usarla es partir de un favorito que hayas guardado tú y comprobar que la dirección en la que estás figura en esa lista.
 
 Un final distinto o una palabra de más no basta, por sí solo, para probar que una dirección es una copia. El patrón y cómo revisarlo están en [depositar para retirar: bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/). El 1 nov 2026 publicamos una señal sobre [las dos copias falsas del 1 nov](https://www.planetaruleta.com/senales/#copias-falsas-rainbet-2026-11-01). Esta guía no vuelve a afirmar ni nombra aquí ningún dominio de esas copias.
 
@@ -2574,7 +2574,7 @@ No citamos índices, notas ni recuentos de reseñas de sitios de opiniones ni de
 
 ## 6. Antes de depositar
 
-**juego responsable.** Esta guía no te dice que abras una cuenta ni que evites una sala. Si decides jugar, define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo. No persigas un retiro ni una pérdida con otro depósito.
+**Juego responsable.** Esta guía no te dice que abras una cuenta ni que evites una sala. Si decides jugar, define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo. No persigas un retiro ni una pérdida con otro depósito.
 
 Esta guía no califica a ninguna sala: junta lo que se puede revisar y lo que no, con fecha. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
 
@@ -2624,7 +2624,7 @@ URL: https://www.planetaruleta.com/retiros/
 
 Nunca pagues ni deposites para desbloquear un retiro que te prometieron por mensaje. Entra a tu sala solo desde un favorito que guardaste tú, y revisa el dominio letra por letra. Si ya pagaste, no pagues más. Guarda capturas y comprobantes. Solo para mayores de 18.
 
-Señal del 1 nov 2026 (Editorial · Comunidad, confianza media en uno de los dos dominios): dos copias falsas con el nombre "rainbet". No publicamos las direcciones ni decimos quién está detrás. Fuentes: PhishDestroy, Scam Detective, VirusTotal y urlscan (30 oct 2026), y Telegram, post n.º 37.
+Señal del 1 nov 2026 (confianza media en uno de los dos dominios): dos copias falsas con el nombre "rainbet". No publicamos las direcciones ni decimos quién está detrás. Fuentes: PhishDestroy, Scam Detective, VirusTotal y urlscan (30 oct 2026), y Telegram, post n.º 37.
 
 Guía publicada: [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/), revisada el 30 oct 2026.
 
