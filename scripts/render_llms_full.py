@@ -85,7 +85,7 @@ URL: https://www.planetaruleta.com/retiros/
 
 Nunca pagues ni deposites para desbloquear un retiro que te prometieron por mensaje. Entra a tu sala solo desde un favorito que guardaste tú, y revisa el dominio letra por letra. Si ya pagaste, no pagues más. Guarda capturas y comprobantes. Solo para mayores de 18.
 
-Señal del 1 nov 2026 (Editorial · Comunidad, confianza media en uno de los dos dominios): dos copias falsas con el nombre "rainbet". No publicamos las direcciones ni decimos quién está detrás. Fuentes: PhishDestroy, Scam Detective, VirusTotal y urlscan (30 oct 2026), y Telegram, post n.º 37.
+Señal del 1 nov 2026 (confianza media en uno de los dos dominios): dos copias falsas con el nombre "rainbet". No publicamos las direcciones ni decimos quién está detrás. Fuentes: PhishDestroy, Scam Detective, VirusTotal y urlscan (30 oct 2026), y Telegram, post n.º 37.
 
 Guía publicada: [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/), revisada el 30 oct 2026.
 
@@ -430,7 +430,7 @@ def render() -> str:
         "antes de retirar hay que apostar 1x el depósito. Puede pedir documento oficial de identidad, y en cualquier caso antes del primer retiro (ayuda de coin-mixing, 28 jul 2026; términos §5.2 y §5.5, 8 oct 2026)",
         "y Cloudbet puede reducir ese requisito a su criterio",
         "términos §5.3, 25 nov 2026; ayuda, 30 oct 2026",
-        'Señal del 1 nov 2026 (Editorial · Comunidad, confianza media en uno de los dos dominios): dos copias falsas con el nombre "rainbet".',
+        'Señal del 1 nov 2026 (confianza media en uno de los dos dominios): dos copias falsas con el nombre "rainbet".',
         "Por ahora esta página cubre Colombia: lo que dice la ley, lo que dice el casino y lo que todavía no sabemos.",
         "## Retiros y KYC",
         "# Retiros en casinos cripto",
