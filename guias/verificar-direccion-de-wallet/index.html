@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<script>
+(function () {
+  var t = null;
+  try {
+    var q = new URLSearchParams(location.search).get("tono");
+    if (q === "claro" || q === "oscuro") t = q;
+    else t = localStorage.getItem("pr-tono-v5");
+  } catch (e) {}
+  if (t !== "oscuro" && t !== "claro") t = "claro";
+  document.documentElement.setAttribute("data-tone", t);
+})();
+</script>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Cómo verificar una dirección de wallet | Planeta Ruleta</title>
+  <meta name="description" content="Cómo comprobar una dirección antes de enviar: principio, medio y final, el portapapeles, una prueba en la misma red, y por qué no vale una dirección de chat. +18." />
+  <link rel="canonical" href="https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/" />
+  <link rel="icon" href="/favicon.svg?v=saturn" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico?v=saturn" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=saturn" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=saturn" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=saturn" />
+  <meta property="og:title" content="Cómo verificar una dirección de wallet | Planeta Ruleta" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/" />
+  <meta property="og:description" content="Cómo comprobar una dirección antes de enviar: principio, medio y final, el portapapeles, una prueba en la misma red, y por qué no vale una dirección de chat. +18." />
+  <meta property="og:image" content="https://www.planetaruleta.com/assets/og-saturn.jpg" />
+  <meta property="og:locale" content="es_LA" />
+  <meta property="og:site_name" content="Planeta Ruleta" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cómo verificar una dirección de wallet | Planeta Ruleta" />
+  <meta name="twitter:description" content="Cómo comprobar una dirección antes de enviar: principio, medio y final, el portapapeles, una prueba en la misma red, y por qué no vale una dirección de chat. +18." />
+  <meta name="twitter:image" content="https://www.planetaruleta.com/assets/og-saturn.jpg" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.planetaruleta.com/#organization",
+      "name": "Planeta Ruleta",
+      "url": "https://www.planetaruleta.com/",
+      "logo": "https://www.planetaruleta.com/logo-saturn.png",
+      "email": "planetaruleta@protonmail.com",
+      "description": "Comunidad e inteligencia de casinos, en español. El día a día está en Telegram. No somos un casino.",
+      "sameAs": [
+        "https://t.me/planetaruleta"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "consultas",
+        "email": "planetaruleta@protonmail.com",
+        "url": "https://t.me/planetaruleta",
+        "availableLanguage": "es"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/#webpage",
+      "url": "https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/",
+      "name": "Cómo verificar una dirección de wallet | Planeta Ruleta",
+      "description": "Cómo comprobar una dirección antes de enviar: principio, medio y final, el portapapeles, una prueba en la misma red, y por qué no vale una dirección de chat. +18.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://www.planetaruleta.com/#website",
+        "name": "Planeta Ruleta",
+        "url": "https://www.planetaruleta.com/"
+      },
+      "about": {
+        "@id": "https://www.planetaruleta.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.planetaruleta.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/#article"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/#article",
+      "headline": "Cómo verificar una dirección de wallet antes de enviar",
+      "description": "Cómo comprobar una dirección antes de enviar: principio, medio y final, el portapapeles, una prueba en la misma red, y por qué no vale una dirección de chat. +18.",
+      "inLanguage": "es",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "image": "https://www.planetaruleta.com/logo-saturn.png",
+      "author": {
+        "@id": "https://www.planetaruleta.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.planetaruleta.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/#webpage"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.planetaruleta.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guías",
+          "item": "https://www.planetaruleta.com/guias/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Verificar una dirección",
+          "item": "https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/#faq",
+      "url": "https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://www.planetaruleta.com/#website"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Basta con mirar el principio y el final?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sirve como revisión rápida, y no alcanza si el historial está envenenado. MetaMask describe el caso: te llega un envío mínimo desde una dirección que copia el principio y el final y cambia el medio. Compara también el medio, o usa una dirección que guardaste tú."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué hago si pegué y la dirección cambió?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No confirmes. Borra el campo, copia de nuevo desde la pantalla de recibir o desde el cajero que abriste tú, y compara. Si el texto copiado no coincide con el original, MetaMask recomienda revisar el dispositivo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Una transferencia de prueba alcanza?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solo si sale por la misma red, hacia la misma dirección, y la ves acreditada antes de enviar el resto. Una prueba por otra red no demuestra nada. No la hagas hacia una dirección que te llegó por chat."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="preload" href="/assets/fonts/ibarra-real-nova-500-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/ibarra-real-nova-700-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/css/fonts.css" />
+  <script src="/js/config.js"></script>
+  <script src="/js/canal-cta.js"></script>
+  <script src="/js/analytics.min.js"></script>
+  <link rel="stylesheet" href="/css/brand.css" />
+  <style>
+    :root {
+      --bg: #0B1520;
+      --bg2: #121E2C;
+      --card: #1A2A3C;
+      --cream: #DDD9CE;
+      --cream-dim: #8E9AAB;
+      --copper: #B66F4A;
+      --copper-2: #C47D56;
+      --ink: #0B1520;
+      --line: #2A3A4E;
+      --dim: #8E9AAB;
+      --word: #fff;
+      --serif: "Ibarra Real Nova", Georgia, "Times New Roman", serif;
+      --sans: "Schibsted Grotesk", system-ui, sans-serif;
+      --wide: 1120px;
+      --pad: clamp(1.1rem, 3.2vw, 2.6rem);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      min-height: 100dvh;
+      background: var(--bg);
+      color: var(--cream);
+      font-family: "Schibsted Grotesk", system-ui, sans-serif;
+      font-weight: 500;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: "";
+      pointer-events: none;
+      position: fixed;
+      inset: 0;
+      opacity: .055;
+      z-index: 0;
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    }
+    a {
+      color: var(--copper);
+      text-decoration-line: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.18em;
+    }
+    a:hover,
+    a:focus-visible {
+      color: var(--copper-2);
+      text-decoration-thickness: 2px;
+    }
+    a:focus-visible { outline: 2px solid var(--copper); outline-offset: 3px; }
+    :target { scroll-margin-top: 5.5rem; }
+    .skip {
+      position: absolute;
+      left: var(--pad);
+      top: -4rem;
+      z-index: 40;
+      background: var(--cream);
+      color: var(--ink);
+      padding: .4rem .7rem;
+      text-decoration: none;
+    }
+    .skip:hover,
+    .skip:focus,
+    .skip:focus-visible {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .skip:focus,
+    .skip:focus-visible { top: .6rem; }
+
+    .mast {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: color-mix(in srgb, var(--bg) 92%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .mast-inner {
+      width: min(var(--wide), calc(100% - 2 * var(--pad)));
+      margin-inline: auto;
+      min-height: 3.15rem;
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: .45rem .9rem;
+      padding: max(.45rem, env(safe-area-inset-top)) 0 .45rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      color: var(--word);
+      text-decoration: none;
+      margin-right: .35rem;
+    }
+    .brand-name {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(1.2rem, 2.4vw, 1.55rem);
+      letter-spacing: -.015em;
+      line-height: 1;
+      color: var(--word);
+    }
+    .mast nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: .2rem .75rem;
+    }
+    .mast nav a {
+      color: var(--dim);
+      text-decoration: none;
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .02em;
+    }
+    .mast nav a:hover,
+    .mast nav a[aria-current="page"] { color: var(--cream); }
+    .mast-end {
+      display: flex;
+      align-items: center;
+      margin: 0;
+    }
+    .mast-tg {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--cream);
+      color: var(--ink);
+      text-decoration: none;
+      font-family: var(--sans);
+      font-weight: 700;
+      font-size: .78rem;
+      line-height: 1;
+      padding: .48rem .72rem;
+      border-radius: 4px;
+      border: 1px solid var(--ink);
+      white-space: nowrap;
+    }
+    .mast-tg:hover, .mast-tg:focus-visible { color: var(--ink); background: #fff; }
+
+    .article {
+      position: relative;
+      z-index: 1;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px 16px 48px;
+    }
+    h1 {
+      font-family: "Ibarra Real Nova", Georgia, serif;
+      font-weight: 700;
+      font-size: clamp(1.65rem, 5.4vw, 2.2rem);
+      letter-spacing: -.01em;
+      line-height: 1.18;
+      text-wrap: balance;
+      margin-bottom: .85rem;
+    }
+    .kicker {
+      display: block;
+      margin-bottom: .7rem;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--copper);
+    }
+    .lead {
+      font-family: "Ibarra Real Nova", Georgia, serif;
+      font-size: clamp(1.05rem, 3.8vw, 1.18rem);
+      line-height: 1.45;
+      color: var(--cream);
+      margin-bottom: 1.6rem;
+      padding-bottom: 1.35rem;
+      border-bottom: 1px solid color-mix(in srgb, var(--cream) 10%, transparent);
+    }
+    h2 {
+      font-family: "Ibarra Real Nova", Georgia, serif;
+      font-weight: 700;
+      font-size: clamp(1.2rem, 4.2vw, 1.4rem);
+      margin: 2rem 0 .75rem;
+      color: var(--cream);
+      line-height: 1.25;
+      text-wrap: balance;
+    }
+    p { margin-bottom: .9rem; color: var(--cream); font-size: clamp(.95rem, 3.2vw, 1.02rem); }
+    ul, ol {
+      margin: 0 0 1.1rem 1.15rem;
+      color: var(--cream);
+      font-size: clamp(.95rem, 3.2vw, 1.02rem);
+    }
+    li { margin-bottom: .5rem; }
+    li strong { color: var(--cream); }
+    .checklist { list-style: none; margin-left: 0; padding-left: 0; }
+    .checklist li {
+      position: relative;
+      padding-left: 1.4rem;
+    }
+    .checklist li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: .42rem;
+      width: .62rem;
+      height: .62rem;
+      border: 1.5px solid var(--copper);
+      border-radius: 2px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: .4rem 0 1.2rem;
+      border-radius: 12px;
+      border: 1px solid color-mix(in srgb, var(--cream) 12%, transparent);
+      background: var(--card);
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: .88rem;
+      min-width: 36rem;
+    }
+    caption {
+      caption-side: bottom;
+      text-align: left;
+      padding: .75rem 1rem .85rem;
+      color: var(--cream-dim);
+      font-size: .8rem;
+    }
+    th, td {
+      text-align: left;
+      padding: .85rem 1rem;
+      vertical-align: top;
+      border-bottom: 1px solid color-mix(in srgb, var(--cream) 10%, transparent);
+    }
+    th {
+      background: var(--bg2);
+      color: var(--copper-label);
+      font-weight: 700;
+      font-size: .72rem;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    tr:last-child td { border-bottom: none; }
+    td { color: var(--cream-dim); }
+    td:first-child { color: var(--cream); font-weight: 700; }
+
+    .reviewed {
+      margin: -0.15rem 0 1.15rem;
+      color: var(--cream-dim);
+      font-size: .82rem;
+    }
+
+    .article h3 {
+      font-family: "Ibarra Real Nova", Georgia, serif;
+      font-weight: 700;
+      font-size: clamp(1.02rem, 3.6vw, 1.12rem);
+      margin: 1.2rem 0 .4rem;
+      color: var(--cream);
+      line-height: 1.3;
+    }
+
+    .more {
+      margin-top: .35rem;
+      font-size: .95rem;
+      color: var(--cream-dim);
+    }
+    .more a { font-weight: 700; }
+
+    .site-footer {
+      position: relative;
+      z-index: 1;
+      border-top: 1px solid color-mix(in srgb, var(--cream) 10%, transparent);
+      padding: 1.25rem 16px max(1.5rem, env(safe-area-inset-bottom));
+      text-align: center;
+      font-size: .72rem;
+      letter-spacing: .03em;
+      color: var(--cream-dim);
+      line-height: 1.6;
+    }
+    .site-footer a { color: var(--cream-dim); }
+    .site-footer a:hover { color: var(--copper-2); }
+
+    .guide-list {
+      display: flex;
+      flex-direction: column;
+      gap: .75rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .guide-card {
+      background: var(--card);
+      border: 1px solid color-mix(in srgb, var(--cream) 10%, transparent);
+      border-radius: 12px;
+      padding: 1rem 1.1rem 1.05rem;
+    }
+    .guide-card h2 {
+      margin: 0 0 .35rem;
+      font-size: clamp(1.12rem, 3.8vw, 1.28rem);
+    }
+    .guide-card p {
+      margin: 0;
+      color: var(--cream-dim);
+      font-size: .95rem;
+    }
+
+    @media (min-width: 720px) {
+      .article { padding: 40px 24px 64px; }
+    }
+    @media (min-width: 780px) {
+      .mast-inner { display: flex; flex-wrap: wrap; }
+      .mast nav { margin-left: auto; justify-content: flex-end; }
+    }
+    @media (max-width: 779px) {
+      :root { --pad: 1.2rem; }
+      .mast-inner {
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        column-gap: .65rem;
+        row-gap: .7rem;
+        padding-top: .7rem;
+        padding-bottom: .6rem;
+      }
+      .brand { grid-column: 1; grid-row: 1; min-width: 0; margin-right: 0; }
+      .brand-name { font-size: 1.18rem; }
+      .mast-end { grid-column: 2; grid-row: 1; justify-self: end; }
+      .mast-tg { font-size: .72rem; padding: .5rem .62rem; }
+      .mast nav {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        justify-content: flex-start;
+        gap: .4rem .85rem;
+        padding-bottom: .1rem;
+      }
+      .mast nav a { font-size: .8rem; }
+    }
+    @media (prefers-reduced-transparency: reduce) {
+      .mast { backdrop-filter: none; background: var(--bg); }
+    }
+
+
+    code { overflow-wrap: anywhere; word-break: break-word; font-size: .92em; }
+    html body .article .table-wrap.t3wrap { overflow-x: visible; }
+    html body .article table.t3 { min-width: 0 !important; width: 100%; }
+    @media (max-width: 719px) {
+      html body .article table.t3,
+      html body .article table.t3 tbody,
+      html body .article table.t3 tr,
+      html body .article table.t3 td { display: block; width: 100%; }
+      html body .article table.t3 thead { display: none; }
+      html body .article table.t3 tr { border-bottom: 1px solid var(--line); padding: .7rem 0; }
+      html body .article table.t3 td { border: 0; padding: .3rem 0; }
+      html body .article table.t3 td[data-label]::before {
+        content: attr(data-label);
+        display: block;
+        font-size: .68rem;
+        letter-spacing: .06em;
+        text-transform: uppercase;
+        font-weight: 700;
+        margin-bottom: .15rem;
+      }
+    }
+  </style>
+
+<meta name="theme-color" content="#D5E9DE" />
+<link rel="preload" href="/assets/fonts/Gambarino-Regular.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/Switzer-Variable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/css/fonts-v5.css" />
+<link rel="stylesheet" href="/css/v5.css" />
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="mast pr-mast">
+  <div class="pr-top wrap">
+    <a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="36" height="26" /><span class="brand-name">Planeta Ruleta</span></a>
+    <nav aria-label="Principal">
+        <a href="/mesa/">Casinos</a>
+        <a href="/retiros/">Retiros</a>
+        <a href="/seguridad/">Seguridad</a>
+        <a href="/senales/">Actualidad</a>
+        <a href="/guias/" aria-current="page">Guías</a>
+        <a href="/guias/slots/">Slots</a>
+        <a href="/calculadoras/">Calculadoras</a>
+      </nav>
+    <div class="pr-right">
+      <button class="tone" type="button" aria-label="Cambiar tono: oscuro o claro"><span class="lbl o" data-t="oscuro">Oscuro</span><span class="sw" aria-hidden="true"></span><span class="lbl o" data-t="claro">Claro</span></button>
+      <a class="mast-tg pr-join" href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Súmate al canal</a>
+    </div>
+  </div>
+  <div class="pr-masthead wrap">
+    <p class="wordmark home" aria-hidden="true">Planeta Ruleta</p>
+    <div class="dateline"><span>Guías, <time datetime="2026-12-17">17 de diciembre de 2026</time></span><p class="motto">El mundo de los casinos, sin rodeos</p><span>En español, para Latinoamérica</span></div>
+  </div>
+</header>
+
+  <main id="contenido" class="article">
+<p class="kicker">Guía · +18 · alfabetización</p>
+<h1>Cómo verificar una dirección de wallet antes de enviar</h1>
+<p class="fecha" data-reviewed><time datetime="2026-12-17">Revisado el 17 dic 2026</time></p>
+<p class="lead">Verificas una dirección comparando el texto completo en la pantalla que vas a firmar con el texto de un lugar que abriste tú. Sirve la pantalla de recibir de tu propia wallet, o el cajero de la sala después de entrar desde un favorito. No sirve una dirección que llegó por chat, Telegram, WhatsApp, correo o un supuesto soporte. Una dirección distinta, aunque se parezca, manda los fondos a otra cuenta, y la red no los devuelve.</p>
+<p>Publicado el 17 dic 2026. Esto es una revisión antes de firmar, no un motivo para enviar. Planeta Ruleta no custodia direcciones y no recupera envíos. Una sala offshore no queda autorizada en tu país porque te muestre un código QR.</p>
+<ol>
+<li>Copia la dirección desde la pantalla de recibir o desde el cajero que abriste tú.</li>
+<li>Después de pegar, compara otra vez en la pantalla de confirmar. Principio, medio y final.</li>
+<li>Si el texto cambió entre la copia y el pegado, no confirmes.</li>
+<li>Si el monto importa, manda primero una cantidad pequeña por la misma red y espera a verla en el destino.</li>
+</ol>
+<p class="more">La red equivocada es otro fallo, aunque la dirección "se vea bien": <a href="/guias/txid-y-red-equivocada/">TXID y red equivocada</a> y <a href="/guias/usdt-trc20-vs-erc20/">TRC-20 y ERC-20</a>. Si alguien te pide pagar para liberar un retiro, <a href="/guias/pagar-para-retirar-bono-falso/">no es un bono</a>. El hub es <a href="/retiros/">retiros y pagos</a>.</p>
+<h2>De dónde sale una dirección que sí puedes usar</h2>
+<ul>
+<li><strong>Tu wallet, pantalla de recibir.</strong> Esa es tu dirección en esa red. Tron y Ethereum no comparten dirección. Si la sala te pide TRC-20, la dirección que copias es la de Tron, la que empieza por T.</li>
+<li><strong>El cajero, después de entrar tú.</strong> La dirección de depósito de una sala es la que muestra el cajero de esa sesión, con el nombre de la red al lado. No es un mensaje que te reenvían.</li>
+<li><strong>Una libreta que guardaste tú</strong> dentro de la wallet, después de haber comprobado la dirección una vez. MetaMask, en su ayuda sobre envenenamiento de direcciones (leída el 17 dic 2026), recomienda no copiar direcciones del historial y guardar en contactos las que ya verificaste.</li>
+</ul>
+<h2>Principio, final y el medio</h2>
+<p>Las direcciones son largas y casi nadie las memoriza. Por eso se miran el principio y el final. Esa revisión rápida sirve, y no alcanza sola. La ayuda de MetaMask describe el envenenamiento así: alguien te manda una transacción mínima, a veces de cero tokens, desde una dirección que copia el principio y el final de una tuya o de un contacto, y cambia el medio. La próxima vez que copias "la de siempre" desde el historial, puedes copiar la del atacante.</p>
+<p>Qué hacer en la pantalla de confirmar:</p>
+<ul>
+<li>Mira los primeros caracteres y los últimos.</li>
+<li>Mira también un tramo del medio, no solo las puntas.</li>
+<li>Si la wallet acorta la dirección con puntos suspensivos, ábrela completa antes de firmar.</li>
+<li>Compara contra la fuente original, no contra el historial reciente.</li>
+</ul>
+<p>MetaMask dice que, al enviar, compara el destino con tu historial y muestra un aviso que frena el envío si el parecido es alto (por ejemplo, coinciden los primeros cuatro y los últimos cuatro y el medio no). Ese aviso es de esa wallet. Otras no lo tienen. El aviso no reemplaza la comparación.</p>
+<h2>El portapapeles puede cambiar lo que copiaste</h2>
+<p>La ayuda de MetaMask sobre clipboard hacking, leída el 17 dic 2026, describe un programa que vigila lo que copias. Si reconoce una dirección, la sustituye por otra. Pegas, confirmas, y el envío sale hacia la dirección que puso el programa. La red lo confirma igual: el fallo fue la dirección, no la comisión.</p>
+<p>Su prueba corta: copia la dirección, pégala en el bloc de notas del dispositivo y compárala con la original. Si no coinciden, no firmes y revisa el dispositivo. La misma página advierte que un programa más fino puede quedarse quieto en el bloc de notas y cambiar la dirección solo cuando la pegas en una wallet. Por eso la comparación que importa es la de la pantalla de confirmar, carácter por carácter en las tres zonas, no solo la del bloc de notas.</p>
+<h2>La prueba pequeña</h2>
+<p>Si el monto es grande para ti, envía primero una cantidad que puedas perder. La prueba solo cuenta si se cumplen las tres cosas:</p>
+<ul>
+<li>Sale por la misma red que vas a usar después.</li>
+<li>Va a la misma dirección, la que ya comparaste.</li>
+<li>La ves acreditada en el destino antes de mandar el resto.</li>
+</ul>
+<p>Una prueba por otra red no demuestra nada. Una prueba hacia una dirección que te mandaron por chat demuestra, como mucho, que esa dirección recibe fondos: no demuestra que sea la tuya ni la de la sala. No hagas la prueba con dinero que necesitas, y no la repitas "para empujar" un envío que ya salió mal.</p>
+<h2>Lo que no es una verificación</h2>
+<ul>
+<li>Que alguien en Telegram, WhatsApp o el chat de la sala te dicte o te pegue una dirección. La dirección de depósito que vale es la que muestra el cajero de tu sesión, no la que llega por mensaje.</li>
+<li>Un código QR de una captura o de un PDF que te reenviaron.</li>
+<li>El nombre USDT al lado de la dirección. El nombre no dice la red ni el dueño.</li>
+<li>Un TXID confirmado. Confirma que la red entregó a la dirección que iba en la transacción. No confirma que esa dirección fuera la tuya. Cómo leer el TXID está en <a href="/guias/txid-y-red-equivocada/">la guía de TXID</a>.</li>
+</ul>
+<h2 id="fuentes">Fuentes</h2>
+<p>Leídas el 17 dic 2026.</p>
+<ul>
+<li><a href="https://support.metamask.io/stay-safe/protect-yourself/wallet-and-hardware/clipboard-hacking/" target="_blank" rel="noopener">MetaMask, clipboard hacking</a>. Sustitución de la dirección copiada, la prueba del bloc de notas y el límite de esa prueba.</li>
+<li><a href="https://support.metamask.io/stay-safe/protect-yourself/wallet-and-hardware/address-poisoning-scams/" target="_blank" rel="noopener">MetaMask, address poisoning</a>. Direcciones que copian el principio y el final, y el aviso antes de firmar.</li>
+</ul>
+<p>Fichas de la mesa, por si la dirección que comparas es la de un cajero y quieres la página de esa sala, no un mensaje: <a href="/mesa/rainbet/">Rainbet</a>, <a href="/mesa/shuffle/">Shuffle</a>, <a href="/mesa/stake/">Stake</a>, <a href="/mesa/cloudbet/">Cloudbet</a>, <a href="/mesa/roobet/">Roobet</a> y <a href="/mesa/duelbits/">Duelbits</a>. Entra desde un favorito. El mapa de clones está en <a href="/seguridad/">seguridad</a>.</p>
+<h2 id="preguntas">Preguntas frecuentes</h2>
+<h3>¿Basta con mirar el principio y el final?</h3>
+<p>Sirve como revisión rápida, y no alcanza si el historial está envenenado. MetaMask describe el caso: te llega un envío mínimo desde una dirección que copia el principio y el final y cambia el medio. Compara también el medio, o usa una dirección que guardaste tú.</p>
+<h3>¿Qué hago si pegué y la dirección cambió?</h3>
+<p>No confirmes. Borra el campo, copia de nuevo desde la pantalla de recibir o desde el cajero que abriste tú, y compara. Si el texto copiado no coincide con el original, MetaMask recomienda revisar el dispositivo.</p>
+<h3>¿Una transferencia de prueba alcanza?</h3>
+<p>Solo si sale por la misma red, hacia la misma dirección, y la ves acreditada antes de enviar el resto. Una prueba por otra red no demuestra nada. No la hagas hacia una dirección que te llegó por chat.</p>
+<p>Nadie con un enlace de Telegram te debe una dirección de depósito. Si el juego se te va de las manos, <a href="/juego-responsable/">busca ayuda de juego responsable</a>. +18.</p>
+<aside class="canal-cta" aria-labelledby="canal-cta-dir">
+<p class="canal-kicker">Canal · +18</p>
+<p class="canal-title" id="canal-cta-dir">El dato queda en la página. El aviso, en el canal.</p>
+<p>Cuando hay una alerta con fuente, sale en Telegram. Esta invitación no es un enlace de afiliado y no abre un depósito.</p>
+<p class="canal-cta-action"><a href="https://t.me/planetaruleta" data-site-cta-tg target="_blank" rel="noopener" data-cta="telegram" data-cta-location="guia-canal">Súmate al canal</a></p>
+</aside>
+  </main>
+
+
+  <footer class="site-footer">
+    <a href="/mesa/">Casinos</a> ·
+    <a href="/como-funciona/">Cómo funciona</a> ·
+    <a href="/sobre/">Sobre</a> ·
+    <a href="/guias/">Guías</a> ·
+    <a href="/guias/slots/">Slots</a> ·
+    <a href="/guias/gates-of-olympus/">Gates of Olympus</a> ·
+    <a href="/guias/sweet-bonanza/">Sweet Bonanza</a> ·
+    <a href="/guias/jokers-jewels/">Joker's Jewels</a> ·
+    <a href="/faq/">FAQ</a> ·
+    <a href="/juego-responsable/">Juego responsable</a> ·
+    <a href="/privacidad/">Privacidad</a> ·
+    <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a><br />
+    +18 · no somos un casino · <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a> · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
+    Planeta Ruleta © <span data-year></span>
+  </footer>
+  <script>
+    (() => {
+      const year = new Date().getFullYear();
+      document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = String(year); });
+    })();
+  </script>
+<script src="/js/tone.js" defer></script>
+</body>
+</html>
+

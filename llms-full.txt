@@ -112,6 +112,23 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 
   Qué dice la ley de Colombia, qué dice Rainbet y qué todavía no sabemos. Primero la ley, sin botón para jugar.
 
+## Cripto y pagos
+
+4 guías. El mapa de retiros está en [retiros](https://www.planetaruleta.com/retiros/).
+
+- **[USDT en TRC-20 y en ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/)**
+
+  Dos redes para el mismo nombre. El contrato que publica Tether en cada una, y por qué un envío no cruza de cadena.
+- **[Cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/)**
+
+  Cómo se lee la comisión en la wallet y en el cajero. Sin una tarifa fija vigente.
+- **[Cómo verificar una dirección de wallet](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/)**
+
+  Principio, medio y final, el portapapeles, una prueba en la misma red, y por qué no vale una dirección de chat.
+- **[Depósito cripto o compra con tarjeta](https://www.planetaruleta.com/guias/deposito-cripto-o-tarjeta/)**
+
+  Enviar cripto que ya tienes no es comprar cripto con tarjeta en el cajero. La comisión la pone el procesador, en su pantalla.
+
 Versión corta en el [FAQ de alfabetización](https://www.planetaruleta.com/faq/#alfabetizacion). Fichas en [casinos cripto](https://www.planetaruleta.com/mesa/). Los cambios recientes de cada casino, con fecha, están en [Actualidad](https://www.planetaruleta.com/senales/).
 
 URL: https://www.planetaruleta.com/guias/
@@ -439,7 +456,7 @@ Para un bankroll de juego, la ventaja buscada es **separar** el resultado del sl
 Stablecoin ≠ riesgo cero:
 
 - Riesgo de emisor / reservas.
-- Riesgo de red y de elegir mal la red (TRC20 vs ERC20 vs otras): fees y compatibilidad con el cajero.
+- Riesgo de red y de elegir mal la red (TRC20 vs ERC20 vs otras): fees y compatibilidad con el cajero. La comparación está en [USDT en TRC-20 y en ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/), y la comisión en [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/).
 - Riesgo del propio casino (custodia, límites, T&C de retiro).
 
 El FAQ ya cubre el [cajero](https://www.planetaruleta.com/faq/#cajero) y el tema Sin KYC; aquí no los reabrimos. Si una sala publica umbrales o fees, están en el T&C de ese cajero.
@@ -481,7 +498,7 @@ Cualquier activo:
 
 ## Errores típicos
 
-1. Mandar USDT por la red equivocada puede dejar los fondos en limbo o en un recovery lento, según el cajero.
+1. Mandar USDT por la red equivocada puede dejar los fondos en limbo o en un recovery lento, según el cajero. Antes de firmar, [verifica la dirección](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/).
 2. Usar BTC porque es lo mismo y después no entender por qué el bankroll cambió sin jugar.
 3. Tratar stablecoin como sin riesgo e ignorar emisor, red y casa.
 4. Pedir un % de [cashback](https://www.planetaruleta.com/guias/cashback-rakeback-lossback/) o de WR en BTC sin mirar en qué moneda calcula el casino.
@@ -490,7 +507,7 @@ Cualquier activo:
 
 Dudas de lectura de cajero / activos (sin "juega aquí", sin links de referido): [www.planetaruleta.com](https://www.planetaruleta.com/) · [TG @planetaruleta](https://t.me/planetaruleta). +18. Alfabetización operativa, no asesoría financiera.
 
-Versión corta en el [FAQ: USDT o BTC para el bankroll](https://www.planetaruleta.com/faq/#usdt-btc).
+Versión corta en el [FAQ: USDT o BTC para el bankroll](https://www.planetaruleta.com/faq/#usdt-btc). Comprar con tarjeta en el cajero es otra operación: [depósito cripto o compra con tarjeta](https://www.planetaruleta.com/guias/deposito-cripto-o-tarjeta/).
 
 URL: https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/
 
@@ -1288,7 +1305,7 @@ Porque una lista de dominios envejece rápido y, copiada, lleva a la gente justo
 
 Los términos cambian: revisa la versión vigente en la web oficial de tu sala, desde tu favorito. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
 
-El mapa corto está en [seguridad](https://www.planetaruleta.com/seguridad/). Si el retiro figura pendiente dentro de tu cuenta, es otro caso: [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/).
+El mapa corto está en [seguridad](https://www.planetaruleta.com/seguridad/). Si el retiro figura pendiente dentro de tu cuenta, es otro caso: [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Una dirección que te llega por mensaje no se usa: [cómo verificar una dirección](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/).
 
 URL: https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/
 
@@ -1501,7 +1518,7 @@ Con el TXID, búscalo en el explorador de la red correcta (Cloudbet publica la l
 - **Pending:** se envió y falta que la red la confirme. Cloudbet dice que es normal y que suele resolverse en minutos.
 - **Not found / error:** puede que todavía no se haya enviado, que hayas copiado mal el ID o que estés mirando el explorador de otra red.
 
-Si elegiste una red distinta de la que acepta tu wallet o exchange, el problema no es el estado del retiro. Para elegir moneda y red, mira [USDT vs BTC en un depósito cripto](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/).
+Si elegiste una red distinta de la que acepta tu wallet o exchange, el problema no es el estado del retiro. Para elegir moneda, mira [USDT vs BTC en un depósito cripto](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/). Para la red, [TRC-20 y ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/). Para la dirección, [cómo verificarla](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/).
 
 ## 3. Cuánto es normal: lo que publica cada sala
 
@@ -1573,6 +1590,12 @@ Para que un reclamo se pueda leer:
 
 No podemos decirte cómo va a terminar un reclamo. Lo que sí sabemos es que, sin estos datos, soporte no tiene por dónde empezar.
 
+## Pendiente en la sala y pendiente en la red
+
+Si no hay TXID, el retiro sigue en la sala: confirmación, cola, revisión o verificación de identidad. Esa espera es el resto de esta guía, y el plazo que publica cada sala está en [cuánto tarda](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/). Si ya hay TXID y el explorador dice pending, la sala ya lo envió y la red todavía no lo escribió en un bloque.
+
+En Ethereum, la documentación de gas (ethereum.org, leída el 17 dic 2026) dice que si ofreces muy poco, los validadores tienen menos razón para incluir la transacción, y puede ejecutarse tarde o no ejecutarse. En Tron la cuenta es otra: energía, ancho de banda y el tope de energía. Cómo se lee esa comisión está en [el costo de enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/). Cloudbet, en la ayuda ya citada en esta página, dice que un pending en el explorador es normal y suele resolverse en minutos. Si no se resuelve, no reenvíes para empujar. Anota el TXID y escribe a soporte desde el sitio.
+
 ## 9. Preguntas frecuentes
 
 ### ¿Qué significa que un retiro esté pendiente?
@@ -1618,7 +1641,7 @@ Publicado el 16 dic 2026. Planeta Ruleta no es un casino: no procesamos retiros 
 3. Compara con lo que esa sala escribe en la ayuda o en los términos, no con la home.
 4. Si ya pasó el plazo que la propia sala publica, escribe a soporte desde el sitio, con el ID de retiro.
 
-El mapa de las guías está en [retiros y pagos](https://www.planetaruleta.com/retiros/). Los estados (pendiente, en proceso, en revisión) están en [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Lo que hay que completar antes de pedir el retiro está en [rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
+El mapa de las guías está en [retiros y pagos](https://www.planetaruleta.com/retiros/). Los estados (pendiente, en proceso, en revisión) están en [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Lo que hay que completar antes de pedir el retiro está en [rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/). La comisión que ves antes de firmar no es un plazo: [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/).
 
 ## 1. Los dos relojes
 
@@ -1829,7 +1852,7 @@ Publicado el 16 dic 2026. Según los términos de Shuffle, un retiro a una direc
 3. Abre el explorador de la red que elegiste, no el de otra, y pega el TXID.
 4. Si elegiste mal la red, para. No reenvíes "para probar". Guarda red, dirección, monto, hora y TXID, y escribe a soporte desde el sitio.
 
-Si todavía no hay TXID, el tema es el reloj de la sala: [cuánto tarda](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/) y [por qué lo rechazan o lo demoran](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/). El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/). Para elegir moneda, [USDT y BTC](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/).
+Si todavía no hay TXID, el tema es el reloj de la sala: [cuánto tarda](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/) y [por qué lo rechazan o lo demoran](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/). El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/). Para elegir moneda, [USDT y BTC](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/). La red, como carril y no como TXID, tiene su sección más abajo y tres guías: [TRC-20 y ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/), [el costo de enviar](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/) y [cómo verificar la dirección](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/).
 
 ## 1. TXID e ID de retiro no son lo mismo
 
@@ -1839,6 +1862,12 @@ Los dos son códigos. Sirven para cosas distintas.
 - **TXID.** Lo asigna la red cuando la transacción se difunde. Es público: cualquiera con el hash puede verla en el explorador, sin entrar a tu cuenta. No incluye tu contraseña. No lo mandes junto con una seed phrase a nadie.
 
 Roobet (ayuda de cómo retirar en cripto, fechada 24 jul 2026, leída el 16 dic 2026) dice que, cuando el retiro se envió, el transaction ID aparece en las notificaciones y también en el historial de retiros. Con ese ID se busca en el explorador.
+
+## La red del retiro
+
+La red de un retiro es la blockchain que eliges en el cajero en el momento de enviar. No es el nombre de la sala y no es tu banco. USDT en TRC-20 viaja por Tron. USDT en ERC-20 viaja por Ethereum. El TXID solo se busca en el explorador de esa red. Elegir la red es anterior al hash: si no hay red correcta, el hash confirma un envío que no puedes usar.
+
+Tether, en su página de protocolos (leída el 17 dic 2026), dice que sus tokens existen en varias blockchains y que 1 token en una y 1 token en otra deben tratarse como la misma unidad. También pide que cada plataforma deje claro qué protocolos soporta. Esa unidad no mueve el envío de cadena. Lo que firmaste viaja solo por la red que elegiste. Si esa red no es la de tu wallet o la de la sala, el problema es el de la sección de red equivocada, no el reloj del retiro. La comparación está en [USDT en TRC-20 y en ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/). Cómo se lee la comisión, en [el costo de enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/).
 
 ## 2. Cómo seguir el TXID
 
@@ -1935,7 +1964,7 @@ Publicado el 16 dic 2026. Un mínimo es una regla de la sala, no una licencia ni
 2. Separa el mínimo de la comisión de red. En varias salas la comisión se descuenta del saldo o del monto, y el mínimo no la incluye.
 3. Si el cajero muestra otra cifra, manda la del cajero. Esta página no se actualiza sola.
 
-El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/). El plazo es otra pregunta: [cuánto tarda](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/). La red, en [TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/).
+El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/). El plazo es otra pregunta: [cuánto tarda](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/). La red, en [TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/). La comisión de la red, aparte de este mínimo, está en [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/).
 
 ## 1. Rainbet: 15 USD por operación
 
@@ -2067,7 +2096,7 @@ Antes de mirar métodos, mira el dominio. Stake no es un solo sitio:
 
 Son sitios distintos, con sus propios términos. Lo que dice la ayuda de uno no vale para otro. Si estás en uno de los países de esa lista, esta guía no te explica cómo usar Stake.com: la respuesta es no usarlo. Esta guía no explica cómo entrar a un sitio que no está disponible donde estás ni cómo evitar un bloqueo.
 
-Cada sitio, con su operador y su regulador: [Stake por país](https://www.planetaruleta.com/guias/stake-por-pais/). La ficha es [Stake](https://www.planetaruleta.com/mesa/stake/). El mapa de las guías de retiro está en [retiros](https://www.planetaruleta.com/retiros/).
+Cada sitio, con su operador y su regulador: [Stake por país](https://www.planetaruleta.com/guias/stake-por-pais/). La ficha es [Stake](https://www.planetaruleta.com/mesa/stake/). El mapa de las guías de retiro está en [retiros](https://www.planetaruleta.com/retiros/). Un retiro en efectivo local no es un envío de USDT ni una compra con tarjeta: [depósito cripto o compra con tarjeta](https://www.planetaruleta.com/guias/deposito-cripto-o-tarjeta/).
 
 ## 2. Colombia (stake.com.co): Efecty, Nequi, Bre-B
 
@@ -2606,6 +2635,344 @@ La ficha está en [Rainbet](https://www.planetaruleta.com/mesa/rainbet/). Lo que
 
 URL: https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/
 
+Guía · +18 · alfabetización
+
+# USDT en TRC-20 y en ERC-20 no es el mismo envío
+
+Revisado el 17 dic 2026
+
+TRC-20 y ERC-20 son dos redes distintas para un token que se llama igual. TRC-20 es USDT en Tron. ERC-20 es USDT en Ethereum. Tether publica un contrato distinto en cada una. Un envío firmado en una no llega a una dirección de la otra. Elegir la red que no espera el destino puede dejar los fondos fuera de alcance.
+
+Publicado el 17 dic 2026. Esto no es una invitación a depositar ni un consejo para elegir sala. Una red más barata sigue siendo la red equivocada si el otro lado no la usa. Planeta Ruleta no mueve cripto y no opera un casino. Nada de lo que sigue dice que una sala offshore esté licenciada o disponible en tu país.
+
+1. Lee el nombre de la red en el cajero y en tu wallet. USDT no la elige por ti.
+2. Compara el contrato del token con el que publica Tether. El contrato no es la dirección de destino.
+3. Una dirección que empieza por T es de Tron. Una que empieza por 0x puede ser Ethereum, y también otras redes.
+4. Si la red no coincide, para. No reenvíes para probar. La pérdida posible está en [TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/).
+
+Elegir USDT o BTC es otra pregunta: [USDT y BTC](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/). La comisión, en [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/). La dirección, en [cómo verificarla](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/). El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/).
+
+## Qué cambia de una red a la otra
+
+El nombre USDT es el ticker. La red es el carril. El cajero puede escribir TRC20 o TRC-20, y ERC20 o ERC-20. Con guion o sin él, es la misma elección: Tron o Ethereum.
+
+*Lectura del 17 dic 2026. Los contratos salen de la página de protocolos de Tether. No son direcciones para enviar fondos.*
+
+| Dato | TRC-20 | ERC-20 |
+| --- | --- | --- |
+| Red | Tron | Ethereum |
+| Contrato de USDT que publica Tether | `TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t` | `0xdAC17F958D2ee523a2206206994597C13D831ec7` |
+| Cómo se ve una dirección en el cajero | Empieza por T | Empieza por 0x. Ese prefijo no alcanza: BSC y Polygon también lo usan. |
+| Con qué se paga el envío | Energía y ancho de banda. Si tu cuenta no los cubre, se quema TRX. | Gas, en ETH. Hace falta ETH en la wallet aunque solo muevas USDT. |
+| Dónde se mira el envío | Tronscan | Un explorador de Ethereum, por ejemplo Etherscan |
+
+## Lo que dice Tether, y lo que no dice
+
+En su página de protocolos, leída el 17 dic 2026, Tether escribe que sus tokens existen en varias blockchains y que 1 token en una y 1 token en otra deben tratarse como la misma unidad. En la misma página pide que cada plataforma deje claro qué protocolos soporta. La lista vigente incluye ERC-20 en Ethereum y TRC-20 en Tron, y también otras (Solana, Avalanche, TON, entre ellas). Esta guía compara solo las dos del título.
+
+Esa unidad de 1 a 1 no cruza tu transferencia. Lo que firmas se mueve solo en la red que elegiste. Tether no dice, en esa página, que un envío de TRC-20 aparezca solo en una dirección de Ethereum.
+
+USDT también dejó de emitirse en redes viejas (Omni, EOS, Algorand y otras, según el aviso de esa misma página). Si un cajero nombra una red que ya no está en la lista vigente, no la completes por costumbre.
+
+## Direcciones y contratos
+
+El contrato identifica el token. Lo publicamos para que lo compares con el que muestra tu wallet antes de firmar. No es una dirección de depósito ni una dirección de retiro. Enviar USDT "al contrato" no te acredita un saldo en una sala.
+
+- En Ethereum, Tether enlaza el contrato de USD₮ a Etherscan: `0xdAC17F958D2ee523a2206206994597C13D831ec7`. Lo abrimos el 17 dic 2026.
+- En Tron, Tether enlaza el contrato de USD₮ a Tronscan: `TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t`. Lo abrimos el mismo día.
+
+Si tu wallet muestra otro contrato con el nombre USDT, no es el token que Tether lista en esa página. El nombre se puede copiar. El contrato, no.
+
+La forma de la dirección evita algunos errores y no evita otros. Una dirección de Tron (empieza por T) no cabe en un campo que espera 0x, y al revés: muchos cajeros rechazan el pegado. Ese rechazo es una suerte. No lo fuerces eligiendo otra red para que el botón se habilite. El caso feo es el 0x: Ethereum, BSC y Polygon usan el mismo aspecto. La guía de TXID ya recoge que la ayuda de Stake, leída el 16 dic 2026, separa ERC-20, BEP-20 y Polygon, y que las tres direcciones empiezan por 0x. El prefijo no las distingue.
+
+## Si la red no coincide
+
+Para. Un segundo envío de prueba por la misma red equivocada se puede perder igual. Anota moneda, red, dirección, monto y hora. Si ya hay TXID, búscalo en el explorador de la red que elegiste, no en el de la que querías. Shuffle escribe que un retiro a una red que la wallet no soporta puede ser irrecuperable. Duelbits escribe que enviar por la red equivocada suele ser una pérdida permanente y que la recuperación no está garantizada. Esas frases, con la fecha en que las leímos, están en [TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/). No las releímos hoy y no las convertimos en una promesa nueva.
+
+Cómo se calcula la comisión de cada red, con lo que vimos el 17 dic 2026, está en [el costo de enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/). El precio no elige la red. La elige el destino.
+
+## Fuentes
+
+Leídas el 17 dic 2026, salvo la ayuda de Stake, que está citada desde la guía de TXID (16 dic 2026) y no se reabrió hoy.
+
+- [Tether, protocolos soportados](https://tether.to/en/supported-protocols/). Contratos de USD₮ en Ethereum y en Tron, la frase de la unidad 1 a 1, y el pedido de que cada plataforma diga qué redes soporta.
+- [Etherscan, contrato de USDT](https://etherscan.io/token/0xdac17f958d2ee523a2206206994597c13d831ec7) enlazado por Tether.
+- [Tronscan, contrato de USDT](https://tronscan.org/#/token20/TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t) enlazado por Tether.
+- [Ethereum.org, gas](https://ethereum.org/developers/docs/gas/). El gas de una transferencia se paga en ETH.
+- [Tron, modelo de recursos](https://developers.tron.network/docs/resource-model). Energía y ancho de banda.
+
+Fichas, para leer lo que cada sala publica en su propia página, con la fecha de esa ficha: [Rainbet](https://www.planetaruleta.com/mesa/rainbet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/), [Roobet](https://www.planetaruleta.com/mesa/roobet/) y [Duelbits](https://www.planetaruleta.com/mesa/duelbits/). Esta guía no copia sus comisiones.
+
+## Preguntas frecuentes
+
+### ¿TRC-20 y ERC-20 son el mismo USDT?
+
+USDT es el mismo nombre y, según Tether, la misma unidad de 1 a 1 entre blockchains. No es el mismo envío. Cada red tiene su contrato. Un envío en Tron no llega a una dirección de Ethereum.
+
+### ¿Puedo mandar USDT TRC-20 a una dirección que empieza por 0x?
+
+No debes. Una dirección 0x es de otra red. Si el cajero rechaza el pegado, no cambies de red para que acepte. Si lo acepta y confirmas, puedes perder los fondos.
+
+### ¿La dirección del contrato es mi dirección de depósito?
+
+No. El contrato que publica Tether identifica el token. No es la dirección a la que retiras ni a la que una sala te pide enviar.
+
+Los contratos y las redes cambian de lista. Mira el cajero el día que firmas, no una captura vieja. Si el juego se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/). +18.
+
+URL: https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/
+
+Guía · +18 · alfabetización
+
+# Cuánto cuesta enviar USDT: no hay una tarifa fija vigente
+
+Revisado el 17 dic 2026
+
+Enviar USDT no tiene una comisión en dólares que podamos publicar como la de hoy. Pagas la red, en la moneda de esa red: TRX en Tron, ETH en Ethereum. La comisión de red no es un porcentaje del USDT que envías. La sala puede sumar otra línea en el cajero. Las dos se leen el día del envío, en la pantalla que vas a firmar.
+
+Publicado el 17 dic 2026. Los números de abajo son lecturas de ese día: parámetros de Tron, un ejemplo de su documentación y una muestra de transacciones. No son la comisión de tu próximo envío. Esta página no pide que envíes nada. Planeta Ruleta no opera un casino. Una sala offshore no queda licenciada en tu país porque publique un cajero.
+
+1. En la wallet, antes de firmar: red, contrato del token y la línea de comisión.
+2. En el cajero de una sala, si estás retirando: la comisión de red que muestra esa pantalla, aparte del mínimo.
+3. En Tron, el tope llamado fee_limit es un techo, no lo que vas a pagar.
+4. Si la cifra de ayer no coincide con la de ahora, manda la de ahora.
+
+Qué es cada red: [USDT en TRC-20 y en ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/). El mínimo de la sala no es esta comisión: [mínimo de retiro](https://www.planetaruleta.com/guias/minimo-de-retiro-cripto/). Si el envío se queda sin confirmar, [retiro pendiente](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/).
+
+## Dónde se lee la comisión
+
+Hay dos cuentas, y se suman solo si las dos existen.
+
+- **La red.** La pone la blockchain. En TRC-20 se descuenta en TRX, o no se descuenta si tu cuenta ya tiene energía y ancho de banda. En ERC-20 se descuenta en ETH. No sale del saldo de USDT como un porcentaje.
+- **La sala.** Algunas escriben una comisión propia, descontada del saldo o del monto. El 16 dic 2026 la guía de mínimos separó esa línea del mínimo. No reabrimos hoy los cajeros, así que no copiamos aquí la comisión de ninguna sala como si fuera la vigente. La que vale es la del cajero que tienes abierto.
+
+Hace falta la moneda de la red en la wallet que envía. USDT solo, sin TRX en Tron o sin ETH en Ethereum, puede no alcanzar para pagar el envío.
+
+## Tron: energía, ancho de banda y una cuenta de ejemplo
+
+La documentación de Tron, leída el 17 dic 2026, mide un envío con dos recursos. El ancho de banda paga el tamaño de la transacción. La energía paga la ejecución del contrato. Un TRC-20 no es un envío de TRX: llama a `transfer` en el contrato del token, y por eso gasta energía además de ancho de banda.
+
+El mismo día consultamos `wallet/getchainparameters` en la red principal. Devolvió `getEnergyFee` 100, `getTransactionFee` 1000 y `getFreeNetLimit` 600. En sun: 1 TRX son 1.000.000 sun. 100 sun son 0,0001 TRX por unidad de energía. 1000 sun son 0,001 TRX por unidad de ancho de banda. La página de ancho de banda y energía describe esas mismas tarifas como las de la red principal, y un cupo gratis de 600 de ancho de banda por cuenta, que se recupera a lo largo de 24 horas. La energía no tiene cupo gratis: o la tienes en staking (o te la delegaron), o se quema TRX.
+
+La página de errores de contratos da dos ejemplos para USDT, y avisa que el número se mueve con el factor de energía del contrato:
+
+- Hacia una dirección que ya tiene USDT: unos 64.000 de energía.
+- Hacia una dirección con saldo USDT en cero: unos 130.000 de energía.
+
+Si quemaras toda esa energía a 100 sun por unidad, 64.000 por 100 sun son 6.400.000 sun, o sea 6,4 TRX. 130.000 por 100 sun son 13 TRX. Es una multiplicación de dos cifras publicadas. No es la comisión que vas a pagar. El ancho de banda va aparte si el cupo gratis no cubre los bytes. Si tu cuenta ya tiene energía suficiente, la quema de TRX por energía puede ser cero.
+
+Una transferencia real del contrato de USDT, abierta el 17 dic 2026 a las 12:26 UTC por `gettransactioninfobyid`, gastó 64.285 de energía y un `net_fee` de 345.000 sun (0,345 TRX). El recibo no traía `energy_fee`: esa energía no se pagó quemando TRX. Es una transacción, no una tarifa. El hash es [`c4e3a292bbcff5ab0193e07e72754f95e86eb9b31d0acd6025829baf5781420d`](https://tronscan.org/#/transaction/c4e3a292bbcff5ab0193e07e72754f95e86eb9b31d0acd6025829baf5781420d).
+
+En la misma documentación, `fee_limit` es el tope de energía que firmas, expresado en sun. No es el cargo. Si la wallet no pudo estimar la comisión y muestra 0, no lo leas como que sale gratis.
+
+## Ethereum: gas, en ETH
+
+Ethereum.org, leído el 17 dic 2026, define la comisión así: gas usado por (tarifa base más propina). Se paga en ETH. Una transferencia simple de ETH usa 21.000 de gas. Un envío de USDT llama a un contrato y gasta más. Si ofreces demasiado poco, los validadores tienen menos razón para incluir la transacción: puede ejecutarse tarde o no ejecutarse. El gas no usado se devuelve. El gas de una transacción que falla durante la ejecución se consume igual.
+
+Muestra del 17 dic 2026, bloque 26.650.048, a las 12:26 UTC. Cinco llamadas `transfer` del contrato de USDT que publica Tether, leídas en Blockscout. El gas usado fue de 41.297 a 63.209. El precio del gas en ese bloque fue de unos 0,137 gwei (137.405.164 wei). La comisión pagada fue de 5.674.421.057.708 wei a 8.685.243.200.903 wei: cerca de 0,00000567 ETH a 0,00000869 ETH. Las otras tres llamadas cayeron dentro de ese rango.
+
+*Dos extremos de esa muestra. No es un promedio del día ni una comisión de sala.*
+
+| Extremo | Gas usado | Comisión pagada |
+| --- | --- | --- |
+| Más baja de las cinco | 41.297 | 5.674.421.057.708 wei, cerca de 0,00000567 ETH. [Transacción](https://eth.blockscout.com/tx/0x9926501ec93278bf0148ab61a80763b38e6f4af285dbf032119cae9194045499). |
+| Más alta de las cinco | 63.209 | 8.685.243.200.903 wei, cerca de 0,00000869 ETH. [Transacción](https://eth.blockscout.com/tx/0x56b1aeb3f3dcd28b50c7fc195b958bc3ce4ccddef0b26b8c8e454db03bd758f9). |
+
+A las 12:26:12 UTC, el campo `gas_prices` de la estadística de Blockscout traía slow 0,17, average 0,33 y fast 1,79. El precio pagado en el bloque, 0,137 gwei, está al lado de slow. Leemos ese campo como gwei por esa vecindad, no porque la API lo rotule en la respuesta. Un estimador y una transacción ya incluida no son la misma cifra, y las dos se mueven.
+
+Pasar eso a dólares depende del precio del ETH en ese minuto. No lo congelamos. La wallet lo muestra antes de firmar, en la moneda que ella use.
+
+## Qué no es esta comisión
+
+- No es el mínimo de retiro. Puedes superar el mínimo y aun así pagar la red.
+- No es el tiempo. Una comisión baja en Ethereum puede dejar la transacción esperando. Eso está explicado en [retiro pendiente](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/), no aquí como un plazo.
+- No es el margen de comprar USDT con tarjeta. Esa compra es otra operación: [depósito cripto o compra con tarjeta](https://www.planetaruleta.com/guias/deposito-cripto-o-tarjeta/).
+
+## Fuentes
+
+Leídas o consultadas el 17 dic 2026.
+
+- [Tron, modelo de recursos](https://developers.tron.network/docs/resource-model), [ancho de banda y energía](https://developers.tron.network/docs/bandwidth-and-energy), [errores de contratos](https://developers.tron.network/docs/smart-contract-errors) (ejemplos de energía de USDT) y [interacción TRC-20](https://developers.tron.network/docs/trc20-contract-interaction) (`fee_limit` como tope).
+- `wallet/getchainparameters` en [api.trongrid.io](https://api.trongrid.io/wallet/getchainparameters). Valores de ese día: energía 100 sun, ancho de banda 1000 sun, cupo gratis 600.
+- [Una transferencia de USDT en Tron](https://tronscan.org/#/transaction/c4e3a292bbcff5ab0193e07e72754f95e86eb9b31d0acd6025829baf5781420d), recibo leído por la API de TronGrid.
+- [Ethereum.org, gas](https://ethereum.org/developers/docs/gas/). Página con última actualización del 23 nov 2026, leída el 17 dic 2026. El ejemplo de 21.000 de gas es el de una transferencia de ETH, no el de USDT.
+- Blockscout, estadística `gas_prices` a las 12:26:12 UTC, y las dos transacciones enlazadas arriba. El contrato es el que Tether publica para Ethereum.
+
+Fichas, sin copiar sus comisiones: [Rainbet](https://www.planetaruleta.com/mesa/rainbet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/), [Roobet](https://www.planetaruleta.com/mesa/roobet/) y [Duelbits](https://www.planetaruleta.com/mesa/duelbits/).
+
+## Preguntas frecuentes
+
+### ¿Cuánto cuesta enviar USDT hoy?
+
+No hay una cifra única vigente. En Tron pagas energía y ancho de banda, en TRX si tu cuenta no cubre el gasto con recursos. En Ethereum pagas gas, en ETH. El número que vale es el que muestra tu wallet o el cajero antes de firmar.
+
+### ¿6,4 TRX es la comisión de TRC-20?
+
+No. Es una cuenta de ejemplo: unos 64.000 de energía por 0,0001 TRX, con el precio de energía que devolvía la red el 17 dic 2026 y el ejemplo de la documentación de Tron para un destinatario que ya tiene USDT. El otro ejemplo de esa página, unos 130.000 de energía hacia una dirección con saldo USDT en cero, da 13 TRX con la misma cuenta. Puede salirte otro número, o cero si ya tienes energía.
+
+### ¿La sala cobra aparte?
+
+Puede. El mínimo de retiro y la comisión de la sala son líneas distintas de la comisión de red. Léelas en el cajero. Esta guía no copia la comisión de ninguna sala como si fuera la de hoy.
+
+Las tarifas de red se mueven el mismo día. Si el juego se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/). +18.
+
+URL: https://www.planetaruleta.com/guias/costo-de-enviar-usdt/
+
+Guía · +18 · alfabetización
+
+# Cómo verificar una dirección de wallet antes de enviar
+
+Revisado el 17 dic 2026
+
+Verificas una dirección comparando el texto completo en la pantalla que vas a firmar con el texto de un lugar que abriste tú. Sirve la pantalla de recibir de tu propia wallet, o el cajero de la sala después de entrar desde un favorito. No sirve una dirección que llegó por chat, Telegram, WhatsApp, correo o un supuesto soporte. Una dirección distinta, aunque se parezca, manda los fondos a otra cuenta, y la red no los devuelve.
+
+Publicado el 17 dic 2026. Esto es una revisión antes de firmar, no un motivo para enviar. Planeta Ruleta no custodia direcciones y no recupera envíos. Una sala offshore no queda autorizada en tu país porque te muestre un código QR.
+
+1. Copia la dirección desde la pantalla de recibir o desde el cajero que abriste tú.
+2. Después de pegar, compara otra vez en la pantalla de confirmar. Principio, medio y final.
+3. Si el texto cambió entre la copia y el pegado, no confirmes.
+4. Si el monto importa, manda primero una cantidad pequeña por la misma red y espera a verla en el destino.
+
+La red equivocada es otro fallo, aunque la dirección "se vea bien": [TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/) y [TRC-20 y ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/). Si alguien te pide pagar para liberar un retiro, [no es un bono](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/). El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/).
+
+## De dónde sale una dirección que sí puedes usar
+
+- **Tu wallet, pantalla de recibir.** Esa es tu dirección en esa red. Tron y Ethereum no comparten dirección. Si la sala te pide TRC-20, la dirección que copias es la de Tron, la que empieza por T.
+- **El cajero, después de entrar tú.** La dirección de depósito de una sala es la que muestra el cajero de esa sesión, con el nombre de la red al lado. No es un mensaje que te reenvían.
+- **Una libreta que guardaste tú** dentro de la wallet, después de haber comprobado la dirección una vez. MetaMask, en su ayuda sobre envenenamiento de direcciones (leída el 17 dic 2026), recomienda no copiar direcciones del historial y guardar en contactos las que ya verificaste.
+
+## Principio, final y el medio
+
+Las direcciones son largas y casi nadie las memoriza. Por eso se miran el principio y el final. Esa revisión rápida sirve, y no alcanza sola. La ayuda de MetaMask describe el envenenamiento así: alguien te manda una transacción mínima, a veces de cero tokens, desde una dirección que copia el principio y el final de una tuya o de un contacto, y cambia el medio. La próxima vez que copias "la de siempre" desde el historial, puedes copiar la del atacante.
+
+Qué hacer en la pantalla de confirmar:
+
+- Mira los primeros caracteres y los últimos.
+- Mira también un tramo del medio, no solo las puntas.
+- Si la wallet acorta la dirección con puntos suspensivos, ábrela completa antes de firmar.
+- Compara contra la fuente original, no contra el historial reciente.
+
+MetaMask dice que, al enviar, compara el destino con tu historial y muestra un aviso que frena el envío si el parecido es alto (por ejemplo, coinciden los primeros cuatro y los últimos cuatro y el medio no). Ese aviso es de esa wallet. Otras no lo tienen. El aviso no reemplaza la comparación.
+
+## El portapapeles puede cambiar lo que copiaste
+
+La ayuda de MetaMask sobre clipboard hacking, leída el 17 dic 2026, describe un programa que vigila lo que copias. Si reconoce una dirección, la sustituye por otra. Pegas, confirmas, y el envío sale hacia la dirección que puso el programa. La red lo confirma igual: el fallo fue la dirección, no la comisión.
+
+Su prueba corta: copia la dirección, pégala en el bloc de notas del dispositivo y compárala con la original. Si no coinciden, no firmes y revisa el dispositivo. La misma página advierte que un programa más fino puede quedarse quieto en el bloc de notas y cambiar la dirección solo cuando la pegas en una wallet. Por eso la comparación que importa es la de la pantalla de confirmar, carácter por carácter en las tres zonas, no solo la del bloc de notas.
+
+## La prueba pequeña
+
+Si el monto es grande para ti, envía primero una cantidad que puedas perder. La prueba solo cuenta si se cumplen las tres cosas:
+
+- Sale por la misma red que vas a usar después.
+- Va a la misma dirección, la que ya comparaste.
+- La ves acreditada en el destino antes de mandar el resto.
+
+Una prueba por otra red no demuestra nada. Una prueba hacia una dirección que te mandaron por chat demuestra, como mucho, que esa dirección recibe fondos: no demuestra que sea la tuya ni la de la sala. No hagas la prueba con dinero que necesitas, y no la repitas "para empujar" un envío que ya salió mal.
+
+## Lo que no es una verificación
+
+- Que alguien en Telegram, WhatsApp o el chat de la sala te dicte o te pegue una dirección. La dirección de depósito que vale es la que muestra el cajero de tu sesión, no la que llega por mensaje.
+- Un código QR de una captura o de un PDF que te reenviaron.
+- El nombre USDT al lado de la dirección. El nombre no dice la red ni el dueño.
+- Un TXID confirmado. Confirma que la red entregó a la dirección que iba en la transacción. No confirma que esa dirección fuera la tuya. Cómo leer el TXID está en [la guía de TXID](https://www.planetaruleta.com/guias/txid-y-red-equivocada/).
+
+## Fuentes
+
+Leídas el 17 dic 2026.
+
+- [MetaMask, clipboard hacking](https://support.metamask.io/stay-safe/protect-yourself/wallet-and-hardware/clipboard-hacking/). Sustitución de la dirección copiada, la prueba del bloc de notas y el límite de esa prueba.
+- [MetaMask, address poisoning](https://support.metamask.io/stay-safe/protect-yourself/wallet-and-hardware/address-poisoning-scams/). Direcciones que copian el principio y el final, y el aviso antes de firmar.
+
+Fichas de la mesa, por si la dirección que comparas es la de un cajero y quieres la página de esa sala, no un mensaje: [Rainbet](https://www.planetaruleta.com/mesa/rainbet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/), [Roobet](https://www.planetaruleta.com/mesa/roobet/) y [Duelbits](https://www.planetaruleta.com/mesa/duelbits/). Entra desde un favorito. El mapa de clones está en [seguridad](https://www.planetaruleta.com/seguridad/).
+
+## Preguntas frecuentes
+
+### ¿Basta con mirar el principio y el final?
+
+Sirve como revisión rápida, y no alcanza si el historial está envenenado. MetaMask describe el caso: te llega un envío mínimo desde una dirección que copia el principio y el final y cambia el medio. Compara también el medio, o usa una dirección que guardaste tú.
+
+### ¿Qué hago si pegué y la dirección cambió?
+
+No confirmes. Borra el campo, copia de nuevo desde la pantalla de recibir o desde el cajero que abriste tú, y compara. Si el texto copiado no coincide con el original, MetaMask recomienda revisar el dispositivo.
+
+### ¿Una transferencia de prueba alcanza?
+
+Solo si sale por la misma red, hacia la misma dirección, y la ves acreditada antes de enviar el resto. Una prueba por otra red no demuestra nada. No la hagas hacia una dirección que te llegó por chat.
+
+Nadie con un enlace de Telegram te debe una dirección de depósito. Si el juego se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/). +18.
+
+URL: https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/
+
+Guía · +18 · alfabetización
+
+# Depositar cripto no es comprar cripto con tarjeta en el cajero
+
+Revisado el 17 dic 2026
+
+Son dos operaciones distintas. Depositar cripto es enviar un token que ya tienes, por la red que eliges, desde tu wallet. Comprar con tarjeta en el cajero es pagarle a otra empresa, un procesador, que vende la cripto y carga el monto a tu tarjeta. Ese procesador pone su comisión, su precio y, a menudo, su propia verificación de identidad. Esta página no dice cuál de los dos uses. Dice cómo leerlos para no confundirlos.
+
+Publicado el 17 dic 2026. No es una invitación a fondear una cuenta. No publicamos un porcentaje de tarjeta como si fuera el de hoy: no reabrimos cajeros de salas el 17 dic 2026, y esa cifra la pone el procesador en su pantalla. Planeta Ruleta no opera un casino. Que un cajero acepte tarjeta no significa que la sala esté licenciada o disponible en tu país.
+
+1. Si ves una moneda, una red y una dirección (o un QR), es un envío. La comisión de red se lee en tu wallet.
+2. Si el cajero abre otra marca y te pide los datos de la tarjeta, es una compra. Lee cuánto se carga y cuánta cripto recibes antes de pagar.
+3. Mira a nombre de quién sale el cobro. Esa empresa no es la sala.
+4. Lee a dónde va la cripto: al saldo de la sala o a una wallet tuya.
+
+La red del envío: [TRC-20 y ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/). La comisión de ese envío: [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/). La dirección: [cómo verificarla](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/). Efectivo y métodos locales son un tercer caso: [retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/). El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/).
+
+## El envío: cripto que ya tienes
+
+Tú eliges la moneda y la red. Copias la dirección que muestra el cajero de la sesión que abriste tú, o retiras hacia la dirección de tu wallet. Pagas la red en TRX o en ETH, según el carril, más la línea que la sala muestre aparte. La sala acredita cuando llegan las confirmaciones que ella pide. Hasta que existe un TXID, el reloj es el de la sala. Después, el de la red. Esas dos esperas están en [cuánto tarda un retiro](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/).
+
+Nadie te vende el USDT en ese paso. Si no lo tienes, este botón no te lo crea.
+
+## La tarjeta: una compra hecha por otro
+
+El cajero de algunas salas muestra tarjeta o el nombre de un socio de pago. Al seguir, la pantalla de pago es de otra empresa. Ahí aparecen, cuando la pantalla está bien hecha, cuatro datos. Léelos antes de autorizar el cargo:
+
+- **A nombre de quién se cobra.** Si el nombre no es el de la sala, el vendedor es el procesador.
+- **Cuánto se carga a la tarjeta**, en la moneda del cargo, con la comisión si la separan.
+- **Cuánta cripto recibes.** La diferencia entre lo que pagas y lo que recibes es el precio de esa compra. Incluye la comisión y el margen frente al mercado, juntos o en líneas separadas, según cómo lo desglose esa pantalla. No hay un porcentaje universal que podamos dejar escrito.
+- **A dónde va la cripto.** A veces entra al saldo de la sala. A veces sale hacia una dirección. Si sale hacia una dirección, esa dirección se verifica igual que cualquier otra, y la red sigue importando.
+
+El procesador suele pedir documentos. Esa verificación es de él. No es el KYC de la sala, no lo reemplaza, y no es una licencia de la sala en tu país. Un rechazo del banco es una decisión del banco o del procesador. No se arregla enviando USDT "para destrabar" ni pagando a quien te escribió por mensaje.
+
+## Qué se confunde con estos dos
+
+- **USDT o BTC.** Eso elige el activo, no el botón. Está en [USDT y BTC](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/).
+- **Efectivo local** (un punto de pago, una transferencia en moneda de tu país). No es un envío de USDT ni una compra con tarjeta internacional. Lo que publican los sitios de Stake para Colombia y Perú está en [métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/), con la fecha de esa guía.
+- **Un mensaje que te pide depositar para poder retirar.** No es ninguno de los dos botones del cajero. No pagues. La guía es [depositar para retirar](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/).
+
+Si una ficha de la mesa nombra un socio de pago o una tarjeta, esa frase es de la ficha, con su fecha. No la repetimos aquí como una lectura de hoy.
+
+## Fuentes
+
+Esta guía no fija una comisión de tarjeta porque no leímos hoy la pantalla de un procesador dentro de un cajero. Lo que sí leímos el 17 dic 2026, para no mezclar la compra con el envío:
+
+- [Tether, protocolos](https://tether.to/en/supported-protocols/). USDT es un token que existe en varias redes. Nuestra lectura: enviarlo no es un cargo a tu tarjeta.
+- [Cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/). Cómo se lee la comisión de red, con las fuentes de Tron y de Ethereum del 17 dic 2026.
+- [Mínimo de retiro](https://www.planetaruleta.com/guias/minimo-de-retiro-cripto/). El mínimo y la comisión de la sala, leídos el 16 dic 2026, no son el precio de una compra con tarjeta.
+
+Fichas, para lo que cada sala escribió en su propia página: [Rainbet](https://www.planetaruleta.com/mesa/rainbet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/), [Roobet](https://www.planetaruleta.com/mesa/roobet/) y [Duelbits](https://www.planetaruleta.com/mesa/duelbits/).
+
+## Preguntas frecuentes
+
+### ¿Depositar USDT y comprar cripto con tarjeta es lo mismo?
+
+No. Depositar USDT es enviar un token que ya tienes, por la red que eliges. Comprar con tarjeta es pagarle a un procesador, que vende la cripto y suele pedir su propia verificación de identidad. La comisión, el precio y el destino de esa cripto están en la pantalla de ese procesador.
+
+### ¿La compra con tarjeta evita la red?
+
+No siempre. A veces el procesador acredita el saldo dentro de la sala. A veces envía cripto a una dirección. Antes de pagar, lee a nombre de quién sale el cobro, cuánto se carga a la tarjeta, cuánta cripto recibes y a dónde va.
+
+### ¿Por qué la tarjeta pide documentos si la sala no los pidió?
+
+Porque el procesador es otra empresa. Su verificación no es la de la sala y no autoriza a esa sala en tu país.
+
+Ningún botón del cajero cambia la ventaja de la casa ni convierte un envío en una compra segura. Si el juego se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/). +18.
+
+URL: https://www.planetaruleta.com/guias/deposito-cripto-o-tarjeta/
+
 # Retiros en casinos cripto
 
 Ningún plazo es una garantía. Un retiro cripto tiene dos relojes: el de la sala, hasta que existe un TXID, y el de la red, después. Antes de que corra el primero suele haber dos pasos: apostar el depósito una cantidad de veces (rollover) y verificar tu identidad (KYC).
@@ -2613,6 +2980,8 @@ Ningún plazo es una garantía. Un retiro cripto tiene dos relojes: el de la sal
 Planeta Ruleta no es un casino: no procesamos retiros ni podemos acelerarlos. Solo para mayores de 18.
 
 Las respuestas largas están en las guías: [cuánto tarda un retiro cripto](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/) (16 dic 2026), [por qué rechazan o demoran un retiro](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/) (16 dic 2026), [TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/) (16 dic 2026), [mínimo de retiro en cripto](https://www.planetaruleta.com/guias/minimo-de-retiro-cripto/) (16 dic 2026), [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/) (31 oct 2026), [antes de retirar, rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/) (25 nov 2026), [retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/) (4 nov 2026) y [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/) (30 oct 2026).
+
+Cripto y pagos, en guías aparte: [USDT en TRC-20 y en ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/), [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/), [cómo verificar una dirección](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/) y [depósito cripto o compra con tarjeta](https://www.planetaruleta.com/guias/deposito-cripto-o-tarjeta/).
 
 Lo que cada ficha ya dice antes de retirar: Rainbet, mínimo 15 USD y sin comisión si el depósito se apostó al menos una vez; si tomaste una promoción, tienes que apostar el doble (home y términos §8.2, 14 oct 2026). Shuffle, antes de retirar hay que apostar 1x el depósito. Puede pedir documento oficial de identidad, y en cualquier caso antes del primer retiro (ayuda de coin-mixing, 28 jul 2026; términos §5.2 y §5.5, 8 oct 2026). Stake, apostar el 100 % de cada depósito antes de retirar o hacer tip (ayuda, 8 oct 2026). Cloudbet, apostar al menos el total de los depósitos, y Cloudbet puede reducir ese requisito a su criterio (términos §8.8, releídos el 23 nov 2026). Roobet, apostar al menos el 100 % del depósito en cripto (ayuda, 8 y 14 oct 2026). Duelbits, apostar al menos el 10 % y retiros solo en cripto (términos §5.3, 25 nov 2026; ayuda, 30 oct 2026).
 
