@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<script>
+(function () {
+  var t = null;
+  try {
+    var q = new URLSearchParams(location.search).get("tono");
+    if (q === "claro" || q === "oscuro") t = q;
+    else t = localStorage.getItem("pr-tono-v5");
+  } catch (e) {}
+  if (t !== "oscuro" && t !== "claro") t = "claro";
+  document.documentElement.setAttribute("data-tone", t);
+})();
+</script>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Cómo calcular un rollover de 30x o de 40x | Planeta Ruleta</title>
+  <meta name="description" content="Un rollover de 30x pide 30 veces la base y uno de 40x pide 40. Con un bono de ejemplo de 100, son 3.000 o 4.000. +18." />
+  <link rel="canonical" href="https://www.planetaruleta.com/guias/como-calcular-rollover-30x-40x/" />
+  <link rel="icon" href="/favicon.svg?v=saturn" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico?v=saturn" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=saturn" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=saturn" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=saturn" />
+  <meta property="og:title" content="Cómo calcular un rollover de 30x o de 40x | Planeta Ruleta" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://www.planetaruleta.com/guias/como-calcular-rollover-30x-40x/" />
+  <meta property="og:description" content="Un rollover de 30x pide 30 veces la base y uno de 40x pide 40. Con un bono de ejemplo de 100, son 3.000 o 4.000. +18." />
+  <meta property="og:image" content="https://www.planetaruleta.com/assets/og-saturn.jpg" />
+  <meta property="og:locale" content="es_LA" />
+  <meta property="og:site_name" content="Planeta Ruleta" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cómo calcular un rollover de 30x o de 40x | Planeta Ruleta" />
+  <meta name="twitter:description" content="Un rollover de 30x pide 30 veces la base y uno de 40x pide 40. Con un bono de ejemplo de 100, son 3.000 o 4.000. +18." />
+  <meta name="twitter:image" content="https://www.planetaruleta.com/assets/og-saturn.jpg" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.planetaruleta.com/#organization",
+      "name": "Planeta Ruleta",
+      "url": "https://www.planetaruleta.com/",
+      "logo": "https://www.planetaruleta.com/logo-saturn.png",
+      "email": "planetaruleta@protonmail.com",
+      "description": "Comunidad e inteligencia de casinos, en español. El día a día está en Telegram. No somos un casino.",
+      "sameAs": [
+        "https://t.me/planetaruleta"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "consultas",
+        "email": "planetaruleta@protonmail.com",
+        "url": "https://t.me/planetaruleta",
+        "availableLanguage": "es"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.planetaruleta.com/guias/como-calcular-rollover-30x-40x/#webpage",
+      "url": "https://www.planetaruleta.com/guias/como-calcular-rollover-30x-40x/",
+      "name": "Cómo calcular un rollover de 30x o de 40x | Planeta Ruleta",
+      "description": "Un rollover de 30x pide 30 veces la base y uno de 40x pide 40. Con un bono de ejemplo de 100, son 3.000 o 4.000. +18.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://www.planetaruleta.com/#website",
+        "name": "Planeta Ruleta",
+        "url": "https://www.planetaruleta.com/"
+      },
+      "about": {
+        "@id": "https://www.planetaruleta.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.planetaruleta.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.planetaruleta.com/guias/como-calcular-rollover-30x-40x/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.planetaruleta.com/guias/como-calcular-rollover-30x-40x/#article"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.planetaruleta.com/guias/como-calcular-rollover-30x-40x/#article",
+      "headline": "Cómo calcular un rollover de 30x o de 40x",
+      "description": "Un rollover de 30x pide 30 veces la base y uno de 40x pide 40. Con un bono de ejemplo de 100, son 3.000 o 4.000. +18.",
+      "inLanguage": "es",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "image": "https://www.planetaruleta.com/logo-saturn.png",
+      "author": {
+        "@id": "https://www.planetaruleta.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.planetaruleta.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.planetaruleta.com/guias/como-calcular-rollover-30x-40x/#webpage"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.planetaruleta.com/guias/como-calcular-rollover-30x-40x/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.planetaruleta.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guías",
+          "item": "https://www.planetaruleta.com/guias/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cómo calcular un rollover de 30x o de 40x",
+          "item": "https://www.planetaruleta.com/guias/como-calcular-rollover-30x-40x/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.planetaruleta.com/guias/como-calcular-rollover-30x-40x/#faq",
+      "url": "https://www.planetaruleta.com/guias/como-calcular-rollover-30x-40x/",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://www.planetaruleta.com/#website"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿30x es el 30 % del bono?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. 30x significa 30 veces la base. Con un bono de ejemplo de 100, 30x son 3.000, no 30."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Un 40x sobre un bono de 100 pide siempre 4.000?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pide 4.000 cuando la base es solo el bono y el juego cuenta al 100 %. Si la base incluye el depósito, o el juego cuenta menos, la apuesta real es otra."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Dónde pongo otros números?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En la calculadora de rollover. Ahí escribes el bono, las veces, la contribución del juego y la ventaja de la casa, y ves la apuesta real y la pérdida esperada."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="preload" href="/assets/fonts/ibarra-real-nova-500-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/ibarra-real-nova-700-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/css/fonts.css" />
+  <script src="/js/config.js"></script>
+  <script src="/js/canal-cta.js"></script>
+  <script src="/js/analytics.min.js"></script>
+  <link rel="stylesheet" href="/css/brand.css" />
+  <style>
+    :root {
+      --bg: #0B1520;
+      --bg2: #121E2C;
+      --card: #1A2A3C;
+      --cream: #DDD9CE;
+      --cream-dim: #8E9AAB;
+      --copper: #B66F4A;
+      --copper-2: #C47D56;
+      --ink: #0B1520;
+      --line: #2A3A4E;
+      --dim: #8E9AAB;
+      --word: #fff;
+      --serif: "Ibarra Real Nova", Georgia, "Times New Roman", serif;
+      --sans: "Schibsted Grotesk", system-ui, sans-serif;
+      --wide: 1120px;
+      --pad: clamp(1.1rem, 3.2vw, 2.6rem);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      min-height: 100dvh;
+      background: var(--bg);
+      color: var(--cream);
+      font-family: "Schibsted Grotesk", system-ui, sans-serif;
+      font-weight: 500;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: "";
+      pointer-events: none;
+      position: fixed;
+      inset: 0;
+      opacity: .055;
+      z-index: 0;
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    }
+    a {
+      color: var(--copper);
+      text-decoration-line: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.18em;
+    }
+    a:hover,
+    a:focus-visible {
+      color: var(--copper-2);
+      text-decoration-thickness: 2px;
+    }
+    a:focus-visible { outline: 2px solid var(--copper); outline-offset: 3px; }
+    :target { scroll-margin-top: 5.5rem; }
+    .skip {
+      position: absolute;
+      left: var(--pad);
+      top: -4rem;
+      z-index: 40;
+      background: var(--cream);
+      color: var(--ink);
+      padding: .4rem .7rem;
+      text-decoration: none;
+    }
+    .skip:hover,
+    .skip:focus,
+    .skip:focus-visible {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .skip:focus,
+    .skip:focus-visible { top: .6rem; }
+
+    .mast {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: color-mix(in srgb, var(--bg) 92%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .mast-inner {
+      width: min(var(--wide), calc(100% - 2 * var(--pad)));
+      margin-inline: auto;
+      min-height: 3.15rem;
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: .45rem .9rem;
+      padding: max(.45rem, env(safe-area-inset-top)) 0 .45rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      color: var(--word);
+      text-decoration: none;
+      margin-right: .35rem;
+    }
+    .brand-name {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(1.2rem, 2.4vw, 1.55rem);
+      letter-spacing: -.015em;
+      line-height: 1;
+      color: var(--word);
+    }
+    .mast nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: .2rem .75rem;
+    }
+    .mast nav a {
+      color: var(--dim);
+      text-decoration: none;
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .02em;
+    }
+    .mast nav a:hover,
+    .mast nav a[aria-current="page"] { color: var(--cream); }
+    .mast-end {
+      display: flex;
+      align-items: center;
+      margin: 0;
+    }
+    .mast-tg {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--cream);
+      color: var(--ink);
+      text-decoration: none;
+      font-family: var(--sans);
+      font-weight: 700;
+      font-size: .78rem;
+      line-height: 1;
+      padding: .48rem .72rem;
+      border-radius: 4px;
+      border: 1px solid var(--ink);
+      white-space: nowrap;
+    }
+    .mast-tg:hover, .mast-tg:focus-visible { color: var(--ink); background: #fff; }
+
+    .article {
+      position: relative;
+      z-index: 1;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px 16px 48px;
+    }
+    h1 {
+      font-family: "Ibarra Real Nova", Georgia, serif;
+      font-weight: 700;
+      font-size: clamp(1.65rem, 5.4vw, 2.2rem);
+      letter-spacing: -.01em;
+      line-height: 1.18;
+      text-wrap: balance;
+      margin-bottom: .85rem;
+    }
+    .kicker {
+      display: block;
+      margin-bottom: .7rem;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--copper);
+    }
+    .lead {
+      font-family: "Ibarra Real Nova", Georgia, serif;
+      font-size: clamp(1.05rem, 3.8vw, 1.18rem);
+      line-height: 1.45;
+      color: var(--cream);
+      margin-bottom: 1.6rem;
+      padding-bottom: 1.35rem;
+      border-bottom: 1px solid color-mix(in srgb, var(--cream) 10%, transparent);
+    }
+    h2 {
+      font-family: "Ibarra Real Nova", Georgia, serif;
+      font-weight: 700;
+      font-size: clamp(1.2rem, 4.2vw, 1.4rem);
+      margin: 2rem 0 .75rem;
+      color: var(--cream);
+      line-height: 1.25;
+      text-wrap: balance;
+    }
+    p { margin-bottom: .9rem; color: var(--cream); font-size: clamp(.95rem, 3.2vw, 1.02rem); }
+    ul, ol {
+      margin: 0 0 1.1rem 1.15rem;
+      color: var(--cream);
+      font-size: clamp(.95rem, 3.2vw, 1.02rem);
+    }
+    li { margin-bottom: .5rem; }
+    li strong { color: var(--cream); }
+    .checklist { list-style: none; margin-left: 0; padding-left: 0; }
+    .checklist li {
+      position: relative;
+      padding-left: 1.4rem;
+    }
+    .checklist li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: .42rem;
+      width: .62rem;
+      height: .62rem;
+      border: 1.5px solid var(--copper);
+      border-radius: 2px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: .4rem 0 1.2rem;
+      border-radius: 12px;
+      border: 1px solid color-mix(in srgb, var(--cream) 12%, transparent);
+      background: var(--card);
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: .88rem;
+      min-width: 36rem;
+    }
+    caption {
+      caption-side: bottom;
+      text-align: left;
+      padding: .75rem 1rem .85rem;
+      color: var(--cream-dim);
+      font-size: .8rem;
+    }
+    th, td {
+      text-align: left;
+      padding: .85rem 1rem;
+      vertical-align: top;
+      border-bottom: 1px solid color-mix(in srgb, var(--cream) 10%, transparent);
+    }
+    th {
+      background: var(--bg2);
+      color: var(--copper-label);
+      font-weight: 700;
+      font-size: .72rem;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    tr:last-child td { border-bottom: none; }
+    td { color: var(--cream-dim); }
+    td:first-child { color: var(--cream); font-weight: 700; }
+    html body .article .table-wrap.t3wrap { overflow-x: visible; }
+    html body .article table.t3 { min-width: 0 !important; width: 100%; }
+    html body .article table.t3 td:first-child,
+    html body .article table.t3 th:first-child {
+      overflow-wrap: normal;
+      word-break: normal;
+    }
+    @media (max-width: 719px) {
+      html body .article table.t3,
+      html body .article table.t3 tbody,
+      html body .article table.t3 tr,
+      html body .article table.t3 td { display: block; width: 100%; }
+      html body .article table.t3 thead { display: none; }
+      html body .article table.t3 tr {
+        border-bottom: 1px solid var(--line);
+        padding: .7rem 0;
+      }
+      html body .article table.t3 td { border: 0; padding: .3rem 0; }
+      html body .article table.t3 caption {
+        display: block;
+        width: 100%;
+        text-align: left;
+        overflow-wrap: normal;
+      }
+      html body .article table.t3 td[data-label]::before {
+        content: attr(data-label);
+        display: block;
+        font-size: .68rem;
+        letter-spacing: .06em;
+        text-transform: uppercase;
+        font-weight: 700;
+        margin-bottom: .15rem;
+      }
+    }
+
+    .reviewed {
+      margin: -0.15rem 0 1.15rem;
+      color: var(--cream-dim);
+      font-size: .82rem;
+    }
+
+    .article h3 {
+      font-family: "Ibarra Real Nova", Georgia, serif;
+      font-weight: 700;
+      font-size: clamp(1.02rem, 3.6vw, 1.12rem);
+      margin: 1.2rem 0 .4rem;
+      color: var(--cream);
+      line-height: 1.3;
+    }
+
+    .more {
+      margin-top: .35rem;
+      font-size: .95rem;
+      color: var(--cream-dim);
+    }
+    .more a { font-weight: 700; }
+
+    .site-footer {
+      position: relative;
+      z-index: 1;
+      border-top: 1px solid color-mix(in srgb, var(--cream) 10%, transparent);
+      padding: 1.25rem 16px max(1.5rem, env(safe-area-inset-bottom));
+      text-align: center;
+      font-size: .72rem;
+      letter-spacing: .03em;
+      color: var(--cream-dim);
+      line-height: 1.6;
+    }
+    .site-footer a { color: var(--cream-dim); }
+    .site-footer a:hover { color: var(--copper-2); }
+
+    .guide-list {
+      display: flex;
+      flex-direction: column;
+      gap: .75rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .guide-card {
+      background: var(--card);
+      border: 1px solid color-mix(in srgb, var(--cream) 10%, transparent);
+      border-radius: 12px;
+      padding: 1rem 1.1rem 1.05rem;
+    }
+    .guide-card h2 {
+      margin: 0 0 .35rem;
+      font-size: clamp(1.12rem, 3.8vw, 1.28rem);
+    }
+    .guide-card p {
+      margin: 0;
+      color: var(--cream-dim);
+      font-size: .95rem;
+    }
+
+    @media (min-width: 720px) {
+      .article { padding: 40px 24px 64px; }
+    }
+    @media (min-width: 780px) {
+      .mast-inner { display: flex; flex-wrap: wrap; }
+      .mast nav { margin-left: auto; justify-content: flex-end; }
+    }
+    @media (max-width: 779px) {
+      :root { --pad: 1.2rem; }
+      .mast-inner {
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        column-gap: .65rem;
+        row-gap: .7rem;
+        padding-top: .7rem;
+        padding-bottom: .6rem;
+      }
+      .brand { grid-column: 1; grid-row: 1; min-width: 0; margin-right: 0; }
+      .brand-name { font-size: 1.18rem; }
+      .mast-end { grid-column: 2; grid-row: 1; justify-self: end; }
+      .mast-tg { font-size: .72rem; padding: .5rem .62rem; }
+      .mast nav {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        justify-content: flex-start;
+        gap: .4rem .85rem;
+        padding-bottom: .1rem;
+      }
+      .mast nav a { font-size: .8rem; }
+    }
+    @media (prefers-reduced-transparency: reduce) {
+      .mast { backdrop-filter: none; background: var(--bg); }
+    }
+
+      .crumbs { margin: 0 0 .85rem; }
+  </style>
+
+<meta name="theme-color" content="#D5E9DE" />
+<link rel="preload" href="/assets/fonts/Gambarino-Regular.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/Switzer-Variable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/css/fonts-v5.css" />
+<link rel="stylesheet" href="/css/v5.css" />
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="mast pr-mast">
+  <div class="pr-top wrap">
+    <a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="36" height="26" /><span class="brand-name">Planeta Ruleta</span></a>
+    <nav aria-label="Principal">
+        <a href="/mesa/">Casinos</a>
+        <a href="/retiros/">Retiros</a>
+        <a href="/seguridad/">Seguridad</a>
+        <a href="/senales/">Actualidad</a>
+        <a href="/guias/" aria-current="page">Guías</a>
+        <a href="/guias/slots/">Slots</a>
+        <a href="/calculadoras/">Calculadoras</a>
+      </nav>
+    <div class="pr-right">
+      <button class="tone" type="button" aria-label="Cambiar tono: oscuro o claro"><span class="lbl o" data-t="oscuro">Oscuro</span><span class="sw" aria-hidden="true"></span><span class="lbl o" data-t="claro">Claro</span></button>
+      <a class="mast-tg pr-join" href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Súmate al canal</a>
+    </div>
+  </div>
+  <div class="pr-masthead wrap">
+    <p class="wordmark home" aria-hidden="true">Planeta Ruleta</p>
+    <div class="dateline"><span>Guías, <time datetime="2026-12-17">17 de diciembre de 2026</time></span><p class="motto">El mundo de los casinos, sin rodeos</p><span>En español, para Latinoamérica</span></div>
+  </div>
+</header>
+
+  <main id="contenido" class="article">
+    <nav class="crumbs" aria-label="Migas"><a href="/">Inicio</a> · <a href="/guias/">Guías</a> · <a href="/guias/#bonos-y-rollover">Bonos y rollover</a> · Rollover de 30x o 40x</nav>
+    <p class="kicker">Guía · +18 · alfabetización</p>
+    <h1>Cómo calcular un rollover de 30x o de 40x</h1>
+    <p class="lead">Un rollover de 30x te pide apostar 30 veces la base. Uno de 40x, 40 veces. Con un bono de ejemplo de 100, y la base solo en el bono, 30x son 3.000 y 40x son 4.000. Si el juego cuenta al 100 %, esa es la apuesta que hay que hacer.</p>
+    <p class="fecha" data-reviewed><time datetime="2026-12-17">Revisado el 17 dic 2026</time></p>
+
+    <h2 id="ejemplo">El ejemplo, con la cuenta a la vista</h2>
+    <p><strong>Bono de ejemplo. No es el bono de una sala.</strong> Bono de 100. La base es solo el bono. El juego cuenta al 100 %.</p>
+    <ul>
+      <li>30x: 100 × 30 = <strong>3.000</strong>.</li>
+      <li>40x: 100 × 40 = <strong>4.000</strong>.</li>
+    </ul>
+    <p>Esos 3.000 y esos 4.000 son lo que tienes que apostar, no lo que tienes que ganar. Cada apuesta cuenta, ganes o pierdas, si el juego está en la lista que sí aporta.</p>
+    <p>La diferencia entre 30x y 40x, en este ejemplo, es 4.000 − 3.000 = <strong>1.000</strong> más de apuesta. El bono acreditado es el mismo 100.</p>
+    <p>Si ese juego tiene una ventaja de la casa del 4 % (un slot con RTP de 96 %), la pérdida esperada al cumplir el rollover es lo apostado × 0,04.</p>
+    <ul>
+      <li>30x: 3.000 × 0,04 = 120. Valor esperado neto: 100 − 120 = <strong>−20</strong>.</li>
+      <li>40x: 4.000 × 0,04 = 160. Valor esperado neto: 100 − 160 = <strong>−60</strong>.</li>
+    </ul>
+    <p>Valor esperado es un promedio si terminas todo el rollover. En una sesión puedes quedarte sin saldo antes, o puedes terminar por encima. No es el resultado de tu próxima hora.</p>
+    <p>Pon tus cifras en la <a href="/guias/calculadora-rollover-bono/">calculadora de rollover</a>. Las dos calculadoras están en <a href="/calculadoras/">calculadoras</a>.</p>
+
+    <h2 id="en-simple">En simple</h2>
+    <p>La x se lee "veces", no "por ciento". 30x es treinta veces la base. Tomas esa base, la multiplicas por 30 o por 40, y sale lo que hay que apostar si el juego cuenta entero.</p>
+    <p>Si el juego cuenta la mitad, apuestas el doble para que el rollover avance lo mismo. Con este bono de 100 y contribución del 50 %: 3.000 ÷ 0,50 = <strong>6.000</strong> en un 30x, y 4.000 ÷ 0,50 = <strong>8.000</strong> en un 40x. La pérdida esperada al 4 % pasa a 6.000 × 0,04 = 240 (valor esperado neto −140) y a 8.000 × 0,04 = 320 (valor esperado neto −220).</p>
+
+    <h2 id="la-base">La base no siempre es el bono</h2>
+    <p>Este ejemplo usa solo el bono. Si los términos dicen que el 30x cae sobre depósito más bono, la base ya no es 100. Con depósito 100 y bono 100, la base es 200 y 30x son 6.000. Esa diferencia, con los dos lados, está en <a href="/guias/rollover-sobre-deposito-o-bono/">rollover sobre el bono o sobre depósito más bono</a>.</p>
+    <p>Si la promo dice que no hay rollover, no hagas esta multiplicación: lee <a href="/guias/bono-sin-rollover/">qué significa un bono sin rollover</a>. Para poner dos ofertas en la misma hoja, <a href="/guias/como-comparar-dos-bonos/">cómo comparar dos bonos</a>.</p>
+
+    <h2 id="que-mas">Qué más cambia el número</h2>
+    <ul>
+      <li><strong>Contribución.</strong> Un juego al 0 % no avanza el rollover. La cuenta de un 0 % y de un 10 % está en <a href="/guias/max-bet-contribucion-bono/#juegos-que-no-cuentan">qué juegos no cuentan</a>.</li>
+      <li><strong>Apuesta máxima.</strong> Subir el giro por encima del tope no acorta estas 3.000 o 4.000. Qué puede pasar está en <a href="/guias/max-bet-contribucion-bono/#si-te-pasas-del-max-bet">si te pasas del max bet</a>.</li>
+      <li><strong>Plazo y opt-in.</strong> El múltiplo no dice hasta cuándo ni si hay que activar la promo. El método de lectura está en <a href="/guias/como-leer-una-promo-casino/">cómo leer una promo</a>.</li>
+    </ul>
+    <p>El grupo de estas guías está en <a href="/guias/#bonos-y-rollover">bonos y rollover</a>.</p>
+    <h2 id="preguntas">Preguntas frecuentes</h2>
+    <h3>¿30x es el 30 % del bono?</h3>
+    <p>No. 30x significa 30 veces la base. Con un bono de ejemplo de 100, 30x son 3.000, no 30.</p>
+    <h3>¿Un 40x sobre un bono de 100 pide siempre 4.000?</h3>
+    <p>Pide 4.000 cuando la base es solo el bono y el juego cuenta al 100 %. Si la base incluye el depósito, o el juego cuenta menos, la apuesta real es otra.</p>
+    <h3>¿Dónde pongo otros números?</h3>
+    <p>En la calculadora de rollover. Ahí escribes el bono, las veces, la contribución del juego y la ventaja de la casa, y ves la apuesta real y la pérdida esperada.</p>
+
+    <p>Esta cuenta no es consejo de apuesta ni una invitación a depositar. Si el juego se te va de las manos, <a href="/juego-responsable/">busca ayuda de juego responsable</a>. +18.</p>
+
+    <aside class="canal-cta" aria-labelledby="canal-cta-title">
+      <p class="canal-kicker">Canal · +18</p>
+      <p class="canal-title" id="canal-cta-title">El dato queda en la página. El aviso, en el canal.</p>
+      <p>Cuando hay una alerta con fuente, sale en Telegram. Esta invitación no es un enlace de afiliado y no abre un depósito.</p>
+      <p class="canal-cta-action"><a href="https://t.me/planetaruleta" data-site-cta-tg target="_blank" rel="noopener" data-cta="telegram" data-cta-location="guia-canal">Súmate al canal</a></p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <a href="/mesa/">Casinos</a> ·
+    <a href="/como-funciona/">Cómo funciona</a> ·
+    <a href="/sobre/">Sobre</a> ·
+    <a href="/guias/">Guías</a> ·
+    <a href="/guias/slots/">Slots</a> ·
+    <a href="/guias/gates-of-olympus/">Gates of Olympus</a> ·
+    <a href="/guias/sweet-bonanza/">Sweet Bonanza</a> ·
+    <a href="/guias/jokers-jewels/">Joker's Jewels</a> ·
+    <a href="/faq/">FAQ</a> ·
+    <a href="/juego-responsable/">Juego responsable</a> ·
+    <a href="/privacidad/">Privacidad</a> ·
+    <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a><br />
+    +18 · no somos un casino · <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a> · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
+    Planeta Ruleta © <span data-year></span>
+  </footer>
+  <script>
+    (() => {
+      const year = new Date().getFullYear();
+      document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = String(year); });
+    })();
+  </script>
+<script src="/js/tone.js" defer></script>
+</body>
+</html>
+

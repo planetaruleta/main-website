@@ -326,13 +326,16 @@
       "legacy_date_modified": "2026-10-01",
       "legacy_lastmod": "2026-10-01",
       "legacy_visible_header": null,
-      "reread": null,
+      "reread": {"date": "2026-12-17", "log": "content/reread/guias-max-bet-contribucion-bono-2026-12-17.md", "log_sha256": "b8e612070c79519826854239542e1a7920054eb66bda538a00ffb4e6a7c7c5e4"},
       "jsonld_types": [
+        "Answer",
         "Article",
         "BreadcrumbList",
         "ContactPoint",
+        "FAQPage",
         "ListItem",
         "Organization",
+        "Question",
         "WebPage",
         "WebSite"
       ]
@@ -775,6 +778,82 @@
         "BreadcrumbList",
         "CollectionPage",
         "ListItem"
+      ]
+    },
+    "/guias/como-calcular-rollover-30x-40x/": {
+      "file": "guias/como-calcular-rollover-30x-40x/index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": null,
+      "legacy_visible_header": null,
+      "reread": {"date": "2026-12-17", "log": "content/reread/guias-como-calcular-rollover-30x-40x-2026-12-17.md", "log_sha256": "612a599847e425f7de4103fb429a4de0075b20132fdd3070f6893fec76673ecc"},
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/rollover-sobre-deposito-o-bono/": {
+      "file": "guias/rollover-sobre-deposito-o-bono/index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": null,
+      "legacy_visible_header": null,
+      "reread": {"date": "2026-12-17", "log": "content/reread/guias-rollover-sobre-deposito-o-bono-2026-12-17.md", "log_sha256": "3f34b2f936bdbf25a0da2e328ca93212864cecc7cad2426684975cae41099946"},
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/bono-sin-rollover/": {
+      "file": "guias/bono-sin-rollover/index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": null,
+      "legacy_visible_header": null,
+      "reread": {"date": "2026-12-17", "log": "content/reread/guias-bono-sin-rollover-2026-12-17.md", "log_sha256": "b127b16b50c2644532a7ebc4bd108afe05e15872e8d7b6806e175fc0605af9cc"},
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/como-comparar-dos-bonos/": {
+      "file": "guias/como-comparar-dos-bonos/index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": null,
+      "legacy_visible_header": null,
+      "reread": {"date": "2026-12-17", "log": "content/reread/guias-como-comparar-dos-bonos-2026-12-17.md", "log_sha256": "6a9820920b49d066a62a46d9e8cae6df800d840c1c60d28f1ffc7883dd45f2dc"},
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
       ]
     },
     "/senales/": {
