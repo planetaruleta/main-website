@@ -567,7 +567,7 @@
 <li>Abre el explorador de la red que elegiste, no el de otra, y pega el TXID.</li>
 <li>Si elegiste mal la red, para. No reenvíes "para probar". Guarda red, dirección, monto, hora y TXID, y escribe a soporte desde el sitio.</li>
 </ol>
-<p class="more">Si todavía no hay TXID, el tema es el reloj de la sala: <a href="/guias/cuanto-tarda-un-retiro-cripto/">cuánto tarda</a> y <a href="/guias/retiro-en-revision-y-rechazo/">por qué lo rechazan o lo demoran</a>. El hub es <a href="/retiros/">retiros y pagos</a>. Para elegir moneda, <a href="/guias/usdt-vs-btc-bankroll/">USDT y BTC</a>.</p>
+<p class="more">Si todavía no hay TXID, el tema es el reloj de la sala: <a href="/guias/cuanto-tarda-un-retiro-cripto/">cuánto tarda</a> y <a href="/guias/retiro-en-revision-y-rechazo/">por qué lo rechazan o lo demoran</a>. El hub es <a href="/retiros/">retiros y pagos</a>. Para elegir moneda, <a href="/guias/usdt-vs-btc-bankroll/">USDT y BTC</a>. La red, como carril y no como TXID, está en la sección de abajo: <a href="/guias/usdt-trc20-vs-erc20/">TRC-20 y ERC-20</a>, <a href="/guias/costo-de-enviar-usdt/">el costo de enviar</a> y <a href="/guias/verificar-direccion-de-wallet/">cómo verificar la dirección</a>.</p>
 <h2>1. TXID e ID de retiro no son lo mismo</h2>
 <p>Los dos son códigos. Sirven para cosas distintas.</p>
 <ul>
@@ -575,6 +575,9 @@
 <li><strong>TXID.</strong> Lo asigna la red cuando la transacción se difunde. Es público: cualquiera con el hash puede verla en el explorador, sin entrar a tu cuenta. No incluye tu contraseña. No lo mandes junto con una seed phrase a nadie.</li>
 </ul>
 <p>Roobet (ayuda de cómo retirar en cripto, fechada 24 jul 2026, leída el 16 dic 2026) dice que, cuando el retiro se envió, el transaction ID aparece en las notificaciones y también en el historial de retiros. Con ese ID se busca en el explorador.</p>
+<h2>La red del retiro</h2>
+<p>La red de un retiro es la blockchain que eliges en el cajero en el momento de enviar. No es el nombre de la sala y no es tu banco. USDT en TRC-20 viaja por Tron. USDT en ERC-20 viaja por Ethereum. El TXID solo se busca en el explorador de esa red. Elegir la red es anterior al hash: si no hay red correcta, el hash confirma un envío que no puedes usar.</p>
+<p>Tether, en su página de protocolos (leída el 17 dic 2026), dice que sus tokens existen en varias blockchains y que 1 token en una y 1 token en otra deben tratarse como la misma unidad. También pide que cada plataforma deje claro qué protocolos soporta. Esa unidad no mueve el envío de cadena. Lo que firmaste viaja solo por la red que elegiste. Si esa red no es la de tu wallet o la de la sala, el problema es el de la sección de red equivocada, no el reloj del retiro. La comparación está en <a href="/guias/usdt-trc20-vs-erc20/">USDT en TRC-20 y en ERC-20</a>. Cómo se lee la comisión, en <a href="/guias/costo-de-enviar-usdt/">el costo de enviar USDT</a>.</p>
 <h2>2. Cómo seguir el TXID</h2>
 <ol>
 <li>Copia el hash completo. Un carácter de menos y el explorador dice que no existe.</li>

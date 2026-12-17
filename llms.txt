@@ -41,6 +41,10 @@ El texto de las guías, sin el menú del sitio, está en [llms-full.txt](https:/
 - [Rainbet: qué se puede verificar y qué no](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/): Qué publica Rainbet sobre su empresa, su licencia, sus retiros y sus sitios oficiales, y qué no. Sin veredicto. +18.
 - [Calculadora: rakeback vs cashback](https://www.planetaruleta.com/guias/calculadora-rakeback-cashback/): Compara rakeback y cashback en valor esperado con tu volumen, la ventaja de la casa y los porcentajes. Con la fórmula y los supuestos a la vista. +18.
 - [Calculadora: rollover de un bono](https://www.planetaruleta.com/guias/calculadora-rollover-bono/): Calcula cuánto hay que apostar para liberar un bono, la pérdida esperada y su valor esperado neto según rollover, contribución y ventaja de la casa. +18.
+- [USDT en TRC-20 y en ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/): Dos redes para el mismo nombre. Contratos que publica Tether, direcciones y por qué un envío no cruza de una cadena a la otra.
+- [Cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/): Cómo se lee la comisión en la wallet y en el cajero. Sin una tarifa fija vigente.
+- [Cómo verificar una dirección de wallet](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/): Principio, medio y final, el portapapeles, una prueba en la misma red, y por qué no vale una dirección de chat.
+- [Depósito cripto o compra con tarjeta](https://www.planetaruleta.com/guias/deposito-cripto-o-tarjeta/): Enviar USDT que ya tienes no es lo mismo que comprar cripto con tarjeta en el cajero.
 
 ## Retiros, seguridad y calculadoras
 

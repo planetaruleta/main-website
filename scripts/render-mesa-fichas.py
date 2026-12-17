@@ -1144,7 +1144,7 @@ FICHAS = {
 }
 
 
-GUIDE_LINKS = """<p>Guías para leer el texto, no para depositar: <a href="/guias/como-leer-una-promo-casino/">cómo leer una promo de casino</a>, <a href="/guias/cashback-rakeback-lossback/">cashback, rakeback y lossback</a>, <a href="/guias/max-bet-contribucion-bono/">max bet y contribución del bono</a>, <a href="/guias/usdt-vs-btc-bankroll/">USDT y BTC en un depósito crypto</a>.</p>"""
+GUIDE_LINKS = """<p>Guías para leer el texto, no para depositar: <a href="/guias/como-leer-una-promo-casino/">cómo leer una promo de casino</a>, <a href="/guias/cashback-rakeback-lossback/">cashback, rakeback y lossback</a>, <a href="/guias/max-bet-contribucion-bono/">max bet y contribución del bono</a>, <a href="/guias/usdt-vs-btc-bankroll/">USDT y BTC en un depósito crypto</a>. Cripto y pagos: <a href="/guias/usdt-trc20-vs-erc20/">USDT en TRC-20 y ERC-20</a>, <a href="/guias/costo-de-enviar-usdt/">el costo de enviar USDT</a>, <a href="/guias/verificar-direccion-de-wallet/">verificar una dirección</a> y <a href="/guias/deposito-cripto-o-tarjeta/">depósito cripto o compra con tarjeta</a>.</p>"""
 
 HERO_SVG = """<svg viewBox="0 0 560 460" xmlns="http://www.w3.org/2000/svg">
         <defs>

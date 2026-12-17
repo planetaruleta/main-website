@@ -794,6 +794,98 @@
         "WebSite"
       ]
     },
+    "/guias/usdt-trc20-vs-erc20/": {
+      "file": "guias/usdt-trc20-vs-erc20/index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": null,
+      "legacy_visible_header": null,
+      "reread": {
+        "date": "2026-12-17",
+        "log": "content/reread/guias-usdt-trc20-vs-erc20-2026-12-17.md",
+        "log_sha256": "3f79f96e9f1a1b51a2eca03550be6c0dc83e3a2d3425f5724fb1c20c98c3623c"
+      },
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/costo-de-enviar-usdt/": {
+      "file": "guias/costo-de-enviar-usdt/index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": null,
+      "legacy_visible_header": null,
+      "reread": {
+        "date": "2026-12-17",
+        "log": "content/reread/guias-costo-de-enviar-usdt-2026-12-17.md",
+        "log_sha256": "4cce4be7ed0ac468733da732a53207a155d3f294162acc747ec56988bddad564"
+      },
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/verificar-direccion-de-wallet/": {
+      "file": "guias/verificar-direccion-de-wallet/index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": null,
+      "legacy_visible_header": null,
+      "reread": {
+        "date": "2026-12-17",
+        "log": "content/reread/guias-verificar-direccion-de-wallet-2026-12-17.md",
+        "log_sha256": "b3ff669acd071704b9f746fe368c030fc44f0ad5762fda0af92e71e5aa25c857"
+      },
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/deposito-cripto-o-tarjeta/": {
+      "file": "guias/deposito-cripto-o-tarjeta/index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": null,
+      "legacy_visible_header": null,
+      "reread": {
+        "date": "2026-12-17",
+        "log": "content/reread/guias-deposito-cripto-o-tarjeta-2026-12-17.md",
+        "log_sha256": "c5ee05178ac5d1fb5250d83dad88bb609e7e2c3bcabaa37ee27bf139224e5d01"
+      },
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
     "/sobre/": {
       "file": "sobre/index.html",
       "legacy_date_modified": null,
