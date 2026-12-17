@@ -1618,7 +1618,7 @@ El mapa de las guías está en [retiros y pagos](https://www.planetaruleta.com/r
 
 ## 1. Los dos relojes
 
-EDITORIAL. Depositar y retirar no tardan lo mismo, aunque la home los junte en la palabra "instantáneo".
+Depositar y retirar no tardan lo mismo, aunque la home los junte en la palabra "instantáneo".
 
 - **Reloj de la sala.** Va desde que pides el retiro hasta que la sala lo manda a la blockchain. Aquí entran la confirmación por email, el rollover del depósito, una revisión de seguridad y el KYC. Mientras esto dura, no hay TXID.
 - **Reloj de la red.** Va desde el TXID hasta las confirmaciones que pide tu wallet. Lo marca la blockchain, no el texto de la home. Una red congestionada alarga este tramo aunque la sala ya haya enviado.
@@ -1754,7 +1754,7 @@ Según sus términos o su ayuda, leídos el 16 dic 2026. No es una lista de todo
 
 Cloudbet, en la ayuda de "no veo mi dinero", dice que un retiro rechazado es definitivo y que los fondos retenidos vuelven a la cuenta. El primer paso que recomienda es mirar si el saldo ya volvió. Si el rechazo llega después de haber confirmado por email, la ayuda remite a su artículo de ese caso.
 
-EDITORIAL. Si el estado dice rechazado y el saldo no volvió, el dato que importa es ese, no una teoría. Anótalo y escribe a soporte desde el sitio.
+Si el estado dice rechazado y el saldo no volvió, el dato que importa es ese, no una teoría. Anótalo y escribe a soporte desde el sitio.
 
 ## 3. Qué revisar, en orden
 
@@ -1767,7 +1767,7 @@ EDITORIAL. Si el estado dice rechazado y el saldo no volvió, el dato que import
 
 ## 4. Lo que no es parte del proceso
 
-EDITORIAL, contrastado con las páginas de arriba. No vimos, en los términos ni en la ayuda que leímos, un paso que consista en pagarle a un particular para destrabar un retiro.
+Contrastado con las páginas de arriba: no vimos, en los términos ni en la ayuda que leímos, un paso que consista en pagarle a un particular para destrabar un retiro.
 
 - Que te escriban primero por mensaje privado y te pidan un depósito, una "comisión de liberación" o la contraseña.
 - Que el único camino sea un link que te mandaron, en vez de entrar tú al sitio que ya tenías guardado.
@@ -1829,7 +1829,7 @@ Si todavía no hay TXID, el tema es el reloj de la sala: [cuánto tarda](https:/
 
 ## 1. TXID e ID de retiro no son lo mismo
 
-EDITORIAL. Los dos son códigos. Sirven para cosas distintas.
+Los dos son códigos. Sirven para cosas distintas.
 
 - **ID de retiro.** Lo asigna la sala. Sirve para que soporte encuentre tu pedido aunque la cripto no haya salido. En Cloudbet, la ayuda de "no veo mi dinero" pide ese ID cuando ya revisaste el error, la confirmación, el rechazo y el tiempo.
 - **TXID.** Lo asigna la red cuando la transacción se difunde. Es público: cualquiera con el hash puede verla en el explorador, sin entrar a tu cuenta. No incluye tu contraseña. No lo mandes junto con una seed phrase a nadie.
@@ -1854,7 +1854,7 @@ Roobet publica esta lista de exploradores para seguir el retiro:
 
 La misma ayuda dice que, para que la wallet lo muestre, hacen falta 1 confirmación en BTC, LTC, DOGE, XRP y TRX, y 3 en ETH, USDT y USDC. Añade que algunas wallets piden otra cantidad. En el artículo de "no me llegó el retiro", Roobet repite que ellos envían al instante y que el tiempo de llegada lo pone la blockchain, no un reloj de la sala.
 
-Ojo con la lista (EDITORIAL). Roobet manda ETH, USDT y USDC a etherscan.io, que es el explorador de Ethereum. Si retiraste USDT por otra red, etherscan no es el lugar. La ayuda de comisiones de Roobet dice que la comisión de red, para BTC, ETH (incluye Base y Arbitrum en esa página), LTC, USDT, USDC, XRP, TRX, DOGE, SOL, SUI o BNB, se ve al pie del cajero. No convierte a Base o Arbitrum en la red de ese TXID: la red es la que elegiste en el cajero.
+Ojo con la lista. Roobet manda ETH, USDT y USDC a etherscan.io, que es el explorador de Ethereum. Si retiraste USDT por otra red, etherscan no es el lugar. La ayuda de comisiones de Roobet dice que la comisión de red, para BTC, ETH (incluye Base y Arbitrum en esa página), LTC, USDT, USDC, XRP, TRX, DOGE, SOL, SUI o BNB, se ve al pie del cajero. No convierte a Base o Arbitrum en la red de ese TXID: la red es la que elegiste en el cajero.
 
 ## 3. Red equivocada: qué ocurre
 
@@ -1878,7 +1878,7 @@ La ayuda de Stake para retirar USDT nombra cuatro cadenas (ERC20, BEP20, Polygon
 4. Entra a la sala desde el sitio que ya usas y escribe a soporte con esos datos. Duelbits publica support@duelbits.com y dice que la recuperación no está garantizada. Shuffle dice que no está obligado a intentarla.
 5. Si el TXID se confirma en el explorador de la red que elegiste, la red hizo su trabajo. El problema, si la wallet no lo muestra, es que esa wallet no mira esa red, o que la dirección no era la tuya.
 
-EDITORIAL. Nadie, en las páginas que leímos, promete deshacer una transacción ya confirmada. La blockchain no tiene un botón de volver atrás. Por eso el momento de mirar la red es antes de confirmar, cuando el cajero todavía muestra el nombre de la cadena y la comisión.
+Nadie, en las páginas que leímos, promete deshacer una transacción ya confirmada. La blockchain no tiene un botón de volver atrás. Por eso el momento de mirar la red es antes de confirmar, cuando el cajero todavía muestra el nombre de la cadena y la comisión.
 
 ## Fuentes
 
