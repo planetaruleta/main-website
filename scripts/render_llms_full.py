@@ -50,6 +50,10 @@ PAGES: list[tuple[str, str]] = [
     ("guias/rollover-sobre-deposito-o-bono/index.html", f"{ORIGIN}/guias/rollover-sobre-deposito-o-bono/"),
     ("guias/bono-sin-rollover/index.html", f"{ORIGIN}/guias/bono-sin-rollover/"),
     ("guias/como-comparar-dos-bonos/index.html", f"{ORIGIN}/guias/como-comparar-dos-bonos/"),
+    ("guias/usdt-trc20-vs-erc20/index.html", f"{ORIGIN}/guias/usdt-trc20-vs-erc20/"),
+    ("guias/costo-de-enviar-usdt/index.html", f"{ORIGIN}/guias/costo-de-enviar-usdt/"),
+    ("guias/verificar-direccion-de-wallet/index.html", f"{ORIGIN}/guias/verificar-direccion-de-wallet/"),
+    ("guias/deposito-cripto-o-tarjeta/index.html", f"{ORIGIN}/guias/deposito-cripto-o-tarjeta/"),
 ]
 
 VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
@@ -79,6 +83,8 @@ Planeta Ruleta no es un casino: no procesamos retiros ni podemos acelerarlos. So
 
 Las respuestas largas están en las guías: [cuánto tarda un retiro cripto](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/) (16 dic 2026), [por qué rechazan o demoran un retiro](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/) (16 dic 2026), [TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/) (16 dic 2026), [mínimo de retiro en cripto](https://www.planetaruleta.com/guias/minimo-de-retiro-cripto/) (16 dic 2026), [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/) (31 oct 2026), [antes de retirar, rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/) (25 nov 2026), [retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/) (4 nov 2026) y [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/) (30 oct 2026).
 
+Cripto y pagos, en guías aparte: [USDT en TRC-20 y en ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/), [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/), [cómo verificar una dirección](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/) y [depósito cripto o compra con tarjeta](https://www.planetaruleta.com/guias/deposito-cripto-o-tarjeta/).
+
 Lo que cada ficha ya dice antes de retirar: Rainbet, mínimo 15 USD y sin comisión si el depósito se apostó al menos una vez; si tomaste una promoción, tienes que apostar el doble (home y términos §8.2, 14 oct 2026). Shuffle, antes de retirar hay que apostar 1x el depósito. Puede pedir documento oficial de identidad, y en cualquier caso antes del primer retiro (ayuda de coin-mixing, 28 jul 2026; términos §5.2 y §5.5, 8 oct 2026). Stake, apostar el 100 % de cada depósito antes de retirar o hacer tip (ayuda, 8 oct 2026). Cloudbet, apostar al menos el total de los depósitos, y Cloudbet puede reducir ese requisito a su criterio (términos §8.8, releídos el 23 nov 2026). Roobet, apostar al menos el 100 % del depósito en cripto (ayuda, 8 y 14 oct 2026). Duelbits, apostar al menos el 10 % y retiros solo en cripto (términos §5.3, 25 nov 2026; ayuda, 30 oct 2026).
 
 Revisado el 16 dic 2026.
@@ -89,7 +95,7 @@ URL: https://www.planetaruleta.com/retiros/
 
 Nunca pagues ni deposites para desbloquear un retiro que te prometieron por mensaje. Entra a tu sala solo desde un favorito que guardaste tú, y revisa el dominio letra por letra. Si ya pagaste, no pagues más. Guarda capturas y comprobantes. Solo para mayores de 18.
 
-Señal del 1 nov 2026 (Editorial · Comunidad, confianza media en uno de los dos dominios): dos copias falsas con el nombre "rainbet". No publicamos las direcciones ni decimos quién está detrás. Fuentes: PhishDestroy, Scam Detective, VirusTotal y urlscan (30 oct 2026), y Telegram, post n.º 37.
+Señal del 1 nov 2026 (confianza media en uno de los dos dominios): dos copias falsas con el nombre "rainbet". No publicamos las direcciones ni decimos quién está detrás. Fuentes: PhishDestroy, Scam Detective, VirusTotal y urlscan (30 oct 2026), y Telegram, post n.º 37.
 
 Guía publicada: [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/), revisada el 30 oct 2026.
 
@@ -434,7 +440,7 @@ def render() -> str:
         "antes de retirar hay que apostar 1x el depósito. Puede pedir documento oficial de identidad, y en cualquier caso antes del primer retiro (ayuda de coin-mixing, 28 jul 2026; términos §5.2 y §5.5, 8 oct 2026)",
         "y Cloudbet puede reducir ese requisito a su criterio",
         "términos §5.3, 25 nov 2026; ayuda, 30 oct 2026",
-        'Señal del 1 nov 2026 (Editorial · Comunidad, confianza media en uno de los dos dominios): dos copias falsas con el nombre "rainbet".',
+        'Señal del 1 nov 2026 (confianza media en uno de los dos dominios): dos copias falsas con el nombre "rainbet".',
         "Por ahora esta página cubre Colombia: lo que dice la ley, lo que dice el casino y lo que todavía no sabemos.",
         "## Retiros y KYC",
         "# Retiros en casinos cripto",

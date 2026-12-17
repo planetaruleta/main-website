@@ -51,7 +51,7 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
   Dos relojes: el de la sala y el de la red. Lo que publica cada sala de la mesa, con la fecha en que lo leímos.
 - **[Por qué rechazan o demoran un retiro](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/)**
 
-  Causas por sala: monto, KYC, depósito sin apostar y revisión de seguridad. Qué hacer mientras esperas está en la guía de retiro pendiente.
+  Causas por sala: monto, KYC, depósito sin apostar y revisión de seguridad. Qué significa pendiente y qué revisar mientras esperas está en la otra guía.
 - **[TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/)**
 
   Qué es un TXID, cómo seguirlo en el explorador y qué pasa si la cripto sale por la red equivocada.
@@ -61,9 +61,9 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 - **[Antes de retirar: rollover del depósito y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/)**
 
   Qué dicen las páginas de Rainbet, Shuffle, Cloudbet, Stake, Roobet y Duelbits sobre apostar el depósito y verificar identidad antes de retirar. En Duelbits, citamos sus términos (§5.3 y §7.3) y su centro de ayuda.
-- **[Retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/)**
+- **[Qué significa un retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/)**
 
-  Qué significa un retiro pendiente, en proceso o en revisión, cuánto dicen tardar las salas, qué es normal, qué es señal de alerta y qué guardar.
+  Qué significa pendiente, en proceso o en revisión, qué revisar mientras esperas y cuándo escribir a soporte. Por qué rechazan o demoran está en otra guía.
 - **[Retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/)**
 
   Retiro en Stake Colombia y Perú: Efecty, Nequi, Bre-B, Yape/Plin, mínimos, topes por día y plazos según su ayuda, y qué frena un retiro.
@@ -123,6 +123,23 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 - **[Rainbet en Colombia](https://www.planetaruleta.com/guias/rainbet-por-pais/)**
 
   Qué dice la ley de Colombia, qué dice Rainbet y qué todavía no sabemos. Primero la ley, sin botón para jugar.
+
+## Cripto y pagos
+
+4 guías. El mapa de retiros está en [retiros](https://www.planetaruleta.com/retiros/).
+
+- **[USDT en TRC-20 y en ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/)**
+
+  Dos redes para el mismo nombre. El contrato que publica Tether en cada una, y por qué un envío no cruza de cadena.
+- **[Cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/)**
+
+  Cómo se lee la comisión en la wallet y en el cajero. Sin una tarifa fija vigente.
+- **[Cómo verificar una dirección de wallet](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/)**
+
+  Principio, medio y final, el portapapeles, una prueba en la misma red, y por qué no vale una dirección de chat.
+- **[Depósito cripto o compra con tarjeta](https://www.planetaruleta.com/guias/deposito-cripto-o-tarjeta/)**
+
+  Enviar cripto que ya tienes no es comprar cripto con tarjeta en el cajero. La comisión la pone el procesador, en su pantalla.
 
 Versión corta en el [FAQ de alfabetización](https://www.planetaruleta.com/faq/#alfabetizacion). Fichas en [casinos cripto](https://www.planetaruleta.com/mesa/). Los cambios recientes de cada casino, con fecha, están en [Actualidad](https://www.planetaruleta.com/senales/).
 
@@ -301,7 +318,7 @@ El rakeback suele ser una devolución de una parte de la ventaja de la casa sobr
 
 ## Qué es el rakeback
 
-**EDITORIAL: definición.** El término nace en el póker: devolución de una parte del **rake**, la comisión que la casa saca del pozo. En casino, se usa a menudo para una devolución ligada a la ventaja de la casa sobre lo apostado, no a lo perdido. La definición exacta la fija cada sala: no todas calculan sobre la misma base ni pagan del mismo modo.
+**Definición.** El término nace en el póker: devolución de una parte del **rake**, la comisión que la casa saca del pozo. En casino, se usa a menudo para una devolución ligada a la ventaja de la casa sobre lo apostado, no a lo perdido. La definición exacta la fija cada sala: no todas calculan sobre la misma base ni pagan del mismo modo.
 
 **Ejemplo hipotético (no es dato de una sala).** Supón que ya cumples la condición de la sala para recibir rakeback y apuestas 1.000 en un juego con ventaja de la casa de 2,70 %. La pérdida esperada sobre ese volumen es 27, esperada y no garantizada. Con una tasa hipotética del 4 % de esa ventaja, el rakeback esperado sería 1,08. En este ejemplo sigues con un costo esperado de 25,92: el rakeback no elimina la ventaja de la casa. Los 1.000, el 2,70 % y el 4 % son cifras redondas del ejemplo, no un porcentaje publicado por un operador.
 
@@ -493,7 +510,7 @@ Para un bankroll de juego, la ventaja buscada es **separar** el resultado del sl
 Stablecoin ≠ riesgo cero:
 
 - Riesgo de emisor / reservas.
-- Riesgo de red y de elegir mal la red (TRC20 vs ERC20 vs otras): fees y compatibilidad con el cajero.
+- Riesgo de red y de elegir mal la red (TRC20 vs ERC20 vs otras): fees y compatibilidad con el cajero. La comparación está en [USDT en TRC-20 y en ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/), y la comisión en [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/).
 - Riesgo del propio casino (custodia, límites, T&C de retiro).
 
 El FAQ ya cubre el [cajero](https://www.planetaruleta.com/faq/#cajero) y el tema Sin KYC; aquí no los reabrimos. Si una sala publica umbrales o fees, están en el T&C de ese cajero.
@@ -535,7 +552,7 @@ Cualquier activo:
 
 ## Errores típicos
 
-1. Mandar USDT por la red equivocada puede dejar los fondos en limbo o en un recovery lento, según el cajero.
+1. Mandar USDT por la red equivocada puede dejar los fondos en limbo o en un recovery lento, según el cajero. Antes de firmar, [verifica la dirección](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/).
 2. Usar BTC porque es lo mismo y después no entender por qué el bankroll cambió sin jugar.
 3. Tratar stablecoin como sin riesgo e ignorar emisor, red y casa.
 4. Pedir un % de [cashback](https://www.planetaruleta.com/guias/cashback-rakeback-lossback/) o de WR en BTC sin mirar en qué moneda calcula el casino.
@@ -544,7 +561,7 @@ Cualquier activo:
 
 Dudas de lectura de cajero / activos (sin "juega aquí", sin links de referido): [www.planetaruleta.com](https://www.planetaruleta.com/) · [TG @planetaruleta](https://t.me/planetaruleta). +18. Alfabetización operativa, no asesoría financiera.
 
-Versión corta en el [FAQ: USDT o BTC para el bankroll](https://www.planetaruleta.com/faq/#usdt-btc).
+Versión corta en el [FAQ: USDT o BTC para el bankroll](https://www.planetaruleta.com/faq/#usdt-btc). Comprar con tarjeta en el cajero es otra operación: [depósito cripto o compra con tarjeta](https://www.planetaruleta.com/guias/deposito-cripto-o-tarjeta/).
 
 URL: https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/
 
@@ -555,6 +572,8 @@ Guía · +18 · alfabetización
 La home de un casino cripto habla de retiros en minutos. Antes de que corra ese reloj suele haber dos pasos: apostar el depósito una cantidad de veces (rollover) y verificar tu identidad (KYC). Esta guía junta lo que dicen las páginas de seis salas sobre esos dos pasos, con la fecha en que lo revisamos. Las citas entre comillas van tal cual. Es alfabetización para mayores de 18, no consejo de apuesta ni recomendación de ninguna sala. Montos en dólares estadounidenses (USD).
 
 Revisado el 25 nov 2026 · cada dato con su fecha de revisión. Editor senior · Planeta Ruleta
+
+El mapa de las guías de retiro está en [retiros](https://www.planetaruleta.com/retiros/).
 
 ## 1. Rollover del depósito: apostarlo antes de retirarlo
 
@@ -617,7 +636,7 @@ El RTP de la ruleta (return to player) no es un número que alguien elige: sale 
 
 RTP = 100 % − ventaja de la casa. Si una apuesta tiene una ventaja de 2,70 %, su RTP es 97,30 %. Los dos son promedios teóricos sobre muchísimas apuestas. En ruleta la ventaja sale de un lugar concreto: el cero (o los ceros). Si no existieran, cada apuesta pagaría exactamente lo justo y el RTP sería 100 %.
 
-## 2. La cuenta (cálculo EDITORIAL, matemática de manual)
+## 2. La cuenta (matemática de manual)
 
 Esto no es una cifra de ningún operador. Es la cuenta con las reglas estándar de cada rueda.
 
@@ -641,7 +660,7 @@ Con rojo (paga 1 a 1, 18 casillas rojas de 37): 1 × 18/37 − 1 × 19/37 = −1
 | Americana, casi todas las apuestas | 38 | 2/38 ≈ 5,26 % | 36/38 ≈ 94,74 % |
 | Americana, apuesta a cinco números | 38 | 3/38 ≈ 7,89 % | 35/38 ≈ 92,11 % |
 
-Cálculo EDITORIAL con reglas estándar. Redondeo a dos decimales. Una mesa concreta puede tener otras reglas: manda lo que diga la ficha del juego.
+Nuestro cálculo con reglas estándar. Redondeo a dos decimales. Una mesa concreta puede tener otras reglas: manda lo que diga la ficha del juego.
 
 ## 3. Ruleta francesa: la partage y en prison
 
@@ -678,7 +697,7 @@ En un giro no recuperas el 97,30 % de nada: ganas o pierdes. El RTP es el promed
 | 1.000 | 27,0 unidades | ± 31,6 | 18,8 % |
 | 10.000 | 270,3 unidades | ± 100,0 | 0,33 % |
 
-Cálculo EDITORIAL con la distribución binomial exacta. Es pérdida esperada, no garantizada.
+Nuestro cálculo con la distribución binomial exacta. Es pérdida esperada, no garantizada.
 
 Cómo leerlo: la pérdida esperada crece en línea recta con los giros (×10 giros, ×10 pérdida esperada). La variación crece más lento (×10 giros, ×3,16 variación). En pocos giros la suerte tapa la ventaja; en muchos, la ventaja tapa la suerte. Eso es largo plazo: no es una fecha, es la cantidad de apuestas.
 
@@ -749,7 +768,7 @@ Guía · +18 · alfabetización
 
 # Sistema Paroli en la ruleta: cómo funciona la progresión 1-2-4 y por qué no cambia la ventaja de la casa
 
-revisado 8 nov 2026. Cálculo editorial y supuestos de esta guía. Editor senior · Planeta Ruleta
+revisado 8 nov 2026. Nuestro cálculo y los supuestos de esta guía. Editor senior · Planeta Ruleta
 
 Es alfabetización para mayores de 18, no consejo de apuesta ni una guía para aplicar un sistema.
 
@@ -764,13 +783,13 @@ El Paroli cambia el tamaño de las apuestas después de un acierto, pero no camb
 
 ## 1. Qué es el sistema Paroli
 
-**EDITORIAL: definición del modelo.** Es una progresión positiva: la versión más común se representa como 1 → 2 → 4 unidades, con reinicio tras cualquier pérdida o después del tercer acierto. Hay variantes que terminan después de otra cantidad de aciertos; aquí no las mezclamos.
+**Definición del modelo.** Es una progresión positiva: la versión más común se representa como 1 → 2 → 4 unidades, con reinicio tras cualquier pérdida o después del tercer acierto. Hay variantes que terminan después de otra cantidad de aciertos; aquí no las mezclamos.
 
 Una unidad es una medida abstracta de la cuenta, no una cantidad de dinero que te proponemos apostar. El nombre positiva describe que el tamaño sube después de ganar; no significa que la esperanza matemática sea positiva.
 
 ## 2. La cuenta, paso a paso
 
-**EDITORIAL: matemática de manual. Ejemplo hipotético (no es dato de una sala).** Supuestos: rueda europea de un solo cero, 37 casillas (18 rojas, 18 negras y un cero); una apuesta simple paga 1 a 1; el cero hace perder toda esa apuesta, sin la partage ni en prison. Los giros son independientes. El modelo no encuentra un límite de mesa dentro de 1-2-4 y termina tras una pérdida o tres aciertos. No incluye bonos ni recompensas. Para las reglas de las ruedas, consulta [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
+**Matemática de manual. Ejemplo hipotético (no es dato de una sala).** Supuestos: rueda europea de un solo cero, 37 casillas (18 rojas, 18 negras y un cero); una apuesta simple paga 1 a 1; el cero hace perder toda esa apuesta, sin la partage ni en prison. Los giros son independientes. El modelo no encuentra un límite de mesa dentro de 1-2-4 y termina tras una pérdida o tres aciertos. No incluye bonos ni recompensas. Para las reglas de las ruedas, consulta [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
 
 ### 2.1 Llegar al tercer paso no es completarlo
 
@@ -795,7 +814,7 @@ En este modelo, **resultado esperado por ciclo ÷ total esperado apostado por ci
 
 El resultado esperado por ciclo es unas −0,079 unidades y el total esperado apostado, unas 2,92 unidades. Es pérdida esperada, no garantizada. La comparación correcta usa todo lo apostado, no solo la unidad inicial. La relación entre esas dos esperanzas mide el costo por volumen; no es el promedio de los porcentajes de cada ciclo.
 
-Ver el desarrollo exacto (EDITORIAL)
+Ver el desarrollo exacto
 
 Con p = 18/37 y q = 19/37:
 
@@ -811,7 +830,7 @@ Cada giro del modelo conserva la misma desventaja por unidad apostada; una apues
 
 ## 3. Lo que el Paroli sí cambia: la forma de las rachas
 
-**EDITORIAL.** Dentro de este ciclo idealizado, el saldo no termina más de una unidad por debajo del comienzo: las otras cantidades expuestas provienen de ganancias del propio ciclo que se vuelven a apostar. Esa es la parte limitada de la idea de pérdidas mínimas. **Las ganancias también son dinero tuyo: volver a apostarlas es volver a exponerlas a pérdida.**
+Dentro de este ciclo idealizado, el saldo no termina más de una unidad por debajo del comienzo: las otras cantidades expuestas provienen de ganancias del propio ciclo que se vuelven a apostar. Esa es la parte limitada de la idea de pérdidas mínimas. **Las ganancias también son dinero tuyo: volver a apostarlas es volver a exponerlas a pérdida.**
 
 La otra parte de la cuenta es que **88,49 %** de los ciclos termina en −1. El modelo tiene un promedio de **unos 8,7 ciclos por cada ciclo completado**: 1/p³ ≈ 8,69. No es una espera máxima ni significa que después de ocho pérdidas toque ganar. Puede haber más ciclos perdedores consecutivos. Tampoco significa que un +7 compense necesariamente todo lo perdido antes.
 
@@ -819,7 +838,7 @@ El límite de una unidad es **por ciclo**, no por sesión. Repetir ciclos acumul
 
 ## 4. Paroli vs martingala
 
-**EDITORIAL.** Comparten la misma limitación: cambiar una progresión no cambia la ventaja de una apuesta con las mismas reglas. Lo que cambia es cómo se distribuyen las rachas y el tamaño de la exposición.
+Comparten la misma limitación: cambiar una progresión no cambia la ventaja de una apuesta con las mismas reglas. Lo que cambia es cómo se distribuyen las rachas y el tamaño de la exposición.
 
 | Aspecto | Paroli del modelo | Martingala clásica |
 | --- | --- | --- |
@@ -832,11 +851,11 @@ No hay un ganador en esta comparación ni una recomendación de usar uno de los 
 
 ## 5. Mitos que vas a leer
 
-**COMUNIDAD (idea para contrastar, no dato):** se suele decir que el Paroli deja las pérdidas al mínimo mientras las ganancias crecen muy rápido. **EDITORIAL:** eso selecciona una parte de la tabla. El ciclo positivo es menos frecuente; el promedio por volumen apostado sigue siendo negativo. Un saldo que aumenta dentro de una racha no es crecimiento asegurado.
+**Lo que se suele decir, no un dato:** se suele decir que el Paroli deja las pérdidas al mínimo mientras las ganancias crecen muy rápido. Eso selecciona una parte de la tabla. El ciclo positivo es menos frecuente; el promedio por volumen apostado sigue siendo negativo. Un saldo que aumenta dentro de una racha no es crecimiento asegurado.
 
 Otra idea es que ya toca rojo. En el modelo europeo, el siguiente giro mantiene p = 18/37, con independencia de los anteriores. Un reinicio en una hoja no es un reinicio de la rueda. Para distinguir racha de predicción, también puedes leer [por qué el juego no está por pagar](https://www.planetaruleta.com/guias/rtp-volatilidad/).
 
-Tampoco se arregla el sistema por cambiar de paño. **EDITORIAL, rueda americana de dos ceros:** con una apuesta que paga 1 a 1 y pierde con ambos ceros, p = 18/38; la ventaja es 2/38 ≈ **5,26 %**, y llegar al paso de 4 unidades tiene probabilidad (18/38)² ≈ **22,44 %**. Las reglas francesas la partage y en prison cambian la cuenta de las apuestas simples cuando sale el cero; no son una propiedad del Paroli. Su alcance está en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
+Tampoco se arregla el sistema por cambiar de paño. **Rueda americana de dos ceros:** con una apuesta que paga 1 a 1 y pierde con ambos ceros, p = 18/38; la ventaja es 2/38 ≈ **5,26 %**, y llegar al paso de 4 unidades tiene probabilidad (18/38)² ≈ **22,44 %**. Las reglas francesas la partage y en prison cambian la cuenta de las apuestas simples cuando sale el cero; no son una propiedad del Paroli. Su alcance está en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
 
 ## 6. Qué publican las salas
 
@@ -844,7 +863,7 @@ Las declaraciones de operadores están reunidas, con sus propias fuentes y fecha
 
 ## 7. Antes de jugar con cualquier sistema
 
-**EDITORIAL: juego responsable.** No trates una secuencia como un plan para ganar dinero o recuperar pérdidas. Define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo; no lo amplíes por una racha ni por un ciclo incompleto. No perseguir un resultado también implica poder parar sin completar la secuencia.
+**Juego responsable.** No trates una secuencia como un plan para ganar dinero o recuperar pérdidas. Define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo; no lo amplíes por una racha ni por un ciclo incompleto. No perseguir un resultado también implica poder parar sin completar la secuencia.
 
 Ningún número de esta guía predice tu sesión. No garantizamos resultados. +18. Si estás persiguiendo pérdidas, detente y [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés.
 
@@ -878,7 +897,7 @@ Guía · +18 · alfabetización
 
 # Progresiones en la ruleta: martingala, Paroli, d'Alembert y Labouchère, y por qué no cambian la ventaja de la casa
 
-revisado 2 dic 2026. Cálculo editorial y supuestos de esta guía. Editor senior · Planeta Ruleta
+revisado 2 dic 2026. Nuestro cálculo y los supuestos de esta guía. Editor senior · Planeta Ruleta
 
 **Respuesta corta:** No como forma de ganarle a la casa. Una progresión solo cambia el tamaño de las apuestas y la forma de los resultados; en ruleta europea, con una apuesta simple que pierde completa con el cero, la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. Lo que sí puede cambiar es el riesgo de chocar con un tope de mesa hipotético o con tus fondos.
 
@@ -886,7 +905,7 @@ Si buscas saber si martingala, Paroli, d'Alembert o Labouchère funcionan, la pr
 
 ## 1. Qué es una progresión de apuestas
 
-**EDITORIAL: definición del modelo.** Una progresión, aquí, es una regla que sube o baja el tamaño de la apuesta después de un acierto o de una pérdida. No pronostica el siguiente giro. En el modelo se aplica a una apuesta simple (rojo/negro, par/impar o 1–18/19–36), que paga 1 a 1.
+**Definición del modelo.** Una progresión, aquí, es una regla que sube o baja el tamaño de la apuesta después de un acierto o de una pérdida. No pronostica el siguiente giro. En el modelo se aplica a una apuesta simple (rojo/negro, par/impar o 1–18/19–36), que paga 1 a 1.
 
 - **Martingala:** duplica después de perder y vuelve a 1 después de ganar. Cuenta completa: [martingala en la ruleta](https://www.planetaruleta.com/guias/martingala-ruleta/).
 - **Paroli (1 → 2 → 4):** sube después de un acierto. Cuenta completa: [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/).
@@ -898,7 +917,7 @@ Una unidad es una medida abstracta de la cuenta, no una cantidad de dinero que t
 
 ## 2. La ventaja que no se mueve
 
-**EDITORIAL: matemática de manual. Los topes y los fondos que aparecen más abajo son ejemplos hipotéticos, no datos de una sala.** Supuestos de todo el modelo: rueda europea de un solo cero, 37 casillas (18 rojas, 18 negras y un cero); la apuesta simple paga 1 a 1; el cero hace perder toda esa apuesta, sin la partage ni en prison. Los giros son independientes: p = 18/37 de acertar y q = 19/37 de perder, en cada giro. El modelo no incluye bonos ni recompensas. Las reglas de las ruedas están en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
+**Matemática de manual. Los topes y los fondos que aparecen más abajo son ejemplos hipotéticos, no datos de una sala.** Supuestos de todo el modelo: rueda europea de un solo cero, 37 casillas (18 rojas, 18 negras y un cero); la apuesta simple paga 1 a 1; el cero hace perder toda esa apuesta, sin la partage ni en prison. Los giros son independientes: p = 18/37 de acertar y q = 19/37 de perder, en cada giro. El modelo no incluye bonos ni recompensas. Las reglas de las ruedas están en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
 
 Con esos supuestos, el resultado esperado de apostar 1 unidad es 1 × 18/37 − 1 × 19/37 = −1/37 ≈ **−2,70 %**. Es pérdida esperada, no garantizada. Una apuesta más grande no recibe una probabilidad mejor por venir después de un acierto o de una pérdida. Cualquier regla que solo elija el tamaño de la siguiente apuesta deja el resultado esperado de la sesión, dividido por lo apostado esperado, en −1/37. Lo que sí cambia es la forma de las rachas y cuándo un tope hipotético o un saldo finito cortan la secuencia.
 
@@ -906,7 +925,7 @@ En una rueda americana de dos ceros, con una apuesta que paga 1 a 1 y pierde con
 
 ## 3. Martingala: doblar después de perder
 
-**EDITORIAL: definición del modelo.** Apuestas 1 unidad; si pierdes, duplicas; si ganas, vuelves a 1. Un ciclo termina cuando ganas una vez o cuando ya no puedes seguir duplicando. Si se completa antes de chocar con el tope, el resultado neto es +1 unidad: las pérdidas 1 + 2 + … + 2^(k−2) = 2^(k−1) − 1 las cubre la apuesta ganadora de 2^(k−1), y sobra 1. El ciclo que no se puede completar deja una pérdida grande. Eso no convierte la esperanza en positiva.
+**Definición del modelo.** Apuestas 1 unidad; si pierdes, duplicas; si ganas, vuelves a 1. Un ciclo termina cuando ganas una vez o cuando ya no puedes seguir duplicando. Si se completa antes de chocar con el tope, el resultado neto es +1 unidad: las pérdidas 1 + 2 + … + 2^(k−2) = 2^(k−1) − 1 las cubre la apuesta ganadora de 2^(k−1), y sobra 1. El ciclo que no se puede completar deja una pérdida grande. Eso no convierte la esperanza en positiva.
 
 | Límite (hipotético; no es el de una sala) | Apuestas del ciclo | Pérdida si fallan todas | P por ciclo | P(al menos un ciclo perdido) en 10 / 50 / 100 ciclos | Resultado esperado por ciclo |
 | --- | --- | --- | --- | --- | --- |
@@ -918,17 +937,17 @@ En una rueda americana, con los mismos siete pasos (tope hipotético de 100 vece
 
 ## 4. Paroli: subir después de un acierto
 
-**EDITORIAL.** El tamaño sube después de ganar, no después de perder. En la versión más común, 1 → 2 → 4, se vuelve al inicio tras cualquier pérdida o después de tres aciertos. La cuenta de cada final posible está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/). Con p = 18/37, llegar al paso de 4 unidades exige dos aciertos consecutivos: p² = 324/1.369 ≈ **23,67 %**. Completar el ciclo exige un tercero: p³ = 5.832/50.653 ≈ **11,51 %**, frente al 88,49 % de ciclos que terminan en −1, y la ventaja por unidad apostada sigue en 1/37 ≈ 2,70 %. Cada ciclo que no se completa termina en −1 unidad; el que se completa, en +1 + 2 + 4 = +7. Repetir ciclos puede acumular pérdidas: el límite de una unidad es por ciclo, no por sesión.
+El tamaño sube después de ganar, no después de perder. En la versión más común, 1 → 2 → 4, se vuelve al inicio tras cualquier pérdida o después de tres aciertos. La cuenta de cada final posible está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/). Con p = 18/37, llegar al paso de 4 unidades exige dos aciertos consecutivos: p² = 324/1.369 ≈ **23,67 %**. Completar el ciclo exige un tercero: p³ = 5.832/50.653 ≈ **11,51 %**, frente al 88,49 % de ciclos que terminan en −1, y la ventaja por unidad apostada sigue en 1/37 ≈ 2,70 %. Cada ciclo que no se completa termina en −1 unidad; el que se completa, en +1 + 2 + 4 = +7. Repetir ciclos puede acumular pérdidas: el límite de una unidad es por ciclo, no por sesión.
 
 ## 5. D'Alembert: un paso arriba o abajo
 
-**EDITORIAL: definición del modelo.** Partes de 1 unidad, sumas 1 después de una pérdida, restas 1 después de un acierto, no bajas de 1 y no subes de un **tope hipotético de 100 unidades**. A veces se presenta como un equilibrio: las ganancias y las pérdidas deberían compensarse. Eso no lo sigue la rueda. Cada giro mantiene p = 18/37, con independencia de los anteriores. Para distinguir racha de predicción, también puedes leer [por qué el juego no está por pagar](https://www.planetaruleta.com/guias/rtp-volatilidad/).
+**Definición del modelo.** Partes de 1 unidad, sumas 1 después de una pérdida, restas 1 después de un acierto, no bajas de 1 y no subes de un **tope hipotético de 100 unidades**. A veces se presenta como un equilibrio: las ganancias y las pérdidas deberían compensarse. Eso no lo sigue la rueda. Cada giro mantiene p = 18/37, con independencia de los anteriores. Para distinguir racha de predicción, también puedes leer [por qué el juego no está por pagar](https://www.planetaruleta.com/guias/rtp-volatilidad/).
 
 Los importes crecen más despacio que al duplicar. Eso cambia solo la forma de las pérdidas, no la ventaja. No hay aquí un sistema más seguro ni más suave. Diez pérdidas seguidas desde 1 producen las apuestas 1 a 10 y una pérdida de 1 + 2 + … + 10 = 10 × 11 / 2 = **55 unidades**, con probabilidad q^10 = (19/37)^10 ≈ **0,13 %**. En 100 giros del modelo, el **41,03 %** de las sesiones termina abajo y el **23,28 %** pierde 50 unidades o más; el resultado esperado es **−17,64 unidades**, el **−2,70 %** de las **652,59** unidades apostadas en promedio. Es pérdida esperada, no garantizada.
 
 ## 6. Labouchère: tachar números de una lista
 
-**EDITORIAL: definición del modelo. Ejemplo hipotético, no dato de una sala.** Partes de una lista de números cuya suma es la ganancia que el modelo se propone completar. En cada paso apuestas la suma del primero y del último (si queda uno solo, ese). Si ganas, tachas esos dos; si pierdes, agregas al final el importe que acabas de apostar. La lista vacía significa que se alcanzó la suma inicial; una racha de pérdidas alarga la lista y sube las apuestas, hasta que un tope hipotético o un saldo finito detiene la sesión.
+**Definición del modelo. Ejemplo hipotético, no dato de una sala.** Partes de una lista de números cuya suma es la ganancia que el modelo se propone completar. En cada paso apuestas la suma del primero y del último (si queda uno solo, ese). Si ganas, tachas esos dos; si pierdes, agregas al final el importe que acabas de apostar. La lista vacía significa que se alcanzó la suma inicial; una racha de pérdidas alarga la lista y sube las apuestas, hasta que un tope hipotético o un saldo finito detiene la sesión.
 
 Ejemplo, lista inicial 1-2-3 (suma 6). La primera apuesta es 1 + 3 = 4. Si ganas, queda [2]; si también ganas la apuesta de 2, la lista se vacía y el neto es +6. La probabilidad de esos dos aciertos seguidos es p² = 324/1.369 ≈ 23,67 %; no es la probabilidad de completar la lista: con una pérdida la lista y las apuestas crecen, sin una pérdida máxima calculada en esta guía, y cada apuesta sigue con la ventaja de 1/37 ≈ 2,70 % por unidad apostada. Si pierdes la primera, la lista pasa a 1-2-3-4, el neto es −4 y la siguiente apuesta sería 1 + 4 = 5.
 
@@ -936,7 +955,7 @@ No hay una guía propia prevista.
 
 ## 7. Qué comparan (y qué no)
 
-**EDITORIAL.** Comparten la misma limitación: cambiar una progresión no cambia la ventaja de una apuesta con las mismas reglas. Lo que cambia es cómo se distribuyen las rachas y el tamaño de la exposición.
+Comparten la misma limitación: cambiar una progresión no cambia la ventaja de una apuesta con las mismas reglas. Lo que cambia es cómo se distribuyen las rachas y el tamaño de la exposición.
 
 | Aspecto | Martingala | Paroli (1-2-4) | D'Alembert | Labouchère |
 | --- | --- | --- | --- | --- |
@@ -948,13 +967,13 @@ No hay un ganador en esta comparación ni una recomendación de usar uno de los 
 
 ## 8. Mitos que vas a leer
 
-**COMUNIDAD (idea para contrastar, no dato):** se suele decir que, con una martingala, ya toca rojo o que con suficiente saldo nunca pierdes. **EDITORIAL:** en el modelo europeo, el siguiente giro mantiene p = 18/37, con independencia de los anteriores. Un reinicio en una hoja no es un reinicio de la rueda. Un saldo finito o un tope de mesa hipotético pueden cortar la duplicación, como en la sección 3.
+**Lo que se suele decir, no un dato:** se suele decir que, con una martingala, ya toca rojo o que con suficiente saldo nunca pierdes. En el modelo europeo, el siguiente giro mantiene p = 18/37, con independencia de los anteriores. Un reinicio en una hoja no es un reinicio de la rueda. Un saldo finito o un tope de mesa hipotético pueden cortar la duplicación, como en la sección 3.
 
-**COMUNIDAD:** también se oye que el d'Alembert es más prudente porque equilibra aciertos y pérdidas. **EDITORIAL:** los importes crecen más despacio que al duplicar, pero la ventaja por unidad apostada no se mueve. Las cifras de 100 giros están en la sección 5. No describimos ese sistema como más seguro ni más suave.
+También se oye que el d'Alembert es más prudente porque equilibra aciertos y pérdidas. Los importes crecen más despacio que al duplicar, pero la ventaja por unidad apostada no se mueve. Las cifras de 100 giros están en la sección 5. No describimos ese sistema como más seguro ni más suave.
 
 ## 9. Antes de jugar con cualquier sistema
 
-**EDITORIAL: juego responsable.** No trates una secuencia como un plan para ganar dinero o recuperar pérdidas. Define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo; no lo amplíes por una racha ni por un ciclo incompleto. No perseguir un resultado también implica poder parar sin completar la secuencia.
+**Juego responsable.** No trates una secuencia como un plan para ganar dinero o recuperar pérdidas. Define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo; no lo amplíes por una racha ni por un ciclo incompleto. No perseguir un resultado también implica poder parar sin completar la secuencia.
 
 Ningún número de esta guía predice tu sesión. No garantizamos resultados. +18. Si estás persiguiendo pérdidas, detente y [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés.
 
@@ -976,7 +995,7 @@ Ningún número de esta guía predice tu sesión. No garantizamos resultados. Si
 
 ## Fuentes
 
-Cálculo editorial del 20 nov 2026, con rueda europea de un cero y apuesta simple, sin la partage ni en prison. Los topes de mesa y los fondos del modelo son hipotéticos, no límites de una sala. La cuenta de las ruedas está también en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). La cuenta 1-2-4 del Paroli está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/) (revisado 8 nov 2026); las probabilidades p² y p³ de la sección 4 son las mismas fracciones 324/1.369 y 5.832/50.653. No hay fuentes externas en esta guía.
+Nuestro cálculo del 20 nov 2026, con rueda europea de un cero y apuesta simple, sin la partage ni en prison. Los topes de mesa y los fondos del modelo son hipotéticos, no límites de una sala. La cuenta de las ruedas está también en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). La cuenta 1-2-4 del Paroli está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/) (revisado 8 nov 2026); las probabilidades p² y p³ de la sección 4 son las mismas fracciones 324/1.369 y 5.832/50.653. No hay fuentes externas en esta guía.
 
 URL: https://www.planetaruleta.com/guias/progresiones-ruleta/
 
@@ -984,7 +1003,7 @@ Guía · +18 · alfabetización
 
 # Martingala en la ruleta: por qué doblar después de perder no vence a la casa
 
-revisado 2 dic 2026. Cálculo editorial y supuestos de esta guía. Editor senior · Planeta Ruleta
+revisado 2 dic 2026. Nuestro cálculo y los supuestos de esta guía. Editor senior · Planeta Ruleta
 
 **Respuesta corta:** No como forma de ganarle a la casa. La martingala duplica la apuesta después de una pérdida y vuelve a 1 después de un acierto; en ruleta europea, con una apuesta simple que pierde completa con el cero, la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. Con un tope de mesa hipotético de 100 veces la mínima, siete pérdidas seguidas dejan −127 unidades, y el resultado esperado por ciclo es negativo.
 
@@ -992,11 +1011,11 @@ Si buscas saber si doblar después de perder funciona, la pregunta es qué cambi
 
 ## 1. Qué es la martingala
 
-**EDITORIAL: definición del modelo.** En la martingala clásica, apuestas 1 unidad; si pierdes, duplicas; si ganas, vuelves a 1. Un ciclo termina cuando ganas una vez o cuando ya no puedes seguir duplicando. Una unidad es una medida abstracta de la cuenta, no una cantidad de dinero que te proponemos apostar.
+**Definición del modelo.** En la martingala clásica, apuestas 1 unidad; si pierdes, duplicas; si ganas, vuelves a 1. Un ciclo termina cuando ganas una vez o cuando ya no puedes seguir duplicando. Una unidad es una medida abstracta de la cuenta, no una cantidad de dinero que te proponemos apostar.
 
 El modelo de toda esta guía es el mismo que el del hub y el de [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/): rueda europea de un solo cero, 37 casillas (18 rojas, 18 negras y un cero); apuesta simple (rojo/negro, par/impar o 1–18/19–36) que paga 1 a 1; el cero hace perder toda esa apuesta, sin la partage ni en prison. Los giros son independientes: p = 18/37 de acertar y q = 19/37 de perder, en cada giro. El modelo no incluye bonos ni recompensas. Las reglas de las ruedas están en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
 
-**EDITORIAL: matemática de manual. Ejemplo hipotético, no dato de una sala.** Con un **tope de mesa hipotético de 100 veces la apuesta mínima**, las apuestas posibles del ciclo son 1, 2, 4, 8, 16, 32 y 64 (siete pasos; 128 ya superaría ese tope).
+**Matemática de manual. Ejemplo hipotético, no dato de una sala.** Con un **tope de mesa hipotético de 100 veces la apuesta mínima**, las apuestas posibles del ciclo son 1, 2, 4, 8, 16, 32 y 64 (siete pasos; 128 ya superaría ese tope).
 
 | Paso | Apuesta | Neto del ciclo si ganas en este paso | Acumulado si pierdes este paso |
 | --- | --- | --- | --- |
@@ -1012,13 +1031,13 @@ Si el ciclo se completa antes de chocar con el tope, el resultado neto es +1 uni
 
 ## 2. Ganar 1 unidad muchas veces, perder 127 de una vez (tope hipotético de 100 veces la mínima)
 
-**EDITORIAL.** Con ese tope hipotético de 100 veces la mínima, si fallan las siete apuestas la pérdida es **127 unidades**, con probabilidad q^7 = (19/37)^7 ≈ **0,94 %**. El resultado esperado por ciclo es **−0,2052 unidades**; lo apostado esperado por ciclo, **7,5938 unidades**; el cociente es **−2,70 %**. Es pérdida esperada, no garantizada.
+Con ese tope hipotético de 100 veces la mínima, si fallan las siete apuestas la pérdida es **127 unidades**, con probabilidad q^7 = (19/37)^7 ≈ **0,94 %**. El resultado esperado por ciclo es **−0,2052 unidades**; lo apostado esperado por ciclo, **7,5938 unidades**; el cociente es **−2,70 %**. Es pérdida esperada, no garantizada.
 
 La probabilidad de ver al menos un ciclo perdido en 10, 50 o 100 ciclos es **9,03 %**, **37,69 %** y **61,17 %**. La forma de los resultados es esa: cierres de +1 frecuentes y una pérdida de 127 unidades menos frecuente. La pérdida rara basta para dejar el promedio en −2,70 % de lo apostado. No usamos el complemento del 0,94 % como un porcentaje de ciclos ganadores aislado.
 
 ## 3. El límite de mesa y el de tus fondos
 
-**EDITORIAL.** La idea de que solo hay que tener paciencia choca con dos límites, ambos hipotéticos en esta cuenta: el de la mesa y el de tus fondos. Una mesa real puede cortar antes o después; eso no mejora la ventaja por unidad apostada.
+La idea de que solo hay que tener paciencia choca con dos límites, ambos hipotéticos en esta cuenta: el de la mesa y el de tus fondos. Una mesa real puede cortar antes o después; eso no mejora la ventaja por unidad apostada.
 
 | Límite (hipotético; no es el de una sala) | Apuestas del ciclo | Pérdida si fallan todas | P por ciclo | P(al menos un ciclo perdido) en 10 / 50 / 100 ciclos | Resultado esperado por ciclo |
 | --- | --- | --- | --- | --- | --- |
@@ -1029,25 +1048,25 @@ En ambos casos, un ciclo que sí se completa deja +1 unidad. En ambos, el result
 
 ## 4. Por qué la ventaja no se mueve
 
-**EDITORIAL: matemática de manual.** Con los supuestos de la sección 1, el resultado esperado de apostar 1 unidad es 1 × 18/37 − 1 × 19/37 = −1/37 ≈ **−2,70 %**. Una apuesta más grande no recibe una probabilidad mejor por venir después de una pérdida. Cualquier regla que solo elija el tamaño de la siguiente apuesta deja el resultado esperado de la sesión, dividido por lo apostado esperado, en −1/37.
+**Matemática de manual.** Con los supuestos de la sección 1, el resultado esperado de apostar 1 unidad es 1 × 18/37 − 1 × 19/37 = −1/37 ≈ **−2,70 %**. Una apuesta más grande no recibe una probabilidad mejor por venir después de una pérdida. Cualquier regla que solo elija el tamaño de la siguiente apuesta deja el resultado esperado de la sesión, dividido por lo apostado esperado, en −1/37.
 
 Se ve en las dos filas de la sección 3: en ambos casos, un cociente de −2,70 %, que es −1/37. Las cifras −0,2052 y 7,5938 (y −0,3056 y 11,3082) son el resultado esperado y lo apostado esperado por ciclo, redondeados a cuatro decimales; sin redondear, su cociente es exactamente −1/37. Duplicar no reinicia la rueda ni vuelve positiva la cuenta. El detalle de por qué una racha no cambia esa ventaja está en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
 
 ## 5. Variantes: gran martingala y anti-martingala
 
-**EDITORIAL: definición del modelo, sin una cuenta propia.** En una variante que a veces se llama gran martingala, después de cada pérdida se apuesta el doble más una unidad (1, 3, 7, 15…). Un acierto después de una o más pérdidas deja algo más que +1 (+2 si se gana la segunda apuesta, de 3; +4 si se gana la cuarta, de 15), pero la misma racha de pérdidas cuesta más que en la clásica (−4, −11 y −26 tras dos, tres y cuatro pérdidas, frente a −3, −7 y −15), y con un mismo tope hipotético caben menos pasos antes de que se corte el ciclo. No calculamos esa variante aquí: también elige solo el tamaño de la siguiente apuesta, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 % en ruleta europea, con las reglas del modelo.
+**Definición del modelo, sin una cuenta propia.** En una variante que a veces se llama gran martingala, después de cada pérdida se apuesta el doble más una unidad (1, 3, 7, 15…). Un acierto después de una o más pérdidas deja algo más que +1 (+2 si se gana la segunda apuesta, de 3; +4 si se gana la cuarta, de 15), pero la misma racha de pérdidas cuesta más que en la clásica (−4, −11 y −26 tras dos, tres y cuatro pérdidas, frente a −3, −7 y −15), y con un mismo tope hipotético caben menos pasos antes de que se corte el ciclo. No calculamos esa variante aquí: también elige solo el tamaño de la siguiente apuesta, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 % en ruleta europea, con las reglas del modelo.
 
 La anti-martingala sube después de un acierto, no después de una pérdida. La versión 1 → 2 → 4, con la cuenta de cada final, está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/). Otras progresiones que no duplican, como el d'Alembert y la secuencia de Fibonacci, se comparan en [progresiones en la ruleta](https://www.planetaruleta.com/guias/progresiones-ruleta/). Ninguna de ellas cambia la ventaja de 2,70 % por unidad apostada.
 
 ## 6. Mitos que vas a leer
 
-**COMUNIDAD (idea para contrastar, no dato):** se suele decir que ya toca rojo o que, con una martingala, con suficiente saldo nunca pierdes. **EDITORIAL:** en el modelo europeo, el siguiente giro mantiene p = 18/37, con independencia de los anteriores. Un reinicio en una hoja no es un reinicio de la rueda. Para distinguir racha de predicción, también puedes leer [por qué el juego no está por pagar](https://www.planetaruleta.com/guias/rtp-volatilidad/). Un saldo finito o un tope de mesa hipotético pueden cortar la duplicación: con el tope hipotético de 100 veces la mínima, siete pérdidas seguidas dejan −127 unidades, con probabilidad 0,94 %, y el resultado esperado por ciclo sigue siendo −0,2052 unidades (−2,70 % de lo apostado).
+**Lo que se suele decir, no un dato:** se suele decir que ya toca rojo o que, con una martingala, con suficiente saldo nunca pierdes. En el modelo europeo, el siguiente giro mantiene p = 18/37, con independencia de los anteriores. Un reinicio en una hoja no es un reinicio de la rueda. Para distinguir racha de predicción, también puedes leer [por qué el juego no está por pagar](https://www.planetaruleta.com/guias/rtp-volatilidad/). Un saldo finito o un tope de mesa hipotético pueden cortar la duplicación: con el tope hipotético de 100 veces la mínima, siete pérdidas seguidas dejan −127 unidades, con probabilidad 0,94 %, y el resultado esperado por ciclo sigue siendo −0,2052 unidades (−2,70 % de lo apostado).
 
 Tampoco se arregla el sistema por cambiar de paño. En una rueda americana de dos ceros, con una apuesta que paga 1 a 1 y pierde con cualquiera de los ceros, la ventaja es 2/38 ≈ **5,26 %**. Con los mismos siete pasos (tope hipotético de 100 veces la mínima), la probabilidad de siete pérdidas seguidas es **1,12 %**. La ventaja por unidad no se mueve.
 
 ## 7. Antes de jugar con cualquier sistema
 
-**EDITORIAL: juego responsable.** No trates una secuencia como un plan para ganar dinero o recuperar pérdidas. Define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo; no lo amplíes por una racha ni por un ciclo incompleto. No perseguir un resultado también implica poder parar sin completar la secuencia.
+**Juego responsable.** No trates una secuencia como un plan para ganar dinero o recuperar pérdidas. Define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo; no lo amplíes por una racha ni por un ciclo incompleto. No perseguir un resultado también implica poder parar sin completar la secuencia.
 
 Ningún número de esta guía predice tu sesión. No garantizamos resultados. +18. Si estás persiguiendo pérdidas, detente y [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés.
 
@@ -1069,7 +1088,7 @@ Ningún número de esta guía predice tu sesión. No garantizamos resultados. Si
 
 ## Fuentes
 
-Cálculo editorial del 20 nov 2026, con rueda europea de un cero y apuesta simple, sin la partage ni en prison. Los topes de mesa y los fondos del modelo son hipotéticos, no límites de una sala. La cuenta de las ruedas está también en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). La anti-martingala 1-2-4 está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/) (revisado 8 nov 2026). No hay fuentes externas en esta guía.
+Nuestro cálculo del 20 nov 2026, con rueda europea de un cero y apuesta simple, sin la partage ni en prison. Los topes de mesa y los fondos del modelo son hipotéticos, no límites de una sala. La cuenta de las ruedas está también en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). La anti-martingala 1-2-4 está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/) (revisado 8 nov 2026). No hay fuentes externas en esta guía.
 
 URL: https://www.planetaruleta.com/guias/martingala-ruleta/
 
@@ -1079,7 +1098,7 @@ Guía · +18 · alfabetización
 
 Actualizado: 30 oct 2026 (lista de países restringidos, ayuda sobre Sudamérica y KYC, releídas en las páginas de Cloudbet). El resto de la guía se revisó el 22 oct 2026. Editor senior · Planeta Ruleta
 
-Antes de abrir una cuenta en una sala cripto conviene saber cinco cosas: cómo es el registro, desde qué países no se puede usar, cuándo te piden verificar tu identidad (KYC), qué licencia publica y cuánto es lo mínimo para depositar y apostar. Esta guía junta lo que dicen la ayuda y los términos de Cloudbet sobre esos cinco puntos, con la fecha en que lo revisamos. Es alfabetización para mayores de 18, no consejo de apuesta ni recomendación de ninguna sala. Lo que sigue es texto de Cloudbet (ayuda y términos), resumido y traducido por nosotros; lo nuestro va marcado EDITORIAL. Montos en dólares estadounidenses (USD). La ficha completa de la sala está en [/mesa/cloudbet/](https://www.planetaruleta.com/mesa/cloudbet/).
+Antes de abrir una cuenta en una sala cripto conviene saber cinco cosas: cómo es el registro, desde qué países no se puede usar, cuándo te piden verificar tu identidad (KYC), qué licencia publica y cuánto es lo mínimo para depositar y apostar. Esta guía junta lo que dicen la ayuda y los términos de Cloudbet sobre esos cinco puntos, con la fecha en que lo revisamos. Es alfabetización para mayores de 18, no consejo de apuesta ni recomendación de ninguna sala. Lo que sigue es texto de Cloudbet (ayuda y términos), resumido y traducido por nosotros; lo demás es nuestra explicación. Montos en dólares estadounidenses (USD). La ficha completa de la sala está en [/mesa/cloudbet/](https://www.planetaruleta.com/mesa/cloudbet/).
 
 ## 1. Registro: qué pide Cloudbet (ayuda y términos, revisados 22 oct 2026)
 
@@ -1103,7 +1122,7 @@ Lo que conviene leer al lado de la lista:
 - **No es solo la lista.** Los términos (§7.1.3) agregan cualquier otra jurisdicción donde ese servicio sea ilegal, y dicen que confirmar si el juego online es legal donde estás es responsabilidad tuya. La lista no responde esa pregunta por ti.
 - **Importa dónde estás, no solo dónde vives.** La cláusula habla de dónde te encuentras físicamente cada vez que usas el sitio, incluso para pedir un retiro.
 - **Apuestas anuladas.** La ayuda dice que Cloudbet puede anular, total o parcialmente, una apuesta que crea hecha desde una jurisdicción prohibida.
-- **América Latina (lectura EDITORIAL de la lista):** de los países de América Latina, el único que aparece por nombre es Cuba. Estados Unidos entra con sus territorios; Puerto Rico es territorio de EE. UU., así que, leída tal cual, la lista lo incluye. La ayuda de Cloudbet sobre Sudamérica (fechada el 11 jun 2026 y releída el 30 oct 2026) dice que ningún país sudamericano está en la lista. Que no esté en la lista no dice que sea legal donde estás.
+- **América Latina (nuestra lectura de la lista):** de los países de América Latina, el único que aparece por nombre es Cuba. Estados Unidos entra con sus territorios; Puerto Rico es territorio de EE. UU., así que, leída tal cual, la lista lo incluye. La ayuda de Cloudbet sobre Sudamérica (fechada el 11 jun 2026 y releída el 30 oct 2026) dice que ningún país sudamericano está en la lista. Que no esté en la lista no dice que sea legal donde estás.
 - **Si cambias de país (ayuda):** Cloudbet pide escribir a soporte para actualizar el país de residencia, y revisar antes que el nuevo no esté en la lista.
 - **Si tu país suspende el juego (ayuda):** no puedes apostar ni cobrar recompensas pendientes; solo entrar a retirar el saldo. Los bonos y recompensas pendientes se pierden. Los depósitos hechos antes de la restricción no se reembolsan, pero el saldo sí se puede retirar.
 - **Juego no disponible en tu ubicación (ayuda):** ese mensaje no significa que tu país esté prohibido para Cloudbet. Significa que el proveedor de ese juego no lo ofrece en tu región.
@@ -1185,7 +1204,7 @@ Su ayuda (fechada el 30 sep 2026) y sus términos (§7.1.3) publican una lista d
 
 ### ¿Cloudbet acepta jugadores de Sudamérica?
 
-Su ayuda (fechada el 11 jun 2026, releída el 30 oct 2026) dice que ningún país de Sudamérica está en su lista de jurisdicciones restringidas. De América Latina, el único país nombrado en la lista es Cuba, y Puerto Rico entra como territorio de EE. UU. (lectura EDITORIAL). Que tu país no esté en la lista no significa que el juego online sea legal donde estás: eso lo define la ley local. +18.
+Su ayuda (fechada el 11 jun 2026, releída el 30 oct 2026) dice que ningún país de Sudamérica está en su lista de jurisdicciones restringidas. De América Latina, el único país nombrado en la lista es Cuba, y Puerto Rico entra como territorio de EE. UU. (nuestra lectura). Que tu país no esté en la lista no significa que el juego online sea legal donde estás: eso lo define la ley local. +18.
 
 ### ¿Hay que verificar la cuenta para registrarse en Cloudbet?
 
@@ -1225,9 +1244,11 @@ Es alfabetización para mayores de 18, no consejo de apuesta ni recomendación d
 - Si la sala tiene direcciones alternativas oficiales, compáralas con su propia lista, abierta desde tu favorito.
 - Si ya pagaste, no pagues más. Guarda capturas y comprobantes.
 
-Te llega un mensaje con un bono enorme o un premio, el saldo crece rápido y, cuando quieres retirar, aparece una condición nueva: deposita primero para verificar, para liberar o para pagar el impuesto. Esta guía explica ese patrón, cómo se ve una dirección copiada y qué revisar antes de poner más dinero. Es alfabetización para mayores de 18, no consejo de apuesta ni recomendación de ninguna sala. Lo marcado EDITORIAL es lectura nuestra; lo demás cita a reguladores y a las propias salas, con fuente y fecha.
+Te llega un mensaje con un bono enorme o un premio, el saldo crece rápido y, cuando quieres retirar, aparece una condición nueva: deposita primero para verificar, para liberar o para pagar el impuesto. Esta guía explica ese patrón, cómo se ve una dirección copiada y qué revisar antes de poner más dinero. Es alfabetización para mayores de 18, no consejo de apuesta ni recomendación de ninguna sala. Lo que no cita una fuente es nuestra explicación; lo demás cita a reguladores y a las propias salas, con fuente y fecha.
 
-## 1. Cómo suele empezar (EDITORIAL)
+El mapa de las guías de retiro está en [retiros](https://www.planetaruleta.com/retiros/).
+
+## 1. Cómo suele empezar
 
 El patrón que describimos aquí se repite en distintas versiones. Ninguna de estas señales prueba nada por sí sola, pero juntas forman un embudo conocido:
 
@@ -1242,14 +1263,14 @@ Un bono real tiene términos que puedes leer: [cómo leer una promo](https://www
 
 Cuando pides el retiro, aparece un requisito que no estaba antes: depositar un monto para verificar la cuenta, para activar el retiro, para cubrir la comisión o para pagar impuestos. Si pagas, suele aparecer un segundo cargo, y después otro.
 
-Reguladores y autoridades describen el mismo mecanismo (OFICIAL):
+Reguladores y autoridades describen el mismo mecanismo:
 
 - La **CFTC** dice que en las plataformas falsas, cuando las víctimas intentan retirar, de pronto hay un problema o les dicen que deben pagar de su bolsillo comisiones no informadas o impuestos falsos. Su consejo: no pongas más dinero de tu bolsillo para recuperar tus ganancias o tu capital (CFTC, "Digital Asset Frauds").
 - En su hoja de señales de alerta, la **CFTC** agrega que a las víctimas les piden pagar un impuesto, comisión o cargo tras otro hasta que se rinden, y cierra con el consejo de nunca pagar más dinero para recuperar tu dinero (CFTC, "Curious About Crypto? Watch Out for Red Flags").
 - El **FBI** (IC3), en una alerta de 2022 sobre esquemas con criptomonedas, describe que al intentar cobrar les dicen a las víctimas que deben pagar impuestos o comisiones adicionales, y así pierden más dinero (IC3, PSA I-100322-PSA, 3 oct 2022).
 - **Coljuegos**, el regulador de juegos de azar de Colombia, escribe sobre los sorteos promocionales falsos: "para acceder al premio no deben exigirle dinero" y, aunque en algunos casos se descuenta un impuesto del premio, "nunca se le exige al ganador que pague anticipadamente alguna suma para acceder al premio" (Coljuegos, "Evite engaños, reconozca los sorteos promocionales falsos").
 
-Esas alertas hablan de inversiones cripto y de sorteos, no de un casino en particular. El mecanismo es el mismo: te muestran un saldo grande y te piden un pago adelantado para cobrarlo (lectura EDITORIAL). El saldo grande es la carnada; el depósito es lo que buscan.
+Esas alertas hablan de inversiones cripto y de sorteos, no de un casino en particular. El mecanismo es el mismo: te muestran un saldo grande y te piden un pago adelantado para cobrarlo (nuestra lectura). El saldo grande es la carnada; el depósito es lo que buscan.
 
 ## 3. Lo que sí puede pedir una sala real, y por qué no es lo mismo
 
@@ -1257,24 +1278,24 @@ Hay condiciones de retiro reales, y conviene no confundirlas con el patrón de a
 
 ### 3.1 Apostar tu propio depósito (rollover del depósito)
 
-Algunas salas ligan el retiro a apostar antes el depósito. Por ejemplo (OFICIAL, términos y ayuda revisados el 30 oct 2026):
+Algunas salas ligan el retiro a apostar antes el depósito. Por ejemplo (términos y ayuda revisados el 30 oct 2026):
 
-- **Rainbet** (términos §8.2): no cobra comisión de retiro si apostaste el depósito al menos una vez (el doble de lo habitual, si tomaste una promoción). Esa cláusula no da el monto de la comisión; según §7.2, los cargos están en su web.
-- **Cloudbet** (términos §8.8): pide apostar al menos el total de tus depósitos antes de retirar, y dice que puede reducir ese requisito a su criterio. Su ayuda (actualizada el 7 oct 2026) habla del 100 % de los depósitos para cuentas sin verificar y del 25 % para las verificadas, sin aclarar qué nivel cuenta como verificado.
+- **[Rainbet](https://www.planetaruleta.com/mesa/rainbet/)** (términos §8.2): no cobra comisión de retiro si apostaste el depósito al menos una vez (el doble de lo habitual, si tomaste una promoción). Esa cláusula no da el monto de la comisión; según §7.2, los cargos están en su web.
+- **[Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/)** (términos §8.8): pide apostar al menos el total de tus depósitos antes de retirar, y dice que puede reducir ese requisito a su criterio. Su ayuda (actualizada el 7 oct 2026) habla del 100 % de los depósitos para cuentas sin verificar y del 25 % para las verificadas, sin aclarar qué nivel cuenta como verificado.
 
 Las demás salas de la mesa están en [Antes de retirar: rollover del depósito y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/). En todos esos casos se apuesta saldo que ya está en tu cuenta. Ojo: un bono sin depósito puede pedir un depósito mínimo antes de retirar lo ganado, si la oferta lo dice (Cloudbet, términos §8.7). Esa condición está escrita en la oferta y en los términos, y se cumple dentro de tu cuenta. Ninguna de las páginas que revisamos pide un pago por mensaje, por fuera de tu cuenta, para liberar un premio.
 
 ### 3.2 Verificar tu identidad (KYC)
 
-Una sala real puede pedirte documentos antes de un retiro. En la ayuda de Cloudbet, por ejemplo, los niveles piden un teléfono y, después, documento con foto, prueba de domicilio y verificación de rostro (OFICIAL, ayuda de niveles fechada el 7 sep 2026). **En lo que revisamos, lo que se pide son documentos y comprobaciones, no un pago por mensaje.** Si te piden por mensaje un pago para verificar, eso no es un KYC.
+Una sala real puede pedirte documentos antes de un retiro. En la ayuda de Cloudbet, por ejemplo, los niveles piden un teléfono y, después, documento con foto, prueba de domicilio y verificación de rostro (ayuda de niveles fechada el 7 sep 2026). **En lo que revisamos, lo que se pide son documentos y comprobaciones, no un pago por mensaje.** Si te piden por mensaje un pago para verificar, eso no es un KYC.
 
 ### 3.3 Comisiones escritas
 
-Las comisiones existen y están en los términos. Cloudbet, por ejemplo, se reserva el derecho de cobrar hasta un 5 % sobre depósitos y retiros para cubrir costos (términos §7.1.10). Una comisión así se aplica al movimiento. En lo que revisamos, no aparece como un depósito previo que debas hacer por fuera. Shuffle, por ejemplo, escribe que si cobra una comisión de retiro te la muestra antes de que confirmes (términos §10.7). Y sobre impuestos, Cloudbet dice que pagar los que correspondan a tus ganancias según la ley aplicable es responsabilidad tuya (términos §7.5.6); no lo plantea como un cobro de la sala para liberar un retiro.
+Las comisiones existen y están en los términos. Cloudbet, por ejemplo, se reserva el derecho de cobrar hasta un 5 % sobre depósitos y retiros para cubrir costos (términos §7.1.10). Una comisión así se aplica al movimiento. En lo que revisamos, no aparece como un depósito previo que debas hacer por fuera. [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), por ejemplo, escribe que si cobra una comisión de retiro te la muestra antes de que confirmes (términos §10.7). Y sobre impuestos, Cloudbet dice que pagar los que correspondan a tus ganancias según la ley aplicable es responsabilidad tuya (términos §7.5.6); no lo plantea como un cobro de la sala para liberar un retiro.
 
-Además, Cloudbet escribe en sus términos (§7.5.5) que solo acepta retiros pedidos desde las páginas de tu cuenta, y que sus empleados y agentes no están autorizados a mover cripto de ninguna otra forma. Si alguien que dice ser soporte te pide un pago por chat para mover tu retiro, eso no figura en ninguna de las páginas que revisamos (lectura EDITORIAL).
+Además, Cloudbet escribe en sus términos (§7.5.5) que solo acepta retiros pedidos desde las páginas de tu cuenta, y que sus empleados y agentes no están autorizados a mover cripto de ninguna otra forma. Si alguien que dice ser soporte te pide un pago por chat para mover tu retiro, eso no figura en ninguna de las páginas que revisamos (nuestra lectura).
 
-## 4. Sitios clon: los patrones de la dirección (EDITORIAL)
+## 4. Sitios clon: los patrones de la dirección
 
 Un sitio copiado se ve igual que el original. La diferencia está en la dirección. Estos son patrones que vimos en direcciones que usan el nombre de una sala sin estar en su lista oficial:
 
@@ -1285,11 +1306,11 @@ Un sitio copiado se ve igual que el original. La diferencia está en la direcci�
 
 No publicamos direcciones ni decimos quién está detrás de ninguna. Es a propósito: una lista de dominios envejece rápido, y copiarla lleva a la gente justo a esos sitios.
 
-Las autoridades describen lo mismo (OFICIAL):
+Las autoridades describen lo mismo:
 
 - El **FBI** (IC3) advierte que las URL mal escritas, con una pequeña diferencia respecto del sitio real, pueden ser falsas.
 - La **CFTC** dice que un link en un email puede llevarte a un sitio "look-alike" o falsificado, armado para quedarse con tu dinero o tus datos. Si recibes un aviso sobre tu cuenta, busca tú el sitio de tu proveedor y contacta a su soporte.
-- **Stake**, en su propia ayuda (fechada el 24 sep 2026), avisa que hay estafadores que crean copias falsas de su sitio para robar datos de acceso, y pide revisar la dirección antes de iniciar sesión.
+- **[Stake](https://www.planetaruleta.com/mesa/stake/)**, en su propia ayuda (fechada el 24 sep 2026), avisa que hay estafadores que crean copias falsas de su sitio para robar datos de acceso, y pide revisar la dirección antes de iniciar sesión.
 
 **Ojo con las direcciones oficiales alternativas.** Una sala puede tener más de una dirección oficial. Por eso, otra terminación o una palabra pegada al nombre no prueban por sí solas que un sitio sea falso: compara la dirección con la lista que publica la propia sala. Por ejemplo, Rainbet enlaza una lista de "Official Sites" desde el pie de su web (revisada el 30 oct 2026). Abre esa lista desde tu favorito, nunca desde un link que te mandaron. Un ejemplo con una sala de la mesa: [Rainbet: sitios oficiales y copias](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/).
 
@@ -1308,9 +1329,9 @@ Las autoridades describen lo mismo (OFICIAL):
 
 - **No pagues más.** Es el consejo directo de la CFTC: no pongas más dinero para recuperar el que ya pusiste.
 - **Guarda todo:** la dirección exacta del sitio, capturas del saldo y de los mensajes, nombres de usuario y números de contacto, y los datos de cada pago (fecha, monto, medio, dirección de wallet o hash de la transacción). Esa es la información que el IC3 del FBI pide para un reporte.
-- **Si pagaste por banco o con tarjeta,** contacta a tu banco por sus canales oficiales. Si pagaste en cripto, guarda el hash. La CFTC advierte que una transferencia cripto no se puede revertir ni disputar, y que por lo general no se recupera (OFICIAL, CFTC, "Curious About Crypto? Watch Out for Red Flags").
+- **Si pagaste por banco o con tarjeta,** contacta a tu banco por sus canales oficiales. Si pagaste en cripto, guarda el hash. La CFTC advierte que una transferencia cripto no se puede revertir ni disputar, y que por lo general no se recupera (CFTC, "Curious About Crypto? Watch Out for Red Flags").
 - **Repórtalo** ante la autoridad de tu país que reciba denuncias de fraude en línea o de protección al consumidor.
-- **Desconfía de quien te ofrezca recuperar lo perdido a cambio de otro pago.** Es el mismo mecanismo con otra cara (lectura EDITORIAL).
+- **Desconfía de quien te ofrezca recuperar lo perdido a cambio de otro pago.** Es el mismo mecanismo con otra cara (nuestra lectura).
 
 ## 7. Si el juego ya no se siente bajo control
 
@@ -1340,7 +1361,7 @@ Porque una lista de dominios envejece rápido y, copiada, lleva a la gente justo
 
 Los términos cambian: revisa la versión vigente en la web oficial de tu sala, desde tu favorito. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
 
-El mapa corto está en [seguridad](https://www.planetaruleta.com/seguridad/). Si el retiro figura pendiente dentro de tu cuenta, es otro caso: [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/).
+El mapa corto está en [seguridad](https://www.planetaruleta.com/seguridad/). Si el retiro figura pendiente dentro de tu cuenta, es otro caso: [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Una dirección que te llega por mensaje no se usa: [cómo verificar una dirección](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/).
 
 URL: https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/
 
@@ -1350,7 +1371,7 @@ Guía · +18 · alfabetización
 
 **Respuesta corta:** según la [página de Plinko de Cloudbet](https://www.cloudbet.com/es/casino/provably-fair/plinko) (revisado 14 nov 2026), el juego permite elegir 8, 10, 12 o 16 filas, cuatro niveles de riesgo y 1, 5, 10, 20, 50 o 100 bolas por tirada. Cloudbet declara un RTP del 99 % y un recargo BOOST del 20 %. La lectura citada no aclara si ese RTP incluye BOOST. El RTP es un promedio teórico, no el resultado de tu sesión. +18.
 
-El Plinko de Cloudbet es un juego propio de la sala: sueltas una o varias bolas por una pirámide de clavijas y cada una cae en una casilla con un multiplicador. Esta guía junta lo que dicen las páginas de Cloudbet sobre ese juego: los ajustes, el RTP que declara, el modo BOOST y cómo comprobar una tirada con su sistema provably fair. Lo que sigue es texto de Cloudbet (página del juego, páginas de fairness y términos), resumido y traducido por nosotros; lo nuestro va marcado EDITORIAL. Revisado el 30 oct 2026. Editor senior · Planeta Ruleta. Es alfabetización para mayores de 18, no consejo de apuesta ni una invitación a jugar. Montos en dólares estadounidenses (USD). Para lo general de la sala (registro, países, KYC, licencia) está la [guía de Cloudbet](https://www.planetaruleta.com/guias/cloudbet-registro-paises-kyc/) y la [bono y ficha de Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/). El paquete de bienvenida: [Bono real vs marketing de Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/#bono).
+El Plinko de Cloudbet es un juego propio de la sala: sueltas una o varias bolas por una pirámide de clavijas y cada una cae en una casilla con un multiplicador. Esta guía junta lo que dicen las páginas de Cloudbet sobre ese juego: los ajustes, el RTP que declara, el modo BOOST y cómo comprobar una tirada con su sistema provably fair. Lo que sigue es texto de Cloudbet (página del juego, páginas de fairness y términos), resumido y traducido por nosotros; lo demás es nuestra explicación. Revisado el 30 oct 2026. Editor senior · Planeta Ruleta. Es alfabetización para mayores de 18, no consejo de apuesta ni una invitación a jugar. Montos en dólares estadounidenses (USD). Para lo general de la sala (registro, países, KYC, licencia) está la [guía de Cloudbet](https://www.planetaruleta.com/guias/cloudbet-registro-paises-kyc/) y la [bono y ficha de Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/). El paquete de bienvenida: [Bono real vs marketing de Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/#bono).
 
 ## 1. Qué es el Plinko de Cloudbet (Cloudbet Originals, revisado 30 oct 2026)
 
@@ -1370,7 +1391,7 @@ Según la página del juego y la [página de fairness de Plinko](https://www.clo
 | Bolas por tirada | 1, 5, 10, 20, 50 o 100 | Cuántas bolas sueltas de una vez. Cada bola es una apuesta |
 | BOOST | Activado o no | Recargo del 20 % y posibilidad de bolas con multiplicador x2, x5 o x10 (punto 3.2) |
 
-Cómo leerlo (EDITORIAL): 100 bolas por tirada son 100 apuestas. La propia página del juego lo dice: soltar 20, 50 o 100 bolas "también aumenta tu apuesta total". Mira el total antes de confirmar, no solo la apuesta por bola.
+Cómo leerlo: 100 bolas por tirada son 100 apuestas. La propia página del juego lo dice: soltar 20, 50 o 100 bolas "también aumenta tu apuesta total". Mira el total antes de confirmar, no solo la apuesta por bola.
 
 Los multiplicadores exactos de cada casilla, para cada combinación de filas y nivel, aparecen dentro del juego, debajo del tablero. No los copiamos aquí: no están en las páginas públicas que revisamos y cambian según la configuración.
 
@@ -1382,7 +1403,7 @@ Cloudbet publica el mismo número en tres lugares (revisados 30 oct 2026):
 - Recuadro "Detalles" de la misma página: "RTP 99%".
 - [Página de fairness de Plinko](https://www.cloudbet.com/es/casino/provably-fair/plinko): "Tiene un RTP del 99 %".
 
-Es una cifra **declarada por el operador** (OFICIAL, stated). No la medimos ni la auditamos. No usamos cifras de sitios de terceros.
+Es una cifra **declarada por el operador** (según el operador). No la medimos ni la auditamos. No usamos cifras de sitios de terceros.
 
 ### 3.1 Qué quiere decir 99 % (y qué no)
 
@@ -1398,13 +1419,13 @@ Lo que dice la página del juego (revisada 30 oct 2026):
 - Ejemplo de Cloudbet: apuesta de 1 USD por bola, 1 bola, BOOST activo → recargo 0,20 USD, total cobrado 1,20 USD. Si esa bola sale x5 y cae en una casilla x1,3, cobras 1 × 5 × 1,3 = 6,50 USD.
 - La probabilidad de cada multiplicador de bola, según la página, se ve dentro del juego (tocando las bolas o el botón de información). No la pudimos ver sin abrir una sesión de juego.
 
-**Lo que no aclara (EDITORIAL, SIN VERIFICAR):** ninguna de las páginas de Cloudbet que revisamos dice si el 99 % se calcula con BOOST o sin BOOST, ni si se mide sobre la apuesta por bola o sobre el total cobrado (apuesta + 20 %). Como el recargo no entra en el cálculo de la ganancia, esa diferencia importa. Hasta verlo en una página de Cloudbet que podamos citar, **no damos un RTP para el modo BOOST**. Si lo vas a usar, cuenta el recargo como parte de lo que apuestas.
+**Lo que no aclara (SIN VERIFICAR):** ninguna de las páginas de Cloudbet que revisamos dice si el 99 % se calcula con BOOST o sin BOOST, ni si se mide sobre la apuesta por bola o sobre el total cobrado (apuesta + 20 %). Como el recargo no entra en el cálculo de la ganancia, esa diferencia importa. Hasta verlo en una página de Cloudbet que podamos citar, **no damos un RTP para el modo BOOST**. Si lo vas a usar, cuenta el recargo como parte de lo que apuestas.
 
 ### 3.3 Si juegas con bono: el 40 %
 
 La página del juego muestra, junto al RTP, "Porcentaje de requisito de apuesta 40%", sin explicar qué es. Los [términos de Cloudbet](https://www.cloudbet.com/en/help/terms) (§8.5, versión "Last updated 30 September 2026") dicen que, en slots y juegos arcade con RTP de 99,5 % o menos, el porcentaje con que una apuesta cuenta para el requisito de un bono lo calcula Cloudbet según el RTP del juego, y que ese porcentaje suele mostrarse debajo de los detalles de cada juego. Cloudbet puede cambiar esos porcentajes en cualquier momento (§8.6).
 
-Cómo leerlo (EDITORIAL): si ese 40 % es la contribución, como sugieren los términos, cada 100 apostados en este Plinko suman 40 para el requisito de un bono. La aritmética está en [max bet y contribución al rollover](https://www.planetaruleta.com/guias/max-bet-contribucion-bono/). El paquete de bienvenida de Cloudbet no es un match: es rakeback y cash drops diarios, sin un Nx de rollover publicado (ver la [guía de Cloudbet](https://www.planetaruleta.com/guias/cloudbet-registro-paises-kyc/), punto 7). Este porcentaje importa solo con bonos que sí tengan requisito de apuesta.
+Cómo leerlo: si ese 40 % es la contribución, como sugieren los términos, cada 100 apostados en este Plinko suman 40 para el requisito de un bono. La aritmética está en [max bet y contribución al rollover](https://www.planetaruleta.com/guias/max-bet-contribucion-bono/). El paquete de bienvenida de Cloudbet no es un match: es rakeback y cash drops diarios, sin un Nx de rollover publicado (ver la [guía de Cloudbet](https://www.planetaruleta.com/guias/cloudbet-registro-paises-kyc/), punto 7). Este porcentaje importa solo con bonos que sí tengan requisito de apuesta.
 
 ## 4. Centro y bordes: por qué la mayoría de las bolas caen cerca del medio
 
@@ -1412,7 +1433,7 @@ La página del juego lo resume así: las casillas del centro "generalmente ofrec
 
 La [página de fairness de Plinko](https://www.cloudbet.com/es/casino/provably-fair/plinko) publica cómo se decide el camino: cada fila es un rebote a la izquierda o a la derecha, y la casilla es el número de rebotes a la derecha, más uno. Con eso se puede calcular cuántos caminos llegan a cada casilla.
 
-*Cálculo EDITORIAL a partir del método que publica Cloudbet (no es una cifra de Cloudbet; no incluye BOOST):*
+*Nuestro cálculo a partir del método que publica Cloudbet (no es una cifra de Cloudbet; no incluye BOOST):*
 
 | Filas | Casillas | Probabilidad de la casilla central | Cada casilla del extremo |
 | --- | --- | --- | --- |
@@ -1441,11 +1462,11 @@ Pasos que publica Cloudbet:
 
 Cloudbet dice que su sistema también es compatible con herramientas de verificación de terceros. Esta guía no recomienda ninguna.
 
-### 5.1 Qué comprueba la verificación y qué no (EDITORIAL)
+### 5.1 Qué comprueba la verificación y qué no
 
 - **Sí comprueba** que el resultado de tu ronda salió de semillas fijadas antes de apostar y que no se cambió después.
 - **No cambia el RTP ni la ventaja de la casa.** Un juego puede ser verificable y tener pérdida esperada. Son dos cosas distintas.
-- **BOOST:** la página del juego dice que también se puede verificar el multiplicador BOOST de cada bola, pero el código de ejemplo publicado en la [página de Plinko](https://www.cloudbet.com/es/casino/provably-fair/plinko) (revisado 30 oct 2026) reconstruye solo la casilla, no el multiplicador de la bola. Lo dejamos tal cual: "stated" por Cloudbet, no comprobado por nosotros.
+- **BOOST:** la página del juego dice que también se puede verificar el multiplicador BOOST de cada bola, pero el código de ejemplo publicado en la [página de Plinko](https://www.cloudbet.com/es/casino/provably-fair/plinko) (revisado 30 oct 2026) reconstruye solo la casilla, no el multiplicador de la bola. Lo dejamos tal cual: lo que declara Cloudbet, no comprobado por nosotros.
 - **No predice nada.** Conocer el método no te deja anticipar la próxima bola: la semilla del servidor está oculta hasta que rotas.
 
 ## 6. Lo que ninguna configuración cambia
@@ -1491,7 +1512,7 @@ URL: https://www.planetaruleta.com/guias/plinko-cloudbet/
 
 Guía · +18 · alfabetización
 
-# Retiro pendiente, en proceso o en revisión: qué significa cada estado y qué hacer
+# Qué significa un retiro pendiente o en revisión
 
 Revisado el 31 oct 2026 · cada sala con su fecha de revisión en cada línea. Editor senior · Planeta Ruleta
 
@@ -1504,13 +1525,13 @@ Un retiro pendiente o en revisión suele significar que la sala todavía no lo e
 3. ¿Pasó el plazo que publica tu sala, si publica uno?
 4. Escribe a soporte con tu ID de retiro.
 
-Depositar suele tardar segundos. Retirar tiene más pasos, y en cada uno el retiro puede quedar quieto: confirmación por email, cola de pagos, revisión de seguridad, verificación de identidad (KYC) y, al final, la red de la cripto. Esta guía explica qué suele significar cada estado, qué plazos publican las propias salas y qué revisar antes de preocuparte. Lo que sigue sale de las páginas de ayuda y los términos de cada sala, con la fecha en que lo revisamos; lo nuestro va marcado EDITORIAL. Los nombres de los estados cambian de una sala a otra: guíate por lo que diga la tuya. Es alfabetización para mayores de 18, no asesoría legal ni consejo de apuesta, y no podemos decirte cómo va a terminar un caso concreto. Si todavía no pediste el retiro, empieza por [antes de retirar: rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
+Depositar suele tardar segundos. Retirar tiene más pasos, y en cada uno el retiro puede quedar quieto: confirmación por email, cola de pagos, revisión de seguridad, verificación de identidad (KYC) y, al final, la red de la cripto. Esta guía explica qué suele significar cada estado, qué plazos publican las propias salas y qué revisar antes de preocuparte. Lo que sigue sale de las páginas de ayuda y los términos de cada sala, con la fecha en que lo revisamos; lo demás es nuestra explicación. Los nombres de los estados cambian de una sala a otra: guíate por lo que diga la tuya. Es alfabetización para mayores de 18, no asesoría legal ni consejo de apuesta, y no podemos decirte cómo va a terminar un caso concreto. Si todavía no pediste el retiro, empieza por [antes de retirar: rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
 
-Esta página es qué hacer mientras el retiro sigue pendiente. Las causas por sala están en [por qué rechazan o demoran un retiro](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/). Si estás en Latinoamérica, sigue en [métodos de retiro locales en Latinoamérica](https://www.planetaruleta.com/guias/retiros-metodos-locales/). La ayuda de retiros de Cloudbet (artículo 103213, revisada el 25 nov 2026) describe retiros en cripto.
+Esta página es qué significa pendiente, en proceso o en revisión, y qué revisar mientras esperas. Por qué una sala rechaza o demora está en [por qué rechazan o demoran un retiro](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/). El mapa de las guías está en [retiros](https://www.planetaruleta.com/retiros/). Si estás en Latinoamérica, sigue en [métodos de retiro locales en Latinoamérica](https://www.planetaruleta.com/guias/retiros-metodos-locales/). La ayuda de retiros de [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/) (artículo 103213, revisada el 25 nov 2026) describe retiros en cripto.
 
 ## 1. Primero: en qué punto está tu retiro
 
-Un retiro cripto pasa, en general, por estas etapas (EDITORIAL, armado con la ayuda de Cloudbet como ejemplo, revisada 25 nov 2026):
+Un retiro cripto pasa, en general, por estas etapas (armado con la ayuda de Cloudbet como ejemplo, revisada 25 nov 2026):
 
 1. **Lo pides** desde tu cuenta. Si no puedes ni enviarlo y ves un error, el dinero no salió de tu saldo (ayuda de Cloudbet).
 2. **Lo confirmas.** En Cloudbet cada retiro se confirma con un link que llega por email, dentro de la hora; si te registraste con Telegram, se confirma ahí. Si el link vence, el retiro se rechaza.
@@ -1543,7 +1564,7 @@ Es el estado que más preocupa. En las páginas que revisamos, estas son las cau
 - **Rechazado (Cloudbet):** las causas que publica son que venció el link de confirmación o que te pidieron verificar la cuenta y no lo completaste. Dice que un retiro rechazado es definitivo y que los fondos retenidos vuelven a tu saldo de Cloudbet. Si lo rechazaron **después** de que lo confirmaste por email, pide que escribas a soporte.
 - **Cancelado por la sala (Cloudbet):** las razones más comunes que da son un depósito anterior todavía pendiente o la verificación sin completar.
 
-Cómo leerlo (EDITORIAL): rechazado o cancelado no es lo mismo que perdido. Lo primero es revisar si el saldo volvió a tu cuenta.
+Cómo leerlo: rechazado o cancelado no es lo mismo que perdido. Lo primero es revisar si el saldo volvió a tu cuenta.
 
 ### 2.4 Enviado, pero no llega a tu wallet
 
@@ -1553,7 +1574,7 @@ Con el TXID, búscalo en el explorador de la red correcta (Cloudbet publica la l
 - **Pending:** se envió y falta que la red la confirme. Cloudbet dice que es normal y que suele resolverse en minutos.
 - **Not found / error:** puede que todavía no se haya enviado, que hayas copiado mal el ID o que estés mirando el explorador de otra red.
 
-Si elegiste una red distinta de la que acepta tu wallet o exchange, el problema no es el estado del retiro. Para elegir moneda y red, mira [USDT vs BTC en un depósito cripto](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/).
+Si elegiste una red distinta de la que acepta tu wallet o exchange, el problema no es el estado del retiro. Para elegir moneda, mira [USDT vs BTC en un depósito cripto](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/). Para la red, [TRC-20 y ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/). Para la dirección, [cómo verificarla](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/).
 
 ## 3. Cuánto es normal: lo que publica cada sala
 
@@ -1568,7 +1589,7 @@ La home de una sala es marketing; los términos son lo que aceptaste al abrir la
 | [Roobet](https://www.planetaruleta.com/mesa/roobet/) | Según la ayuda, envía los retiros al instante, apenas los pides, pero no da un plazo para que lleguen a tu wallet, porque dependen de las confirmaciones de la blockchain (artículo 4733940, revisado 25 nov 2026). Sus términos no dan un plazo de retiro (revisados 31 oct 2026). | Su home habla de "instant or near-instant payouts", sin dar un plazo en la propia home (revisada 25 nov 2026). |
 | [Duelbits](https://www.planetaruleta.com/mesa/duelbits/) | Ayuda: los retiros son solo en cripto y, según la ayuda, suelen procesarse al instante o en pocos minutos, sujetos a revisiones de seguridad o congestión de la red (artículos 16780663 y 16798784, revisados 25 nov 2026). | Sin dato |
 
-Cómo leerlo (EDITORIAL): normal es lo que tu sala escribe, contado desde donde ella lo cuenta. En Cloudbet, por ejemplo, las 24 horas corren **desde la aprobación**, no desde que tocaste retirar, y la verificación puede ir antes. Si tu retiro ya pasó lo que la sala publica, es momento de escribir a soporte con los datos del punto 8; no de volver a pedirlo.
+Cómo leerlo: normal es lo que tu sala escribe, contado desde donde ella lo cuenta. En Cloudbet, por ejemplo, las 24 horas corren **desde la aprobación**, no desde que tocaste retirar, y la verificación puede ir antes. Si tu retiro ya pasó lo que la sala publica, es momento de escribir a soporte con los datos del punto 8; no de volver a pedirlo.
 
 ## 4. KYC: la causa que más se repite en lo que revisamos
 
@@ -1579,7 +1600,7 @@ En las páginas que revisamos, la verificación de identidad aparece una y otra 
 - **Shuffle (términos §5.2 y §5.5, revisado 25 nov 2026):** puede pedir un documento oficial al llegar a un umbral que fija la sala "and in any event before your first withdrawal", y que el medio de pago esté a tu nombre.
 - **Duelbits (centro de ayuda, artículo 16335255, revisado 25 nov 2026):** verificación reforzada en general al llegar a unos 2.000 EUR acumulados en depósitos o retiros, y pueden pedirla en cualquier momento.
 
-Cómo leerlo (EDITORIAL): en revisión después de una ganancia grande puede ser un KYC que solo ahora te piden. Revisa tu email y tu cuenta: si hay un pedido de documentos, ese es el paso que destraba el retiro. Los detalles de qué documentos acepta cada sala están en [antes de retirar](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/) y, para Cloudbet, en [su guía](https://www.planetaruleta.com/guias/cloudbet-registro-paises-kyc/). Esta guía no explica cómo evitar una verificación: si no puedes o no quieres pasarla, no deposites más.
+Cómo leerlo: en revisión después de una ganancia grande puede ser un KYC que solo ahora te piden. Revisa tu email y tu cuenta: si hay un pedido de documentos, ese es el paso que destraba el retiro. Los detalles de qué documentos acepta cada sala están en [antes de retirar](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/) y, para Cloudbet, en [su guía](https://www.planetaruleta.com/guias/cloudbet-registro-paises-kyc/). Esta guía no explica cómo evitar una verificación: si no puedes o no quieres pasarla, no deposites más.
 
 ## 5. Qué revisar, en orden
 
@@ -1600,7 +1621,7 @@ Cloudbet lo dice directo: cancelar y pedir de nuevo no acelera nada, porque la n
 
 Y una advertencia que no es técnica: un retiro cancelado vuelve al saldo, y el saldo está a un clic de volver a jugarse. Si cancelas un retiro para seguir jugando, o estás persiguiendo pérdidas, detente y busca ayuda. +18.
 
-## 7. Señales de alerta (EDITORIAL)
+## 7. Señales de alerta
 
 Lo que sigue no prueba nada por sí solo, pero en las páginas que revisamos no aparece como parte del proceso normal de retiro:
 
@@ -1614,7 +1635,7 @@ Una cosa más: las comisiones existen y están escritas. Cloudbet, por ejemplo, 
 
 ## 8. Qué guardar desde el primer día
 
-EDITORIAL, para que un reclamo se pueda leer:
+Para que un reclamo se pueda leer:
 
 - **ID de retiro** (en Cloudbet: al pie del email de confirmación, o en Transacciones) y **TXID** si ya lo hay.
 - **Capturas** del historial con fecha y hora visibles, de cada cambio de estado.
@@ -1624,6 +1645,12 @@ EDITORIAL, para que un reclamo se pueda leer:
 - **Moneda, red y dirección** a la que pediste el retiro.
 
 No podemos decirte cómo va a terminar un reclamo. Lo que sí sabemos es que, sin estos datos, soporte no tiene por dónde empezar.
+
+## Pendiente en la sala y pendiente en la red
+
+Si no hay TXID, el retiro sigue en la sala: confirmación, cola, revisión o verificación de identidad. Esa espera es el resto de esta guía, y el plazo que publica cada sala está en [cuánto tarda](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/). Si ya hay TXID y el explorador dice pending, la sala ya lo envió y la red todavía no lo escribió en un bloque.
+
+En Ethereum, la documentación de gas (ethereum.org, leída el 17 dic 2026) dice que si ofreces muy poco, los validadores tienen menos razón para incluir la transacción, y puede ejecutarse tarde o no ejecutarse. En Tron la cuenta es otra: energía, ancho de banda y el tope de energía. Cómo se lee esa comisión está en [el costo de enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/). Cloudbet, en la ayuda ya citada en esta página, dice que un pending en el explorador es normal y suele resolverse en minutos. Si no se resuelve, no reenvíes para empujar. Anota el TXID y escribe a soporte desde el sitio.
 
 ## 9. Preguntas frecuentes
 
@@ -1670,7 +1697,7 @@ Publicado el 16 dic 2026. Planeta Ruleta no es un casino: no procesamos retiros 
 3. Compara con lo que esa sala escribe en la ayuda o en los términos, no con la home.
 4. Si ya pasó el plazo que la propia sala publica, escribe a soporte desde el sitio, con el ID de retiro.
 
-El mapa de las guías está en [retiros y pagos](https://www.planetaruleta.com/retiros/). Los estados (pendiente, en proceso, en revisión) están en [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Lo que hay que completar antes de pedir el retiro está en [rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
+El mapa de las guías está en [retiros y pagos](https://www.planetaruleta.com/retiros/). Los estados (pendiente, en proceso, en revisión) están en [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Lo que hay que completar antes de pedir el retiro está en [rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/). La comisión que ves antes de firmar no es un plazo: [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/).
 
 ## 1. Los dos relojes
 
@@ -1760,7 +1787,7 @@ Revisado el 16 dic 2026
 
 Un casino rechaza o demora un retiro por causas que escribe en su ayuda o en sus términos: un monto más alto de lo habitual, una verificación de identidad pendiente, un depósito que todavía no apostaste, o una revisión de seguridad. Rechazado no es lo mismo que perdido. En Cloudbet, los fondos retenidos vuelven a la cuenta.
 
-Publicado el 16 dic 2026. Si el retiro sigue pendiente y quieres saber qué hacer mientras esperas, esa guía es [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Esta página es la de las causas. Las salas operan offshore: una causa publicada no las vuelve legales, licenciadas ni autorizadas en tu país. Planeta Ruleta no procesa retiros.
+Publicado el 16 dic 2026. Si el retiro sigue pendiente y quieres saber qué significa ese estado y qué revisar mientras esperas, esa guía es [qué significa un retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Esta página es la de las causas. Las salas operan offshore: una causa publicada no las vuelve legales, licenciadas ni autorizadas en tu país. Planeta Ruleta no procesa retiros.
 
 Fichas: [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Rainbet](https://www.planetaruleta.com/mesa/rainbet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Roobet](https://www.planetaruleta.com/mesa/roobet/) y [Duelbits](https://www.planetaruleta.com/mesa/duelbits/).
 
@@ -1773,7 +1800,7 @@ El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/).
 
 ## 1. La causa no es el nombre del estado
 
-"En revisión", "pending", "manual processing" o "security review" no son la misma etiqueta. Comparten una cosa: la transacción todavía no está en la blockchain. El nombre de cada estado, y qué hacer mientras esperas, está en [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Aquí van las causas que cada sala publica.
+"En revisión", "pending", "manual processing" o "security review" no son la misma etiqueta. Comparten una cosa: la transacción todavía no está en la blockchain. El nombre de cada estado, y qué revisar mientras esperas, está en [qué significa un retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Aquí van las causas que cada sala publica.
 
 Lo que conviene tener claro:
 
@@ -1881,7 +1908,7 @@ Publicado el 16 dic 2026. Según los términos de Shuffle, un retiro a una direc
 3. Abre el explorador de la red que elegiste, no el de otra, y pega el TXID.
 4. Si elegiste mal la red, para. No reenvíes "para probar". Guarda red, dirección, monto, hora y TXID, y escribe a soporte desde el sitio.
 
-Si todavía no hay TXID, el tema es el reloj de la sala: [cuánto tarda](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/) y [por qué lo rechazan o lo demoran](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/). El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/). Para elegir moneda, [USDT y BTC](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/).
+Si todavía no hay TXID, el tema es el reloj de la sala: [cuánto tarda](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/) y [por qué lo rechazan o lo demoran](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/). El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/). Para elegir moneda, [USDT y BTC](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/). La red, como carril y no como TXID, tiene su sección más abajo y tres guías: [TRC-20 y ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/), [el costo de enviar](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/) y [cómo verificar la dirección](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/).
 
 ## 1. TXID e ID de retiro no son lo mismo
 
@@ -1891,6 +1918,12 @@ Los dos son códigos. Sirven para cosas distintas.
 - **TXID.** Lo asigna la red cuando la transacción se difunde. Es público: cualquiera con el hash puede verla en el explorador, sin entrar a tu cuenta. No incluye tu contraseña. No lo mandes junto con una seed phrase a nadie.
 
 Roobet (ayuda de cómo retirar en cripto, fechada 24 jul 2026, leída el 16 dic 2026) dice que, cuando el retiro se envió, el transaction ID aparece en las notificaciones y también en el historial de retiros. Con ese ID se busca en el explorador.
+
+## La red del retiro
+
+La red de un retiro es la blockchain que eliges en el cajero en el momento de enviar. No es el nombre de la sala y no es tu banco. USDT en TRC-20 viaja por Tron. USDT en ERC-20 viaja por Ethereum. El TXID solo se busca en el explorador de esa red. Elegir la red es anterior al hash: si no hay red correcta, el hash confirma un envío que no puedes usar.
+
+Tether, en su página de protocolos (leída el 17 dic 2026), dice que sus tokens existen en varias blockchains y que 1 token en una y 1 token en otra deben tratarse como la misma unidad. También pide que cada plataforma deje claro qué protocolos soporta. Esa unidad no mueve el envío de cadena. Lo que firmaste viaja solo por la red que elegiste. Si esa red no es la de tu wallet o la de la sala, el problema es el de la sección de red equivocada, no el reloj del retiro. La comparación está en [USDT en TRC-20 y en ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/). Cómo se lee la comisión, en [el costo de enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/).
 
 ## 2. Cómo seguir el TXID
 
@@ -1987,7 +2020,7 @@ Publicado el 16 dic 2026. Un mínimo es una regla de la sala, no una licencia ni
 2. Separa el mínimo de la comisión de red. En varias salas la comisión se descuenta del saldo o del monto, y el mínimo no la incluye.
 3. Si el cajero muestra otra cifra, manda la del cajero. Esta página no se actualiza sola.
 
-El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/). El plazo es otra pregunta: [cuánto tarda](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/). La red, en [TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/).
+El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/). El plazo es otra pregunta: [cuánto tarda](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/). La red, en [TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/). La comisión de la red, aparte de este mínimo, está en [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/).
 
 ## 1. Rainbet: 15 USD por operación
 
@@ -2106,32 +2139,32 @@ Es alfabetización para mayores de 18, no una recomendación de ninguna sala ni 
 - **Antes de retirar:** stake.com.co y stake.pe piden cuenta verificada; los tres sitios piden apostar el 100 % de lo depositado (en Stake.com, para moneda local; en stake.pe, según el artículo del 3 jun 2026).
 - **Ningún plazo es una garantía.** Son máximos que publica cada sitio.
 
-Efecty, Nequi, Bre-B, Yape, Plin: cada método tiene un mínimo, un tope por retiro, un tope por día y un plazo. Esos números los fija el sitio, no el método, y cambian según el país y el dominio. Esta guía junta lo que publican las páginas de ayuda de los sitios de Stake para Colombia y Perú, revisadas el 4 nov 2026. Antes de seguir: los términos de Stake.com (§14.3, revisado 30 oct 2026) listan a Argentina, Colombia, México y Perú, entre otros países, como "Prohibited Jurisdictions"; stake.com.co y stake.pe son sitios distintos, con sus propios términos. Es alfabetización para mayores de 18, no una recomendación de ninguna sala ni una invitación a depositar. Lo que viene de las páginas del operador va marcado OFICIAL; nuestra lectura, EDITORIAL. Planeta Ruleta no es un casino: no procesamos retiros ni podemos acelerarlos.
+Efecty, Nequi, Bre-B, Yape, Plin: cada método tiene un mínimo, un tope por retiro, un tope por día y un plazo. Esos números los fija el sitio, no el método, y cambian según el país y el dominio. Esta guía junta lo que publican las páginas de ayuda de los sitios de Stake para Colombia y Perú, revisadas el 4 nov 2026. Antes de seguir: los términos de Stake.com (§14.3, revisado 30 oct 2026) listan a Argentina, Colombia, México y Perú, entre otros países, como "Prohibited Jurisdictions"; stake.com.co y stake.pe son sitios distintos, con sus propios términos. Es alfabetización para mayores de 18, no una recomendación de ninguna sala ni una invitación a depositar. Lo que viene de las páginas del operador se cita con su fuente. Lo demás es nuestra explicación. Planeta Ruleta no es un casino: no procesamos retiros ni podemos acelerarlos.
 
 ## 1. Primero: qué sitio de Stake aplica donde estás
 
 Antes de mirar métodos, mira el dominio. Stake no es un solo sitio:
 
-- **Stake.com (OFICIAL, términos §14.3, revisado 30 oct 2026):** sus términos listan a Argentina, Colombia, México y Perú, entre otros países, como "Prohibited Jurisdictions".
-- **stake.com.co (OFICIAL):** es el sitio de Stake para Colombia. La lista de operadores autorizados de Coljuegos (última modificación 30 oct 2026) incluye a Stake Colombia S.A.S., stake.com.co, contrato 2226.
-- **stake.pe (OFICIAL, según su ayuda del 28 sep 2026):** Stake Perú dice estar "autorizado y supervisado por MINCETUR" y funcionar desde el 1 oct 2026 en la plataforma global de Stake. No tenemos captura del registro de MINCETUR.
+- **Stake.com (términos §14.3, revisado 30 oct 2026):** sus términos listan a Argentina, Colombia, México y Perú, entre otros países, como "Prohibited Jurisdictions".
+- **stake.com.co:** es el sitio de Stake para Colombia. La lista de operadores autorizados de Coljuegos (última modificación 30 oct 2026) incluye a Stake Colombia S.A.S., stake.com.co, contrato 2226.
+- **stake.pe (según su ayuda del 28 sep 2026):** Stake Perú dice estar "autorizado y supervisado por MINCETUR" y funcionar desde el 1 oct 2026 en la plataforma global de Stake. No tenemos captura del registro de MINCETUR.
 - **Chile:** Chile no aparece en la lista del §14.3 de Stake.com. El 1 sep 2026, Subtel ordenó bloquear 42 sitios de apuestas, entre ellos stake.com (más en la sección 4).
 
-EDITORIAL: son sitios distintos, con sus propios términos. Lo que dice la ayuda de uno no vale para otro. Si estás en uno de los países de esa lista, esta guía no te explica cómo usar Stake.com: la respuesta es no usarlo. Esta guía no explica cómo entrar a un sitio que no está disponible donde estás ni cómo evitar un bloqueo.
+Son sitios distintos, con sus propios términos. Lo que dice la ayuda de uno no vale para otro. Si estás en uno de los países de esa lista, esta guía no te explica cómo usar Stake.com: la respuesta es no usarlo. Esta guía no explica cómo entrar a un sitio que no está disponible donde estás ni cómo evitar un bloqueo.
 
-Cada sitio, con su operador y su regulador: [Stake por país](https://www.planetaruleta.com/guias/stake-por-pais/).
+Cada sitio, con su operador y su regulador: [Stake por país](https://www.planetaruleta.com/guias/stake-por-pais/). La ficha es [Stake](https://www.planetaruleta.com/mesa/stake/). El mapa de las guías de retiro está en [retiros](https://www.planetaruleta.com/retiros/). Un retiro en efectivo local no es un envío de USDT ni una compra con tarjeta: [depósito cripto o compra con tarjeta](https://www.planetaruleta.com/guias/deposito-cripto-o-tarjeta/).
 
 ## 2. Colombia (stake.com.co): Efecty, Nequi, Bre-B
 
 Recordatorio: los términos de Stake.com (§14.3, revisado 30 oct 2026) listan a Colombia, entre otros países, como "Prohibited Jurisdictions". Lo que sigue es la ayuda de stake.com.co, el sitio que figura en la lista de Coljuegos.
 
-**Requisitos (OFICIAL, ayuda "¿Qué requisitos hay para poder retirar?", 7 sep 2026):**
+**Requisitos (ayuda "¿Qué requisitos hay para poder retirar?", 7 sep 2026):**
 
 - Tu cuenta tiene que estar completamente verificada antes de cualquier retiro.
 - Todos tus depósitos tienen que estar apostados al 100 %. Ejemplo de la propia ayuda: si depositas COP 100.000, apuestas al menos COP 100.000 antes de pedir el retiro.
 - El método tiene que estar registrado a tu nombre.
 
-**Métodos y topes (OFICIAL, misma ayuda y "¿Cómo retirar en Stake?", 25 jul 2026):**
+**Métodos y topes (misma ayuda y "¿Cómo retirar en Stake?", 25 jul 2026):**
 
 | Método | Mínimo por retiro | Tope por retiro | Tope por día (3 retiros) | Plazo que publica |
 | --- | --- | --- | --- | --- |
@@ -2141,23 +2174,23 @@ Recordatorio: los términos de Stake.com (§14.3, revisado 30 oct 2026) listan a
 
 El mínimo de COP 20.000 sale del paso a paso de la ayuda, que no lo distingue por método. Puedes hacer hasta 3 retiros por día.
 
-**Nequi (OFICIAL, "¿Cómo retirar en Stake?"):** no figura como método aparte. Va como transferencia bancaria: el número de teléfono registrado en tu cuenta se usa como número de cuenta, y eliges "Cuenta de ahorros". La ayuda pide que ese número esté actualizado y tenga Nequi.
+**Nequi ("¿Cómo retirar en Stake?"):** no figura como método aparte. Va como transferencia bancaria: el número de teléfono registrado en tu cuenta se usa como número de cuenta, y eliges "Cuenta de ahorros". La ayuda pide que ese número esté actualizado y tenga Nequi.
 
-**Efecty (OFICIAL):** recibes por SMS, al número registrado, el convenio 112371 y un PIN; lo cobras en un punto Efecty con tu cédula original. Efecty no deja que otra persona lo reclame. Si no lo cobras, el retiro expira a los 5 días y el dinero vuelve a tu cuenta de Stake.
+**Efecty:** recibes por SMS, al número registrado, el convenio 112371 y un PIN; lo cobras en un punto Efecty con tu cédula original. Efecty no deja que otra persona lo reclame. Si no lo cobras, el retiro expira a los 5 días y el dinero vuelve a tu cuenta de Stake.
 
-**Plazos y cancelación (OFICIAL, "¿Dónde está mi retiro?", 7 sep 2026):** el plazo máximo de procesamiento es de hasta 72 horas hábiles; montos altos, fines de semana, festivos o condiciones de cada método pueden demorarlo. Un retiro en proceso no se puede cancelar ni modificar. Un retiro solo está rechazado si así aparece en Transacciones; si no, sigue en proceso.
+**Plazos y cancelación ("¿Dónde está mi retiro?", 7 sep 2026):** el plazo máximo de procesamiento es de hasta 72 horas hábiles; montos altos, fines de semana, festivos o condiciones de cada método pueden demorarlo. Un retiro en proceso no se puede cancelar ni modificar. Un retiro solo está rechazado si así aparece en Transacciones; si no, sigue en proceso.
 
-**Impuestos (OFICIAL, ayuda de requisitos):** según la ayuda, si el monto pedido es igual o mayor a 48 UVT del año en curso, se aplica una retención del 20 % sobre el valor del retiro. No es asesoría tributaria.
+**Impuestos (ayuda de requisitos):** según la ayuda, si el monto pedido es igual o mayor a 48 UVT del año en curso, se aplica una retención del 20 % sobre el valor del retiro. No es asesoría tributaria.
 
-**Bonos (OFICIAL, "¿Cómo funciona el Rollover?", 30 abr 2026):** lo que ganas con free spins o jugadas de bonificación entra como saldo de bono, con un rollover (la ayuda da como ejemplo x25 o x30, según la oferta) que normalmente hay que cumplir en 3 días calendario, solo con apuestas de dinero real. La ganancia máxima del bono que indica es COP 1.000.000. Ese saldo no se retira hasta cumplir el rollover al 100 %. Cómo se cruzan el rollover y el tope de apuesta: [max bet y contribución al rollover](https://www.planetaruleta.com/guias/max-bet-contribucion-bono/).
+**Bonos ("¿Cómo funciona el Rollover?", 30 abr 2026):** lo que ganas con free spins o jugadas de bonificación entra como saldo de bono, con un rollover (la ayuda da como ejemplo x25 o x30, según la oferta) que normalmente hay que cumplir en 3 días calendario, solo con apuestas de dinero real. La ganancia máxima del bono que indica es COP 1.000.000. Ese saldo no se retira hasta cumplir el rollover al 100 %. Cómo se cruzan el rollover y el tope de apuesta: [max bet y contribución al rollover](https://www.planetaruleta.com/guias/max-bet-contribucion-bono/).
 
 ## 3. Perú (stake.pe): transferencia por CCI, Yape y Plin
 
 Recordatorio: los términos de Stake.com (§14.3, revisado 30 oct 2026) listan a Perú, entre otros países, como "Prohibited Jurisdictions". Lo que sigue es la ayuda de stake.pe, que según esa misma ayuda está autorizado y supervisado por MINCETUR. Leímos su ayuda el 4 nov 2026.
 
-**Cambio de plataforma (OFICIAL, ayuda del 28 sep 2026):** desde el 1 oct 2026, Stake Perú funciona en la plataforma global de Stake y pide crear la cuenta de nuevo y verificar la identidad con DNI o Carné de Extranjería. El saldo de la plataforma anterior no se pasó solo: según la ayuda, se retira desde un sitio en modo solo retiro hasta el 30 dic 2026, y después se pide a Atención al Cliente. Los bonos cuyos requisitos no se cumplieron no pasan a la nueva plataforma. El sitio de retiro lo nombra el artículo ¿Qué cambiará en Stake Perú el 1 de octubre de 2026? de su ayuda; entra solo desde ahí, no desde un link que te manden.
+**Cambio de plataforma (ayuda del 28 sep 2026):** desde el 1 oct 2026, Stake Perú funciona en la plataforma global de Stake y pide crear la cuenta de nuevo y verificar la identidad con DNI o Carné de Extranjería. El saldo de la plataforma anterior no se pasó solo: según la ayuda, se retira desde un sitio en modo solo retiro hasta el 30 dic 2026, y después se pide a Atención al Cliente. Los bonos cuyos requisitos no se cumplieron no pasan a la nueva plataforma. El sitio de retiro lo nombra el artículo ¿Qué cambiará en Stake Perú el 1 de octubre de 2026? de su ayuda; entra solo desde ahí, no desde un link que te manden.
 
-**Requisitos y plazo (OFICIAL, ayuda Retiros por transferencia bancaria, 1 oct 2026):**
+**Requisitos y plazo (ayuda Retiros por transferencia bancaria, 1 oct 2026):**
 
 - Cuenta verificada y cuenta bancaria a tu nombre; no aceptan cuentas de terceros.
 - CCI (Código de Cuenta Interbancario) de 20 dígitos, que coincida con el banco elegido.
@@ -2165,23 +2198,23 @@ Recordatorio: los términos de Stake.com (§14.3, revisado 30 oct 2026) listan a
 - Si te pidieron documentación adicional (por ejemplo, prueba de residencia u origen de fondos), el retiro queda en espera hasta completarla.
 - Con un bono activo, primero hay que cumplir su requisito de apuesta.
 
-**Mínimos, topes, Yape y Plin (OFICIAL, ayuda "¿Qué requisitos hay para poder retirar?", fechada el 3 jun 2026, antes del cambio de plataforma):**
+**Mínimos, topes, Yape y Plin (ayuda "¿Qué requisitos hay para poder retirar?", fechada el 3 jun 2026, antes del cambio de plataforma):**
 
 - Apostar el 100 % de tus depósitos antes de retirar.
 - Mínimo por retiro: S/ 50. Máximo por día: S/ 20.000. Hasta 3 retiros exitosos por día.
 - **Yape y Plin:** no son un retiro directo a la app. Eliges Yape o Plin como "Banco" e ingresas el CCI completo, sin guiones ni espacios, de la cuenta bancaria vinculada a tu Yape o Plin.
 
-EDITORIAL: ese artículo de mínimos y topes es anterior al 1 oct 2026. Hasta que lo actualicen, la cifra que vale es la que muestre tu pantalla de retiro.
+Ese artículo de mínimos y topes es anterior al 1 oct 2026. Hasta que lo actualicen, la cifra que vale es la que muestre tu pantalla de retiro.
 
 ## 4. Chile: el bloqueo de Subtel
 
-**El bloqueo (OFICIAL, [comunicado de Subtel del 1 sep 2026](https://www.subtel.gob.cl/subtel-ordena-bloqueo-de-42-sitios-de-apuestas-online/)):** Subtel ordenó a Entel, Movistar, Claro, GTD, WOM y VTR bloquear, en 48 horas, una lista de 42 sitios de apuestas revisada por la Superintendencia de Casinos de Juego. stake.com está en esa lista. Esta guía no explica cómo evitar ese bloqueo.
+**El bloqueo ([comunicado de Subtel del 1 sep 2026](https://www.subtel.gob.cl/subtel-ordena-bloqueo-de-42-sitios-de-apuestas-online/)):** Subtel ordenó a Entel, Movistar, Claro, GTD, WOM y VTR bloquear, en 48 horas, una lista de 42 sitios de apuestas revisada por la Superintendencia de Casinos de Juego. stake.com está en esa lista. Esta guía no explica cómo evitar ese bloqueo.
 
 ## 5. Argentina y México: lo que esta guía no cubre
 
 Los términos de Stake.com (§14.3, revisado 30 oct 2026) listan a Argentina y México, entre otros países, como "Prohibited Jurisdictions". Hay sitios locales de Stake en México y en la Provincia de Buenos Aires con sus propios términos; no revisamos sus páginas de retiro para esta guía, así que no damos sus mínimos ni sus plazos. Para otras salas que publican métodos en pesos argentinos o mexicanos, ve la sección 10.
 
-## 6. Lo que se repite en todos: cinco reglas antes de pedir un retiro (EDITORIAL)
+## 6. Lo que se repite en todos: cinco reglas antes de pedir un retiro
 
 Armado con las páginas de ayuda citadas arriba:
 
@@ -2193,14 +2226,14 @@ Armado con las páginas de ayuda citadas arriba:
 
 ## 7. Cuánto tarda: los plazos que publica cada sitio
 
-| Sitio y método | Plazo que publica (OFICIAL) | Fuente |
+| Sitio y método | Plazo que publica | Fuente |
 | --- | --- | --- |
 | stake.com.co · transferencia y Bre-B | hasta 72 horas hábiles | ayuda, 25 jul y 7 sep 2026 |
 | stake.com.co · Efecty | SMS con el código en máximo 72 horas; el código expira a los 5 días | ayuda, 7 sep 2026 |
 | stake.pe · transferencia por CCI | hasta 3 días hábiles | ayuda, 1 oct 2026 |
 | Stake.com · moneda local a cuenta bancaria | hasta 3 días hábiles | ayuda, 24 ago 2026 |
 
-EDITORIAL: son plazos máximos que publica cada sitio, no una garantía de pago. La revisión de identidad, un pedido de documentos o un monto alto pueden alargarlos. Qué significa cada estado y qué guardar: [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/).
+Son plazos máximos que publica cada sitio, no una garantía de pago. La revisión de identidad, un pedido de documentos o un monto alto pueden alargarlos. Qué significa cada estado y qué guardar: [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/).
 
 ## 8. Retiro no disponible: las causas que nombra la ayuda
 
@@ -2212,7 +2245,7 @@ No encontramos un artículo de ayuda que explique ese mensaje exacto. Estas son 
 - **Plataforma anterior de Stake Perú** (stake.pe): desde el 1 oct 2026 solo permite retirar; no deja depositar ni apostar.
 - **Datos que no coinciden** (stake.com.co y stake.pe): cuenta, CCI o teléfono que no están a tu nombre o tienen errores pueden demorar o hacer rechazar el retiro.
 
-## 9. Señales de alerta (EDITORIAL)
+## 9. Señales de alerta
 
 - Ninguna de las páginas de ayuda que revisamos pide un depósito extra, una comisión de liberación o un pago por adelantado para soltar un retiro. Si te lo piden por chat, SMS o redes, lee [depositar para retirar: el bono falso](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/).
 - El SMS de Efecty que describe Stake Colombia llega al número registrado en tu cuenta, con el convenio 112371. Compáralo con la ayuda del sitio y no compartas el PIN.
@@ -2278,7 +2311,7 @@ Respuesta corta
 
 Stake no identifica por sí solo un contrato. Hay sitios con esa marca que nombran empresas, jurisdicciones y reglas diferentes. Esta guía separa lo que dicen los términos de cada sitio de lo que publican los reguladores.
 
-Es alfabetización para mayores de 18, no consejo de apuesta ni recomendación de una sala. **No dice si apostar online es legal donde vives.** OFICIAL identifica la publicación de una fuente nombrada, no una garantía nuestra; EDITORIAL es nuestra lectura. Cuando falta evidencia, lo decimos.
+Es alfabetización para mayores de 18, no consejo de apuesta ni recomendación de una sala. **No dice si apostar online es legal donde vives.** Cuando citamos una página, es lo que esa fuente publica, no una garantía nuestra. Lo demás es nuestra explicación. Cuando falta evidencia, lo decimos.
 
 ## Lo esencial
 
@@ -2318,7 +2351,7 @@ Para los métodos locales, consulta [retiros con métodos locales](https://www.p
 
 ## 1. Por qué hay varios Stake
 
-**EDITORIAL.** Un permiso local tiene un titular y un alcance territorial propios. Compartir una marca, o incluso una plataforma técnica, no acredita que la empresa contratante, la cuenta, la licencia o las reglas sean equivalentes. Por eso importa leer el dominio y el contrato, no solo el logo.
+Un permiso local tiene un titular y un alcance territorial propios. Compartir una marca, o incluso una plataforma técnica, no acredita que la empresa contratante, la cuenta, la licencia o las reglas sean equivalentes. Por eso importa leer el dominio y el contrato, no solo el logo.
 
 Esta guía no dice si apostar online es legal donde vives. Una licencia de Curazao no es una licencia de Argentina, Colombia, México o Perú. Tampoco convertimos la presencia de un método de pago o de una moneda en prueba de permiso local.
 
@@ -2326,11 +2359,11 @@ Esta guía no dice si apostar online es legal donde vives. Una licencia de Curaz
 
 ### Stake.com: offshore, Curazao
 
-**Operador (OFICIAL, términos §2.1; revisado 8 nov 2026):** el contrato de Stake.com nombra a **Medium Rare N.V.**
+**Operador (términos §2.1; revisado 8 nov 2026):** el contrato de Stake.com nombra a **Medium Rare N.V.**
 
-**Regulador (OFICIAL, certificado de la Curaçao Gaming Authority; revisado 8 nov 2026):** el certificado de operación identifica stake.com, Medium Rare N.V., número de compañía **145353** y licencia **OGL/2024/1451/0918**, con estado **"Active"** en la lectura citada. Es una publicación del regulador de Curazao, no un permiso local para los países de esta guía.
+**Regulador (certificado de la Curaçao Gaming Authority; revisado 8 nov 2026):** el certificado de operación identifica stake.com, Medium Rare N.V., número de compañía **145353** y licencia **OGL/2024/1451/0918**, con estado **"Active"** en la lectura citada. Es una publicación del regulador de Curazao, no un permiso local para los países de esta guía.
 
-**Alcance (OFICIAL, términos de Stake.com, §14.3; revisado 8 nov 2026):** la restricción de uso alcanza a quienes se encuentran en las jurisdicciones enumeradas o residen en ellas. Argentina, Brasil, Colombia, Cuba, México y Perú figuran en esa lista, entre otras jurisdicciones. El texto también aclara que las restricciones de juego con dinero real se aplican a residentes y ciudadanos de otras naciones mientras estén en una jurisdicción prohibida.
+**Alcance (términos de Stake.com, §14.3; revisado 8 nov 2026):** la restricción de uso alcanza a quienes se encuentran en las jurisdicciones enumeradas o residen en ellas. Argentina, Brasil, Colombia, Cuba, México y Perú figuran en esa lista, entre otras jurisdicciones. El texto también aclara que las restricciones de juego con dinero real se aplican a residentes y ciudadanos de otras naciones mientras estén en una jurisdicción prohibida.
 
 [Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude)
 
@@ -2340,7 +2373,7 @@ Esta guía no dice si apostar online es legal donde vives. Una licencia de Curaz
 
 [Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude)
 
-**Traducción editorial del extracto anterior (no oficial):**
+**Nuestra traducción del extracto anterior:**
 
 Las personas que se encuentren en […] Argentina, […] Brasil, […] Colombia, […] Cuba, […] México, […] Perú, […] o residan en esas jurisdicciones (las Jurisdicciones Prohibidas) no tienen permitido utilizar el Servicio.
 
@@ -2348,7 +2381,7 @@ Las personas que se encuentren en […] Argentina, […] Brasil, […] Colombia,
 
 Fuente de cita y traducción: términos de Stake.com, https://stake.com/policies/terms, §14.3; revisado 8 nov 2026. La dirección es una referencia documental, no un enlace de acceso ni una invitación a usar el servicio.
 
-**Verificación y pagos (OFICIAL, términos de Stake.com; revisado 8 nov 2026):**
+**Verificación y pagos (términos de Stake.com; revisado 8 nov 2026):**
 
 - §4.8: puede pedir documentación KYC para determinar identidad y ubicación en cualquier momento. Se reserva restringir servicio, pagos o retiros hasta determinar suficientemente la identidad, o por otro motivo a su exclusiva discreción.
 - §7.4 y §7.9: el depósito se hace con fondos propios, desde billeteras cripto bajo tu control u otros métodos del sitio. Los métodos y límites se muestran en su sección de billetera, pueden tener cargos, y algunos métodos pueden no estar disponibles en todos los países. Esto no acredita disponibilidad en un país concreto.
@@ -2356,34 +2389,34 @@ Fuente de cita y traducción: términos de Stake.com, https://stake.com/policies
 - §8.3: el retiro debe ir por el mismo método del depósito, salvo que decidan otra cosa o no puedan hacerlo. Si hubo varios métodos de depósito, se reservan dividir el retiro entre ellos a su criterio, conforme a sus políticas y regulación contra el lavado de dinero.
 - §8.9: puede cobrar una comisión de retiro a su criterio; el método de pago también puede imponer cargos de terceros.
 
-**Reclamos (OFICIAL, §23.1–23.5 y §25.1; revisado 8 nov 2026):** primero se presenta el reclamo a atención al cliente, sin cargo y dentro de los seis meses del incidente. Tras recibir la decisión final, si el reclamo sigue sin resolverse a satisfacción del cliente, los términos contemplan acudir a CADRE B.V., entidad independiente de resolución alternativa certificada por la Curaçao Gaming Authority. El contrato se rige por las leyes de Curazao y no elimina la posibilidad de acudir a sus tribunales según esas cláusulas. No es una promesa de resultado del reclamo.
+**Reclamos (§23.1–23.5 y §25.1; revisado 8 nov 2026):** primero se presenta el reclamo a atención al cliente, sin cargo y dentro de los seis meses del incidente. Tras recibir la decisión final, si el reclamo sigue sin resolverse a satisfacción del cliente, los términos contemplan acudir a CADRE B.V., entidad independiente de resolución alternativa certificada por la Curaçao Gaming Authority. El contrato se rige por las leyes de Curazao y no elimina la posibilidad de acudir a sus tribunales según esas cláusulas. No es una promesa de resultado del reclamo.
 
 **Qué no sabemos:** no confirmamos tu elegibilidad personal ni el funcionamiento de un método de pago. La cita y las condiciones anteriores documentan apartados concretos de los términos; no certifican la totalidad de su contenido.
 
 ### Argentina: Provincia de Buenos Aires, no todo el país
 
-**Operador (OFICIAL, términos del sitio de PBA, §1.1; revisado 8 nov 2026):** el texto nombra a **Dynamo Tyche S.A. – Casino de Tandil S.A. Unión Transitoria** y cita la licencia del IPLyC mediante **RESO-2024-1024-GDEBA-IPLYCMGGP**.
+**Operador (términos del sitio de PBA, §1.1; revisado 8 nov 2026):** el texto nombra a **Dynamo Tyche S.A. – Casino de Tandil S.A. Unión Transitoria** y cita la licencia del IPLyC mediante **RESO-2024-1024-GDEBA-IPLYCMGGP**.
 
-**Regulador (OFICIAL, IPLyC y resolución del 12 may 2026; revisado 8 nov 2026):** la **RESO-2026-668-GDEBA-IPLYCMGGP** autoriza a **DYNAMO TYCHE – HOTEL CASINO TANDIL SA – UT** a usar la marca Stake y a cambiar el dominio en la zona .bet.ar. La resolución identifica el dominio anterior easybet.bet.ar. La página de juego online del IPLyC incluye a Stake y una referencia a pba.stake.bet.ar. Cada fuente se conserva con la denominación empresarial que publica.
+**Regulador (IPLyC y resolución del 12 may 2026; revisado 8 nov 2026):** la **RESO-2026-668-GDEBA-IPLYCMGGP** autoriza a **DYNAMO TYCHE – HOTEL CASINO TANDIL SA – UT** a usar la marca Stake y a cambiar el dominio en la zona .bet.ar. La resolución identifica el dominio anterior easybet.bet.ar. La página de juego online del IPLyC incluye a Stake y una referencia a pba.stake.bet.ar. Cada fuente se conserva con la denominación empresarial que publica.
 
-**Alcance (OFICIAL, términos PBA §3.3; revisado 8 nov 2026):** el texto limita el acceso con dinero real a cuando el usuario se encuentra físicamente dentro de la Provincia de Buenos Aires. **EDITORIAL:** es un ámbito provincial, no una licencia nacional. Stake.com es otro contrato y su §14.3 incluye a Argentina entre las jurisdicciones desde donde no se permite usar su servicio.
+**Alcance (términos PBA §3.3; revisado 8 nov 2026):** el texto limita el acceso con dinero real a cuando el usuario se encuentra físicamente dentro de la Provincia de Buenos Aires. Nuestra lectura: es un ámbito provincial, no una licencia nacional. Stake.com es otro contrato y su §14.3 incluye a Argentina entre las jurisdicciones desde donde no se permite usar su servicio.
 
-**Condiciones leídas (OFICIAL, términos PBA §6.3, §7.1 y §17; revisado 8 nov 2026):** todos los fondos depositados deben apostarse en su totalidad antes de ser elegibles para retiro; los retiros están sujetos a verificar identidad y titularidad del medio de pago. El acuerdo remite a la normativa de PBA y a sus tribunales competentes, sin perjuicio de las facultades del IPLyC.
+**Condiciones leídas (términos PBA §6.3, §7.1 y §17; revisado 8 nov 2026):** todos los fondos depositados deben apostarse en su totalidad antes de ser elegibles para retiro; los retiros están sujetos a verificar identidad y titularidad del medio de pago. El acuerdo remite a la normativa de PBA y a sus tribunales competentes, sin perjuicio de las facultades del IPLyC.
 
 **Qué no sabemos:** no damos una lista completa de métodos, monedas, límites ni plazos de retiro de PBA: nuestra tabla no tiene esos datos. No extendemos su documentación a otras provincias ni lo presentamos como alternativa para usar Stake.com.
 
 ### Colombia: stake.com.co y Coljuegos
 
-**Operador (OFICIAL, términos de stake.com.co, fechados el 29 oct 2026; revisado 8 nov 2026):** nombra a **Stake Colombia S.A.S.**, NIT **901.392.284-4**, con domicilio social en Bogotá.
+**Operador (términos de stake.com.co, fechados el 29 oct 2026; revisado 8 nov 2026):** nombra a **Stake Colombia S.A.S.**, NIT **901.392.284-4**, con domicilio social en Bogotá.
 
 **Regulador (dos fuentes distintas):**
 
-- **OFICIAL, operador:** el preámbulo de sus términos y el pie de stake.com.co citan el **Contrato de Concesión C2226 de 2025**, con vencimiento el **29 dic 2030**. Los términos están fechados el 29 oct 2026; ambos textos, revisado 8 nov 2026.
-- **OFICIAL, Coljuegos:** su lista "Operadores de Juegos Online Autorizados por Coljuegos", publicación **301841**, muestra **"Contrato 2226 - Stake Colombia S.A.S"** y stake.com.co. La página indica última modificación **30 oct 2026**; revisado 8 nov 2026. Esta fila confirma el número publicado por Coljuegos; no usamos la fila como fuente del vencimiento que afirma el operador.
+- **Operador:** el preámbulo de sus términos y el pie de stake.com.co citan el **Contrato de Concesión C2226 de 2025**, con vencimiento el **29 dic 2030**. Los términos están fechados el 29 oct 2026; ambos textos, revisado 8 nov 2026.
+- **Coljuegos:** su lista "Operadores de Juegos Online Autorizados por Coljuegos", publicación **301841**, muestra **"Contrato 2226 - Stake Colombia S.A.S"** y stake.com.co. La página indica última modificación **30 oct 2026**; revisado 8 nov 2026. Esta fila confirma el número publicado por Coljuegos; no usamos la fila como fuente del vencimiento que afirma el operador.
 
-**Alcance (OFICIAL, Coljuegos, publicación 301841; revisado 8 nov 2026):** el domicilio del jugador registrado en la cuenta debe encontrarse en territorio colombiano. Eso no elimina la exclusión de Colombia en los términos de Stake.com: hablamos de contratos distintos.
+**Alcance (Coljuegos, publicación 301841; revisado 8 nov 2026):** el domicilio del jugador registrado en la cuenta debe encontrarse en territorio colombiano. Eso no elimina la exclusión de Colombia en los términos de Stake.com: hablamos de contratos distintos.
 
-**Condiciones (OFICIAL, términos de stake.com.co del 29 oct 2026; revisado 8 nov 2026):**
+**Condiciones (términos de stake.com.co del 29 oct 2026; revisado 8 nov 2026):**
 
 - §3 y definición de documento: cédula de ciudadanía o de extranjería vigente emitida por la autoridad colombiana. El texto pide enviar el documento "en original y en físico" dentro de los 30 días siguientes a crear la cuenta. No permite retirar hasta verificar los datos del registro.
 - §22: la unidad monetaria es el peso colombiano; no permite transacciones de juego en divisas, monedas virtuales ni monedas encriptadas.
@@ -2396,27 +2429,27 @@ Fuente de cita y traducción: términos de Stake.com, https://stake.com/policies
 
 ### México: permiso nombrado en stake.mx; Status Operacional "Páginas web Baja Temporal" (SEGOB ago 2026)
 
-**Operador (OFICIAL, términos stake.mx §1.1; revisado 8 nov 2026):** nombra a **Unocapali La Paz Operadora, S.A. de C.V.**, una operadora de **Producciones Móviles, S.A. de C.V.**, que identifica como titular del **Permiso Federal DGAJS/SCEVF/P-06/2005-Ter**, expedido por SEGOB. La grafía "Unocapali" es la del texto citado.
+**Operador (términos stake.mx §1.1; revisado 8 nov 2026):** nombra a **Unocapali La Paz Operadora, S.A. de C.V.**, una operadora de **Producciones Móviles, S.A. de C.V.**, que identifica como titular del **Permiso Federal DGAJS/SCEVF/P-06/2005-Ter**, expedido por SEGOB. La grafía "Unocapali" es la del texto citado.
 
-**Regulador (OFICIAL, listado SEGOB "Páginas web autorizadas", documento ago 2026; leído 9 nov 2026):** en la fila 92 de ese listado (https://juegosysorteos.segob.gob.mx/work/Sala-Soteos/PDF/VF_PAGS_WEB_AUTORIZADAS_2026_AGO.pdf), www.stake.mx aparece con permisionaria Producciones Móviles, S.A. de C.V., operadora Unocapalli La Paz Operadora, S.A. de C.V. (grafía SEGOB) y Status Operacional "Páginas web Baja Temporal". Citamos esa etiqueta tal como está impresa; no la interpretamos. En la Relación de Permisos Autorizados de SEGOB, leída el mismo día, Producciones Móviles, S.A. de C.V. sigue listada bajo DGAJS/SCEVF/P-06/2005-Ter. Ni esa fila ni el permiso se presentan aquí como autorización operativa vigente de stake.mx ni como conclusión de legalidad. Los términos de stake.mx (§1.1) escriben "Unocapali"; el listado de SEGOB, "Unocapalli".
+**Regulador (listado SEGOB "Páginas web autorizadas", documento ago 2026; leído 9 nov 2026):** en la fila 92 de ese listado (https://juegosysorteos.segob.gob.mx/work/Sala-Soteos/PDF/VF_PAGS_WEB_AUTORIZADAS_2026_AGO.pdf), www.stake.mx aparece con permisionaria Producciones Móviles, S.A. de C.V., operadora Unocapalli La Paz Operadora, S.A. de C.V. (grafía SEGOB) y Status Operacional "Páginas web Baja Temporal". Citamos esa etiqueta tal como está impresa; no la interpretamos. En la Relación de Permisos Autorizados de SEGOB, leída el mismo día, Producciones Móviles, S.A. de C.V. sigue listada bajo DGAJS/SCEVF/P-06/2005-Ter. Ni esa fila ni el permiso se presentan aquí como autorización operativa vigente de stake.mx ni como conclusión de legalidad. Los términos de stake.mx (§1.1) escriben "Unocapali"; el listado de SEGOB, "Unocapalli".
 
-**Alcance (OFICIAL, términos stake.mx §3.3; revisado 8 nov 2026):** el texto limita los juegos con dinero real a la presencia física dentro de México. No es una afirmación nuestra sobre disponibilidad o legalidad individual.
+**Alcance (términos stake.mx §3.3; revisado 8 nov 2026):** el texto limita los juegos con dinero real a la presencia física dentro de México. No es una afirmación nuestra sobre disponibilidad o legalidad individual.
 
-**Condiciones leídas (OFICIAL, §7.1, §7.3 y §7.6; revisado 8 nov 2026):** los retiros están sujetos a verificar identidad y titularidad del método de pago, y pueden rechazarse o demorarse hasta completar las verificaciones. Todos los fondos depositados deben haberse apostado por completo al menos una vez antes de solicitar retiro. El retiro usa el método del depósito inicial salvo que no sea posible; en ese caso, el operador contacta al usuario para acordar otro método.
+**Condiciones leídas (§7.1, §7.3 y §7.6; revisado 8 nov 2026):** los retiros están sujetos a verificar identidad y titularidad del método de pago, y pueden rechazarse o demorarse hasta completar las verificaciones. Todos los fondos depositados deben haberse apostado por completo al menos una vez antes de solicitar retiro. El retiro usa el método del depósito inicial salvo que no sea posible; en ese caso, el operador contacta al usuario para acordar otro método.
 
 **Qué no sabemos:** el PDF no define el significado procesal de "Páginas web Baja Temporal" más allá de esa etiqueta. No tenemos en esta revisión una tabla completa de monedas, métodos, comisiones o plazos de stake.mx. No sustituimos esa etiqueta por Operando, autorizado, suspendido, ilegal ni cerrado.
 
 ### Perú: afirmación del operador y certificaciones de plataforma MINCETUR
 
-**Operador / fuente (OFICIAL, ayuda de Stake Perú, artículo del 28 sep 2026; revisado 8 nov 2026):** el artículo dice que desde el **1 oct 2026** Stake Perú funciona en la plataforma global de Stake. Lo atribuimos a Stake Perú; compartir plataforma no acredita compartir el contrato de Stake.com.
+**Operador / fuente (ayuda de Stake Perú, artículo del 28 sep 2026; revisado 8 nov 2026):** el artículo dice que desde el **1 oct 2026** Stake Perú funciona en la plataforma global de Stake. Lo atribuimos a Stake Perú; compartir plataforma no acredita compartir el contrato de Stake.com.
 
 **Regulador, afirmación del operador:** la misma ayuda afirma que Stake Perú sigue autorizado y supervisado por **MINCETUR**. Es afirmación del operador, no una comprobación independiente nuestra de una autorización de operador.
 
-**Registro de plataformas tecnológicas (OFICIAL, MINCETUR; leído 9 nov 2026):** la búsqueda "Stake" en https://apuestasdeportivas.mincetur.gob.pe/Registro_plataformas_tecnologicas.html muestra dos filas: **PT0000009** (fabricante TG Lab, UAB; plataforma "TGL Lab Plataforma de Juego Remoto usada por Stake Peru S.A.C"; RD 5775-2026; fecha RD 10/08/2026) y **PT0000188** (fabricante Easygo Information Services Pty Ltd; plataforma "Plataforma Base de Stake Perú, Apuestas Deportivas y de Eventos"; RD 7392-2026; fecha RD 25/09/2026). Son certificaciones de plataforma tecnológica. No las presentamos como autorización de operador de stake.pe.
+**Registro de plataformas tecnológicas (MINCETUR; leído 9 nov 2026):** la búsqueda "Stake" en https://apuestasdeportivas.mincetur.gob.pe/Registro_plataformas_tecnologicas.html muestra dos filas: **PT0000009** (fabricante TG Lab, UAB; plataforma "TGL Lab Plataforma de Juego Remoto usada por Stake Peru S.A.C"; RD 5775-2026; fecha RD 10/08/2026) y **PT0000188** (fabricante Easygo Information Services Pty Ltd; plataforma "Plataforma Base de Stake Perú, Apuestas Deportivas y de Eventos"; RD 7392-2026; fecha RD 25/09/2026). Son certificaciones de plataforma tecnológica. No las presentamos como autorización de operador de stake.pe.
 
 **Alcance:** los términos de Stake.com (§14.3; revisado 8 nov 2026) incluyen a Perú en su prohibición de uso para personas ubicadas allí o que residan allí. La ayuda peruana no se usa para anular esa cláusula ni para invitar a usar Stake.com.
 
-**Cambio de plataforma (OFICIAL, misma ayuda del 28 sep 2026; revisado 8 nov 2026):** describe una nueva verificación de identidad con DNI o Carné de Extranjería; dice que el saldo anterior no se mueve automáticamente y que los bonos con requisitos de apuesta pendientes no se transfieren. Es una descripción atribuida de ese cambio, no una regla general sobre todas las cuentas de Stake.
+**Cambio de plataforma (misma ayuda del 28 sep 2026; revisado 8 nov 2026):** describe una nueva verificación de identidad con DNI o Carné de Extranjería; dice que el saldo anterior no se mueve automáticamente y que los bonos con requisitos de apuesta pendientes no se transfieren. Es una descripción atribuida de ese cambio, no una regla general sobre todas las cuentas de Stake.
 
 **Qué no sabemos:** no tenemos en esta revisión una fila del registro de autorización de operador de MINCETUR para stake.pe; esa ausencia no es una conclusión de legalidad. Tampoco tenemos los términos completos de stake.pe para afirmar sus condiciones actuales de pagos o retiro. No trasladamos límites publicados antes del cambio de plataforma a la nueva operación.
 
@@ -2434,7 +2467,7 @@ Fuente: Subtel, 1 sep 2026; revisado 8 nov 2026. [Publicación de Subtel](https:
 
 ## 4. Stake no me deja registrarme por ubicación o mi cuenta está restringida
 
-**EDITORIAL.** Las causas que nombran las fuentes incluyen una jurisdicción prohibida en Stake.com (§14.3), verificaciones de identidad y ubicación (§4.8) y los límites territoriales propios de stake.mx (§3.3) o del sitio de PBA (§3.3); revisado 8 nov 2026. No diagnostican por sí solas el caso de una cuenta. Los términos de stake.com.co también condicionan los retiros a verificar los datos de registro (§3, documento del 29 oct 2026; revisado 8 nov 2026).
+Las causas que nombran las fuentes incluyen una jurisdicción prohibida en Stake.com (§14.3), verificaciones de identidad y ubicación (§4.8) y los límites territoriales propios de stake.mx (§3.3) o del sitio de PBA (§3.3); revisado 8 nov 2026. No diagnostican por sí solas el caso de una cuenta. Los términos de stake.com.co también condicionan los retiros a verificar los datos de registro (§3, documento del 29 oct 2026; revisado 8 nov 2026).
 
 Pide a soporte del sitio donde tienes la cuenta el motivo por escrito, y pregunta cómo retirar tu saldo. Guarda la respuesta y las capturas. Si tu cuenta pasó a otro sitio, pregunta qué empresa, contrato y reglas aplican ahora: no supongas que las condiciones se mantienen por compartir marca.
 
@@ -2446,7 +2479,7 @@ En la revisión del **30 oct 2026**, no encontramos una explicación general sob
 
 ## 5. Cómo comprobarlo tú
 
-**EDITORIAL: comprobación documental, no instrucciones para abrir una cuenta.**
+**Comprobación documental, no instrucciones para abrir una cuenta.**
 
 1. Busca la empresa y el número de permiso o contrato en los términos y el pie del sitio. Compáralos con el regulador correspondiente. Un logo y un número aislado no bastan para afirmar alcance local.
 2. **Colombia:** contrasta empresa, dominio y contrato en la lista de operadores de coljuegos.gov.co. La referencia usada aquí es la publicación 301841, revisado 8 nov 2026.
@@ -2458,7 +2491,7 @@ En la revisión del **30 oct 2026**, no encontramos una explicación general sob
 
 ## 6. Si el juego ya no se siente bajo control
 
-**EDITORIAL.** Si estás persiguiendo pérdidas, detente y [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. No aumentes las apuestas para recuperar un saldo ni para compensar una restricción. Puedes consultar las herramientas de límites y autoexclusión del sitio donde tienes la cuenta, sin dar por hecho que se trasladan a otro contrato. +18. Info, no consejo de apuesta.
+Si estás persiguiendo pérdidas, detente y [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. No aumentes las apuestas para recuperar un saldo ni para compensar una restricción. Puedes consultar las herramientas de límites y autoexclusión del sitio donde tienes la cuenta, sin dar por hecho que se trasladan a otro contrato. +18. Info, no consejo de apuesta.
 
 ## 7. Preguntas frecuentes
 
@@ -2500,41 +2533,41 @@ La ayuda de Stake Perú del 28 sep 2026 dice que desde el 1 oct 2026 funciona en
 
 ### Stake.com
 
-- Operador (OFICIAL, términos §2.1; revisado 8 nov 2026)
-- Regulador (OFICIAL, certificado de la Curaçao Gaming Authority; revisado 8 nov 2026)
-- Alcance (OFICIAL, términos de Stake.com, §14.3; revisado 8 nov 2026)
-- Verificación y pagos (OFICIAL, términos de Stake.com; revisado 8 nov 2026)
-- Reclamos (OFICIAL, §23.1–23.5 y §25.1; revisado 8 nov 2026)
+- Operador (términos §2.1; revisado 8 nov 2026)
+- Regulador (certificado de la Curaçao Gaming Authority; revisado 8 nov 2026)
+- Alcance (términos de Stake.com, §14.3; revisado 8 nov 2026)
+- Verificación y pagos (términos de Stake.com; revisado 8 nov 2026)
+- Reclamos (§23.1–23.5 y §25.1; revisado 8 nov 2026)
 - Fuente de cita y traducción: términos de Stake.com, https://stake.com/policies/terms, §14.3; revisado 8 nov 2026. La dirección es una referencia documental, no un enlace de acceso ni una invitación a usar el servicio.
 
 ### Argentina
 
-- Operador (OFICIAL, términos del sitio de PBA, §1.1; revisado 8 nov 2026)
-- Regulador (OFICIAL, IPLyC y resolución del 12 may 2026; revisado 8 nov 2026)
-- Alcance (OFICIAL, términos PBA §3.3; revisado 8 nov 2026)
-- EDITORIAL
-- Condiciones leídas (OFICIAL, términos PBA §6.3, §7.1 y §17; revisado 8 nov 2026)
+- Operador (términos del sitio de PBA, §1.1; revisado 8 nov 2026)
+- Regulador (IPLyC y resolución del 12 may 2026; revisado 8 nov 2026)
+- Alcance (términos PBA §3.3; revisado 8 nov 2026)
+- Nuestra explicación.
+- Condiciones leídas (términos PBA §6.3, §7.1 y §17; revisado 8 nov 2026)
 
 ### Colombia
 
-- Operador (OFICIAL, términos de stake.com.co, fechados el 29 oct 2026; revisado 8 nov 2026)
-- OFICIAL, operador
-- OFICIAL, Coljuegos
-- Alcance (OFICIAL, Coljuegos, publicación 301841; revisado 8 nov 2026)
-- Condiciones (OFICIAL, términos de stake.com.co del 29 oct 2026; revisado 8 nov 2026)
+- Operador (términos de stake.com.co, fechados el 29 oct 2026; revisado 8 nov 2026)
+- Operador
+- Coljuegos
+- Alcance (Coljuegos, publicación 301841; revisado 8 nov 2026)
+- Condiciones (términos de stake.com.co del 29 oct 2026; revisado 8 nov 2026)
 
 ### México
 
-- Operador (OFICIAL, términos stake.mx §1.1; revisado 8 nov 2026)
-- Regulador (OFICIAL, listado SEGOB "Páginas web autorizadas", documento ago 2026; leído 9 nov 2026)
-- Alcance (OFICIAL, términos stake.mx §3.3; revisado 8 nov 2026)
-- Condiciones leídas (OFICIAL, §7.1, §7.3 y §7.6; revisado 8 nov 2026)
+- Operador (términos stake.mx §1.1; revisado 8 nov 2026)
+- Regulador (listado SEGOB "Páginas web autorizadas", documento ago 2026; leído 9 nov 2026)
+- Alcance (términos stake.mx §3.3; revisado 8 nov 2026)
+- Condiciones leídas (§7.1, §7.3 y §7.6; revisado 8 nov 2026)
 
 ### Perú
 
-- Operador / fuente (OFICIAL, ayuda de Stake Perú, artículo del 28 sep 2026; revisado 8 nov 2026)
-- Registro de plataformas tecnológicas (OFICIAL, MINCETUR; leído 9 nov 2026)
-- Cambio de plataforma (OFICIAL, misma ayuda del 28 sep 2026; revisado 8 nov 2026)
+- Operador / fuente (ayuda de Stake Perú, artículo del 28 sep 2026; revisado 8 nov 2026)
+- Registro de plataformas tecnológicas (MINCETUR; leído 9 nov 2026)
+- Cambio de plataforma (misma ayuda del 28 sep 2026; revisado 8 nov 2026)
 
 ### Chile
 
@@ -2542,8 +2575,8 @@ La ayuda de Stake Perú del 28 sep 2026 dice que desde el 1 oct 2026 funciona en
 
 ### Tabla, bloqueo y comprobación
 
-- EDITORIAL.
-- EDITORIAL: comprobación documental, no instrucciones para abrir una cuenta.
+- Nuestra explicación.
+- Comprobación documental, no instrucciones para abrir una cuenta.
 
 Los términos cambian: revisa la versión vigente en el sitio que aplica donde vives. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
 
@@ -2565,19 +2598,19 @@ Es alfabetización para mayores de 18, no una recomendación de sala, no un punt
 - **Sobre retiros y KYC, los términos fijan** un mínimo de 15 USD (o equivalente), la ausencia de comisión de retiro si el depósito se apuesta al menos una vez (el doble si hay una promo), un "1x wager lock" en depósitos cripto, y verificaciones de identidad que pueden pedirse antes de un retiro o en cualquier momento. El plazo de 5–15 minutos de su ayuda no es un plazo garantizado: el mismo pasaje admite revisiones de seguridad.
 - **Usa solo los sitios que figuren en la lista de direcciones oficiales del pie del propio sitio de Rainbet, partiendo de un favorito que hayas guardado.** Un final distinto o una palabra de más no basta, por sí solo, para probar que una dirección es una copia.
 
-Si buscas si Rainbet es confiable, esta guía no responde con un sí ni con un no. Junta lo que Rainbet publica sobre su empresa, su licencia y sus retiros, lo que aparece en páginas de terceros que pudimos leer, y lo que no pudimos confirmar. Es alfabetización para mayores de 18, no una recomendación de sala, no un puntaje y no una conclusión sobre si es legal apostar donde vives. OFICIAL identifica la publicación de una fuente nombrada, no una garantía nuestra; EDITORIAL es nuestra lectura. Cuando falta evidencia, lo decimos.
+Si buscas si Rainbet es confiable, esta guía no responde con un sí ni con un no. Junta lo que Rainbet publica sobre su empresa, su licencia y sus retiros, lo que aparece en páginas de terceros que pudimos leer, y lo que no pudimos confirmar. Es alfabetización para mayores de 18, no una recomendación de sala, no un puntaje y no una conclusión sobre si es legal apostar donde vives. Cuando citamos una página, es lo que esa fuente publica, no una garantía nuestra. Lo demás es nuestra explicación. Cuando falta evidencia, lo decimos.
 
-## 1. Qué publica Rainbet sobre sí misma (OFICIAL, términos)
+## 1. Qué publica Rainbet sobre sí misma (términos)
 
-**OFICIAL: términos de Rainbet, leídos el 10 nov 2026.** El preámbulo identifica al titular y declara una licencia en Anjouan. Conservamos la grafía y los errores tipográficos del original en la cita en inglés.
+**Términos de Rainbet, leídos el 10 nov 2026.** El preámbulo identifica al titular y declara una licencia en Anjouan. Conservamos la grafía y los errores tipográficos del original en la cita en inglés.
 
 > The Service is owned by Rain Group Ltd, a limited liability company registered in Anjouan with company registration number 16077, with registered address atHamchako, Mustamudu, Antonomous Island of Anjouan Union of Comoros, licensed in Anjouan for the provision of online games of chance.
 
-**Traducción editorial (no oficial):** el Servicio es propiedad de Rain Group Ltd, una sociedad de responsabilidad limitada registrada en Anjouan con número de registro de empresa 16077, con domicilio en Hamchako, Mustamudu, isla autónoma de Anjouan, Unión de las Comoras, licenciada en Anjouan para la prestación de juegos de azar en línea.
+**Nuestra traducción, no el texto del operador:** el Servicio es propiedad de Rain Group Ltd, una sociedad de responsabilidad limitada registrada en Anjouan con número de registro de empresa 16077, con domicilio en Hamchako, Mustamudu, isla autónoma de Anjouan, Unión de las Comoras, licenciada en Anjouan para la prestación de juegos de azar en línea.
 
 Ese 16077 es, según el mismo párrafo, el número de registro de la empresa. No es el número de licencia.
 
-**OFICIAL: JSON-LD de la página de inicio, leído el 10 nov 2026:** el campo `legalName` nombra a **RBGAMING N.V.**, y el texto estructurado dice que Rainbet opera como marca de esa entidad bajo una licencia de Anjouan. Los términos nombran a Rain Group Ltd. Las dos menciones están publicadas en páginas de Rainbet. **No tenemos evidencia que aclare la relación entre ambas entidades y no resolvemos una sola razón social.**
+**JSON-LD de la página de inicio, leído el 10 nov 2026:** el campo `legalName` nombra a **RBGAMING N.V.**, y el texto estructurado dice que Rainbet opera como marca de esa entidad bajo una licencia de Anjouan. Los términos nombran a Rain Group Ltd. Las dos menciones están publicadas en páginas de Rainbet. **No tenemos evidencia que aclare la relación entre ambas entidades y no resolvemos una sola razón social.**
 
 La [ficha de Rainbet](https://www.planetaruleta.com/mesa/rainbet/) reúne la fila de la mesa. Esta guía entra en lo que cada afirmación prueba y lo que no.
 
@@ -2585,23 +2618,23 @@ La [ficha de Rainbet](https://www.planetaruleta.com/mesa/rainbet/) reúne la fil
 
 ### 2.1 El validador del sello
 
-**OFICIAL: página de validación del sello de Anjouan, leída el 10 nov 2026.** Muestra "Rain Group Ltd", el sitio registrado rainbet.com, "Operating status: VALID" y "License No. ALSI-152406029-FI2, issued by the Offshore Finance Authority of the State of Anjouan". Arriba, la misma página muestra el aviso "This seal validation page has expired since it was generated on: Jun 11, 2025" y, en la línea siguiente, dice que ese mensaje puede deberse a un intento de validación desde una página cargada hace más de 20 minutos.
+**Página de validación del sello de Anjouan, leída el 10 nov 2026.** Muestra "Rain Group Ltd", el sitio registrado rainbet.com, "Operating status: VALID" y "License No. ALSI-152406029-FI2, issued by the Offshore Finance Authority of the State of Anjouan". Arriba, la misma página muestra el aviso "This seal validation page has expired since it was generated on: Jun 11, 2025" y, en la línea siguiente, dice que ese mensaje puede deberse a un intento de validación desde una página cargada hace más de 20 minutos.
 
 Citamos "VALID" solo junto con ese aviso de caducidad de la página de validación. **No leemos "VALID" como una confirmación nuestra de que la licencia está vigente**, ni el aviso de junio de 2025 como una prueba de que la licencia haya vencido. Son textos de esa página, no un veredicto nuestro. El vencimiento que aparece en la página de registro (apartado 2.2) es un dato distinto; no los mezclamos.
 
 ### 2.2 La página de registro
 
-**OFICIAL: observación de una página de registro en anjouangaming.com, leída el 10 nov 2026.** En el registro embebido figura Rain Group Ltd, estado "valid", número ALSI-152406029-FI2, tipo b2c, emisión 14 jun 2024, vencimiento 13 jun 2027, dominio asociado rainbet.com. El estado se cita en minúsculas, tal como aparece ahí.
+**Observación de una página de registro en anjouangaming.com, leída el 10 nov 2026.** En el registro embebido figura Rain Group Ltd, estado "valid", número ALSI-152406029-FI2, tipo b2c, emisión 14 jun 2024, vencimiento 13 jun 2027, dominio asociado rainbet.com. El estado se cita en minúsculas, tal como aparece ahí.
 
-**EDITORIAL:** pudimos comprobar que esa fila está publicada en esa página. Esta observación del registro no confirma la validez jurídica de la licencia: muestra lo que esa página publica, no un dictamen nuestro ni de una autoridad de tu país.
+Pudimos comprobar que esa fila está publicada en esa página. Esta observación del registro no confirma la validez jurídica de la licencia: muestra lo que esa página publica, no un dictamen nuestro ni de una autoridad de tu país.
 
 ### 2.3 Qué significaría, y qué no, una licencia de Anjouan
 
-**EDITORIAL.** Aunque se confirmara su validez jurídica, una licencia de Anjouan no es una licencia del registro de tu país. No es un permiso local, no dice si apostar en línea es legal donde vives y no acredita retiros, saldos ni seguridad de una cuenta. Esta guía no concluye sobre la legalidad en un país concreto.
+Aunque se confirmara su validez jurídica, una licencia de Anjouan no es una licencia del registro de tu país. No es un permiso local, no dice si apostar en línea es legal donde vives y no acredita retiros, saldos ni seguridad de una cuenta. Esta guía no concluye sobre la legalidad en un país concreto.
 
-## 3. Retiros y KYC según sus términos (OFICIAL)
+## 3. Retiros y KYC según sus términos
 
-**OFICIAL: términos de Rainbet, §8 y §20.1, leídos el 10 nov 2026.** Condiciones contractuales descritas, no una recomendación de apostar para desbloquear fondos ni un plazo que te podamos garantizar.
+**Términos de Rainbet, §8 y §20.1, leídos el 10 nov 2026.** Condiciones contractuales descritas, no una recomendación de apostar para desbloquear fondos ni un plazo que te podamos garantizar.
 
 - **§8.1.** El retiro mínimo por operación es de 15 USD (o el equivalente en otra moneda), salvo cierre de cuenta, en cuyo caso el texto permite retirar el saldo completo.
 - **§8.2.** No hay comisiones de retiro si se apuesta (rollover) el depósito al menos una vez. Si se opta por una de las promociones, el texto exige apostar el doble de esa cantidad habitual.
@@ -2610,23 +2643,23 @@ Citamos "VALID" solo junto con ese aviso de caducidad de la página de validaci�
 - **§8.7.** Todos los depósitos cripto quedan sujetos a un "1x wager lock".
 - **§20.1 (KYC).** Pueden pedir documentación para determinar identidad y ubicación en cualquier momento. Si la verificación de identidad no se completa en 72 horas, se reservan restringir el servicio, los pagos, los retiros y el acceso a fondos. El análisis puede tardar hasta 7 días hábiles. El texto lista, entre los documentos a cargar, una identificación oficial con foto, una selfie con ese documento y un extracto bancario o factura de servicios. Con estado "Temporarily Approved", el tope de depósito agregado es de 500 EUR y no se pueden completar retiros. El mismo apartado dice que no superar la verificación de identidad conlleva la confiscación de los fondos, y que no superar el proceso KYC o presentar documentos falsificados conlleva el cierre permanente de la cuenta y la pérdida de todos los fondos.
 
-**OFICIAL: ayuda "How much time does it take for a withdrawal?", 25 may 2026, leída el 10 nov 2026.** El artículo dice: "Our team typically processes all transactions within 5–15 minutes. While certain withdrawals may occasionally undergo a standard security review, rest assured that these are handled promptly and will still be completed within moments." En cripto, añade que la confirmación en red puede tardar de 5 a 45 minutos, según la red y la comisión. **Ese "typically" no es un plazo garantizado:** el mismo pasaje admite revisiones de seguridad. La homepage repite la franja de 5 a 15 minutos; no la usamos como un compromiso más firme que el de la ayuda.
+**Ayuda "How much time does it take for a withdrawal?", 25 may 2026, leída el 10 nov 2026.** El artículo dice: "Our team typically processes all transactions within 5–15 minutes. While certain withdrawals may occasionally undergo a standard security review, rest assured that these are handled promptly and will still be completed within moments." En cripto, añade que la confirmación en red puede tardar de 5 a 45 minutos, según la red y la comisión. **Ese "typically" no es un plazo garantizado:** el mismo pasaje admite revisiones de seguridad. La homepage repite la franja de 5 a 15 minutos; no la usamos como un compromiso más firme que el de la ayuda.
 
 Si un retiro queda parado, el detalle de estados y de rollover está en [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/) y en [antes de retirar: rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
 
 ## 4. Sitios oficiales y copias
 
-**OFICIAL: pie de la página de inicio de Rainbet, leído el 10 nov 2026.** El pie incluye un enlace "Official Sites" que lleva a una lista de direcciones oficiales. **No reproducimos esa lista ni enlazamos esa página.** El modo de usarla es partir de un favorito que hayas guardado tú y comprobar que la dirección en la que estás figura en esa lista.
+**Pie de la página de inicio de Rainbet, leído el 10 nov 2026.** El pie incluye un enlace "Official Sites" que lleva a una lista de direcciones oficiales. **No reproducimos esa lista ni enlazamos esa página.** El modo de usarla es partir de un favorito que hayas guardado tú y comprobar que la dirección en la que estás figura en esa lista.
 
-**EDITORIAL.** Un final distinto o una palabra de más no basta, por sí solo, para probar que una dirección es una copia. El patrón y cómo revisarlo están en [depositar para retirar: bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/). El 1 nov 2026 publicamos una señal sobre [las dos copias falsas del 1 nov](https://www.planetaruleta.com/senales/#copias-falsas-rainbet-2026-11-01). Esta guía no vuelve a afirmar ni nombra aquí ningún dominio de esas copias.
+Un final distinto o una palabra de más no basta, por sí solo, para probar que una dirección es una copia. El patrón y cómo revisarlo están en [depositar para retirar: bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/). El 1 nov 2026 publicamos una señal sobre [las dos copias falsas del 1 nov](https://www.planetaruleta.com/senales/#copias-falsas-rainbet-2026-11-01). Esta guía no vuelve a afirmar ni nombra aquí ningún dominio de esas copias.
 
 ## 5. Qué no usamos y por qué
 
-**EDITORIAL.** No citamos índices, notas ni recuentos de reseñas de sitios de opiniones ni de comunidades. Un número de un tercero se leería como si fuera nuestra nota. Esta página no puntúa a Rainbet y no hereda el puntaje de nadie. Tampoco usamos autodescripciones de marketing (legítimo, el más seguro, el más rápido) como si fueran hechos verificados.
+No citamos índices, notas ni recuentos de reseñas de sitios de opiniones ni de comunidades. Un número de un tercero se leería como si fuera nuestra nota. Esta página no puntúa a Rainbet y no hereda el puntaje de nadie. Tampoco usamos autodescripciones de marketing (legítimo, el más seguro, el más rápido) como si fueran hechos verificados.
 
 ## 6. Antes de depositar
 
-**EDITORIAL: juego responsable.** Esta guía no te dice que abras una cuenta ni que evites una sala. Si decides jugar, define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo. No persigas un retiro ni una pérdida con otro depósito.
+**Juego responsable.** Esta guía no te dice que abras una cuenta ni que evites una sala. Si decides jugar, define un límite de tiempo y de dinero antes de empezar y detente al alcanzarlo. No persigas un retiro ni una pérdida con otro depósito.
 
 Esta guía no califica a ninguna sala: junta lo que se puede revisar y lo que no, con fecha. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
 
@@ -2910,6 +2943,344 @@ Esta cuenta no es consejo de apuesta ni una invitación a depositar. Si el juego
 
 URL: https://www.planetaruleta.com/guias/como-comparar-dos-bonos/
 
+Guía · +18 · alfabetización
+
+# USDT en TRC-20 y en ERC-20 no es el mismo envío
+
+Revisado el 17 dic 2026
+
+TRC-20 y ERC-20 son dos redes distintas para un token que se llama igual. TRC-20 es USDT en Tron. ERC-20 es USDT en Ethereum. Tether publica un contrato distinto en cada una. Un envío firmado en una no llega a una dirección de la otra. Elegir la red que no espera el destino puede dejar los fondos fuera de alcance.
+
+Publicado el 17 dic 2026. Esto no es una invitación a depositar ni un consejo para elegir sala. Una red más barata sigue siendo la red equivocada si el otro lado no la usa. Planeta Ruleta no mueve cripto y no opera un casino. Nada de lo que sigue dice que una sala offshore esté licenciada o disponible en tu país.
+
+1. Lee el nombre de la red en el cajero y en tu wallet. USDT no la elige por ti.
+2. Compara el contrato del token con el que publica Tether. El contrato no es la dirección de destino.
+3. Una dirección que empieza por T es de Tron. Una que empieza por 0x puede ser Ethereum, y también otras redes.
+4. Si la red no coincide, para. No reenvíes para probar. La pérdida posible está en [TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/).
+
+Elegir USDT o BTC es otra pregunta: [USDT y BTC](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/). La comisión, en [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/). La dirección, en [cómo verificarla](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/). El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/).
+
+## Qué cambia de una red a la otra
+
+El nombre USDT es el ticker. La red es el carril. El cajero puede escribir TRC20 o TRC-20, y ERC20 o ERC-20. Con guion o sin él, es la misma elección: Tron o Ethereum.
+
+*Lectura del 17 dic 2026. Los contratos salen de la página de protocolos de Tether. No son direcciones para enviar fondos.*
+
+| Dato | TRC-20 | ERC-20 |
+| --- | --- | --- |
+| Red | Tron | Ethereum |
+| Contrato de USDT que publica Tether | `TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t` | `0xdAC17F958D2ee523a2206206994597C13D831ec7` |
+| Cómo se ve una dirección en el cajero | Empieza por T | Empieza por 0x. Ese prefijo no alcanza: BSC y Polygon también lo usan. |
+| Con qué se paga el envío | Energía y ancho de banda. Si tu cuenta no los cubre, se quema TRX. | Gas, en ETH. Hace falta ETH en la wallet aunque solo muevas USDT. |
+| Dónde se mira el envío | Tronscan | Un explorador de Ethereum, por ejemplo Etherscan |
+
+## Lo que dice Tether, y lo que no dice
+
+En su página de protocolos, leída el 17 dic 2026, Tether escribe que sus tokens existen en varias blockchains y que 1 token en una y 1 token en otra deben tratarse como la misma unidad. En la misma página pide que cada plataforma deje claro qué protocolos soporta. La lista vigente incluye ERC-20 en Ethereum y TRC-20 en Tron, y también otras (Solana, Avalanche, TON, entre ellas). Esta guía compara solo las dos del título.
+
+Esa unidad de 1 a 1 no cruza tu transferencia. Lo que firmas se mueve solo en la red que elegiste. Tether no dice, en esa página, que un envío de TRC-20 aparezca solo en una dirección de Ethereum.
+
+USDT también dejó de emitirse en redes viejas (Omni, EOS, Algorand y otras, según el aviso de esa misma página). Si un cajero nombra una red que ya no está en la lista vigente, no la completes por costumbre.
+
+## Direcciones y contratos
+
+El contrato identifica el token. Lo publicamos para que lo compares con el que muestra tu wallet antes de firmar. No es una dirección de depósito ni una dirección de retiro. Enviar USDT "al contrato" no te acredita un saldo en una sala.
+
+- En Ethereum, Tether enlaza el contrato de USD₮ a Etherscan: `0xdAC17F958D2ee523a2206206994597C13D831ec7`. Lo abrimos el 17 dic 2026.
+- En Tron, Tether enlaza el contrato de USD₮ a Tronscan: `TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t`. Lo abrimos el mismo día.
+
+Si tu wallet muestra otro contrato con el nombre USDT, no es el token que Tether lista en esa página. El nombre se puede copiar. El contrato, no.
+
+La forma de la dirección evita algunos errores y no evita otros. Una dirección de Tron (empieza por T) no cabe en un campo que espera 0x, y al revés: muchos cajeros rechazan el pegado. Ese rechazo es una suerte. No lo fuerces eligiendo otra red para que el botón se habilite. El caso feo es el 0x: Ethereum, BSC y Polygon usan el mismo aspecto. La guía de TXID ya recoge que la ayuda de Stake, leída el 16 dic 2026, separa ERC-20, BEP-20 y Polygon, y que las tres direcciones empiezan por 0x. El prefijo no las distingue.
+
+## Si la red no coincide
+
+Para. Un segundo envío de prueba por la misma red equivocada se puede perder igual. Anota moneda, red, dirección, monto y hora. Si ya hay TXID, búscalo en el explorador de la red que elegiste, no en el de la que querías. Shuffle escribe que un retiro a una red que la wallet no soporta puede ser irrecuperable. Duelbits escribe que enviar por la red equivocada suele ser una pérdida permanente y que la recuperación no está garantizada. Esas frases, con la fecha en que las leímos, están en [TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/). No las releímos hoy y no las convertimos en una promesa nueva.
+
+Cómo se calcula la comisión de cada red, con lo que vimos el 17 dic 2026, está en [el costo de enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/). El precio no elige la red. La elige el destino.
+
+## Fuentes
+
+Leídas el 17 dic 2026, salvo la ayuda de Stake, que está citada desde la guía de TXID (16 dic 2026) y no se reabrió hoy.
+
+- [Tether, protocolos soportados](https://tether.to/en/supported-protocols/). Contratos de USD₮ en Ethereum y en Tron, la frase de la unidad 1 a 1, y el pedido de que cada plataforma diga qué redes soporta.
+- [Etherscan, contrato de USDT](https://etherscan.io/token/0xdac17f958d2ee523a2206206994597c13d831ec7) enlazado por Tether.
+- [Tronscan, contrato de USDT](https://tronscan.org/#/token20/TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t) enlazado por Tether.
+- [Ethereum.org, gas](https://ethereum.org/developers/docs/gas/). El gas de una transferencia se paga en ETH.
+- [Tron, modelo de recursos](https://developers.tron.network/docs/resource-model). Energía y ancho de banda.
+
+Fichas, para leer lo que cada sala publica en su propia página, con la fecha de esa ficha: [Rainbet](https://www.planetaruleta.com/mesa/rainbet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/), [Roobet](https://www.planetaruleta.com/mesa/roobet/) y [Duelbits](https://www.planetaruleta.com/mesa/duelbits/). Esta guía no copia sus comisiones.
+
+## Preguntas frecuentes
+
+### ¿TRC-20 y ERC-20 son el mismo USDT?
+
+USDT es el mismo nombre y, según Tether, la misma unidad de 1 a 1 entre blockchains. No es el mismo envío. Cada red tiene su contrato. Un envío en Tron no llega a una dirección de Ethereum.
+
+### ¿Puedo mandar USDT TRC-20 a una dirección que empieza por 0x?
+
+No debes. Una dirección 0x es de otra red. Si el cajero rechaza el pegado, no cambies de red para que acepte. Si lo acepta y confirmas, puedes perder los fondos.
+
+### ¿La dirección del contrato es mi dirección de depósito?
+
+No. El contrato que publica Tether identifica el token. No es la dirección a la que retiras ni a la que una sala te pide enviar.
+
+Los contratos y las redes cambian de lista. Mira el cajero el día que firmas, no una captura vieja. Si el juego se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/). +18.
+
+URL: https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/
+
+Guía · +18 · alfabetización
+
+# Cuánto cuesta enviar USDT: no hay una tarifa fija vigente
+
+Revisado el 17 dic 2026
+
+Enviar USDT no tiene una comisión en dólares que podamos publicar como la de hoy. Pagas la red, en la moneda de esa red: TRX en Tron, ETH en Ethereum. La comisión de red no es un porcentaje del USDT que envías. La sala puede sumar otra línea en el cajero. Las dos se leen el día del envío, en la pantalla que vas a firmar.
+
+Publicado el 17 dic 2026. Los números de abajo son lecturas de ese día: parámetros de Tron, un ejemplo de su documentación y una muestra de transacciones. No son la comisión de tu próximo envío. Esta página no pide que envíes nada. Planeta Ruleta no opera un casino. Una sala offshore no queda licenciada en tu país porque publique un cajero.
+
+1. En la wallet, antes de firmar: red, contrato del token y la línea de comisión.
+2. En el cajero de una sala, si estás retirando: la comisión de red que muestra esa pantalla, aparte del mínimo.
+3. En Tron, el tope llamado fee_limit es un techo, no lo que vas a pagar.
+4. Si la cifra de ayer no coincide con la de ahora, manda la de ahora.
+
+Qué es cada red: [USDT en TRC-20 y en ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/). El mínimo de la sala no es esta comisión: [mínimo de retiro](https://www.planetaruleta.com/guias/minimo-de-retiro-cripto/). Si el envío se queda sin confirmar, [retiro pendiente](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/).
+
+## Dónde se lee la comisión
+
+Hay dos cuentas, y se suman solo si las dos existen.
+
+- **La red.** La pone la blockchain. En TRC-20 se descuenta en TRX, o no se descuenta si tu cuenta ya tiene energía y ancho de banda. En ERC-20 se descuenta en ETH. No sale del saldo de USDT como un porcentaje.
+- **La sala.** Algunas escriben una comisión propia, descontada del saldo o del monto. El 16 dic 2026 la guía de mínimos separó esa línea del mínimo. No reabrimos hoy los cajeros, así que no copiamos aquí la comisión de ninguna sala como si fuera la vigente. La que vale es la del cajero que tienes abierto.
+
+Hace falta la moneda de la red en la wallet que envía. USDT solo, sin TRX en Tron o sin ETH en Ethereum, puede no alcanzar para pagar el envío.
+
+## Tron: energía, ancho de banda y una cuenta de ejemplo
+
+La documentación de Tron, leída el 17 dic 2026, mide un envío con dos recursos. El ancho de banda paga el tamaño de la transacción. La energía paga la ejecución del contrato. Un TRC-20 no es un envío de TRX: llama a `transfer` en el contrato del token, y por eso gasta energía además de ancho de banda.
+
+El mismo día consultamos `wallet/getchainparameters` en la red principal. Devolvió `getEnergyFee` 100, `getTransactionFee` 1000 y `getFreeNetLimit` 600. En sun: 1 TRX son 1.000.000 sun. 100 sun son 0,0001 TRX por unidad de energía. 1000 sun son 0,001 TRX por unidad de ancho de banda. La página de ancho de banda y energía describe esas mismas tarifas como las de la red principal, y un cupo gratis de 600 de ancho de banda por cuenta, que se recupera a lo largo de 24 horas. La energía no tiene cupo gratis: o la tienes en staking (o te la delegaron), o se quema TRX.
+
+La página de errores de contratos da dos ejemplos para USDT, y avisa que el número se mueve con el factor de energía del contrato:
+
+- Hacia una dirección que ya tiene USDT: unos 64.000 de energía.
+- Hacia una dirección con saldo USDT en cero: unos 130.000 de energía.
+
+Si quemaras toda esa energía a 100 sun por unidad, 64.000 por 100 sun son 6.400.000 sun, o sea 6,4 TRX. 130.000 por 100 sun son 13 TRX. Es una multiplicación de dos cifras publicadas. No es la comisión que vas a pagar. El ancho de banda va aparte si el cupo gratis no cubre los bytes. Si tu cuenta ya tiene energía suficiente, la quema de TRX por energía puede ser cero.
+
+Una transferencia real del contrato de USDT, abierta el 17 dic 2026 a las 12:26 UTC por `gettransactioninfobyid`, gastó 64.285 de energía y un `net_fee` de 345.000 sun (0,345 TRX). El recibo no traía `energy_fee`: esa energía no se pagó quemando TRX. Es una transacción, no una tarifa. El hash es [`c4e3a292bbcff5ab0193e07e72754f95e86eb9b31d0acd6025829baf5781420d`](https://tronscan.org/#/transaction/c4e3a292bbcff5ab0193e07e72754f95e86eb9b31d0acd6025829baf5781420d).
+
+En la misma documentación, `fee_limit` es el tope de energía que firmas, expresado en sun. No es el cargo. Si la wallet no pudo estimar la comisión y muestra 0, no lo leas como que sale gratis.
+
+## Ethereum: gas, en ETH
+
+Ethereum.org, leído el 17 dic 2026, define la comisión así: gas usado por (tarifa base más propina). Se paga en ETH. Una transferencia simple de ETH usa 21.000 de gas. Un envío de USDT llama a un contrato y gasta más. Si ofreces demasiado poco, los validadores tienen menos razón para incluir la transacción: puede ejecutarse tarde o no ejecutarse. El gas no usado se devuelve. El gas de una transacción que falla durante la ejecución se consume igual.
+
+Muestra del 17 dic 2026, bloque 26.650.048, a las 12:26 UTC. Cinco llamadas `transfer` del contrato de USDT que publica Tether, leídas en Blockscout. El gas usado fue de 41.297 a 63.209. El precio del gas en ese bloque fue de unos 0,137 gwei (137.405.164 wei). La comisión pagada fue de 5.674.421.057.708 wei a 8.685.243.200.903 wei: cerca de 0,00000567 ETH a 0,00000869 ETH. Las otras tres llamadas cayeron dentro de ese rango.
+
+*Dos extremos de esa muestra. No es un promedio del día ni una comisión de sala.*
+
+| Extremo | Gas usado | Comisión pagada |
+| --- | --- | --- |
+| Más baja de las cinco | 41.297 | 5.674.421.057.708 wei, cerca de 0,00000567 ETH. [Transacción](https://eth.blockscout.com/tx/0x9926501ec93278bf0148ab61a80763b38e6f4af285dbf032119cae9194045499). |
+| Más alta de las cinco | 63.209 | 8.685.243.200.903 wei, cerca de 0,00000869 ETH. [Transacción](https://eth.blockscout.com/tx/0x56b1aeb3f3dcd28b50c7fc195b958bc3ce4ccddef0b26b8c8e454db03bd758f9). |
+
+A las 12:26:12 UTC, el campo `gas_prices` de la estadística de Blockscout traía slow 0,17, average 0,33 y fast 1,79. El precio pagado en el bloque, 0,137 gwei, está al lado de slow. Leemos ese campo como gwei por esa vecindad, no porque la API lo rotule en la respuesta. Un estimador y una transacción ya incluida no son la misma cifra, y las dos se mueven.
+
+Pasar eso a dólares depende del precio del ETH en ese minuto. No lo congelamos. La wallet lo muestra antes de firmar, en la moneda que ella use.
+
+## Qué no es esta comisión
+
+- No es el mínimo de retiro. Puedes superar el mínimo y aun así pagar la red.
+- No es el tiempo. Una comisión baja en Ethereum puede dejar la transacción esperando. Eso está explicado en [retiro pendiente](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/), no aquí como un plazo.
+- No es el margen de comprar USDT con tarjeta. Esa compra es otra operación: [depósito cripto o compra con tarjeta](https://www.planetaruleta.com/guias/deposito-cripto-o-tarjeta/).
+
+## Fuentes
+
+Leídas o consultadas el 17 dic 2026.
+
+- [Tron, modelo de recursos](https://developers.tron.network/docs/resource-model), [ancho de banda y energía](https://developers.tron.network/docs/bandwidth-and-energy), [errores de contratos](https://developers.tron.network/docs/smart-contract-errors) (ejemplos de energía de USDT) y [interacción TRC-20](https://developers.tron.network/docs/trc20-contract-interaction) (`fee_limit` como tope).
+- `wallet/getchainparameters` en [api.trongrid.io](https://api.trongrid.io/wallet/getchainparameters). Valores de ese día: energía 100 sun, ancho de banda 1000 sun, cupo gratis 600.
+- [Una transferencia de USDT en Tron](https://tronscan.org/#/transaction/c4e3a292bbcff5ab0193e07e72754f95e86eb9b31d0acd6025829baf5781420d), recibo leído por la API de TronGrid.
+- [Ethereum.org, gas](https://ethereum.org/developers/docs/gas/). Página con última actualización del 23 nov 2026, leída el 17 dic 2026. El ejemplo de 21.000 de gas es el de una transferencia de ETH, no el de USDT.
+- Blockscout, estadística `gas_prices` a las 12:26:12 UTC, y las dos transacciones enlazadas arriba. El contrato es el que Tether publica para Ethereum.
+
+Fichas, sin copiar sus comisiones: [Rainbet](https://www.planetaruleta.com/mesa/rainbet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/), [Roobet](https://www.planetaruleta.com/mesa/roobet/) y [Duelbits](https://www.planetaruleta.com/mesa/duelbits/).
+
+## Preguntas frecuentes
+
+### ¿Cuánto cuesta enviar USDT hoy?
+
+No hay una cifra única vigente. En Tron pagas energía y ancho de banda, en TRX si tu cuenta no cubre el gasto con recursos. En Ethereum pagas gas, en ETH. El número que vale es el que muestra tu wallet o el cajero antes de firmar.
+
+### ¿6,4 TRX es la comisión de TRC-20?
+
+No. Es una cuenta de ejemplo: unos 64.000 de energía por 0,0001 TRX, con el precio de energía que devolvía la red el 17 dic 2026 y el ejemplo de la documentación de Tron para un destinatario que ya tiene USDT. El otro ejemplo de esa página, unos 130.000 de energía hacia una dirección con saldo USDT en cero, da 13 TRX con la misma cuenta. Puede salirte otro número, o cero si ya tienes energía.
+
+### ¿La sala cobra aparte?
+
+Puede. El mínimo de retiro y la comisión de la sala son líneas distintas de la comisión de red. Léelas en el cajero. Esta guía no copia la comisión de ninguna sala como si fuera la de hoy.
+
+Las tarifas de red se mueven el mismo día. Si el juego se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/). +18.
+
+URL: https://www.planetaruleta.com/guias/costo-de-enviar-usdt/
+
+Guía · +18 · alfabetización
+
+# Cómo verificar una dirección de wallet antes de enviar
+
+Revisado el 17 dic 2026
+
+Verificas una dirección comparando el texto completo en la pantalla que vas a firmar con el texto de un lugar que abriste tú. Sirve la pantalla de recibir de tu propia wallet, o el cajero de la sala después de entrar desde un favorito. No sirve una dirección que llegó por chat, Telegram, WhatsApp, correo o un supuesto soporte. Una dirección distinta, aunque se parezca, manda los fondos a otra cuenta, y la red no los devuelve.
+
+Publicado el 17 dic 2026. Esto es una revisión antes de firmar, no un motivo para enviar. Planeta Ruleta no custodia direcciones y no recupera envíos. Una sala offshore no queda autorizada en tu país porque te muestre un código QR.
+
+1. Copia la dirección desde la pantalla de recibir o desde el cajero que abriste tú.
+2. Después de pegar, compara otra vez en la pantalla de confirmar. Principio, medio y final.
+3. Si el texto cambió entre la copia y el pegado, no confirmes.
+4. Si el monto importa, manda primero una cantidad pequeña por la misma red y espera a verla en el destino.
+
+La red equivocada es otro fallo, aunque la dirección "se vea bien": [TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/) y [TRC-20 y ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/). Si alguien te pide pagar para liberar un retiro, [no es un bono](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/). El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/).
+
+## De dónde sale una dirección que sí puedes usar
+
+- **Tu wallet, pantalla de recibir.** Esa es tu dirección en esa red. Tron y Ethereum no comparten dirección. Si la sala te pide TRC-20, la dirección que copias es la de Tron, la que empieza por T.
+- **El cajero, después de entrar tú.** La dirección de depósito de una sala es la que muestra el cajero de esa sesión, con el nombre de la red al lado. No es un mensaje que te reenvían.
+- **Una libreta que guardaste tú** dentro de la wallet, después de haber comprobado la dirección una vez. MetaMask, en su ayuda sobre envenenamiento de direcciones (leída el 17 dic 2026), recomienda no copiar direcciones del historial y guardar en contactos las que ya verificaste.
+
+## Principio, final y el medio
+
+Las direcciones son largas y casi nadie las memoriza. Por eso se miran el principio y el final. Esa revisión rápida sirve, y no alcanza sola. La ayuda de MetaMask describe el envenenamiento así: alguien te manda una transacción mínima, a veces de cero tokens, desde una dirección que copia el principio y el final de una tuya o de un contacto, y cambia el medio. La próxima vez que copias "la de siempre" desde el historial, puedes copiar la del atacante.
+
+Qué hacer en la pantalla de confirmar:
+
+- Mira los primeros caracteres y los últimos.
+- Mira también un tramo del medio, no solo las puntas.
+- Si la wallet acorta la dirección con puntos suspensivos, ábrela completa antes de firmar.
+- Compara contra la fuente original, no contra el historial reciente.
+
+MetaMask dice que, al enviar, compara el destino con tu historial y muestra un aviso que frena el envío si el parecido es alto (por ejemplo, coinciden los primeros cuatro y los últimos cuatro y el medio no). Ese aviso es de esa wallet. Otras no lo tienen. El aviso no reemplaza la comparación.
+
+## El portapapeles puede cambiar lo que copiaste
+
+La ayuda de MetaMask sobre clipboard hacking, leída el 17 dic 2026, describe un programa que vigila lo que copias. Si reconoce una dirección, la sustituye por otra. Pegas, confirmas, y el envío sale hacia la dirección que puso el programa. La red lo confirma igual: el fallo fue la dirección, no la comisión.
+
+Su prueba corta: copia la dirección, pégala en el bloc de notas del dispositivo y compárala con la original. Si no coinciden, no firmes y revisa el dispositivo. La misma página advierte que un programa más fino puede quedarse quieto en el bloc de notas y cambiar la dirección solo cuando la pegas en una wallet. Por eso la comparación que importa es la de la pantalla de confirmar, carácter por carácter en las tres zonas, no solo la del bloc de notas.
+
+## La prueba pequeña
+
+Si el monto es grande para ti, envía primero una cantidad que puedas perder. La prueba solo cuenta si se cumplen las tres cosas:
+
+- Sale por la misma red que vas a usar después.
+- Va a la misma dirección, la que ya comparaste.
+- La ves acreditada en el destino antes de mandar el resto.
+
+Una prueba por otra red no demuestra nada. Una prueba hacia una dirección que te mandaron por chat demuestra, como mucho, que esa dirección recibe fondos: no demuestra que sea la tuya ni la de la sala. No hagas la prueba con dinero que necesitas, y no la repitas "para empujar" un envío que ya salió mal.
+
+## Lo que no es una verificación
+
+- Que alguien en Telegram, WhatsApp o el chat de la sala te dicte o te pegue una dirección. La dirección de depósito que vale es la que muestra el cajero de tu sesión, no la que llega por mensaje.
+- Un código QR de una captura o de un PDF que te reenviaron.
+- El nombre USDT al lado de la dirección. El nombre no dice la red ni el dueño.
+- Un TXID confirmado. Confirma que la red entregó a la dirección que iba en la transacción. No confirma que esa dirección fuera la tuya. Cómo leer el TXID está en [la guía de TXID](https://www.planetaruleta.com/guias/txid-y-red-equivocada/).
+
+## Fuentes
+
+Leídas el 17 dic 2026.
+
+- [MetaMask, clipboard hacking](https://support.metamask.io/stay-safe/protect-yourself/wallet-and-hardware/clipboard-hacking/). Sustitución de la dirección copiada, la prueba del bloc de notas y el límite de esa prueba.
+- [MetaMask, address poisoning](https://support.metamask.io/stay-safe/protect-yourself/wallet-and-hardware/address-poisoning-scams/). Direcciones que copian el principio y el final, y el aviso antes de firmar.
+
+Fichas de la mesa, por si la dirección que comparas es la de un cajero y quieres la página de esa sala, no un mensaje: [Rainbet](https://www.planetaruleta.com/mesa/rainbet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/), [Roobet](https://www.planetaruleta.com/mesa/roobet/) y [Duelbits](https://www.planetaruleta.com/mesa/duelbits/). Entra desde un favorito. El mapa de clones está en [seguridad](https://www.planetaruleta.com/seguridad/).
+
+## Preguntas frecuentes
+
+### ¿Basta con mirar el principio y el final?
+
+Sirve como revisión rápida, y no alcanza si el historial está envenenado. MetaMask describe el caso: te llega un envío mínimo desde una dirección que copia el principio y el final y cambia el medio. Compara también el medio, o usa una dirección que guardaste tú.
+
+### ¿Qué hago si pegué y la dirección cambió?
+
+No confirmes. Borra el campo, copia de nuevo desde la pantalla de recibir o desde el cajero que abriste tú, y compara. Si el texto copiado no coincide con el original, MetaMask recomienda revisar el dispositivo.
+
+### ¿Una transferencia de prueba alcanza?
+
+Solo si sale por la misma red, hacia la misma dirección, y la ves acreditada antes de enviar el resto. Una prueba por otra red no demuestra nada. No la hagas hacia una dirección que te llegó por chat.
+
+Nadie con un enlace de Telegram te debe una dirección de depósito. Si el juego se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/). +18.
+
+URL: https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/
+
+Guía · +18 · alfabetización
+
+# Depositar cripto no es comprar cripto con tarjeta en el cajero
+
+Revisado el 17 dic 2026
+
+Son dos operaciones distintas. Depositar cripto es enviar un token que ya tienes, por la red que eliges, desde tu wallet. Comprar con tarjeta en el cajero es pagarle a otra empresa, un procesador, que vende la cripto y carga el monto a tu tarjeta. Ese procesador pone su comisión, su precio y, a menudo, su propia verificación de identidad. Esta página no dice cuál de los dos uses. Dice cómo leerlos para no confundirlos.
+
+Publicado el 17 dic 2026. No es una invitación a fondear una cuenta. No publicamos un porcentaje de tarjeta como si fuera el de hoy: no reabrimos cajeros de salas el 17 dic 2026, y esa cifra la pone el procesador en su pantalla. Planeta Ruleta no opera un casino. Que un cajero acepte tarjeta no significa que la sala esté licenciada o disponible en tu país.
+
+1. Si ves una moneda, una red y una dirección (o un QR), es un envío. La comisión de red se lee en tu wallet.
+2. Si el cajero abre otra marca y te pide los datos de la tarjeta, es una compra. Lee cuánto se carga y cuánta cripto recibes antes de pagar.
+3. Mira a nombre de quién sale el cobro. Esa empresa no es la sala.
+4. Lee a dónde va la cripto: al saldo de la sala o a una wallet tuya.
+
+La red del envío: [TRC-20 y ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/). La comisión de ese envío: [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/). La dirección: [cómo verificarla](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/). Efectivo y métodos locales son un tercer caso: [retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/). El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/).
+
+## El envío: cripto que ya tienes
+
+Tú eliges la moneda y la red. Copias la dirección que muestra el cajero de la sesión que abriste tú, o retiras hacia la dirección de tu wallet. Pagas la red en TRX o en ETH, según el carril, más la línea que la sala muestre aparte. La sala acredita cuando llegan las confirmaciones que ella pide. Hasta que existe un TXID, el reloj es el de la sala. Después, el de la red. Esas dos esperas están en [cuánto tarda un retiro](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/).
+
+Nadie te vende el USDT en ese paso. Si no lo tienes, este botón no te lo crea.
+
+## La tarjeta: una compra hecha por otro
+
+El cajero de algunas salas muestra tarjeta o el nombre de un socio de pago. Al seguir, la pantalla de pago es de otra empresa. Ahí aparecen, cuando la pantalla está bien hecha, cuatro datos. Léelos antes de autorizar el cargo:
+
+- **A nombre de quién se cobra.** Si el nombre no es el de la sala, el vendedor es el procesador.
+- **Cuánto se carga a la tarjeta**, en la moneda del cargo, con la comisión si la separan.
+- **Cuánta cripto recibes.** La diferencia entre lo que pagas y lo que recibes es el precio de esa compra. Incluye la comisión y el margen frente al mercado, juntos o en líneas separadas, según cómo lo desglose esa pantalla. No hay un porcentaje universal que podamos dejar escrito.
+- **A dónde va la cripto.** A veces entra al saldo de la sala. A veces sale hacia una dirección. Si sale hacia una dirección, esa dirección se verifica igual que cualquier otra, y la red sigue importando.
+
+El procesador suele pedir documentos. Esa verificación es de él. No es el KYC de la sala, no lo reemplaza, y no es una licencia de la sala en tu país. Un rechazo del banco es una decisión del banco o del procesador. No se arregla enviando USDT "para destrabar" ni pagando a quien te escribió por mensaje.
+
+## Qué se confunde con estos dos
+
+- **USDT o BTC.** Eso elige el activo, no el botón. Está en [USDT y BTC](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/).
+- **Efectivo local** (un punto de pago, una transferencia en moneda de tu país). No es un envío de USDT ni una compra con tarjeta internacional. Lo que publican los sitios de Stake para Colombia y Perú está en [métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/), con la fecha de esa guía.
+- **Un mensaje que te pide depositar para poder retirar.** No es ninguno de los dos botones del cajero. No pagues. La guía es [depositar para retirar](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/).
+
+Si una ficha de la mesa nombra un socio de pago o una tarjeta, esa frase es de la ficha, con su fecha. No la repetimos aquí como una lectura de hoy.
+
+## Fuentes
+
+Esta guía no fija una comisión de tarjeta porque no leímos hoy la pantalla de un procesador dentro de un cajero. Lo que sí leímos el 17 dic 2026, para no mezclar la compra con el envío:
+
+- [Tether, protocolos](https://tether.to/en/supported-protocols/). USDT es un token que existe en varias redes. Nuestra lectura: enviarlo no es un cargo a tu tarjeta.
+- [Cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/). Cómo se lee la comisión de red, con las fuentes de Tron y de Ethereum del 17 dic 2026.
+- [Mínimo de retiro](https://www.planetaruleta.com/guias/minimo-de-retiro-cripto/). El mínimo y la comisión de la sala, leídos el 16 dic 2026, no son el precio de una compra con tarjeta.
+
+Fichas, para lo que cada sala escribió en su propia página: [Rainbet](https://www.planetaruleta.com/mesa/rainbet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/), [Roobet](https://www.planetaruleta.com/mesa/roobet/) y [Duelbits](https://www.planetaruleta.com/mesa/duelbits/).
+
+## Preguntas frecuentes
+
+### ¿Depositar USDT y comprar cripto con tarjeta es lo mismo?
+
+No. Depositar USDT es enviar un token que ya tienes, por la red que eliges. Comprar con tarjeta es pagarle a un procesador, que vende la cripto y suele pedir su propia verificación de identidad. La comisión, el precio y el destino de esa cripto están en la pantalla de ese procesador.
+
+### ¿La compra con tarjeta evita la red?
+
+No siempre. A veces el procesador acredita el saldo dentro de la sala. A veces envía cripto a una dirección. Antes de pagar, lee a nombre de quién sale el cobro, cuánto se carga a la tarjeta, cuánta cripto recibes y a dónde va.
+
+### ¿Por qué la tarjeta pide documentos si la sala no los pidió?
+
+Porque el procesador es otra empresa. Su verificación no es la de la sala y no autoriza a esa sala en tu país.
+
+Ningún botón del cajero cambia la ventaja de la casa ni convierte un envío en una compra segura. Si el juego se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/). +18.
+
+URL: https://www.planetaruleta.com/guias/deposito-cripto-o-tarjeta/
+
 # Retiros en casinos cripto
 
 Ningún plazo es una garantía. Un retiro cripto tiene dos relojes: el de la sala, hasta que existe un TXID, y el de la red, después. Antes de que corra el primero suele haber dos pasos: apostar el depósito una cantidad de veces (rollover) y verificar tu identidad (KYC).
@@ -2917,6 +3288,8 @@ Ningún plazo es una garantía. Un retiro cripto tiene dos relojes: el de la sal
 Planeta Ruleta no es un casino: no procesamos retiros ni podemos acelerarlos. Solo para mayores de 18.
 
 Las respuestas largas están en las guías: [cuánto tarda un retiro cripto](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/) (16 dic 2026), [por qué rechazan o demoran un retiro](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/) (16 dic 2026), [TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/) (16 dic 2026), [mínimo de retiro en cripto](https://www.planetaruleta.com/guias/minimo-de-retiro-cripto/) (16 dic 2026), [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/) (31 oct 2026), [antes de retirar, rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/) (25 nov 2026), [retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/) (4 nov 2026) y [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/) (30 oct 2026).
+
+Cripto y pagos, en guías aparte: [USDT en TRC-20 y en ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/), [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/), [cómo verificar una dirección](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/) y [depósito cripto o compra con tarjeta](https://www.planetaruleta.com/guias/deposito-cripto-o-tarjeta/).
 
 Lo que cada ficha ya dice antes de retirar: Rainbet, mínimo 15 USD y sin comisión si el depósito se apostó al menos una vez; si tomaste una promoción, tienes que apostar el doble (home y términos §8.2, 14 oct 2026). Shuffle, antes de retirar hay que apostar 1x el depósito. Puede pedir documento oficial de identidad, y en cualquier caso antes del primer retiro (ayuda de coin-mixing, 28 jul 2026; términos §5.2 y §5.5, 8 oct 2026). Stake, apostar el 100 % de cada depósito antes de retirar o hacer tip (ayuda, 8 oct 2026). Cloudbet, apostar al menos el total de los depósitos, y Cloudbet puede reducir ese requisito a su criterio (términos §8.8, releídos el 23 nov 2026). Roobet, apostar al menos el 100 % del depósito en cripto (ayuda, 8 y 14 oct 2026). Duelbits, apostar al menos el 10 % y retiros solo en cripto (términos §5.3, 25 nov 2026; ayuda, 30 oct 2026).
 
@@ -2928,7 +3301,7 @@ URL: https://www.planetaruleta.com/retiros/
 
 Nunca pagues ni deposites para desbloquear un retiro que te prometieron por mensaje. Entra a tu sala solo desde un favorito que guardaste tú, y revisa el dominio letra por letra. Si ya pagaste, no pagues más. Guarda capturas y comprobantes. Solo para mayores de 18.
 
-Señal del 1 nov 2026 (Editorial · Comunidad, confianza media en uno de los dos dominios): dos copias falsas con el nombre "rainbet". No publicamos las direcciones ni decimos quién está detrás. Fuentes: PhishDestroy, Scam Detective, VirusTotal y urlscan (30 oct 2026), y Telegram, post n.º 37.
+Señal del 1 nov 2026 (confianza media en uno de los dos dominios): dos copias falsas con el nombre "rainbet". No publicamos las direcciones ni decimos quién está detrás. Fuentes: PhishDestroy, Scam Detective, VirusTotal y urlscan (30 oct 2026), y Telegram, post n.º 37.
 
 Guía publicada: [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/), revisada el 30 oct 2026.
 
