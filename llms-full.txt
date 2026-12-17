@@ -1852,7 +1852,7 @@ Publicado el 16 dic 2026. Según los términos de Shuffle, un retiro a una direc
 3. Abre el explorador de la red que elegiste, no el de otra, y pega el TXID.
 4. Si elegiste mal la red, para. No reenvíes "para probar". Guarda red, dirección, monto, hora y TXID, y escribe a soporte desde el sitio.
 
-Si todavía no hay TXID, el tema es el reloj de la sala: [cuánto tarda](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/) y [por qué lo rechazan o lo demoran](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/). El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/). Para elegir moneda, [USDT y BTC](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/). La red, como carril y no como TXID, está en la sección de abajo: [TRC-20 y ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/), [el costo de enviar](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/) y [cómo verificar la dirección](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/).
+Si todavía no hay TXID, el tema es el reloj de la sala: [cuánto tarda](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/) y [por qué lo rechazan o lo demoran](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/). El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/). Para elegir moneda, [USDT y BTC](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/). La red, como carril y no como TXID, tiene su sección más abajo y tres guías: [TRC-20 y ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/), [el costo de enviar](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/) y [cómo verificar la dirección](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/).
 
 ## 1. TXID e ID de retiro no son lo mismo
 
@@ -2727,7 +2727,7 @@ Guía · +18 · alfabetización
 
 Revisado el 17 dic 2026
 
-Enviar USDT no tiene una comisión en dólares que podamos publicar como la de hoy. Pagas la red, en la moneda de esa red: TRX en Tron, ETH en Ethereum. Tether no cobra un porcentaje por mover el token. La sala puede sumar otra línea en el cajero. Las dos se leen el día del envío, en la pantalla que vas a firmar.
+Enviar USDT no tiene una comisión en dólares que podamos publicar como la de hoy. Pagas la red, en la moneda de esa red: TRX en Tron, ETH en Ethereum. La comisión de red no es un porcentaje del USDT que envías. La sala puede sumar otra línea en el cajero. Las dos se leen el día del envío, en la pantalla que vas a firmar.
 
 Publicado el 17 dic 2026. Los números de abajo son lecturas de ese día: parámetros de Tron, un ejemplo de su documentación y una muestra de transacciones. No son la comisión de tu próximo envío. Esta página no pide que envíes nada. Planeta Ruleta no opera un casino. Una sala offshore no queda licenciada en tu país porque publique un cajero.
 
@@ -2762,11 +2762,11 @@ Si quemaras toda esa energía a 100 sun por unidad, 64.000 por 100 sun son 6.400
 
 Una transferencia real del contrato de USDT, abierta el 17 dic 2026 a las 12:26 UTC por `gettransactioninfobyid`, gastó 64.285 de energía y un `net_fee` de 345.000 sun (0,345 TRX). El recibo no traía `energy_fee`: esa energía no se pagó quemando TRX. Es una transacción, no una tarifa. El hash es [`c4e3a292bbcff5ab0193e07e72754f95e86eb9b31d0acd6025829baf5781420d`](https://tronscan.org/#/transaction/c4e3a292bbcff5ab0193e07e72754f95e86eb9b31d0acd6025829baf5781420d).
 
-En la misma documentación, `fee_limit` es el tope de energía que firmas, expresado en sun. No es el cargo. Una estimación fallida no se muestra como cero: si la wallet no pudo estimar, no leas un 0 como "sale gratis".
+En la misma documentación, `fee_limit` es el tope de energía que firmas, expresado en sun. No es el cargo. Si la wallet no pudo estimar la comisión y muestra 0, no lo leas como que sale gratis.
 
 ## Ethereum: gas, en ETH
 
-Ethereum.org, leído el 17 dic 2026, define la comisión así: gas usado por (tarifa base más propina). Se paga en ETH. Una transferencia simple de ETH reserva 21.000 de gas. Un envío de USDT llama a un contrato y gasta más. Si ofreces demasiado poco, los validadores tienen menos razón para incluir la transacción: puede ejecutarse tarde o no ejecutarse. El gas no usado se devuelve. El gas de una transacción que falla durante la ejecución se consume igual.
+Ethereum.org, leído el 17 dic 2026, define la comisión así: gas usado por (tarifa base más propina). Se paga en ETH. Una transferencia simple de ETH usa 21.000 de gas. Un envío de USDT llama a un contrato y gasta más. Si ofreces demasiado poco, los validadores tienen menos razón para incluir la transacción: puede ejecutarse tarde o no ejecutarse. El gas no usado se devuelve. El gas de una transacción que falla durante la ejecución se consume igual.
 
 Muestra del 17 dic 2026, bloque 26.650.048, a las 12:26 UTC. Cinco llamadas `transfer` del contrato de USDT que publica Tether, leídas en Blockscout. El gas usado fue de 41.297 a 63.209. El precio del gas en ese bloque fue de unos 0,137 gwei (137.405.164 wei). La comisión pagada fue de 5.674.421.057.708 wei a 8.685.243.200.903 wei: cerca de 0,00000567 ETH a 0,00000869 ETH. Las otras tres llamadas cayeron dentro de ese rango.
 
@@ -2807,7 +2807,7 @@ No hay una cifra única vigente. En Tron pagas energía y ancho de banda, en TRX
 
 ### ¿6,4 TRX es la comisión de TRC-20?
 
-No. Es una cuenta de ejemplo: unos 64.000 de energía por 0,0001 TRX, con el precio de energía que devolvía la red el 17 dic 2026 y el ejemplo de la documentación de Tron para un destinatario que ya tiene USDT. El otro ejemplo de esa página ronda los 13 TRX. Puede salirte otro número, o cero si ya tienes energía.
+No. Es una cuenta de ejemplo: unos 64.000 de energía por 0,0001 TRX, con el precio de energía que devolvía la red el 17 dic 2026 y el ejemplo de la documentación de Tron para un destinatario que ya tiene USDT. El otro ejemplo de esa página, unos 130.000 de energía hacia una dirección con saldo USDT en cero, da 13 TRX con la misma cuenta. Puede salirte otro número, o cero si ya tienes energía.
 
 ### ¿La sala cobra aparte?
 
@@ -2823,7 +2823,7 @@ Guía · +18 · alfabetización
 
 Revisado el 17 dic 2026
 
-Verificas una dirección comparando el texto completo en la pantalla que vas a firmar con el texto de un lugar que abriste tú. Sirve la pantalla de recibir de tu propia wallet, o el cajero de la sala después de entrar desde un favorito. No sirve una dirección que llegó por chat, Telegram, WhatsApp, correo o un supuesto soporte. Un carácter distinto manda los fondos a otra cuenta, y la red no los devuelve.
+Verificas una dirección comparando el texto completo en la pantalla que vas a firmar con el texto de un lugar que abriste tú. Sirve la pantalla de recibir de tu propia wallet, o el cajero de la sala después de entrar desde un favorito. No sirve una dirección que llegó por chat, Telegram, WhatsApp, correo o un supuesto soporte. Una dirección distinta, aunque se parezca, manda los fondos a otra cuenta, y la red no los devuelve.
 
 Publicado el 17 dic 2026. Esto es una revisión antes de firmar, no un motivo para enviar. Planeta Ruleta no custodia direcciones y no recupera envíos. Una sala offshore no queda autorizada en tu país porque te muestre un código QR.
 
@@ -2838,7 +2838,7 @@ La red equivocada es otro fallo, aunque la dirección "se vea bien": [TXID y red
 
 - **Tu wallet, pantalla de recibir.** Esa es tu dirección en esa red. Tron y Ethereum no comparten dirección. Si la sala te pide TRC-20, la dirección que copias es la de Tron, la que empieza por T.
 - **El cajero, después de entrar tú.** La dirección de depósito de una sala es la que muestra el cajero de esa sesión, con el nombre de la red al lado. No es un mensaje que te reenvían.
-- **Una libreta que guardaste tú** dentro de la wallet, después de haber comprobado la dirección una vez. MetaMask, en su ayuda sobre envenenamiento de direcciones (leída el 17 dic 2026), recomienda no copiar del historial una dirección que solo se parece a otra.
+- **Una libreta que guardaste tú** dentro de la wallet, después de haber comprobado la dirección una vez. MetaMask, en su ayuda sobre envenenamiento de direcciones (leída el 17 dic 2026), recomienda no copiar direcciones del historial y guardar en contactos las que ya verificaste.
 
 ## Principio, final y el medio
 
@@ -2851,7 +2851,7 @@ Qué hacer en la pantalla de confirmar:
 - Si la wallet acorta la dirección con puntos suspensivos, ábrela completa antes de firmar.
 - Compara contra la fuente original, no contra el historial reciente.
 
-MetaMask dice que, al enviar, compara el destino con tu historial y puede bloquear la firma si el parecido es alto (por ejemplo, coinciden los primeros cuatro y los últimos cuatro y el medio no). Ese aviso es de esa wallet. Otras no lo tienen. El aviso no reemplaza la comparación.
+MetaMask dice que, al enviar, compara el destino con tu historial y muestra un aviso que frena el envío si el parecido es alto (por ejemplo, coinciden los primeros cuatro y los últimos cuatro y el medio no). Ese aviso es de esa wallet. Otras no lo tienen. El aviso no reemplaza la comparación.
 
 ## El portapapeles puede cambiar lo que copiaste
 
@@ -2871,7 +2871,7 @@ Una prueba por otra red no demuestra nada. Una prueba hacia una dirección que t
 
 ## Lo que no es una verificación
 
-- Que alguien en Telegram, WhatsApp o el chat de la sala te dicte o te pegue una dirección. El soporte de una sala, cuando es soporte, no te saca del cajero para mandarte una dirección por mensaje.
+- Que alguien en Telegram, WhatsApp o el chat de la sala te dicte o te pegue una dirección. La dirección de depósito que vale es la que muestra el cajero de tu sesión, no la que llega por mensaje.
 - Un código QR de una captura o de un PDF que te reenviaron.
 - El nombre USDT al lado de la dirección. El nombre no dice la red ni el dueño.
 - Un TXID confirmado. Confirma que la red entregó a la dirección que iba en la transacción. No confirma que esa dirección fuera la tuya. Cómo leer el TXID está en [la guía de TXID](https://www.planetaruleta.com/guias/txid-y-red-equivocada/).
@@ -2909,7 +2909,7 @@ Guía · +18 · alfabetización
 
 Revisado el 17 dic 2026
 
-Son dos operaciones distintas. Depositar cripto es enviar un token que ya tienes, por la red que eliges, desde tu wallet. Comprar con tarjeta en el cajero es pagarle a otra empresa, un procesador, que vende la cripto y carga el monto a tu tarjeta. Ese procesador pone su comisión, su precio y, casi siempre, su propia verificación de identidad. Esta página no dice cuál de los dos uses. Dice cómo leerlos para no confundirlos.
+Son dos operaciones distintas. Depositar cripto es enviar un token que ya tienes, por la red que eliges, desde tu wallet. Comprar con tarjeta en el cajero es pagarle a otra empresa, un procesador, que vende la cripto y carga el monto a tu tarjeta. Ese procesador pone su comisión, su precio y, a menudo, su propia verificación de identidad. Esta página no dice cuál de los dos uses. Dice cómo leerlos para no confundirlos.
 
 Publicado el 17 dic 2026. No es una invitación a fondear una cuenta. No publicamos un porcentaje de tarjeta como si fuera el de hoy: no reabrimos cajeros de salas el 17 dic 2026, y esa cifra la pone el procesador en su pantalla. Planeta Ruleta no opera un casino. Que un cajero acepte tarjeta no significa que la sala esté licenciada o disponible en tu país.
 
@@ -2928,7 +2928,7 @@ Nadie te vende el USDT en ese paso. Si no lo tienes, este botón no te lo crea.
 
 ## La tarjeta: una compra hecha por otro
 
-El cajero de algunas salas muestra tarjeta, Apple Pay o un nombre de socio. Al seguir, la pantalla de pago es de otra empresa. Ahí aparecen, cuando la pantalla está bien hecha, cuatro datos. Léelos antes de autorizar el cargo:
+El cajero de algunas salas muestra tarjeta o el nombre de un socio de pago. Al seguir, la pantalla de pago es de otra empresa. Ahí aparecen, cuando la pantalla está bien hecha, cuatro datos. Léelos antes de autorizar el cargo:
 
 - **A nombre de quién se cobra.** Si el nombre no es el de la sala, el vendedor es el procesador.
 - **Cuánto se carga a la tarjeta**, en la moneda del cargo, con la comisión si la separan.
@@ -2949,7 +2949,7 @@ Si una ficha de la mesa nombra un socio de pago o una tarjeta, esa frase es de l
 
 Esta guía no fija una comisión de tarjeta porque no leímos hoy la pantalla de un procesador dentro de un cajero. Lo que sí leímos el 17 dic 2026, para no mezclar la compra con el envío:
 
-- [Tether, protocolos](https://tether.to/en/supported-protocols/). USDT es un token en una red, no un cargo a una tarjeta.
+- [Tether, protocolos](https://tether.to/en/supported-protocols/). USDT es un token que existe en varias redes. Nuestra lectura: enviarlo no es un cargo a tu tarjeta.
 - [Cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/). Cómo se lee la comisión de red, con las fuentes de Tron y de Ethereum del 17 dic 2026.
 - [Mínimo de retiro](https://www.planetaruleta.com/guias/minimo-de-retiro-cripto/). El mínimo y la comisión de la sala, leídos el 16 dic 2026, no son el precio de una compra con tarjeta.
 

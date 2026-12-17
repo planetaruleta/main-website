@@ -573,7 +573,7 @@
 <p class="kicker">Guía · +18 · alfabetización</p>
 <h1>Cómo verificar una dirección de wallet antes de enviar</h1>
 <p class="fecha" data-reviewed><time datetime="2026-12-17">Revisado el 17 dic 2026</time></p>
-<p class="lead">Verificas una dirección comparando el texto completo en la pantalla que vas a firmar con el texto de un lugar que abriste tú. Sirve la pantalla de recibir de tu propia wallet, o el cajero de la sala después de entrar desde un favorito. No sirve una dirección que llegó por chat, Telegram, WhatsApp, correo o un supuesto soporte. Un carácter distinto manda los fondos a otra cuenta, y la red no los devuelve.</p>
+<p class="lead">Verificas una dirección comparando el texto completo en la pantalla que vas a firmar con el texto de un lugar que abriste tú. Sirve la pantalla de recibir de tu propia wallet, o el cajero de la sala después de entrar desde un favorito. No sirve una dirección que llegó por chat, Telegram, WhatsApp, correo o un supuesto soporte. Una dirección distinta, aunque se parezca, manda los fondos a otra cuenta, y la red no los devuelve.</p>
 <p>Publicado el 17 dic 2026. Esto es una revisión antes de firmar, no un motivo para enviar. Planeta Ruleta no custodia direcciones y no recupera envíos. Una sala offshore no queda autorizada en tu país porque te muestre un código QR.</p>
 <ol>
 <li>Copia la dirección desde la pantalla de recibir o desde el cajero que abriste tú.</li>
@@ -586,7 +586,7 @@
 <ul>
 <li><strong>Tu wallet, pantalla de recibir.</strong> Esa es tu dirección en esa red. Tron y Ethereum no comparten dirección. Si la sala te pide TRC-20, la dirección que copias es la de Tron, la que empieza por T.</li>
 <li><strong>El cajero, después de entrar tú.</strong> La dirección de depósito de una sala es la que muestra el cajero de esa sesión, con el nombre de la red al lado. No es un mensaje que te reenvían.</li>
-<li><strong>Una libreta que guardaste tú</strong> dentro de la wallet, después de haber comprobado la dirección una vez. MetaMask, en su ayuda sobre envenenamiento de direcciones (leída el 17 dic 2026), recomienda no copiar del historial una dirección que solo se parece a otra.</li>
+<li><strong>Una libreta que guardaste tú</strong> dentro de la wallet, después de haber comprobado la dirección una vez. MetaMask, en su ayuda sobre envenenamiento de direcciones (leída el 17 dic 2026), recomienda no copiar direcciones del historial y guardar en contactos las que ya verificaste.</li>
 </ul>
 <h2>Principio, final y el medio</h2>
 <p>Las direcciones son largas y casi nadie las memoriza. Por eso se miran el principio y el final. Esa revisión rápida sirve, y no alcanza sola. La ayuda de MetaMask describe el envenenamiento así: alguien te manda una transacción mínima, a veces de cero tokens, desde una dirección que copia el principio y el final de una tuya o de un contacto, y cambia el medio. La próxima vez que copias "la de siempre" desde el historial, puedes copiar la del atacante.</p>
@@ -597,7 +597,7 @@
 <li>Si la wallet acorta la dirección con puntos suspensivos, ábrela completa antes de firmar.</li>
 <li>Compara contra la fuente original, no contra el historial reciente.</li>
 </ul>
-<p>MetaMask dice que, al enviar, compara el destino con tu historial y puede bloquear la firma si el parecido es alto (por ejemplo, coinciden los primeros cuatro y los últimos cuatro y el medio no). Ese aviso es de esa wallet. Otras no lo tienen. El aviso no reemplaza la comparación.</p>
+<p>MetaMask dice que, al enviar, compara el destino con tu historial y muestra un aviso que frena el envío si el parecido es alto (por ejemplo, coinciden los primeros cuatro y los últimos cuatro y el medio no). Ese aviso es de esa wallet. Otras no lo tienen. El aviso no reemplaza la comparación.</p>
 <h2>El portapapeles puede cambiar lo que copiaste</h2>
 <p>La ayuda de MetaMask sobre clipboard hacking, leída el 17 dic 2026, describe un programa que vigila lo que copias. Si reconoce una dirección, la sustituye por otra. Pegas, confirmas, y el envío sale hacia la dirección que puso el programa. La red lo confirma igual: el fallo fue la dirección, no la comisión.</p>
 <p>Su prueba corta: copia la dirección, pégala en el bloc de notas del dispositivo y compárala con la original. Si no coinciden, no firmes y revisa el dispositivo. La misma página advierte que un programa más fino puede quedarse quieto en el bloc de notas y cambiar la dirección solo cuando la pegas en una wallet. Por eso la comparación que importa es la de la pantalla de confirmar, carácter por carácter en las tres zonas, no solo la del bloc de notas.</p>
@@ -611,7 +611,7 @@
 <p>Una prueba por otra red no demuestra nada. Una prueba hacia una dirección que te mandaron por chat demuestra, como mucho, que esa dirección recibe fondos: no demuestra que sea la tuya ni la de la sala. No hagas la prueba con dinero que necesitas, y no la repitas "para empujar" un envío que ya salió mal.</p>
 <h2>Lo que no es una verificación</h2>
 <ul>
-<li>Que alguien en Telegram, WhatsApp o el chat de la sala te dicte o te pegue una dirección. El soporte de una sala, cuando es soporte, no te saca del cajero para mandarte una dirección por mensaje.</li>
+<li>Que alguien en Telegram, WhatsApp o el chat de la sala te dicte o te pegue una dirección. La dirección de depósito que vale es la que muestra el cajero de tu sesión, no la que llega por mensaje.</li>
 <li>Un código QR de una captura o de un PDF que te reenviaron.</li>
 <li>El nombre USDT al lado de la dirección. El nombre no dice la red ni el dueño.</li>
 <li>Un TXID confirmado. Confirma que la red entregó a la dirección que iba en la transacción. No confirma que esa dirección fuera la tuya. Cómo leer el TXID está en <a href="/guias/txid-y-red-equivocada/">la guía de TXID</a>.</li>

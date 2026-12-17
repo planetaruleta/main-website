@@ -149,7 +149,7 @@
           "name": "¿6,4 TRX es la comisión de TRC-20?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Es una cuenta de ejemplo: unos 64.000 de energía por 0,0001 TRX, con el precio de energía que devolvía la red el 17 dic 2026 y el ejemplo de la documentación de Tron para un destinatario que ya tiene USDT. El otro ejemplo de esa página ronda los 13 TRX. Puede salirte otro número, o cero si ya tienes energía."
+            "text": "No. Es una cuenta de ejemplo: unos 64.000 de energía por 0,0001 TRX, con el precio de energía que devolvía la red el 17 dic 2026 y el ejemplo de la documentación de Tron para un destinatario que ya tiene USDT. El otro ejemplo de esa página, unos 130.000 de energía hacia una dirección con saldo USDT en cero, da 13 TRX con la misma cuenta. Puede salirte otro número, o cero si ya tienes energía."
           }
         },
         {
@@ -573,7 +573,7 @@
 <p class="kicker">Guía · +18 · alfabetización</p>
 <h1>Cuánto cuesta enviar USDT: no hay una tarifa fija vigente</h1>
 <p class="fecha" data-reviewed><time datetime="2026-12-17">Revisado el 17 dic 2026</time></p>
-<p class="lead">Enviar USDT no tiene una comisión en dólares que podamos publicar como la de hoy. Pagas la red, en la moneda de esa red: TRX en Tron, ETH en Ethereum. Tether no cobra un porcentaje por mover el token. La sala puede sumar otra línea en el cajero. Las dos se leen el día del envío, en la pantalla que vas a firmar.</p>
+<p class="lead">Enviar USDT no tiene una comisión en dólares que podamos publicar como la de hoy. Pagas la red, en la moneda de esa red: TRX en Tron, ETH en Ethereum. La comisión de red no es un porcentaje del USDT que envías. La sala puede sumar otra línea en el cajero. Las dos se leen el día del envío, en la pantalla que vas a firmar.</p>
 <p>Publicado el 17 dic 2026. Los números de abajo son lecturas de ese día: parámetros de Tron, un ejemplo de su documentación y una muestra de transacciones. No son la comisión de tu próximo envío. Esta página no pide que envíes nada. Planeta Ruleta no opera un casino. Una sala offshore no queda licenciada en tu país porque publique un cajero.</p>
 <ol>
 <li>En la wallet, antes de firmar: red, contrato del token y la línea de comisión.</li>
@@ -599,9 +599,9 @@
 </ul>
 <p>Si quemaras toda esa energía a 100 sun por unidad, 64.000 por 100 sun son 6.400.000 sun, o sea 6,4 TRX. 130.000 por 100 sun son 13 TRX. Es una multiplicación de dos cifras publicadas. No es la comisión que vas a pagar. El ancho de banda va aparte si el cupo gratis no cubre los bytes. Si tu cuenta ya tiene energía suficiente, la quema de TRX por energía puede ser cero.</p>
 <p>Una transferencia real del contrato de USDT, abierta el 17 dic 2026 a las 12:26 UTC por <code>gettransactioninfobyid</code>, gastó 64.285 de energía y un <code>net_fee</code> de 345.000 sun (0,345 TRX). El recibo no traía <code>energy_fee</code>: esa energía no se pagó quemando TRX. Es una transacción, no una tarifa. El hash es <a href="https://tronscan.org/#/transaction/c4e3a292bbcff5ab0193e07e72754f95e86eb9b31d0acd6025829baf5781420d" target="_blank" rel="noopener"><code>c4e3a292bbcff5ab0193e07e72754f95e86eb9b31d0acd6025829baf5781420d</code></a>.</p>
-<p>En la misma documentación, <code>fee_limit</code> es el tope de energía que firmas, expresado en sun. No es el cargo. Una estimación fallida no se muestra como cero: si la wallet no pudo estimar, no leas un 0 como "sale gratis".</p>
+<p>En la misma documentación, <code>fee_limit</code> es el tope de energía que firmas, expresado en sun. No es el cargo. Si la wallet no pudo estimar la comisión y muestra 0, no lo leas como que sale gratis.</p>
 <h2>Ethereum: gas, en ETH</h2>
-<p>Ethereum.org, leído el 17 dic 2026, define la comisión así: gas usado por (tarifa base más propina). Se paga en ETH. Una transferencia simple de ETH reserva 21.000 de gas. Un envío de USDT llama a un contrato y gasta más. Si ofreces demasiado poco, los validadores tienen menos razón para incluir la transacción: puede ejecutarse tarde o no ejecutarse. El gas no usado se devuelve. El gas de una transacción que falla durante la ejecución se consume igual.</p>
+<p>Ethereum.org, leído el 17 dic 2026, define la comisión así: gas usado por (tarifa base más propina). Se paga en ETH. Una transferencia simple de ETH usa 21.000 de gas. Un envío de USDT llama a un contrato y gasta más. Si ofreces demasiado poco, los validadores tienen menos razón para incluir la transacción: puede ejecutarse tarde o no ejecutarse. El gas no usado se devuelve. El gas de una transacción que falla durante la ejecución se consume igual.</p>
 <p>Muestra del 17 dic 2026, bloque 26.650.048, a las 12:26 UTC. Cinco llamadas <code>transfer</code> del contrato de USDT que publica Tether, leídas en Blockscout. El gas usado fue de 41.297 a 63.209. El precio del gas en ese bloque fue de unos 0,137 gwei (137.405.164 wei). La comisión pagada fue de 5.674.421.057.708 wei a 8.685.243.200.903 wei: cerca de 0,00000567 ETH a 0,00000869 ETH. Las otras tres llamadas cayeron dentro de ese rango.</p>
 <div class="table-wrap t3wrap">
 <table class="t3">
@@ -649,7 +649,7 @@
 <h3>¿Cuánto cuesta enviar USDT hoy?</h3>
 <p>No hay una cifra única vigente. En Tron pagas energía y ancho de banda, en TRX si tu cuenta no cubre el gasto con recursos. En Ethereum pagas gas, en ETH. El número que vale es el que muestra tu wallet o el cajero antes de firmar.</p>
 <h3>¿6,4 TRX es la comisión de TRC-20?</h3>
-<p>No. Es una cuenta de ejemplo: unos 64.000 de energía por 0,0001 TRX, con el precio de energía que devolvía la red el 17 dic 2026 y el ejemplo de la documentación de Tron para un destinatario que ya tiene USDT. El otro ejemplo de esa página ronda los 13 TRX. Puede salirte otro número, o cero si ya tienes energía.</p>
+<p>No. Es una cuenta de ejemplo: unos 64.000 de energía por 0,0001 TRX, con el precio de energía que devolvía la red el 17 dic 2026 y el ejemplo de la documentación de Tron para un destinatario que ya tiene USDT. El otro ejemplo de esa página, unos 130.000 de energía hacia una dirección con saldo USDT en cero, da 13 TRX con la misma cuenta. Puede salirte otro número, o cero si ya tienes energía.</p>
 <h3>¿La sala cobra aparte?</h3>
 <p>Puede. El mínimo de retiro y la comisión de la sala son líneas distintas de la comisión de red. Léelas en el cajero. Esta guía no copia la comisión de ninguna sala como si fuera la de hoy.</p>
 <p>Las tarifas de red se mueven el mismo día. Si el juego se te va de las manos, <a href="/juego-responsable/">busca ayuda de juego responsable</a>. +18.</p>
