@@ -14,7 +14,7 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 
 9 guías. Las dos cuentas, juntas, están en [calculadoras](https://www.planetaruleta.com/calculadoras/).
 
-- **[Cómo calcular un rollover de 30x o 40x](https://www.planetaruleta.com/guias/como-calcular-rollover-30x-40x/)**
+- **[Cómo calcular un rollover de 30x o de 40x](https://www.planetaruleta.com/guias/como-calcular-rollover-30x-40x/)**
 
   Con un bono de ejemplo de 100, 30x son 3.000 y 40x son 4.000. Si el juego cuenta menos, se divide.
 - **[Rollover sobre el bono o sobre depósito más bono](https://www.planetaruleta.com/guias/rollover-sobre-deposito-o-bono/)**
@@ -22,7 +22,7 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
   El mismo 40x pide 4.000 o 8.000, según si la base es el bono o el depósito más el bono.
 - **[Bono sin rollover](https://www.planetaruleta.com/guias/bono-sin-rollover/)**
 
-  Sin rollover no multiplica el bono. El tope de retiro, la apuesta máxima y el rollover del depósito pueden seguir ahí.
+  Sin rollover quiere decir que no hay que apostar un múltiplo del bono. Puede seguir habiendo tope de retiro, apuesta máxima, plazo o un rollover del depósito. +18.
 - **[Cómo comparar dos bonos de casino](https://www.planetaruleta.com/guias/como-comparar-dos-bonos/)**
 
   Dos ofertas de ejemplo, misma cuenta: se compara la apuesta que piden, no el porcentaje del banner.
@@ -231,13 +231,13 @@ Para ver cuánto hay que apostar con una contribución dada y cuánto cuesta en 
 
 ## Qué pasa si te pasas del max bet
 
-Lo decide la cláusula de esa promo. No hay un castigo universal. En los términos de un bono de ejemplo, las dos salidas que más se escriben son estas: la apuesta que supera el tope no cuenta para el rollover, o el bono y las ganancias ligadas a ese saldo se anulan. Puede ser una, la otra, o las dos. Si la cláusula no está, no la inventes.
+Lo decide la cláusula de esa promo. No hay un castigo universal. En los términos de un bono de ejemplo, dos salidas posibles, según el texto de cada promo: la apuesta que supera el tope no cuenta para el rollover, o el bono y las ganancias ligadas a ese saldo se anulan. Puede ser una, la otra, o las dos. Si la cláusula no está, no la inventes.
 
 **Bono de ejemplo, no es una sala.** Max bet de 5 mientras el rollover sigue abierto. Todavía faltan 200 y el juego cuenta al 100 %.
 
 - Si respetas el tope, cada apuesta de 5 suma 5. Para completar 200 hacen falta 200 ÷ 5 = 40 apuestas de 5.
 - Si apuestas 8 y los términos de ejemplo dicen que lo que supera el máximo no cuenta, ese giro suma 0. El rollover sigue en 200. Arriesgaste 8 y no avanzaste.
-- Si los términos de ejemplo dicen que superar el máximo anula el bono y las ganancias hechas con saldo de bono: tenías 40 de ese saldo, apostaste 8 y el giro pagó 24. Esos 24 no quedan para retirar. El depósito en efectivo, si está en otro saldo, solo entra en la anulación si la cláusula lo dice. Este ejemplo no lo supone.
+- Si los términos de ejemplo dicen que superar el máximo anula el bono y las ganancias hechas con saldo de bono: tenías 40 de ese saldo, apostaste 8 y el giro pagó 24. El saldo de bono queda en 40 − 8 + 24 = 56. La cláusula anula ese saldo entero, los 56, no solo los 24 de ese giro. El depósito en efectivo, si está en otro saldo, solo entra en la anulación si la cláusula lo dice. Este ejemplo no lo supone.
 
 Subir la apuesta para terminar antes no acorta el rollover por encima del tope. Con el tope de 5, el camino que sí cuenta son esas 40 apuestas de 5, no un giro de 8. Cómo se lee el resto de la promo está en [cómo leer una promo](https://www.planetaruleta.com/guias/como-leer-una-promo-casino/).
 
@@ -261,7 +261,7 @@ Escenario típico de error:
 2. Juegas un título de baja contribución pensando que sumas igual.
 3. Subes la apuesta para terminar más rápido y te pasas del max bet.
 
-Según el T&C, puede pasar que el wagering no avance como esperabas **y** que además haya una consecuencia por max bet. No es automático. Orden útil: leer contribución → elegir juegos que aporten → respetar max bet → recién ahí estimar el bankroll de la sesión.
+Según el T&C, puede pasar que el wagering no avance como esperabas **y** que además haya una consecuencia por max bet. No es automático. Orden útil: leer contribución → elegir juegos que aporten → respetar max bet → solo entonces estimar el bankroll de la sesión.
 
 ## Dónde mirar en el T&C
 
@@ -2764,7 +2764,7 @@ El paso a paso de las dos multiplicaciones, cuando ya sabes que la base es el bo
 
 ## No es el rollover del depósito para poder retirar
 
-Otra regla, con otro nombre parecido: algunas salas piden que apuestes el depósito (a menudo una vez) antes de retirar, aunque no tomes promo. Eso no se calcula como 30x o 40x del bono. Lo que publica cada sala de la mesa, con la fecha en que se leyó, está en [antes de retirar: rollover del depósito y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
+Otra regla, con otro nombre parecido: algunas salas piden que apuestes el depósito (a menudo una vez) antes de retirar, aunque no tomes promo. Eso no se calcula como 30x o 40x del bono. Lo que encontramos sobre esta regla en las salas de la mesa, con la fecha en que se leyó, está en [antes de retirar: rollover del depósito y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
 
 Si además comparas dos ofertas, la base entra en la hoja junto con el tope de apuesta y los juegos que no cuentan: [cómo comparar dos bonos](https://www.planetaruleta.com/guias/como-comparar-dos-bonos/) y [max bet y contribución](https://www.planetaruleta.com/guias/max-bet-contribucion-bono/). El grupo está en [bonos y rollover](https://www.planetaruleta.com/guias/#bonos-y-rollover).
 
@@ -2772,7 +2772,7 @@ Si además comparas dos ofertas, la base entra en la hoja junto con el tope de a
 
 ### ¿Rollover sobre depósito más bono es lo mismo que apostar el depósito antes de retirar?
 
-No. Apostar el depósito antes de retirar es una regla de la cuenta, a menudo de una vez, y está en la guía de antes de retirar. Depósito más bono es la base de un rollover de promo: se suman depósito y bono, y eso se multiplica por 30 o por 40.
+No. Apostar el depósito antes de retirar es una regla de la cuenta que algunas salas aplican, con promo o sin ella, y está en la guía de antes de retirar. Depósito más bono es la base de un rollover de promo: se suman depósito y bono, y eso se multiplica por 30 o por 40.
 
 ### ¿Cómo sé si el 40x es sobre el bono o sobre depósito más bono?
 
@@ -2790,7 +2790,7 @@ Guía · +18 · alfabetización
 
 # Bono sin rollover: qué significa de verdad
 
-Sin rollover, también llamado wager-free, quiere decir que esa promo no multiplica el bono antes de retirar lo ganado con él. Con un bono de ejemplo de 50, no hay un requisito de 50 × 30 = 1.500. Puede seguir habiendo tope de retiro, apuesta máxima, juegos excluidos o un rollover del depósito, que es otra regla.
+Sin rollover, también llamado wager-free, quiere decir que esa promo no multiplica el bono antes de retirar lo ganado con él. Con un bono de ejemplo de 50, no hay un requisito de 50 × 30 = 1.500. Puede seguir habiendo tope de retiro, apuesta máxima, juegos excluidos, un plazo para usarlo, un opt-in, un mínimo de retiro o un rollover del depósito, que es otra regla.
 
 Revisado el 17 dic 2026
 
@@ -2813,9 +2813,10 @@ Las otras reglas no se borran solas. Puede quedar un techo de cuánto puedes ret
 
 ## Qué puede seguir escrito
 
-- **Tope de retiro.** En el ejemplo, de 180 de ganancia con un tope de 100, retiras 100 y 80 no salen. Sin ese tope, la frase "sin rollover" se parece más al monto acreditado. Con tope, el banner y lo que sale pueden no coincidir.
+- **Tope de retiro.** En el ejemplo, de 180 de ganancia con un tope de 100, retiras 100 y 80 no salen. Sin ese tope, lo que puedes retirar se acerca más a lo que promete el banner. Con tope, el banner y lo que sale pueden no coincidir.
 - **Apuesta máxima y juegos excluidos.** Aunque no haya múltiplo, la promo puede limitar el giro o el juego. Cómo se lee eso está en [max bet y contribución](https://www.planetaruleta.com/guias/max-bet-contribucion-bono/).
-- **Rollover del depósito.** Una sala puede pedirte apostar el depósito antes de cualquier retiro, con promo o sin ella. Eso no lo cancela la frase sin rollover. Lo que publica cada sala está en [antes de retirar](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
+- **Plazo, opt-in y mínimo de retiro.** Puede haber un plazo para usarlo, un opt-in para activarlo y un mínimo para retirar. Ninguno de los tres se borra porque no haya rollover.
+- **Rollover del depósito.** Una sala puede pedirte apostar el depósito antes de cualquier retiro, con promo o sin ella. Eso no lo cancela la frase sin rollover. Lo que encontramos sobre esta regla en las salas de la mesa está en [antes de retirar](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
 - **El saldo del premio.** A veces lo ganado con el bono se puede retirar y a veces una parte se queda como saldo que no se cobra. Si los términos no dicen que se convierte en saldo retirable, no lo des por hecho.
 
 Un cashback o un rakeback pueden pagarse en efectivo o en bono. Si el premio es un bono, esta página aplica. Si es efectivo, la guía es [cashback, rakeback y lossback](https://www.planetaruleta.com/guias/cashback-rakeback-lossback/). Para leer el banner contra la cláusula, [cómo leer una promo](https://www.planetaruleta.com/guias/como-leer-una-promo-casino/). Para poner las dos ofertas en números, [cómo comparar dos bonos](https://www.planetaruleta.com/guias/como-comparar-dos-bonos/). El grupo está en [bonos y rollover](https://www.planetaruleta.com/guias/#bonos-y-rollover).
@@ -2824,7 +2825,7 @@ Un cashback o un rakeback pueden pagarse en efectivo o en bono. Si el premio es 
 
 ### ¿Sin rollover significa que el bono ya se puede retirar?
 
-Significa que esa promo no multiplica el bono por un rollover. Un tope de retiro, una apuesta máxima, juegos excluidos o un rollover del depósito pueden seguir escritos en los términos.
+Significa que esa promo no multiplica el bono por un rollover. Un tope de retiro, una apuesta máxima, juegos excluidos, un plazo para usarlo, un opt-in, un mínimo de retiro o un rollover del depósito pueden seguir escritos en los términos.
 
 ### ¿Wager-free y sin rollover son lo mismo?
 
@@ -2880,7 +2881,7 @@ La tabla de arriba supone contribución del 100 %. Si cumples el bono A en un ju
 - Pérdida esperada: 30.000 × 0,027 = **810**.
 - Valor esperado neto: 100 − 810 = **−710**.
 
-El 0,027 es 2,70 % escrito en decimal. 30.000 × 0,027 = 810 sale justo. Con ese juego, el bono A de 100 queda peor en valor esperado que el bono B de la tabla (−250), aunque A pidiera menos apuesta cuando el juego contaba al 100 %. La contribución puede dar vuelta la comparación. Qué juegos van a 0 % está en [qué juegos no cuentan](https://www.planetaruleta.com/guias/max-bet-contribucion-bono/#juegos-que-no-cuentan).
+El 0,027 es 2,70 % escrito en decimal. 30.000 × 0,027 = 810 sale justo. Esos −710 son el bono A jugado en la ruleta. Los −250 de la tabla son el bono B jugado en un slot (4 % de ventaja, contribución del 100 %). Si el bono B se juega en esa misma ruleta: apuesta real 10.000 ÷ 0,10 = 100.000; pérdida esperada 100.000 × 0,027 = 2.700; valor esperado neto 150 − 2.700 = −2.550. La contribución puede invertir la comparación. Qué juegos van a 0 % está en [qué juegos no cuentan](https://www.planetaruleta.com/guias/max-bet-contribucion-bono/#juegos-que-no-cuentan).
 
 ## Qué más se anota, además del múltiplo
 

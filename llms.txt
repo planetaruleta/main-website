@@ -41,9 +41,9 @@ El texto de las guías, sin el menú del sitio, está en [llms-full.txt](https:/
 - [Rainbet: qué se puede verificar y qué no](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/): Qué publica Rainbet sobre su empresa, su licencia, sus retiros y sus sitios oficiales, y qué no. Sin veredicto. +18.
 - [Calculadora: rakeback vs cashback](https://www.planetaruleta.com/guias/calculadora-rakeback-cashback/): Compara rakeback y cashback en valor esperado con tu volumen, la ventaja de la casa y los porcentajes. Con la fórmula y los supuestos a la vista. +18.
 - [Calculadora: rollover de un bono](https://www.planetaruleta.com/guias/calculadora-rollover-bono/): Calcula cuánto hay que apostar para liberar un bono, la pérdida esperada y su valor esperado neto según rollover, contribución y ventaja de la casa. +18.
-- [Cómo calcular un rollover de 30x o 40x](https://www.planetaruleta.com/guias/como-calcular-rollover-30x-40x/): Con un bono de ejemplo de 100, 30x sobre el bono son 3.000 y 40x son 4.000. Si el juego no cuenta al 100 %, hay que dividir. +18.
+- [Cómo calcular un rollover de 30x o de 40x](https://www.planetaruleta.com/guias/como-calcular-rollover-30x-40x/): Con un bono de ejemplo de 100, 30x sobre el bono son 3.000 y 40x son 4.000. Si el juego no cuenta al 100 %, hay que dividir. +18.
 - [Rollover sobre el bono o sobre depósito más bono](https://www.planetaruleta.com/guias/rollover-sobre-deposito-o-bono/): El mismo 40x pide 4.000 si la base es el bono y 8.000 si la base es depósito más bono, con 100 y 100 de ejemplo. No es el rollover del depósito para poder retirar. +18.
-- [Bono sin rollover](https://www.planetaruleta.com/guias/bono-sin-rollover/): Sin rollover quiere decir que esa promo no multiplica el bono. Puede seguir habiendo tope de retiro, apuesta máxima o un rollover del depósito. +18.
+- [Bono sin rollover](https://www.planetaruleta.com/guias/bono-sin-rollover/): Sin rollover quiere decir que no hay que apostar un múltiplo del bono. Puede seguir habiendo tope de retiro, apuesta máxima, plazo o un rollover del depósito. +18.
 - [Cómo comparar dos bonos de casino](https://www.planetaruleta.com/guias/como-comparar-dos-bonos/): Se compara la apuesta que pide cada uno, no el porcentaje del banner. Dos ejemplos con la cuenta a la vista. No recomienda una sala. +18.
 
 ## Retiros, seguridad y calculadoras
