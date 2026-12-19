@@ -732,15 +732,53 @@
   <header class="mast pr-mast">
   <div class="pr-top wrap">
     <a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="36" height="26" /><span class="brand-name">Planeta Ruleta</span></a>
-    <nav aria-label="Principal">
-        <a href="/mesa/">Casinos</a>
-        <a href="/retiros/">Retiros</a>
-        <a href="/seguridad/">Seguridad</a>
-        <a href="/senales/">Actualidad</a>
-        <a href="/guias/">Guías</a>
-        <a href="/guias/slots/">Slots</a>
-        <a href="/calculadoras/">Calculadoras</a>
-      </nav>
+    <!-- pr-chrome:nav -->
+    <button class="pr-menu-btn" type="button" aria-expanded="false" aria-controls="pr-nav-panel">Menú</button>
+    <nav id="pr-nav-panel" class="pr-nav" aria-label="Principal">
+      <ul class="pr-nav-list">
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/casinos/">Casinos</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-casinos" aria-label="Abrir Casinos"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-casinos">
+          <li><a href="/casinos/#comparacion">Tabla comparativa</a></li>
+          <li><a href="/casinos/rainbet/">Rainbet</a></li>
+          <li><a href="/casinos/shuffle/">Shuffle</a></li>
+          <li><a href="/casinos/stake/">Stake</a></li>
+          <li><a href="/casinos/cloudbet/">Cloudbet</a></li>
+          <li><a href="/casinos/roobet/">Roobet</a></li>
+          <li><a href="/casinos/duelbits/">Duelbits</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/guias/">Guías</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-guias" aria-label="Abrir Guías"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-guias">
+          <li><a href="/guias/#bonos-y-rollover">Bonos y rollover</a></li>
+          <li><a href="/guias/#retiros-y-kyc">Retiros y KYC</a></li>
+          <li><a href="/retiros/">Retiros</a></li>
+          <li><a href="/guias/#cripto-y-pagos">Cripto y pagos</a></li>
+          <li><a href="/guias/#juegos-y-rtp">RTP y volatilidad</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/actualidad/">Actualidad</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-actualidad" aria-label="Abrir Actualidad"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-actualidad">
+          <li><a href="/actualidad/">Alertas y novedades</a></li>
+          <li><a href="/seguridad/">Seguridad y estafas</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item"><a href="/slots/">Slots</a></li>
+      <li class="pr-nav-item"><a href="/calculadoras/">Calculadoras</a></li>
+      </ul>
+    </nav>
+    <!-- /pr-chrome:nav -->
     <div class="pr-right">
       <button class="tone" type="button" aria-label="Cambiar tono: oscuro o claro"><span class="lbl o" data-t="oscuro">Oscuro</span><span class="sw" aria-hidden="true"></span><span class="lbl o" data-t="claro">Claro</span></button>
       <a class="mast-tg pr-join" href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Súmate al canal</a>
@@ -785,8 +823,8 @@
       <div class="wrap">
         <p class="folio">Datos en mesa</p>
         <h2 id="mesa-title">Lo que la mesa puede defender.</h2>
-        <p class="mesa-note">Seis filas declaradas, con fuente. No es un ranking. <a href="/mesa/rainbet/">Rainbet</a>, <a href="/mesa/shuffle/">Shuffle</a>, <a href="/mesa/stake/">Stake</a>, <a href="/mesa/cloudbet/">Cloudbet</a>, <a href="/mesa/roobet/">Roobet</a> y <a href="/mesa/duelbits/">Duelbits</a> tienen ficha. <a href="/mesa/">Abrir las fichas</a>. Antes de retirar, mira <a href="/retiros/">cómo leer un retiro</a>. Si te llega un bono por mensaje, entra en <a href="/seguridad/">estafas y clones</a>.</p>
-        <p class="mesa-fresh">Cada fila trae la fecha de lo que muestra. No hay una verificación de toda la tabla. Cómo retirar en <a href="/mesa/cloudbet/#como-retirar">Cloudbet</a> se leyó el <time datetime="2026-11-23">23 nov 2026</time>.</p>
+        <p class="mesa-note">Seis filas declaradas, con fuente. No es un ranking. <a href="/casinos/rainbet/">Rainbet</a>, <a href="/casinos/shuffle/">Shuffle</a>, <a href="/casinos/stake/">Stake</a>, <a href="/casinos/cloudbet/">Cloudbet</a>, <a href="/casinos/roobet/">Roobet</a> y <a href="/casinos/duelbits/">Duelbits</a> tienen ficha. <a href="/casinos/">Abrir las fichas</a>. Antes de retirar, mira <a href="/retiros/">cómo leer un retiro</a>. Si te llega un bono por mensaje, entra en <a href="/seguridad/">estafas y clones</a>.</p>
+        <p class="mesa-fresh">Cada fila trae la fecha de lo que muestra. No hay una verificación de toda la tabla. Cómo retirar en <a href="/casinos/cloudbet/#como-retirar">Cloudbet</a> se leyó el <time datetime="2026-11-23">23 nov 2026</time>.</p>
         <p class="scroll-hint">Desliza para ver KYC, bono y métodos</p>
         <div class="mesa-scroll">
           <table>
@@ -802,7 +840,7 @@
             <tbody>
               <tr>
                 <td>
-                  <a class="op" href="/mesa/rainbet/">Rainbet</a>
+                  <a class="op" href="/casinos/rainbet/">Rainbet</a>
                   <span class="layer">Declarado</span>
                   <span class="row-date">Fila leída el 25 sep 2026. El KYC se releyó el 3 oct 2026.</span>
                 </td>
@@ -812,7 +850,7 @@
               </tr>
               <tr>
                 <td>
-                  <a class="op" href="/mesa/shuffle/">Shuffle</a>
+                  <a class="op" href="/casinos/shuffle/">Shuffle</a>
                   <span class="layer">Declarado</span>
                   <span class="row-date">KYC 25 sep 2026. Bono releído el 28 sep 2026. Catálogo de métodos: no verificado (hueco del 3 oct 2026).</span>
                 </td>
@@ -822,7 +860,7 @@
               </tr>
               <tr>
                 <td>
-                  <a class="op" href="/mesa/stake/">Stake</a>
+                  <a class="op" href="/casinos/stake/">Stake</a>
                   <span class="layer">Declarado</span>
                   <span class="row-date">Welcome leído el 25 sep 2026. El help está fechado el 24 ago 2026. Cuándo piden el KYC: no verificado (25 sep 2026). Catálogo de métodos: no verificado (3 oct 2026).</span>
                 </td>
@@ -832,7 +870,7 @@
               </tr>
               <tr>
                 <td>
-                  <a class="op" href="/mesa/cloudbet/">Cloudbet</a>
+                  <a class="op" href="/casinos/cloudbet/">Cloudbet</a>
                   <span class="layer">Declarado</span>
                   <span class="row-date">Bono: la celda dice 25 nov 2026 y la fila Última revisión dice 23 nov 2026. Métodos 4 nov 2026. Lista de criptos 23 nov 2026. La fecha más vieja de estas celdas es el 4 nov 2026.</span>
                 </td>
@@ -842,7 +880,7 @@
               </tr>
               <tr>
                 <td>
-                  <a class="op" href="/mesa/roobet/">Roobet</a>
+                  <a class="op" href="/casinos/roobet/">Roobet</a>
                   <span class="layer">Declarado</span>
                   <span class="row-date">Bono, KYC y métodos: 30 sep 2026.</span>
                 </td>
@@ -852,7 +890,7 @@
               </tr>
               <tr>
                 <td>
-                  <a class="op" href="/mesa/duelbits/">Duelbits</a>
+                  <a class="op" href="/casinos/duelbits/">Duelbits</a>
                   <span class="layer">Declarado</span>
                   <span class="row-date">KYC, bono y métodos: 24 oct 2026. El rollover de los términos (25 nov 2026) está en la ficha, no en estas celdas.</span>
                 </td>
@@ -871,11 +909,11 @@
         </p>
         <details class="mesa-notes">
           <summary>Notas por operador (5)</summary>
-          <p class="mesa-aside"><strong><a href="/mesa/shuffle/">Shuffle</a>.</strong> El chip es rakeback 5% HE (Bronze), no un bono de primer depósito con rollover. Level Up del 02 OCT es señal (paquete aprox), no este chip. Las bases de un bono de primer depósito siguen sin publicarse.</p>
-          <p class="mesa-aside"><strong><a href="/mesa/rainbet/">Rainbet</a>.</strong> El RakeBoost del 05 OCT es señal (boost al rakeback; no se suman; la base no está publicada). El Daily Race del 03 OCT sigue siendo señal de lobby. La celda de bono sigue siendo el welcome.</p>
-          <p class="mesa-aside"><strong><a href="/mesa/cloudbet/">Cloudbet</a>.</strong> La fila está declarada. Métodos es la clase, sin lista de monedas. El retiro, paso a paso, está en la ficha: <a href="/mesa/cloudbet/#como-retirar">cómo retirar de Cloudbet</a> (ayuda y términos, 23 nov 2026).</p>
-          <p class="mesa-aside"><strong><a href="/mesa/roobet/">Roobet</a>.</strong> La fila está declarada. Métodos es la clase, sin lista de monedas. El retiro sigue sin dato.</p>
-          <p class="mesa-aside"><strong><a href="/mesa/duelbits/">Duelbits</a>.</strong> No hay método en pesos mexicanos ni argentinos; los retiros son solo en cripto. Detalles y fuentes en la ficha.</p>
+          <p class="mesa-aside"><strong><a href="/casinos/shuffle/">Shuffle</a>.</strong> El chip es rakeback 5% HE (Bronze), no un bono de primer depósito con rollover. Level Up del 02 OCT es señal (paquete aprox), no este chip. Las bases de un bono de primer depósito siguen sin publicarse.</p>
+          <p class="mesa-aside"><strong><a href="/casinos/rainbet/">Rainbet</a>.</strong> El RakeBoost del 05 OCT es señal (boost al rakeback; no se suman; la base no está publicada). El Daily Race del 03 OCT sigue siendo señal de lobby. La celda de bono sigue siendo el welcome.</p>
+          <p class="mesa-aside"><strong><a href="/casinos/cloudbet/">Cloudbet</a>.</strong> La fila está declarada. Métodos es la clase, sin lista de monedas. El retiro, paso a paso, está en la ficha: <a href="/casinos/cloudbet/#como-retirar">cómo retirar de Cloudbet</a> (ayuda y términos, 23 nov 2026).</p>
+          <p class="mesa-aside"><strong><a href="/casinos/roobet/">Roobet</a>.</strong> La fila está declarada. Métodos es la clase, sin lista de monedas. El retiro sigue sin dato.</p>
+          <p class="mesa-aside"><strong><a href="/casinos/duelbits/">Duelbits</a>.</strong> No hay método en pesos mexicanos ni argentinos; los retiros son solo en cripto. Detalles y fuentes en la ficha.</p>
         </details>
       </div>
     </section>
@@ -918,7 +956,7 @@
         <!-- senales:home -->
         <article class="lead" id="senal-lead">
           <div class="lead-body" id="copias-falsas-rainbet-2026-11-01">
-            <p class="kicker"><time datetime="2026-11-01">01 NOV</time> · <a href="/mesa/rainbet/">Rainbet</a> · Copias falsas</p>
+            <p class="kicker"><time datetime="2026-11-01">01 NOV</time> · <a href="/casinos/rainbet/">Rainbet</a> · Copias falsas</p>
             <h3>Dos copias falsas con el nombre "rainbet": revisa el dominio antes de iniciar sesión</h3>
             <p class="resumen">Nota del canal (Telegram n.º 37, 1 nov 2026; fuentes consultadas el 30 oct 2026): dos dominios con el nombre "rainbet" tienen dos fuentes o más cada uno. Uno usa el mismo nombre con una terminación poco común, fuera de la lista oficial; lo señalan urlscan, VirusTotal y PhishDestroy. Otro pega una palabra al nombre, sin guion, con una terminación poco común; confianza media (Scam Detective y urlscan). No publicamos las direcciones ni decimos quién está detrás.</p>
             <p class="resumen">Antes de iniciar sesión, entra solo desde un favorito que guardaste tú, revisa el dominio letra por letra y nunca entres desde un enlace que te mandaron. Un operador puede tener varias direcciones oficiales: míralas en su lista "Official Sites", desde tu favorito.</p>
@@ -930,7 +968,7 @@
           <li id="terminos-stake-paises-excluidos-2026-10-30">
             <time datetime="2026-10-30">30 OCT</time>
             <div>
-              <p class="kicker"><a href="/mesa/stake/">Stake</a> · Términos</p>
+              <p class="kicker"><a href="/casinos/stake/">Stake</a> · Términos</p>
               <h3>Stake: sus términos excluyen a Argentina, Colombia, México y Perú</h3>
               <p class="resumen">Texto de Stake (Terms §14.3, revisado el 30 oct 2026): sus términos listan a Argentina, Colombia, México y Perú, entre otros países, como "Prohibited Jurisdictions". Una licencia offshore no es una licencia local de tu país.</p>
               <p class="fuentes">Fuente · <a href="https://stake.com/policies/terms" target="_blank" rel="noopener">stake.com · Terms §14.3</a> · 30 OCT 2026</p>
@@ -939,7 +977,7 @@
           <li id="kyc-cloudbet-2200-usd-2026-10-22">
             <time datetime="2026-10-22">22 OCT</time>
             <div>
-              <p class="kicker"><a href="/mesa/cloudbet/">Cloudbet</a> · KYC</p>
+              <p class="kicker"><a href="/casinos/cloudbet/">Cloudbet</a> · KYC</p>
               <h3>Cloudbet: verificación de identidad al llegar a 2.200 USD depositados</h3>
               <p class="resumen">Texto de Cloudbet (términos §21.1.5, versión del 30 sep 2026, y ayuda; captura del 22 oct 2026): pide verificar tu identidad cuando tus depósitos acumulados llegan a 2.200 USD o los superan. Hasta completar la verificación, depósitos y retiros pueden quedar restringidos y los fondos, bloqueados. También puede pedir documentos en cualquier momento.</p>
               <p class="resumen">Su ayuda dice que verificar es opcional y que, hasta completar el nivel 2 (documento, prueba de domicilio y rostro), aplica un tope de 2.200 USD en depósitos acumulados de por vida y de 2.200 USD por día en retiros. Con los documentos en revisión, el tope de retiro sigue.</p>
@@ -948,7 +986,7 @@
           </li>
         </ol>
         <!-- /senales:home -->
-        <p class="senales-archivo"><a href="/senales/">Ver la actualidad</a></p>
+        <p class="senales-archivo"><a href="/actualidad/">Ver la actualidad</a></p>
       </div>
     </section>
   </main>
@@ -957,26 +995,28 @@
   <footer class="site-foot">
     <div class="wrap">
       <p class="legal">+18 · no somos un casino</p>
-      <p class="foot-links">
-        <a href="/mesa/">Casinos</a>
-        <a href="/retiros/">Retiros</a>
-        <a href="/seguridad/">Seguridad</a>
-        <a href="/senales/">Actualidad</a>
-        <a href="/calculadoras/">Calculadoras</a>
-        <a href="/como-funciona/">Cómo funciona</a>
-        <a href="/sobre/">Sobre</a>
-        <a href="/guias/">Guías</a>
-        <a href="/guias/slots/">Slots</a>
-        <a href="/guias/gates-of-olympus/">Gates of Olympus</a>
-        <a href="/guias/sweet-bonanza/">Sweet Bonanza</a>
-        <a href="/guias/jokers-jewels/">Joker's Jewels</a>
-        <a href="/faq/">FAQ</a>
-        <a href="/juego-responsable/">Juego responsable</a>
-        <a href="/privacidad/">Privacidad</a>
+      <!-- pr-chrome:footer -->
+    <p class="foot-links">
+        <a href="/casinos/">Casinos</a> ·
+        <a href="/retiros/">Retiros</a> ·
+        <a href="/seguridad/">Seguridad</a> ·
+        <a href="/actualidad/">Actualidad</a> ·
+        <a href="/guias/">Guías</a> ·
+        <a href="/slots/">Slots</a> ·
+        <a href="/slots/gates-of-olympus/">Gates of Olympus</a> ·
+        <a href="/slots/sweet-bonanza/">Sweet Bonanza</a> ·
+        <a href="/slots/jokers-jewels/">Joker's Jewels</a> ·
+        <a href="/calculadoras/">Calculadoras</a> ·
+        <a href="/como-funciona/">Cómo funciona</a> ·
+        <a href="/sobre/">Sobre</a> ·
+        <a href="/faq/">FAQ</a> ·
+        <a href="/juego-responsable/">Juego responsable</a> ·
+        <a href="/privacidad/">Privacidad</a> ·
+        <a href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="footer">Telegram</a> ·
+        <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a> ·
         <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a>
-        <a href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="footer">Telegram</a>
-        <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a>
       </p>
+    <!-- /pr-chrome:footer -->
       <p class="foot-trust">No inventamos retiros, jackpots ni testimonios.</p>
       <p class="foot-meta">planetaruleta.com · Planeta Ruleta © <span data-year></span></p>
     </div>
@@ -987,6 +1027,7 @@
       document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = String(year); });
     })();
   </script>
+<script src="/js/nav.js" defer></script>
 <script src="/js/tone.js" defer></script>
 </body>
 </html>

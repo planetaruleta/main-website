@@ -75,15 +75,53 @@
   <header class="mast pr-mast">
     <div class="pr-top wrap">
       <a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="36" height="26" /><span class="brand-name">Planeta Ruleta</span></a>
-      <nav aria-label="Principal">
-        <a href="/mesa/">Casinos</a>
-        <a href="/retiros/" aria-current="page">Retiros</a>
-        <a href="/seguridad/">Seguridad</a>
-        <a href="/senales/">Actualidad</a>
-        <a href="/guias/">Guías</a>
-        <a href="/guias/slots/">Slots</a>
-        <a href="/calculadoras/">Calculadoras</a>
-      </nav>
+      <!-- pr-chrome:nav -->
+    <button class="pr-menu-btn" type="button" aria-expanded="false" aria-controls="pr-nav-panel">Menú</button>
+    <nav id="pr-nav-panel" class="pr-nav" aria-label="Principal">
+      <ul class="pr-nav-list">
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/casinos/">Casinos</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-casinos" aria-label="Abrir Casinos"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-casinos">
+          <li><a href="/casinos/#comparacion">Tabla comparativa</a></li>
+          <li><a href="/casinos/rainbet/">Rainbet</a></li>
+          <li><a href="/casinos/shuffle/">Shuffle</a></li>
+          <li><a href="/casinos/stake/">Stake</a></li>
+          <li><a href="/casinos/cloudbet/">Cloudbet</a></li>
+          <li><a href="/casinos/roobet/">Roobet</a></li>
+          <li><a href="/casinos/duelbits/">Duelbits</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/guias/" aria-current="page">Guías</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-guias" aria-label="Abrir Guías"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-guias">
+          <li><a href="/guias/#bonos-y-rollover">Bonos y rollover</a></li>
+          <li><a href="/guias/#retiros-y-kyc">Retiros y KYC</a></li>
+          <li><a href="/retiros/" aria-current="page">Retiros</a></li>
+          <li><a href="/guias/#cripto-y-pagos">Cripto y pagos</a></li>
+          <li><a href="/guias/#juegos-y-rtp">RTP y volatilidad</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/actualidad/">Actualidad</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-actualidad" aria-label="Abrir Actualidad"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-actualidad">
+          <li><a href="/actualidad/">Alertas y novedades</a></li>
+          <li><a href="/seguridad/">Seguridad y estafas</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item"><a href="/slots/">Slots</a></li>
+      <li class="pr-nav-item"><a href="/calculadoras/">Calculadoras</a></li>
+      </ul>
+    </nav>
+    <!-- /pr-chrome:nav -->
       <div class="pr-right">
         <button class="tone" type="button" aria-label="Cambiar tono: oscuro o claro"><span class="lbl o" data-t="oscuro">Oscuro</span><span class="sw" aria-hidden="true"></span><span class="lbl o" data-t="claro">Claro</span></button>
         <a class="mast-tg pr-join" href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Súmate al canal</a>
@@ -107,12 +145,12 @@
         <aside class="hub-side">
           <h2>Cómo retirar</h2>
           <ul>
-            <li><a href="/mesa/rainbet/#como-retirar">Rainbet</a></li>
-            <li><a href="/mesa/shuffle/#como-retirar">Shuffle</a></li>
-            <li><a href="/mesa/stake/#como-retirar">Stake</a></li>
-            <li><a href="/mesa/cloudbet/#como-retirar">Cloudbet</a></li>
-            <li><a href="/mesa/roobet/#como-retirar">Roobet</a></li>
-            <li><a href="/mesa/duelbits/#como-retirar">Duelbits</a></li>
+            <li><a href="/casinos/rainbet/#como-retirar">Rainbet</a></li>
+            <li><a href="/casinos/shuffle/#como-retirar">Shuffle</a></li>
+            <li><a href="/casinos/stake/#como-retirar">Stake</a></li>
+            <li><a href="/casinos/cloudbet/#como-retirar">Cloudbet</a></li>
+            <li><a href="/casinos/roobet/#como-retirar">Roobet</a></li>
+            <li><a href="/casinos/duelbits/#como-retirar">Duelbits</a></li>
           </ul>
         </aside>
       </div>
@@ -218,32 +256,32 @@
             </thead>
             <tbody>
               <tr>
-                <th scope="row"><a href="/mesa/rainbet/#plata">Rainbet</a></th>
+                <th scope="row"><a href="/casinos/rainbet/#plata">Rainbet</a></th>
                 <td>Retiro mínimo de 15 USD o su equivalente. El retiro va sin comisión si apostaste el depósito al menos una vez; si tomaste una promoción, tienes que apostar el doble.</td>
                 <td>home y términos §8.2, 14 oct 2026</td>
               </tr>
               <tr>
-                <th scope="row"><a href="/mesa/shuffle/#plata">Shuffle</a></th>
+                <th scope="row"><a href="/casinos/shuffle/#plata">Shuffle</a></th>
                 <td>Antes de retirar hay que apostar 1x el depósito. Puede pedir documento oficial de identidad, y en cualquier caso antes del primer retiro.</td>
                 <td>ayuda de coin-mixing, 28 jul 2026; términos §5.2 y §5.5, 8 oct 2026</td>
               </tr>
               <tr>
-                <th scope="row"><a href="/mesa/stake/#plata">Stake</a></th>
+                <th scope="row"><a href="/casinos/stake/#plata">Stake</a></th>
                 <td>Cada depósito debe apostarse al 100 % antes de retirar o hacer tip.</td>
                 <td>ayuda, 8 oct 2026</td>
               </tr>
               <tr>
-                <th scope="row"><a href="/mesa/cloudbet/#plata">Cloudbet</a></th>
+                <th scope="row"><a href="/casinos/cloudbet/#plata">Cloudbet</a></th>
                 <td>Los términos piden apostar al menos el total de tus depósitos antes de retirar y dicen que Cloudbet puede reducir ese requisito a su criterio.</td>
                 <td>términos §8.8, releídos el 23 nov 2026</td>
               </tr>
               <tr>
-                <th scope="row"><a href="/mesa/roobet/#plata">Roobet</a></th>
+                <th scope="row"><a href="/casinos/roobet/#plata">Roobet</a></th>
                 <td>Pide apostar al menos el 100 % del depósito en cripto antes de retirar o hacer tip.</td>
                 <td>ayuda, 8 y 14 oct 2026</td>
               </tr>
               <tr>
-                <th scope="row"><a href="/mesa/duelbits/#plata">Duelbits</a></th>
+                <th scope="row"><a href="/casinos/duelbits/#plata">Duelbits</a></th>
                 <td>Hay que apostar al menos el 10 % del depósito antes de retirar. Los retiros son solo en cripto.</td>
                 <td>términos §5.3, 25 nov 2026; ayuda, 30 oct 2026</td>
               </tr>
@@ -260,26 +298,32 @@
     </div>
   </main>
   <footer class="site-footer">
-    <a href="/mesa/">Casinos</a> ·
+    <!-- pr-chrome:footer -->
+    <a href="/casinos/">Casinos</a> ·
     <a href="/retiros/">Retiros</a> ·
     <a href="/seguridad/">Seguridad</a> ·
-    <a href="/senales/">Actualidad</a> ·
+    <a href="/actualidad/">Actualidad</a> ·
     <a href="/guias/">Guías</a> ·
-    <a href="/guias/slots/">Slots</a> ·
-    <a href="/guias/gates-of-olympus/">Gates of Olympus</a> ·
-    <a href="/guias/sweet-bonanza/">Sweet Bonanza</a> ·
-    <a href="/guias/jokers-jewels/">Joker's Jewels</a> ·
+    <a href="/slots/">Slots</a> ·
+    <a href="/slots/gates-of-olympus/">Gates of Olympus</a> ·
+    <a href="/slots/sweet-bonanza/">Sweet Bonanza</a> ·
+    <a href="/slots/jokers-jewels/">Joker's Jewels</a> ·
     <a href="/calculadoras/">Calculadoras</a> ·
     <a href="/como-funciona/">Cómo funciona</a> ·
     <a href="/sobre/">Sobre</a> ·
     <a href="/faq/">FAQ</a> ·
     <a href="/juego-responsable/">Juego responsable</a> ·
     <a href="/privacidad/">Privacidad</a> ·
-    <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a><br />
-    +18 · no somos un casino · <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a> · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
+    <a href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="footer">Telegram</a> ·
+    <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a> ·
+    <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a>
+    <!-- /pr-chrome:footer -->
+    <br />
+    +18 · no somos un casino · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
     Planeta Ruleta © <span data-year></span>
   </footer>
-  <script src="/js/tone.js" defer></script>
+  <script src="/js/nav.js" defer></script>
+<script src="/js/tone.js" defer></script>
   <script>
     (() => {
       const year = new Date().getFullYear();

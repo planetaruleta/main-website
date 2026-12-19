@@ -3,11 +3,11 @@
 
 Source: content/senales.json (published copy only).
 Order: fecha descending. Rows that share a fecha keep their order in that file.
-Homepage: the first 3 non-expired rows (HOME_LIMIT). Archive (/senales/): the full list.
+Homepage: the first 3 non-expired rows (HOME_LIMIT). Archive (/actualidad/): the full list.
 
 A row is expired when `expired` is true, or when `ends_at` (UTC) is at or before
 the render clock. Expired rows stay in the archive with an EXPIRADA badge and
-do not count toward the homepage. They are omitted from the /senales/ JSON-LD
+do not count toward the homepage. They are omitted from the /actualidad/ JSON-LD
 ItemList; the remaining positions are numbered from 1. `ends_at` on the feed
 must match the intel object. Set `expired: true` to publish the closed state
 before that timestamp.
@@ -36,7 +36,7 @@ ROOT = Path(__file__).resolve().parents[1]
 FEED_PATH = ROOT / "content" / "senales.json"
 INTEL_PATH = ROOT / "content" / "intel" / "homepage-offshore-wave1-2026-09-25.json"
 HOME_PATH = ROOT / "index.html"
-ARCHIVE_PATH = ROOT / "senales" / "index.html"
+ARCHIVE_PATH = ROOT / "actualidad" / "index.html"
 
 HOME_LIMIT = 3
 FICHA_SLUGS = {
@@ -196,7 +196,7 @@ def kicker_html(kicker: str) -> str:
         return esc(kicker)
     if any(other != name and other in rest for other in FICHA_SLUGS):
         return esc(kicker)
-    return f'<a href="/mesa/{esc_attr(slug)}/">{esc(name)}</a> · {esc(rest)}'
+    return f'<a href="/casinos/{esc_attr(slug)}/">{esc(name)}</a> · {esc(rest)}'
 
 
 HELP_PHRASE = re.compile(
@@ -358,8 +358,8 @@ def render_jsonld(items: list[dict]) -> str:
             },
             {
                 "@type": "CollectionPage",
-                "@id": "https://www.planetaruleta.com/senales/#webpage",
-                "url": "https://www.planetaruleta.com/senales/",
+                "@id": "https://www.planetaruleta.com/actualidad/#webpage",
+                "url": "https://www.planetaruleta.com/actualidad/",
                 "name": "Actualidad de casinos cripto: promos y KYC | Planeta Ruleta",
                 "description": description,
                 "inLanguage": "es",
@@ -372,7 +372,7 @@ def render_jsonld(items: list[dict]) -> str:
                 },
                 "about": {"@id": "https://www.planetaruleta.com/#organization"},
                 "publisher": {"@id": "https://www.planetaruleta.com/#organization"},
-                "breadcrumb": {"@id": "https://www.planetaruleta.com/senales/#breadcrumb"},
+                "breadcrumb": {"@id": "https://www.planetaruleta.com/actualidad/#breadcrumb"},
                 "mainEntity": {
                     "@type": "ItemList",
                     "numberOfItems": len(listed),
@@ -382,7 +382,7 @@ def render_jsonld(items: list[dict]) -> str:
                             "@type": "ListItem",
                             "position": index,
                             "name": item["titulo"],
-                            "url": f"https://www.planetaruleta.com/senales/#{item['id']}",
+                            "url": f"https://www.planetaruleta.com/actualidad/#{item['id']}",
                         }
                         for index, item in enumerate(listed, start=1)
                     ],
@@ -390,7 +390,7 @@ def render_jsonld(items: list[dict]) -> str:
             },
             {
                 "@type": "BreadcrumbList",
-                "@id": "https://www.planetaruleta.com/senales/#breadcrumb",
+                "@id": "https://www.planetaruleta.com/actualidad/#breadcrumb",
                 "itemListElement": [
                     {
                         "@type": "ListItem",
@@ -402,7 +402,7 @@ def render_jsonld(items: list[dict]) -> str:
                         "@type": "ListItem",
                         "position": 2,
                         "name": "Actualidad",
-                        "item": "https://www.planetaruleta.com/senales/",
+                        "item": "https://www.planetaruleta.com/actualidad/",
                     },
                 ],
             },
@@ -459,10 +459,10 @@ def assert_hero_matches_newest(home_html: str, newest: dict) -> None:
 
 def self_test_kicker() -> None:
     single = kicker_html("Rainbet · offshore · Bono · Declarado")
-    if 'href="/mesa/rainbet/"' not in single:
+    if 'href="/casinos/rainbet/"' not in single:
         raise SystemExit("kicker self-test failed: single operator should link")
     multi = kicker_html("Stake · Shuffle · offshore · Bono · Declarado")
-    if "<a " in multi or "/mesa/" in multi:
+    if "<a " in multi or "/casinos/" in multi:
         raise SystemExit("kicker self-test failed: multi-operator kicker linked one ficha")
     if multi != "Stake · Shuffle · offshore · Bono · Declarado":
         raise SystemExit(f"kicker self-test failed: {multi!r}")
@@ -567,7 +567,7 @@ def build() -> tuple[str, str, list[dict], list[dict]]:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Render homepage and /senales/ from content/senales.json")
+    parser = argparse.ArgumentParser(description="Render homepage and /actualidad/ from content/senales.json")
     parser.add_argument("--check", action="store_true", help="fail if rendered HTML is stale")
     args = parser.parse_args()
     home_html, archive_html, home_items, ordered = build()

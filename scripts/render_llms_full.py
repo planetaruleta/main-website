@@ -131,7 +131,7 @@ Según la ayuda de Rainbet, [How to Make a Fiat Withdraw](https://help.rainbet.c
 - Mínimo de retiro con AstroPay: $50; la ayuda no aclara la moneda. Comisión: 0,5% de la operación.
 - Necesitas una cuenta activa de AstroPay y estar en una región donde AstroPay opere.
 
-La [ficha de Rainbet](https://www.planetaruleta.com/mesa/rainbet/) tiene estos mismos datos, con su propia fecha de revisión.
+La [ficha de Rainbet](https://www.planetaruleta.com/casinos/rainbet/) tiene estos mismos datos, con su propia fecha de revisión.
 
 Fuente: lo que dice Rainbet en su ayuda, artículo 15254950 ([How to Make a Fiat Withdraw](https://help.rainbet.com/en/articles/15254950-how-to-make-a-fiat-withdraw)), revisado el 10 de diciembre de 2026.
 
@@ -421,7 +421,7 @@ def render() -> str:
         "−1/37 = −0,0270… → ventaja **2,70 %**, RTP 36/37 = 97,297… ≈ **97,30 %**.",
         "−2/38 = −0,0526… → ventaja **5,26 %**, RTP 36/38 = 94,736… ≈ **94,74 %**.",
         "licencia **OGL/2024/328/0599**",
-        "[/mesa/shuffle/](https://www.planetaruleta.com/mesa/shuffle/).",
+        "[/casinos/shuffle/](https://www.planetaruleta.com/casinos/shuffle/).",
         "[cómo leer una promo](https://www.planetaruleta.com/guias/como-leer-una-promo-casino/).",
         "El porcentaje, cuando la sala lo publica, está en sus términos o en su ayuda; aquí no lo transcribimos ni lo inventamos.",
         "El **RTP** (return to player) es el porcentaje teórico",

@@ -1,0 +1,62 @@
+{
+  "_readme": "Single source of truth for the public header and the unified footer link list. scripts/render_chrome.py writes both into every public page (and 404.html) between HTML comment markers. Do not hand-edit those chrome blocks.",
+  "header": [
+    {
+      "id": "casinos",
+      "label": "Casinos",
+      "href": "/casinos/",
+      "children": [
+        {"label": "Tabla comparativa", "href": "/casinos/#comparacion"},
+        {"label": "Rainbet", "href": "/casinos/rainbet/"},
+        {"label": "Shuffle", "href": "/casinos/shuffle/"},
+        {"label": "Stake", "href": "/casinos/stake/"},
+        {"label": "Cloudbet", "href": "/casinos/cloudbet/"},
+        {"label": "Roobet", "href": "/casinos/roobet/"},
+        {"label": "Duelbits", "href": "/casinos/duelbits/"}
+      ]
+    },
+    {
+      "id": "guias",
+      "label": "Guías",
+      "href": "/guias/",
+      "children": [
+        {"label": "Bonos y rollover", "href": "/guias/#bonos-y-rollover"},
+        {"label": "Retiros y KYC", "href": "/guias/#retiros-y-kyc"},
+        {"label": "Retiros", "href": "/retiros/"},
+        {"label": "Cripto y pagos", "href": "/guias/#cripto-y-pagos"},
+        {"label": "RTP y volatilidad", "href": "/guias/#juegos-y-rtp"}
+      ]
+    },
+    {
+      "id": "actualidad",
+      "label": "Actualidad",
+      "href": "/actualidad/",
+      "children": [
+        {"label": "Alertas y novedades", "href": "/actualidad/"},
+        {"label": "Seguridad y estafas", "href": "/seguridad/"}
+      ]
+    },
+    {"id": "slots", "label": "Slots", "href": "/slots/"},
+    {"id": "calculadoras", "label": "Calculadoras", "href": "/calculadoras/"}
+  ],
+  "footer": [
+    {"label": "Casinos", "href": "/casinos/"},
+    {"label": "Retiros", "href": "/retiros/"},
+    {"label": "Seguridad", "href": "/seguridad/"},
+    {"label": "Actualidad", "href": "/actualidad/"},
+    {"label": "Guías", "href": "/guias/"},
+    {"label": "Slots", "href": "/slots/"},
+    {"label": "Gates of Olympus", "href": "/slots/gates-of-olympus/"},
+    {"label": "Sweet Bonanza", "href": "/slots/sweet-bonanza/"},
+    {"label": "Joker's Jewels", "href": "/slots/jokers-jewels/"},
+    {"label": "Calculadoras", "href": "/calculadoras/"},
+    {"label": "Cómo funciona", "href": "/como-funciona/"},
+    {"label": "Sobre", "href": "/sobre/"},
+    {"label": "FAQ", "href": "/faq/"},
+    {"label": "Juego responsable", "href": "/juego-responsable/"},
+    {"label": "Privacidad", "href": "/privacidad/"},
+    {"label": "Telegram", "href": "https://t.me/planetaruleta", "external": true, "cta": "telegram"},
+    {"label": "Ganarle a la Casa en Spotify", "href": "https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1", "external": true},
+    {"label": "planetaruleta@protonmail.com", "href": "mailto:planetaruleta@protonmail.com"}
+  ]
+}

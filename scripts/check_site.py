@@ -30,7 +30,7 @@ reread it must equal reread.date.
 
 Page types (optional "type" in pages.json, default "page"):
   page  the rule above.
-  feed  a page whose date is written by a generator from its newest item (today /senales/, through
+  feed  a page whose date is written by a generator from its newest item (today /actualidad/, through
         scripts/render_senales.py). It is exempt from the re-read rule: no reread, and its dateModified may
         move with the feed. It is still checked for equality: JSON-LD dateModified, sitemap lastmod and any
         visible review line (marked or hand-written) must all be the same date, not after today and not
@@ -81,7 +81,28 @@ for _i, _m in enumerate(["enero", "febrero", "marzo", "abril", "mayo", "junio", 
 VISIBLE_RE = re.compile(r"^Revisado el (\d{1,2}) (" + "|".join(MONTHS_ES) + r") (\d{4})$")
 HEADER_RE = re.compile(r"(?i)^(revisad[oa]s?|actualizad[oa])\s+(?:el\s+)?(\d{1,2}\s+(?:de\s+)?[a-zñ]+\.?\s+(?:de\s+)?\d{4})")
 PAGE_TYPES = {"page", "feed"}
-FEED_PAGES = {"/senales/"}  # the only page whose date a generator writes (Peter, Q3); a new feed needs a ruling
+FEED_PAGES = {"/actualidad/"}  # the only page whose date a generator writes (Peter, Q3); a new feed needs a ruling
+# PR 1A URL moves. Historical re-read logs and origin/main pages.json still use the old paths.
+PATH_MOVES = {
+    "/mesa/": "/casinos/",
+    "/mesa/rainbet/": "/casinos/rainbet/",
+    "/mesa/shuffle/": "/casinos/shuffle/",
+    "/mesa/stake/": "/casinos/stake/",
+    "/mesa/cloudbet/": "/casinos/cloudbet/",
+    "/mesa/roobet/": "/casinos/roobet/",
+    "/mesa/duelbits/": "/casinos/duelbits/",
+    "/senales/": "/actualidad/",
+    "/guias/slots/": "/slots/",
+    "/guias/gates-of-olympus/": "/slots/gates-of-olympus/",
+    "/guias/sweet-bonanza/": "/slots/sweet-bonanza/",
+    "/guias/jokers-jewels/": "/slots/jokers-jewels/",
+}
+NEW_TO_OLD = {new: old for old, new in PATH_MOVES.items()}
+REDIRECT_STUBS = tuple(PATH_MOVES)
+OLD_PATH_RE = re.compile(
+    r"/mesa(?:/|$)|/senales(?:/|$)|/guias/slots(?:/|$)|/guias/gates-of-olympus(?:/|$)|"
+    r"/guias/sweet-bonanza(?:/|$)|/guias/jokers-jewels(?:/|$)"
+)
 LLMS_KINDS = {"page", "stamps"}
 LLMS_DATE_RE = re.compile(r"(?i)\b\d{1,2}\s+(?:de\s+)?[a-zñ]{3,10}\.?\s+(?:de\s+)?\d{4}\b|\b\d{4}-\d{2}-\d{2}\b|\b\d{1,2}/\d{1,2}/\d{4}\b")
 LLMS_URL_RE = re.compile(r"\(" + re.escape(ORIGIN) + r"(/[^)\s]*)\)")
@@ -530,7 +551,7 @@ def check_dates(page: Page, rec: dict, lastmod: str, today: date, report: Report
     pm = re.search(r"(?im)^\W*page\W*[:：]\s*(\S+)", log_text)
     if not pm:
         report.warn("dates", f"{path}: log has no 'Page: {path}' line")
-    elif pm.group(1).strip("`*") != path:
+    elif pm.group(1).strip("`*") != path and PATH_MOVES.get(pm.group(1).strip("`*")) != path:
         report.fail("dates", f"{path}: log is for page {pm.group(1)!r}, not {path}")
     sm = re.search(r"(?im)^\W*scope\W*[:：]\s*(.+)$", log_text)
     if not sm:
@@ -645,7 +666,7 @@ def check_links(root, pages: dict[str, Page], report: Report, enforce: bool):
     report.note("links", f"{broken} broken links; inlinks (pages linking from body content / from anywhere):")
     for body_n, all_n, path in sorted(rows):
         flag = ""
-        want = 8 if path.startswith("/mesa/") and path != "/mesa/" else 3
+        want = 8 if path.startswith("/casinos/") and path != "/casinos/" else 3
         if body_n < want:
             flag = f"  below target {want}"
             if enforce:
@@ -789,8 +810,62 @@ def check_llms_txt(root: Path, pages_json: dict, report: Report):
     report.note("llms", f"{len(actual)} dated llms.txt lines checked against pages.json")
 
 
+def check_redirects(root: Path, pages_json: dict, entries: dict[str, str], report: Report):
+    sitemap_paths = {urlsplit(loc).path for loc in entries}
+    page_keys = set(pages_json.get("pages", {}))
+    if "/casinos/" not in page_keys:
+        return
+    for old, new in PATH_MOVES.items():
+        stub = root / old.strip("/") / "index.html"
+        if not stub.is_file():
+            report.fail("redirects", f"{old}: missing redirect stub")
+            continue
+        text = stub.read_text(encoding="utf-8")
+        want_canon = f'<link rel="canonical" href="{ORIGIN}{new}" />'
+        want_refresh = f'<meta http-equiv="refresh" content="0; url={ORIGIN}{new}" />'
+        want_js = f'<script>location.replace("{new}" + location.hash);</script>'
+        if want_canon not in text:
+            report.fail("redirects", f"{old}: stub canonical is not {new}")
+        if want_refresh not in text:
+            report.fail("redirects", f"{old}: stub meta refresh is not {new}")
+        if want_js not in text:
+            report.fail("redirects", f"{old}: stub does not preserve the hash")
+        if "pr-chrome:nav" in text or "pr-nav" in text:
+            report.fail("redirects", f"{old}: stub must not carry the site nav")
+        if old in page_keys:
+            report.fail("redirects", f"{old}: stub must stay out of content/pages.json")
+        if old in sitemap_paths:
+            report.fail("redirects", f"{old}: stub must stay out of sitemap.xml")
+        dest = path_to_file(root, new)
+        if dest is None:
+            report.fail("redirects", f"{old}: destination {new} has no file")
+    report.note("redirects", f"{len(PATH_MOVES)} redirect stubs checked")
+
+
+def check_old_paths(root: Path, report: Report):
+    stub_files = {(root / old.strip("/") / "index.html").resolve() for old in REDIRECT_STUBS}
+    skip_roots = {".git", "docs"}
+    hits = 0
+    for f in sorted(root.rglob("*")):
+        if not f.is_file() or f.suffix not in {".html", ".xml", ".txt", ".json", ".js"}:
+            continue
+        rel = f.relative_to(root)
+        if rel.parts[0] in skip_roots or rel.parts[0].startswith("."):
+            continue
+        if rel.parts[:2] == ("content", "reread"):
+            continue
+        if f.resolve() in stub_files:
+            continue
+        text = f.read_text(encoding="utf-8", errors="replace")
+        if OLD_PATH_RE.search(text):
+            hits += 1
+            report.fail("redirects", f"{rel.as_posix()}: still mentions a moved path")
+    if hits == 0:
+        report.note("redirects", "no stray old paths outside the 12 stubs")
+
+
 def check_generators(root: Path, report: Report):
-    for script in ("render_senales.py", "render_novedades.py", "render_llms_full.py"):
+    for script in ("render_senales.py", "render_novedades.py", "render_llms_full.py", "render_chrome.py", "render-mesa-fichas.py"):
         f = root / "scripts" / script
         if not f.is_file():
             continue
@@ -816,7 +891,7 @@ def check_base(root: Path, ref: str, pages_json: dict, layout_only: bool, report
     if layout_only and base != pages_json:
         report.fail("base", "layout-only PR, but content/pages.json differs from " + ref)
     for path, rec in pages_json["pages"].items():
-        b = base["pages"].get(path)
+        b = base["pages"].get(path) or base["pages"].get(NEW_TO_OLD.get(path, ""))
         if b is None:
             continue
         if rec.get("reread") != b.get("reread"):
@@ -836,12 +911,14 @@ def check_base(root: Path, ref: str, pages_json: dict, layout_only: bool, report
                                 "a page cannot leave the re-read rule in a layout or content PR")
     old_llms = {e.get("url"): e for e in base.get("llms_txt") or []}
     for e in pages_json.get("llms_txt") or []:
-        o = old_llms.get(e.get("url"))
+        o = old_llms.get(e.get("url")) or old_llms.get(NEW_TO_OLD.get(e.get("url"), ""))
         moved = (pages_json["pages"].get(e.get("url")) or {}).get("reread") != (base["pages"].get(e.get("url")) or {}).get("reread")
         if o is None and base.get("llms_txt") is not None:
             report.fail("base", f"{e.get('url')}: new llms_txt line frozen after the base")
-        elif o is not None and o != e and not moved:
+        elif o is not None and (o.get("kind"), o.get("dates")) != (e.get("kind"), e.get("dates")) and not moved:
             report.fail("base", f"{e.get('url')}: llms_txt dates changed {o.get('dates')} -> {e.get('dates')} with no new reread")
+        elif o is not None and o.get("url") != e.get("url") and PATH_MOVES.get(o.get("url")) != e.get("url"):
+            report.fail("base", f"{e.get('url')}: llms_txt url changed from {o.get('url')} with no recorded move")
 
 
 # ---------------------------------------------------------------- main
@@ -874,6 +951,8 @@ def run(root: Path, args) -> Report:
     report.note("faq", f"{faq_total} FAQ questions checked against visible text")
     check_llms_txt(root, pages_json, report)
     check_links(root, pages, report, args.enforce_inlinks)
+    check_redirects(root, pages_json, entries, report)
+    check_old_paths(root, report)
     count_guillemets(root, report, args.no_guillemets)
     if not args.no_generators:
         check_generators(root, report)
