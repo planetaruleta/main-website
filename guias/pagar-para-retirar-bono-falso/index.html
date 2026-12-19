@@ -542,15 +542,53 @@
   <header class="mast pr-mast">
   <div class="pr-top wrap">
     <a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="36" height="26" /><span class="brand-name">Planeta Ruleta</span></a>
-    <nav aria-label="Principal">
-        <a href="/mesa/">Casinos</a>
-        <a href="/retiros/">Retiros</a>
-        <a href="/seguridad/">Seguridad</a>
-        <a href="/senales/">Actualidad</a>
-        <a href="/guias/" aria-current="page">Guías</a>
-        <a href="/guias/slots/">Slots</a>
-        <a href="/calculadoras/">Calculadoras</a>
-      </nav>
+    <!-- pr-chrome:nav -->
+    <button class="pr-menu-btn" type="button" aria-expanded="false" aria-controls="pr-nav-panel">Menú</button>
+    <nav id="pr-nav-panel" class="pr-nav" aria-label="Principal">
+      <ul class="pr-nav-list">
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/casinos/">Casinos</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-casinos" aria-label="Abrir Casinos"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-casinos">
+          <li><a href="/casinos/#comparacion">Tabla comparativa</a></li>
+          <li><a href="/casinos/rainbet/">Rainbet</a></li>
+          <li><a href="/casinos/shuffle/">Shuffle</a></li>
+          <li><a href="/casinos/stake/">Stake</a></li>
+          <li><a href="/casinos/cloudbet/">Cloudbet</a></li>
+          <li><a href="/casinos/roobet/">Roobet</a></li>
+          <li><a href="/casinos/duelbits/">Duelbits</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/guias/" aria-current="page">Guías</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-guias" aria-label="Abrir Guías"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-guias">
+          <li><a href="/guias/#bonos-y-rollover">Bonos y rollover</a></li>
+          <li><a href="/guias/#retiros-y-kyc">Retiros y KYC</a></li>
+          <li><a href="/retiros/">Retiros</a></li>
+          <li><a href="/guias/#cripto-y-pagos">Cripto y pagos</a></li>
+          <li><a href="/guias/#juegos-y-rtp">RTP y volatilidad</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/actualidad/">Actualidad</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-actualidad" aria-label="Abrir Actualidad"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-actualidad">
+          <li><a href="/actualidad/">Alertas y novedades</a></li>
+          <li><a href="/seguridad/">Seguridad y estafas</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item"><a href="/slots/">Slots</a></li>
+      <li class="pr-nav-item"><a href="/calculadoras/">Calculadoras</a></li>
+      </ul>
+    </nav>
+    <!-- /pr-chrome:nav -->
     <div class="pr-right">
       <button class="tone" type="button" aria-label="Cambiar tono: oscuro o claro"><span class="lbl o" data-t="oscuro">Oscuro</span><span class="sw" aria-hidden="true"></span><span class="lbl o" data-t="claro">Claro</span></button>
       <a class="mast-tg pr-join" href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Súmate al canal</a>
@@ -601,14 +639,14 @@
     <h3>3.1 Apostar tu propio depósito (rollover del depósito)</h3>
     <p>Algunas salas ligan el retiro a apostar antes el depósito. Por ejemplo (términos y ayuda revisados el 30 oct 2026):</p>
     <ul>
-      <li><strong><a href="/mesa/rainbet/">Rainbet</a></strong> (términos §8.2): no cobra comisión de retiro si apostaste el depósito al menos una vez (el doble de lo habitual, si tomaste una promoción). Esa cláusula no da el monto de la comisión; según §7.2, los cargos están en su web.</li>
-      <li><strong><a href="/mesa/cloudbet/">Cloudbet</a></strong> (términos §8.8): pide apostar al menos el total de tus depósitos antes de retirar, y dice que puede reducir ese requisito a su criterio. Su ayuda (actualizada el 7 oct 2026) habla del 100 % de los depósitos para cuentas sin verificar y del 25 % para las verificadas, sin aclarar qué nivel cuenta como verificado.</li>
+      <li><strong><a href="/casinos/rainbet/">Rainbet</a></strong> (términos §8.2): no cobra comisión de retiro si apostaste el depósito al menos una vez (el doble de lo habitual, si tomaste una promoción). Esa cláusula no da el monto de la comisión; según §7.2, los cargos están en su web.</li>
+      <li><strong><a href="/casinos/cloudbet/">Cloudbet</a></strong> (términos §8.8): pide apostar al menos el total de tus depósitos antes de retirar, y dice que puede reducir ese requisito a su criterio. Su ayuda (actualizada el 7 oct 2026) habla del 100 % de los depósitos para cuentas sin verificar y del 25 % para las verificadas, sin aclarar qué nivel cuenta como verificado.</li>
     </ul>
     <p>Las demás salas de la mesa están en <a href="/guias/antes-de-retirar-rollover-kyc/">Antes de retirar: rollover del depósito y KYC</a>. En todos esos casos se apuesta saldo que ya está en tu cuenta. Ojo: un bono sin depósito puede pedir un depósito mínimo antes de retirar lo ganado, si la oferta lo dice (Cloudbet, términos §8.7). Esa condición está escrita en la oferta y en los términos, y se cumple dentro de tu cuenta. Ninguna de las páginas que revisamos pide un pago por mensaje, por fuera de tu cuenta, para liberar un premio.</p>
     <h3>3.2 Verificar tu identidad (KYC)</h3>
     <p>Una sala real puede pedirte documentos antes de un retiro. En la ayuda de Cloudbet, por ejemplo, los niveles piden un teléfono y, después, documento con foto, prueba de domicilio y verificación de rostro (ayuda de niveles fechada el 7 sep 2026). <strong>En lo que revisamos, lo que se pide son documentos y comprobaciones, no un pago por mensaje.</strong> Si te piden por mensaje un pago para verificar, eso no es un KYC.</p>
     <h3>3.3 Comisiones escritas</h3>
-    <p>Las comisiones existen y están en los términos. Cloudbet, por ejemplo, se reserva el derecho de cobrar hasta un 5 % sobre depósitos y retiros para cubrir costos (términos §7.1.10). Una comisión así se aplica al movimiento. En lo que revisamos, no aparece como un depósito previo que debas hacer por fuera. <a href="/mesa/shuffle/">Shuffle</a>, por ejemplo, escribe que si cobra una comisión de retiro te la muestra antes de que confirmes (términos §10.7). Y sobre impuestos, Cloudbet dice que pagar los que correspondan a tus ganancias según la ley aplicable es responsabilidad tuya (términos §7.5.6); no lo plantea como un cobro de la sala para liberar un retiro.</p>
+    <p>Las comisiones existen y están en los términos. Cloudbet, por ejemplo, se reserva el derecho de cobrar hasta un 5 % sobre depósitos y retiros para cubrir costos (términos §7.1.10). Una comisión así se aplica al movimiento. En lo que revisamos, no aparece como un depósito previo que debas hacer por fuera. <a href="/casinos/shuffle/">Shuffle</a>, por ejemplo, escribe que si cobra una comisión de retiro te la muestra antes de que confirmes (términos §10.7). Y sobre impuestos, Cloudbet dice que pagar los que correspondan a tus ganancias según la ley aplicable es responsabilidad tuya (términos §7.5.6); no lo plantea como un cobro de la sala para liberar un retiro.</p>
     <p>Además, Cloudbet escribe en sus términos (§7.5.5) que solo acepta retiros pedidos desde las páginas de tu cuenta, y que sus empleados y agentes no están autorizados a mover cripto de ninguna otra forma. Si alguien que dice ser soporte te pide un pago por chat para mover tu retiro, eso no figura en ninguna de las páginas que revisamos (nuestra lectura).</p>
     <h2>4. Sitios clon: los patrones de la dirección</h2>
     <p>Un sitio copiado se ve igual que el original. La diferencia está en la dirección. Estos son patrones que vimos en direcciones que usan el nombre de una sala sin estar en su lista oficial:</p>
@@ -623,7 +661,7 @@
     <ul>
       <li>El <strong>FBI</strong> (IC3) advierte que las URL mal escritas, con una pequeña diferencia respecto del sitio real, pueden ser falsas.</li>
       <li>La <strong>CFTC</strong> dice que un link en un email puede llevarte a un sitio "look-alike" o falsificado, armado para quedarse con tu dinero o tus datos. Si recibes un aviso sobre tu cuenta, busca tú el sitio de tu proveedor y contacta a su soporte.</li>
-      <li><strong><a href="/mesa/stake/">Stake</a></strong>, en su propia ayuda (fechada el 24 sep 2026), avisa que hay estafadores que crean copias falsas de su sitio para robar datos de acceso, y pide revisar la dirección antes de iniciar sesión.</li>
+      <li><strong><a href="/casinos/stake/">Stake</a></strong>, en su propia ayuda (fechada el 24 sep 2026), avisa que hay estafadores que crean copias falsas de su sitio para robar datos de acceso, y pide revisar la dirección antes de iniciar sesión.</li>
     </ul>
     <p><strong>Ojo con las direcciones oficiales alternativas.</strong> Una sala puede tener más de una dirección oficial. Por eso, otra terminación o una palabra pegada al nombre no prueban por sí solas que un sitio sea falso: compara la dirección con la lista que publica la propia sala. Por ejemplo, Rainbet enlaza una lista de "Official Sites" desde el pie de su web (revisada el 30 oct 2026). Abre esa lista desde tu favorito, nunca desde un link que te mandaron. Un ejemplo con una sala de la mesa: <a href="/guias/rainbet-que-se-puede-verificar/">Rainbet: sitios oficiales y copias</a>.</p>
     <h2>5. Cómo revisarlo antes de iniciar sesión o pagar</h2>
@@ -670,19 +708,28 @@
   </main>
 
   <footer class="site-footer">
-    <a href="/mesa/">Casinos</a> ·
+    <!-- pr-chrome:footer -->
+    <a href="/casinos/">Casinos</a> ·
+    <a href="/retiros/">Retiros</a> ·
+    <a href="/seguridad/">Seguridad</a> ·
+    <a href="/actualidad/">Actualidad</a> ·
+    <a href="/guias/">Guías</a> ·
+    <a href="/slots/">Slots</a> ·
+    <a href="/slots/gates-of-olympus/">Gates of Olympus</a> ·
+    <a href="/slots/sweet-bonanza/">Sweet Bonanza</a> ·
+    <a href="/slots/jokers-jewels/">Joker's Jewels</a> ·
+    <a href="/calculadoras/">Calculadoras</a> ·
     <a href="/como-funciona/">Cómo funciona</a> ·
     <a href="/sobre/">Sobre</a> ·
-    <a href="/guias/">Guías</a> ·
-    <a href="/guias/slots/">Slots</a> ·
-    <a href="/guias/gates-of-olympus/">Gates of Olympus</a> ·
-    <a href="/guias/sweet-bonanza/">Sweet Bonanza</a> ·
-    <a href="/guias/jokers-jewels/">Joker's Jewels</a> ·
     <a href="/faq/">FAQ</a> ·
     <a href="/juego-responsable/">Juego responsable</a> ·
     <a href="/privacidad/">Privacidad</a> ·
-    <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a><br />
-    +18 · no somos un casino · <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a> · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
+    <a href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="footer">Telegram</a> ·
+    <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a> ·
+    <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a>
+    <!-- /pr-chrome:footer -->
+    <br />
+    +18 · no somos un casino · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
     Planeta Ruleta © <span data-year></span>
   </footer>
   <script>
@@ -691,6 +738,7 @@
       document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = String(year); });
     })();
   </script>
+<script src="/js/nav.js" defer></script>
 <script src="/js/tone.js" defer></script>
 </body>
 </html>

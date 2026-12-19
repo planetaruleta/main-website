@@ -574,15 +574,53 @@
   <header class="mast pr-mast">
   <div class="pr-top wrap">
     <a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="36" height="26" /><span class="brand-name">Planeta Ruleta</span></a>
-    <nav aria-label="Principal">
-        <a href="/mesa/">Casinos</a>
-        <a href="/retiros/">Retiros</a>
-        <a href="/seguridad/">Seguridad</a>
-        <a href="/senales/">Actualidad</a>
-        <a href="/guias/" aria-current="page">Guías</a>
-        <a href="/guias/slots/">Slots</a>
-        <a href="/calculadoras/">Calculadoras</a>
-      </nav>
+    <!-- pr-chrome:nav -->
+    <button class="pr-menu-btn" type="button" aria-expanded="false" aria-controls="pr-nav-panel">Menú</button>
+    <nav id="pr-nav-panel" class="pr-nav" aria-label="Principal">
+      <ul class="pr-nav-list">
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/casinos/">Casinos</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-casinos" aria-label="Abrir Casinos"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-casinos">
+          <li><a href="/casinos/#comparacion">Tabla comparativa</a></li>
+          <li><a href="/casinos/rainbet/">Rainbet</a></li>
+          <li><a href="/casinos/shuffle/">Shuffle</a></li>
+          <li><a href="/casinos/stake/">Stake</a></li>
+          <li><a href="/casinos/cloudbet/">Cloudbet</a></li>
+          <li><a href="/casinos/roobet/">Roobet</a></li>
+          <li><a href="/casinos/duelbits/">Duelbits</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/guias/" aria-current="page">Guías</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-guias" aria-label="Abrir Guías"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-guias">
+          <li><a href="/guias/#bonos-y-rollover">Bonos y rollover</a></li>
+          <li><a href="/guias/#retiros-y-kyc">Retiros y KYC</a></li>
+          <li><a href="/retiros/">Retiros</a></li>
+          <li><a href="/guias/#cripto-y-pagos">Cripto y pagos</a></li>
+          <li><a href="/guias/#juegos-y-rtp">RTP y volatilidad</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/actualidad/">Actualidad</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-actualidad" aria-label="Abrir Actualidad"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-actualidad">
+          <li><a href="/actualidad/">Alertas y novedades</a></li>
+          <li><a href="/seguridad/">Seguridad y estafas</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item"><a href="/slots/">Slots</a></li>
+      <li class="pr-nav-item"><a href="/calculadoras/">Calculadoras</a></li>
+      </ul>
+    </nav>
+    <!-- /pr-chrome:nav -->
     <div class="pr-right">
       <button class="tone" type="button" aria-label="Cambiar tono: oscuro o claro"><span class="lbl o" data-t="oscuro">Oscuro</span><span class="sw" aria-hidden="true"></span><span class="lbl o" data-t="claro">Claro</span></button>
       <a class="mast-tg pr-join" href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Súmate al canal</a>
@@ -618,7 +656,7 @@
       <li><strong>Chile:</strong> Chile no aparece en la lista del §14.3 de Stake.com. El 1 sep 2026, Subtel ordenó bloquear 42 sitios de apuestas, entre ellos stake.com (más en la sección 4).</li>
     </ul>
     <p>Son sitios distintos, con sus propios términos. Lo que dice la ayuda de uno no vale para otro. Si estás en uno de los países de esa lista, esta guía no te explica cómo usar Stake.com: la respuesta es no usarlo. Esta guía no explica cómo entrar a un sitio que no está disponible donde estás ni cómo evitar un bloqueo.</p>
-    <p class="more">Cada sitio, con su operador y su regulador: <a href="/guias/stake-por-pais/">Stake por país</a>. La ficha es <a href="/mesa/stake/">Stake</a>. El mapa de las guías de retiro está en <a href="/retiros/">retiros</a>. Un retiro en efectivo local no es un envío de USDT ni una compra con tarjeta: <a href="/guias/deposito-cripto-o-tarjeta/">depósito cripto o compra con tarjeta</a>.</p>
+    <p class="more">Cada sitio, con su operador y su regulador: <a href="/guias/stake-por-pais/">Stake por país</a>. La ficha es <a href="/casinos/stake/">Stake</a>. El mapa de las guías de retiro está en <a href="/retiros/">retiros</a>. Un retiro en efectivo local no es un envío de USDT ni una compra con tarjeta: <a href="/guias/deposito-cripto-o-tarjeta/">depósito cripto o compra con tarjeta</a>.</p>
     <h2>2. Colombia (stake.com.co): Efecty, Nequi, Bre-B</h2>
     <p>Recordatorio: los términos de Stake.com (§14.3, revisado 30 oct 2026) listan a Colombia, entre otros países, como "Prohibited Jurisdictions". Lo que sigue es la ayuda de stake.com.co, el sitio que figura en la lista de Coljuegos.</p>
     <p><strong>Requisitos (ayuda "¿Qué requisitos hay para poder retirar?", 7 sep 2026):</strong></p>
@@ -752,7 +790,7 @@
       <li>Entra solo desde un favorito que guardaste tú, nunca desde un link que te mandaron: hay sitios que copian marcas conocidas.</li>
     </ul>
     <h2>10. Otras salas de la mesa</h2>
-    <p>Rainbet, Shuffle, Roobet, Cloudbet y Duelbits publican sus propios métodos y reglas en moneda local o en cripto; lo que dice cada una, con fecha, está en su ficha: <a href="/mesa/rainbet/">Rainbet</a>, <a href="/mesa/shuffle/">Shuffle</a>, <a href="/mesa/stake/">Stake</a>, <a href="/mesa/cloudbet/">Cloudbet</a>, <a href="/mesa/roobet/">Roobet</a> y <a href="/mesa/duelbits/">Duelbits</a>. Pagar en moneda local no es una licencia local: offshore no es un casino regulado en tu país.</p>
+    <p>Rainbet, Shuffle, Roobet, Cloudbet y Duelbits publican sus propios métodos y reglas en moneda local o en cripto; lo que dice cada una, con fecha, está en su ficha: <a href="/casinos/rainbet/">Rainbet</a>, <a href="/casinos/shuffle/">Shuffle</a>, <a href="/casinos/stake/">Stake</a>, <a href="/casinos/cloudbet/">Cloudbet</a>, <a href="/casinos/roobet/">Roobet</a> y <a href="/casinos/duelbits/">Duelbits</a>. Pagar en moneda local no es una licencia local: offshore no es un casino regulado en tu país.</p>
     <h2>11. Si el juego dejó de ser juego</h2>
     <p>Si estás esperando un retiro para recuperar lo perdido, o depositas otra vez mientras esperas, detente. Stake Perú dice que respeta la autoexclusión hecha en su sitio o en el registro nacional de MINCETUR. Si se te va de las manos, <a href="/juego-responsable/">busca ayuda de juego responsable</a> donde estás. +18.</p>
     <h2 id="preguntas">12. Preguntas frecuentes</h2>
@@ -785,19 +823,28 @@
   </main>
 
   <footer class="site-footer">
-    <a href="/mesa/">Casinos</a> ·
+    <!-- pr-chrome:footer -->
+    <a href="/casinos/">Casinos</a> ·
+    <a href="/retiros/">Retiros</a> ·
+    <a href="/seguridad/">Seguridad</a> ·
+    <a href="/actualidad/">Actualidad</a> ·
+    <a href="/guias/">Guías</a> ·
+    <a href="/slots/">Slots</a> ·
+    <a href="/slots/gates-of-olympus/">Gates of Olympus</a> ·
+    <a href="/slots/sweet-bonanza/">Sweet Bonanza</a> ·
+    <a href="/slots/jokers-jewels/">Joker's Jewels</a> ·
+    <a href="/calculadoras/">Calculadoras</a> ·
     <a href="/como-funciona/">Cómo funciona</a> ·
     <a href="/sobre/">Sobre</a> ·
-    <a href="/guias/">Guías</a> ·
-    <a href="/guias/slots/">Slots</a> ·
-    <a href="/guias/gates-of-olympus/">Gates of Olympus</a> ·
-    <a href="/guias/sweet-bonanza/">Sweet Bonanza</a> ·
-    <a href="/guias/jokers-jewels/">Joker's Jewels</a> ·
     <a href="/faq/">FAQ</a> ·
     <a href="/juego-responsable/">Juego responsable</a> ·
     <a href="/privacidad/">Privacidad</a> ·
-    <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a><br />
-    +18 · no somos un casino · <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a> · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
+    <a href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="footer">Telegram</a> ·
+    <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a> ·
+    <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a>
+    <!-- /pr-chrome:footer -->
+    <br />
+    +18 · no somos un casino · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
     Planeta Ruleta © <span data-year></span>
   </footer>
   <script>
@@ -806,6 +853,7 @@
       document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = String(year); });
     })();
   </script>
+<script src="/js/nav.js" defer></script>
 <script src="/js/tone.js" defer></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 {
-  "_readme": "One record per page. legacy_* are the machine dates the site had on 2 Dec 2026 (main 28d35aa); they are a copy, not a re-read, and never move. legacy_visible_header is the date of the hand-written review line at the top of the page (null when none); it is frozen too. reread is null until a logged whole-page re-read sets it: {date, log, log_sha256}. See the docstring of scripts/check_site.py and rulebook R-BD(2). type is \"page\" (default) or \"feed\". A feed page (/senales/) is written by a generator from its newest item, is exempt from the re-read rule, and is still checked for one equal date across the visible line, JSON-LD dateModified and lastmod. llms_txt freezes the two hand-dated lines of llms.txt (kind page: the page review date; kind stamps: per-claim capture stamps); a line moves only with its page's logged re-read.",
+  "_readme": "One record per page. legacy_* are the machine dates the site had on 2 Dec 2026 (main 28d35aa); they are a copy, not a re-read, and never move. legacy_visible_header is the date of the hand-written review line at the top of the page (null when none); it is frozen too. reread is null until a logged whole-page re-read sets it: {date, log, log_sha256}. See the docstring of scripts/check_site.py and rulebook R-BD(2). type is \"page\" (default) or \"feed\". A feed page (/actualidad/) is written by a generator from its newest item, is exempt from the re-read rule, and is still checked for one equal date across the visible line, JSON-LD dateModified and lastmod. llms_txt freezes the two hand-dated lines of llms.txt (kind page: the page review date; kind stamps: per-claim capture stamps); a line moves only with its page's logged re-read.",
   "schema": 1,
   "origin": "https://www.planetaruleta.com",
   "pages": {
@@ -22,7 +22,11 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-10", "log": "calculadoras-2026-12-10.md", "log_sha256": "00a84dd1a3f55d081195820af6961ef24fdb3a9ad68e43e4215ec8a571cbf208"},
+      "reread": {
+        "date": "2026-12-10",
+        "log": "calculadoras-2026-12-10.md",
+        "log_sha256": "00a84dd1a3f55d081195820af6961ef24fdb3a9ad68e43e4215ec8a571cbf208"
+      },
       "jsonld_types": [
         "BreadcrumbList",
         "CollectionPage",
@@ -193,7 +197,11 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-16", "log": "content/reread/guias-cuanto-tarda-un-retiro-cripto-2026-12-16.md", "log_sha256": "d10a0e94ac8596e726003d6cd7b31e107886108da68935d2597d289c01727637"},
+      "reread": {
+        "date": "2026-12-16",
+        "log": "content/reread/guias-cuanto-tarda-un-retiro-cripto-2026-12-16.md",
+        "log_sha256": "d10a0e94ac8596e726003d6cd7b31e107886108da68935d2597d289c01727637"
+      },
       "jsonld_types": [
         "Answer",
         "Article",
@@ -212,7 +220,11 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-16", "log": "content/reread/guias-retiro-en-revision-y-rechazo-2026-12-16.md", "log_sha256": "ebc74195dc195559f9c83ed792aeebbac12f1e65a4d143472c27cf34db41c409"},
+      "reread": {
+        "date": "2026-12-16",
+        "log": "content/reread/guias-retiro-en-revision-y-rechazo-2026-12-16.md",
+        "log_sha256": "ebc74195dc195559f9c83ed792aeebbac12f1e65a4d143472c27cf34db41c409"
+      },
       "jsonld_types": [
         "Answer",
         "Article",
@@ -231,7 +243,11 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-16", "log": "content/reread/guias-txid-y-red-equivocada-2026-12-16.md", "log_sha256": "55aacb3aca15cc11eb4fb2682ba10208f3eeb89a50727b3352d112d62f731a3b"},
+      "reread": {
+        "date": "2026-12-16",
+        "log": "content/reread/guias-txid-y-red-equivocada-2026-12-16.md",
+        "log_sha256": "55aacb3aca15cc11eb4fb2682ba10208f3eeb89a50727b3352d112d62f731a3b"
+      },
       "jsonld_types": [
         "Answer",
         "Article",
@@ -250,7 +266,11 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-16", "log": "content/reread/guias-minimo-de-retiro-cripto-2026-12-16.md", "log_sha256": "70065f7bfd85e748ce3b3f7849bc692d28684c5c6709dcc24d01f0ee72b4689e"},
+      "reread": {
+        "date": "2026-12-16",
+        "log": "content/reread/guias-minimo-de-retiro-cripto-2026-12-16.md",
+        "log_sha256": "70065f7bfd85e748ce3b3f7849bc692d28684c5c6709dcc24d01f0ee72b4689e"
+      },
       "jsonld_types": [
         "Answer",
         "Article",
@@ -264,12 +284,16 @@
         "WebSite"
       ]
     },
-    "/guias/gates-of-olympus/": {
-      "file": "guias/gates-of-olympus/index.html",
+    "/slots/gates-of-olympus/": {
+      "file": "slots/gates-of-olympus/index.html",
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-16", "log": "content/reread/guias-gates-of-olympus-2026-12-16.md", "log_sha256": "0cb4c732586e7a8c93cb7620bb9df28a27eee562713df50bc562b230e4b0feea"},
+      "reread": {
+        "date": "2026-12-16",
+        "log": "content/reread/guias-gates-of-olympus-2026-12-16.md",
+        "log_sha256": "0cb4c732586e7a8c93cb7620bb9df28a27eee562713df50bc562b230e4b0feea"
+      },
       "jsonld_types": [
         "Answer",
         "Article",
@@ -283,12 +307,16 @@
         "WebSite"
       ]
     },
-    "/guias/jokers-jewels/": {
-      "file": "guias/jokers-jewels/index.html",
+    "/slots/jokers-jewels/": {
+      "file": "slots/jokers-jewels/index.html",
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-16", "log": "content/reread/guias-jokers-jewels-2026-12-16.md", "log_sha256": "92f5d420570065f4e58a05bdef5182ec437549d4344dffda1e7ec2c26c70f483"},
+      "reread": {
+        "date": "2026-12-16",
+        "log": "content/reread/guias-jokers-jewels-2026-12-16.md",
+        "log_sha256": "92f5d420570065f4e58a05bdef5182ec437549d4344dffda1e7ec2c26c70f483"
+      },
       "jsonld_types": [
         "Answer",
         "Article",
@@ -326,7 +354,11 @@
       "legacy_date_modified": "2026-10-01",
       "legacy_lastmod": "2026-10-01",
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-17", "log": "content/reread/guias-max-bet-contribucion-bono-2026-12-17.md", "log_sha256": "b8e612070c79519826854239542e1a7920054eb66bda538a00ffb4e6a7c7c5e4"},
+      "reread": {
+        "date": "2026-12-17",
+        "log": "content/reread/guias-max-bet-contribucion-bono-2026-12-17.md",
+        "log_sha256": "b8e612070c79519826854239542e1a7920054eb66bda538a00ffb4e6a7c7c5e4"
+      },
       "jsonld_types": [
         "Answer",
         "Article",
@@ -403,7 +435,11 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-10", "log": "guias-rainbet-por-pais-2026-12-10-95200377.md", "log_sha256": "c8031b397131e49ed4df4ed3c754ab2e31b75fe7cf50353cf6665aba5452397b"},
+      "reread": {
+        "date": "2026-12-10",
+        "log": "guias-rainbet-por-pais-2026-12-10-95200377.md",
+        "log_sha256": "c8031b397131e49ed4df4ed3c754ab2e31b75fe7cf50353cf6665aba5452397b"
+      },
       "jsonld_types": [
         "BreadcrumbList",
         "ListItem",
@@ -521,12 +557,16 @@
         "WebSite"
       ]
     },
-    "/guias/slots/": {
-      "file": "guias/slots/index.html",
+    "/slots/": {
+      "file": "slots/index.html",
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-16", "log": "content/reread/guias-slots-2026-12-16.md", "log_sha256": "94e721b3d0eff0600c926b4d9c3ca12ee12a7cba025b450ac525ff9bd95a9e03"},
+      "reread": {
+        "date": "2026-12-16",
+        "log": "content/reread/guias-slots-2026-12-16.md",
+        "log_sha256": "94e721b3d0eff0600c926b4d9c3ca12ee12a7cba025b450ac525ff9bd95a9e03"
+      },
       "jsonld_types": [
         "BreadcrumbList",
         "CollectionPage",
@@ -556,12 +596,16 @@
         "WebSite"
       ]
     },
-    "/guias/sweet-bonanza/": {
-      "file": "guias/sweet-bonanza/index.html",
+    "/slots/sweet-bonanza/": {
+      "file": "slots/sweet-bonanza/index.html",
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-16", "log": "content/reread/guias-sweet-bonanza-2026-12-16.md", "log_sha256": "069a6603efa11c3873e625277f42a8eedf4a7c462dc4317fcb78b217030a9b1a"},
+      "reread": {
+        "date": "2026-12-16",
+        "log": "content/reread/guias-sweet-bonanza-2026-12-16.md",
+        "log_sha256": "069a6603efa11c3873e625277f42a8eedf4a7c462dc4317fcb78b217030a9b1a"
+      },
       "jsonld_types": [
         "Answer",
         "Article",
@@ -606,8 +650,8 @@
         "WebSite"
       ]
     },
-    "/mesa/": {
-      "file": "mesa/index.html",
+    "/casinos/": {
+      "file": "casinos/index.html",
       "legacy_date_modified": "2026-11-04",
       "legacy_lastmod": "2026-11-04",
       "legacy_visible_header": null,
@@ -625,8 +669,8 @@
         "WebSite"
       ]
     },
-    "/mesa/cloudbet/": {
-      "file": "mesa/cloudbet/index.html",
+    "/casinos/cloudbet/": {
+      "file": "casinos/cloudbet/index.html",
       "legacy_date_modified": "2026-11-23",
       "legacy_lastmod": "2026-11-23",
       "legacy_visible_header": null,
@@ -644,8 +688,8 @@
         "WebSite"
       ]
     },
-    "/mesa/duelbits/": {
-      "file": "mesa/duelbits/index.html",
+    "/casinos/duelbits/": {
+      "file": "casinos/duelbits/index.html",
       "legacy_date_modified": "2026-11-04",
       "legacy_lastmod": "2026-11-04",
       "legacy_visible_header": null,
@@ -663,8 +707,8 @@
         "WebSite"
       ]
     },
-    "/mesa/rainbet/": {
-      "file": "mesa/rainbet/index.html",
+    "/casinos/rainbet/": {
+      "file": "casinos/rainbet/index.html",
       "legacy_date_modified": "2026-11-04",
       "legacy_lastmod": "2026-11-04",
       "legacy_visible_header": null,
@@ -682,8 +726,8 @@
         "WebSite"
       ]
     },
-    "/mesa/roobet/": {
-      "file": "mesa/roobet/index.html",
+    "/casinos/roobet/": {
+      "file": "casinos/roobet/index.html",
       "legacy_date_modified": "2026-11-04",
       "legacy_lastmod": "2026-11-04",
       "legacy_visible_header": null,
@@ -701,8 +745,8 @@
         "WebSite"
       ]
     },
-    "/mesa/shuffle/": {
-      "file": "mesa/shuffle/index.html",
+    "/casinos/shuffle/": {
+      "file": "casinos/shuffle/index.html",
       "legacy_date_modified": "2026-11-04",
       "legacy_lastmod": "2026-11-04",
       "legacy_visible_header": null,
@@ -720,8 +764,8 @@
         "WebSite"
       ]
     },
-    "/mesa/stake/": {
-      "file": "mesa/stake/index.html",
+    "/casinos/stake/": {
+      "file": "casinos/stake/index.html",
       "legacy_date_modified": "2026-11-04",
       "legacy_lastmod": "2026-11-04",
       "legacy_visible_header": null,
@@ -760,7 +804,11 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-16", "log": "content/reread/retiros-2026-12-16.md", "log_sha256": "6a3a93bc08f09f4dd009a57258a1f7c500c8914273df3408b36983d424b138f5"},
+      "reread": {
+        "date": "2026-12-16",
+        "log": "content/reread/retiros-2026-12-16.md",
+        "log_sha256": "6a3a93bc08f09f4dd009a57258a1f7c500c8914273df3408b36983d424b138f5"
+      },
       "jsonld_types": [
         "BreadcrumbList",
         "CollectionPage",
@@ -773,7 +821,11 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-10", "log": "seguridad-2026-12-10.md", "log_sha256": "1c72fc6b96c036ab919d2a7b86c87b5d4a084f6fef027f170c187b7170be1513"},
+      "reread": {
+        "date": "2026-12-10",
+        "log": "seguridad-2026-12-10.md",
+        "log_sha256": "1c72fc6b96c036ab919d2a7b86c87b5d4a084f6fef027f170c187b7170be1513"
+      },
       "jsonld_types": [
         "BreadcrumbList",
         "CollectionPage",
@@ -785,7 +837,11 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-17", "log": "content/reread/guias-como-calcular-rollover-30x-40x-2026-12-17.md", "log_sha256": "612a599847e425f7de4103fb429a4de0075b20132fdd3070f6893fec76673ecc"},
+      "reread": {
+        "date": "2026-12-17",
+        "log": "content/reread/guias-como-calcular-rollover-30x-40x-2026-12-17.md",
+        "log_sha256": "612a599847e425f7de4103fb429a4de0075b20132fdd3070f6893fec76673ecc"
+      },
       "jsonld_types": [
         "Answer",
         "Article",
@@ -804,7 +860,11 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-17", "log": "content/reread/guias-rollover-sobre-deposito-o-bono-2026-12-17.md", "log_sha256": "3f34b2f936bdbf25a0da2e328ca93212864cecc7cad2426684975cae41099946"},
+      "reread": {
+        "date": "2026-12-17",
+        "log": "content/reread/guias-rollover-sobre-deposito-o-bono-2026-12-17.md",
+        "log_sha256": "3f34b2f936bdbf25a0da2e328ca93212864cecc7cad2426684975cae41099946"
+      },
       "jsonld_types": [
         "Answer",
         "Article",
@@ -823,7 +883,11 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-17", "log": "content/reread/guias-bono-sin-rollover-2026-12-17.md", "log_sha256": "b127b16b50c2644532a7ebc4bd108afe05e15872e8d7b6806e175fc0605af9cc"},
+      "reread": {
+        "date": "2026-12-17",
+        "log": "content/reread/guias-bono-sin-rollover-2026-12-17.md",
+        "log_sha256": "b127b16b50c2644532a7ebc4bd108afe05e15872e8d7b6806e175fc0605af9cc"
+      },
       "jsonld_types": [
         "Answer",
         "Article",
@@ -842,7 +906,11 @@
       "legacy_date_modified": null,
       "legacy_lastmod": null,
       "legacy_visible_header": null,
-      "reread": {"date": "2026-12-17", "log": "content/reread/guias-como-comparar-dos-bonos-2026-12-17.md", "log_sha256": "6a9820920b49d066a62a46d9e8cae6df800d840c1c60d28f1ffc7883dd45f2dc"},
+      "reread": {
+        "date": "2026-12-17",
+        "log": "content/reread/guias-como-comparar-dos-bonos-2026-12-17.md",
+        "log_sha256": "6a9820920b49d066a62a46d9e8cae6df800d840c1c60d28f1ffc7883dd45f2dc"
+      },
       "jsonld_types": [
         "Answer",
         "Article",
@@ -856,8 +924,8 @@
         "WebSite"
       ]
     },
-    "/senales/": {
-      "file": "senales/index.html",
+    "/actualidad/": {
+      "file": "actualidad/index.html",
       "type": "feed",
       "legacy_date_modified": "2026-11-01",
       "legacy_lastmod": "2026-11-01",
@@ -990,7 +1058,7 @@
       ]
     },
     {
-      "url": "/mesa/stake/",
+      "url": "/casinos/stake/",
       "kind": "stamps",
       "dates": [
         "2026-10-30",

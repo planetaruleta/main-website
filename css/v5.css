@@ -202,23 +202,59 @@ html body .pr-top .brand span {
 html body .mast .tag {
   display: none;
 }
-html body .pr-top nav {
-  display: flex;
-  flex-wrap: wrap;
+html body header.pr-mast {
+  z-index: 20;
+}
+html body .pr-menu-btn {
+  display: none;
+  grid-area: menu;
+  align-items: center;
   justify-content: center;
-  gap: 8px 22px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--text);
+  font-family: "Switzer", system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+html body .pr-top nav.pr-nav {
+  display: block;
   margin: 0;
   padding: 0;
   font-size: 15px;
   font-weight: 500;
 }
-html body .pr-top nav a {
+html body .pr-nav-list {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 4px 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+html body .pr-nav-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+html body .pr-nav-parent {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+html body .pr-top nav a,
+html body .pr-nav-list > .pr-nav-item > a {
   color: var(--text) !important;
   text-decoration: none !important;
   font-size: 15px !important;
   font-weight: 500 !important;
   letter-spacing: 0 !important;
-  padding-bottom: 2px;
+  padding: 8px 6px 6px;
   background: transparent !important;
   border: 0;
   border-radius: 0;
@@ -226,6 +262,56 @@ html body .pr-top nav a {
 html body .pr-top nav a[aria-current="page"],
 html body .pr-top nav a.on {
   border-bottom: 2px solid var(--copper);
+}
+html body .pr-nav-caret {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  position: relative;
+}
+html body .pr-nav-caret::before {
+  content: "";
+  display: block;
+  width: 7px;
+  height: 7px;
+  margin: 8px auto 0;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+}
+html body .pr-nav-item.is-open > .pr-nav-parent .pr-nav-caret::before {
+  margin-top: 12px;
+  transform: rotate(225deg);
+}
+html body .pr-sub {
+  display: none;
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  min-width: 220px;
+  margin: 0;
+  padding: 8px 0;
+  list-style: none;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  box-shadow: 0 10px 24px rgba(16, 36, 31, .12);
+  z-index: 30;
+}
+html body .pr-nav-item.is-open > .pr-sub {
+  display: block;
+}
+html body .pr-sub a {
+  display: block;
+  padding: 8px 14px !important;
+  white-space: nowrap;
+}
+html body .pr-sub a:hover,
+html body .pr-sub a:focus-visible {
+  background: color-mix(in srgb, var(--text) 8%, transparent) !important;
 }
 html body .pr-right {
   display: flex;
@@ -549,6 +635,9 @@ html body .site-footer a {
   color: var(--text) !important;
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+html body .foot-legal {
+  margin: 12px 0 0;
 }
 html body .legal {
   font-size: 30px !important;
@@ -1086,17 +1175,48 @@ html body .table-wrap {
 
 @media (max-width: 900px) {
   html body .pr-top {
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1fr) auto auto;
     grid-template-areas:
-      "brand tools"
-      "nav nav";
+      "brand tools menu"
+      "nav nav nav";
   }
   html body .pr-right {
     justify-self: end;
   }
-  html body .pr-top nav {
-    justify-content: flex-start;
-    gap: 8px 16px;
+  html body .pr-menu-btn { display: inline-flex; }
+  html body .pr-top nav.pr-nav {
+    display: none;
+    width: 100%;
+    padding: 8px 0 12px;
+  }
+  html.pr-menu-open body .pr-top nav.pr-nav {
+    display: block;
+  }
+  html body .pr-nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+  html body .pr-nav-item {
+    flex-wrap: wrap;
+    border-top: 1px solid var(--line);
+  }
+  html body .pr-nav-parent {
+    width: 100%;
+    justify-content: space-between;
+  }
+  html body .pr-nav-list > .pr-nav-item > a,
+  html body .pr-nav-parent > a {
+    flex: 1;
+    padding: 12px 4px;
+  }
+  html body .pr-sub {
+    position: static;
+    min-width: 0;
+    width: 100%;
+    border: 0;
+    box-shadow: none;
+    padding: 0 0 8px 12px;
   }
   html body .tone .lbl { display: none; }
   html body .nv-grid,

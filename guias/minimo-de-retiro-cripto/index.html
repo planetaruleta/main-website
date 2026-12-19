@@ -569,15 +569,53 @@
   <header class="mast pr-mast">
   <div class="pr-top wrap">
     <a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="36" height="26" /><span class="brand-name">Planeta Ruleta</span></a>
-    <nav aria-label="Principal">
-        <a href="/mesa/">Casinos</a>
-        <a href="/retiros/">Retiros</a>
-        <a href="/seguridad/">Seguridad</a>
-        <a href="/senales/">Actualidad</a>
-        <a href="/guias/" aria-current="page">Guías</a>
-        <a href="/guias/slots/">Slots</a>
-        <a href="/calculadoras/">Calculadoras</a>
-      </nav>
+    <!-- pr-chrome:nav -->
+    <button class="pr-menu-btn" type="button" aria-expanded="false" aria-controls="pr-nav-panel">Menú</button>
+    <nav id="pr-nav-panel" class="pr-nav" aria-label="Principal">
+      <ul class="pr-nav-list">
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/casinos/">Casinos</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-casinos" aria-label="Abrir Casinos"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-casinos">
+          <li><a href="/casinos/#comparacion">Tabla comparativa</a></li>
+          <li><a href="/casinos/rainbet/">Rainbet</a></li>
+          <li><a href="/casinos/shuffle/">Shuffle</a></li>
+          <li><a href="/casinos/stake/">Stake</a></li>
+          <li><a href="/casinos/cloudbet/">Cloudbet</a></li>
+          <li><a href="/casinos/roobet/">Roobet</a></li>
+          <li><a href="/casinos/duelbits/">Duelbits</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/guias/" aria-current="page">Guías</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-guias" aria-label="Abrir Guías"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-guias">
+          <li><a href="/guias/#bonos-y-rollover">Bonos y rollover</a></li>
+          <li><a href="/guias/#retiros-y-kyc">Retiros y KYC</a></li>
+          <li><a href="/retiros/">Retiros</a></li>
+          <li><a href="/guias/#cripto-y-pagos">Cripto y pagos</a></li>
+          <li><a href="/guias/#juegos-y-rtp">RTP y volatilidad</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/actualidad/">Actualidad</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-actualidad" aria-label="Abrir Actualidad"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-actualidad">
+          <li><a href="/actualidad/">Alertas y novedades</a></li>
+          <li><a href="/seguridad/">Seguridad y estafas</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item"><a href="/slots/">Slots</a></li>
+      <li class="pr-nav-item"><a href="/calculadoras/">Calculadoras</a></li>
+      </ul>
+    </nav>
+    <!-- /pr-chrome:nav -->
     <div class="pr-right">
       <button class="tone" type="button" aria-label="Cambiar tono: oscuro o claro"><span class="lbl o" data-t="oscuro">Oscuro</span><span class="sw" aria-hidden="true"></span><span class="lbl o" data-t="claro">Claro</span></button>
       <a class="mast-tg pr-join" href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Súmate al canal</a>
@@ -603,7 +641,7 @@
 <p class="more">El hub es <a href="/retiros/">retiros y pagos</a>. El plazo es otra pregunta: <a href="/guias/cuanto-tarda-un-retiro-cripto/">cuánto tarda</a>. La red, en <a href="/guias/txid-y-red-equivocada/">TXID y red equivocada</a>. La comisión de la red, aparte de este mínimo, está en <a href="/guias/costo-de-enviar-usdt/">cuánto cuesta enviar USDT</a>.</p>
 <h2>1. Rainbet: 15 USD por operación</h2>
 <p>Según sus términos (§8.1), leídos el 16 dic 2026, el retiro mínimo por transacción es de 15 USD o el equivalente en otra moneda. La excepción que escribe la cláusula es el cierre de cuenta: ahí se puede retirar el saldo completo. El §8.2 dice que no hay comisión de retiro si apostaste el depósito al menos una vez, y que si tomaste una promoción hay que apostar el doble. Eso no cambia el mínimo de 15 USD: es otra condición, anterior.</p>
-<p>La ficha está en <a href="/mesa/rainbet/">Rainbet</a>. El mínimo de esta guía es el del §8.1.</p>
+<p>La ficha está en <a href="/casinos/rainbet/">Rainbet</a>. El mínimo de esta guía es el del §8.1.</p>
 <h2>2. Stake: un mínimo por moneda, y una comisión aparte</h2>
 <p>Según la ayuda "Crypto: What are the withdrawal limits?", leída el 16 dic 2026, no hay tope máximo: puedes retirar el saldo disponible. El mínimo cambia según la moneda y, dice la misma página, está al pie de la pantalla de retiro. También dice que cada retiro tiene un mínimo y una comisión que se descuenta de tu saldo. La tabla de abajo es la que imprime esa ayuda. La copiamos tal cual, con el punto decimal que usa la página.</p>
 <div class="table-wrap t3wrap" id="tabla-stake">
@@ -725,7 +763,7 @@
 </tbody>
 </table>
 </div>
-<p>La ayuda no dice si esa comisión cambia al elegir otra red de la misma moneda. La página de cómo retirar USDT pide elegir la cadena y muestra el mínimo y la comisión en el flujo, con un enlace a esta tabla. La ficha está en <a href="/mesa/stake/">Stake</a>.</p>
+<p>La ayuda no dice si esa comisión cambia al elegir otra red de la misma moneda. La página de cómo retirar USDT pide elegir la cadena y muestra el mínimo y la comisión en el flujo, con un enlace a esta tabla. La ficha está en <a href="/casinos/stake/">Stake</a>.</p>
 <h2>3. Duelbits: mínimo en dólares, según moneda y red</h2>
 <p>Según la ayuda de comisiones, mínimos y tiempos (fechada 3 oct 2026, leída el 16 dic 2026), Duelbits no cobra comisión de plataforma. La comisión que queda es la de la red. No hay tope máximo de retiro. Todos los retiros son en cripto, aunque el depósito haya sido por otro medio. Antes de retirar hay que apostar al menos el 10 % del depósito. La ayuda lo atribuye a los términos, sección 5.3.</p>
 <div class="table-wrap t3wrap" id="tabla-duelbits">
@@ -773,12 +811,12 @@
 </tbody>
 </table>
 </div>
-<p>El mínimo de depósito no es el de retiro. En la misma página, USDT en BSC tiene 10 USD de depósito y 50 USD de retiro; USDC en Solana tiene 1 USD de depósito y 10 USD de retiro; SHIB tiene 10 USD en los dos. La ficha está en <a href="/mesa/duelbits/">Duelbits</a>.</p>
+<p>El mínimo de depósito no es el de retiro. En la misma página, USDT en BSC tiene 10 USD de depósito y 50 USD de retiro; USDC en Solana tiene 1 USD de depósito y 10 USD de retiro; SHIB tiene 10 USD en los dos. La ficha está en <a href="/casinos/duelbits/">Duelbits</a>.</p>
 <h2>4. Donde no hay una cifra única</h2>
 <ul>
-<li><strong>Shuffle</strong> (términos §10.6, versión del 5 nov 2025): el mínimo de cada método de pago se muestra en el cajero en el momento del pedido. No publica un número en esa cláusula. El §10.7 dice que puede cobrar una comisión, mostrada antes de confirmar, y que la comisión del banco o del proveedor no es de Shuffle. La ficha está en <a href="/mesa/shuffle/">Shuffle</a>.</li>
-<li><strong>Cloudbet</strong> (ayuda de cómo retirar, 4 nov 2026): el mínimo depende de la criptomoneda. Antes de confirmar se muestra la comisión de red. No hay, en esa página, un mínimo en dólares que sirva para todas las monedas. El tope de 2.200 USD por día (sin verificar o en nivel 1) es un máximo diario, no un mínimo. La ficha está en <a href="/mesa/cloudbet/">Cloudbet</a>.</li>
-<li><strong>Roobet</strong>: la ayuda de retiro en cripto (24 jul 2026) no da un mínimo. La de comisiones (28 may 2026) dice que Roobet no cobra comisión de retiro y que la comisión de red se ve al pie del cajero. La de retiro con tarjeta dice que el monto de Visa y Mastercard tiene que ser mayor de 15 USD. Eso es la tarjeta, no el cajero cripto. La ficha está en <a href="/mesa/roobet/">Roobet</a>.</li>
+<li><strong>Shuffle</strong> (términos §10.6, versión del 5 nov 2025): el mínimo de cada método de pago se muestra en el cajero en el momento del pedido. No publica un número en esa cláusula. El §10.7 dice que puede cobrar una comisión, mostrada antes de confirmar, y que la comisión del banco o del proveedor no es de Shuffle. La ficha está en <a href="/casinos/shuffle/">Shuffle</a>.</li>
+<li><strong>Cloudbet</strong> (ayuda de cómo retirar, 4 nov 2026): el mínimo depende de la criptomoneda. Antes de confirmar se muestra la comisión de red. No hay, en esa página, un mínimo en dólares que sirva para todas las monedas. El tope de 2.200 USD por día (sin verificar o en nivel 1) es un máximo diario, no un mínimo. La ficha está en <a href="/casinos/cloudbet/">Cloudbet</a>.</li>
+<li><strong>Roobet</strong>: la ayuda de retiro en cripto (24 jul 2026) no da un mínimo. La de comisiones (28 may 2026) dice que Roobet no cobra comisión de retiro y que la comisión de red se ve al pie del cajero. La de retiro con tarjeta dice que el monto de Visa y Mastercard tiene que ser mayor de 15 USD. Eso es la tarjeta, no el cajero cripto. La ficha está en <a href="/casinos/roobet/">Roobet</a>.</li>
 </ul>
 <p>Shuffle, Cloudbet y el retiro en cripto de Roobet no publican un mínimo único en las páginas citadas. El número, cuando existe, está en el cajero.</p>
 <h2 id="fuentes">Fuentes</h2>
@@ -811,19 +849,28 @@
   </main>
 
   <footer class="site-footer">
-    <a href="/mesa/">Casinos</a> ·
+    <!-- pr-chrome:footer -->
+    <a href="/casinos/">Casinos</a> ·
+    <a href="/retiros/">Retiros</a> ·
+    <a href="/seguridad/">Seguridad</a> ·
+    <a href="/actualidad/">Actualidad</a> ·
+    <a href="/guias/">Guías</a> ·
+    <a href="/slots/">Slots</a> ·
+    <a href="/slots/gates-of-olympus/">Gates of Olympus</a> ·
+    <a href="/slots/sweet-bonanza/">Sweet Bonanza</a> ·
+    <a href="/slots/jokers-jewels/">Joker's Jewels</a> ·
+    <a href="/calculadoras/">Calculadoras</a> ·
     <a href="/como-funciona/">Cómo funciona</a> ·
     <a href="/sobre/">Sobre</a> ·
-    <a href="/guias/">Guías</a> ·
-    <a href="/guias/slots/">Slots</a> ·
-    <a href="/guias/gates-of-olympus/">Gates of Olympus</a> ·
-    <a href="/guias/sweet-bonanza/">Sweet Bonanza</a> ·
-    <a href="/guias/jokers-jewels/">Joker's Jewels</a> ·
     <a href="/faq/">FAQ</a> ·
     <a href="/juego-responsable/">Juego responsable</a> ·
     <a href="/privacidad/">Privacidad</a> ·
-    <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a><br />
-    +18 · no somos un casino · <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a> · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
+    <a href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="footer">Telegram</a> ·
+    <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a> ·
+    <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a>
+    <!-- /pr-chrome:footer -->
+    <br />
+    +18 · no somos un casino · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
     Planeta Ruleta © <span data-year></span>
   </footer>
   <script>
@@ -832,6 +879,7 @@
       document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = String(year); });
     })();
   </script>
+<script src="/js/nav.js" defer></script>
 <script src="/js/tone.js" defer></script>
 </body>
 </html>

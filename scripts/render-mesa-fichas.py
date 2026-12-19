@@ -2,7 +2,7 @@
 """Render mesa fichas for the six offshore operators.
 
 Facts come from the homepage intel JSON, the señales archive, and the 03 OCT 2026
-fact-check of official help, terms, and licence pages. HTML in /mesa/ is the
+fact-check of official help, terms, and licence pages. HTML in /casinos/ is the
 published page. Re-run this script after editing copy here.
 Unverified cells stay explicit. No scores, no affiliate URL, no /casinos/ play pages.
 """
@@ -18,7 +18,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import render_senales  # noqa: E402  same expired rule and badge as /senales/
+import render_chrome  # noqa: E402
+import render_senales  # noqa: E402  same expired rule and badge as /actualidad/
 
 ROOT = Path(__file__).resolve().parents[1]
 HOST = "https://www.planetaruleta.com"
@@ -140,7 +141,7 @@ def warn_html() -> str:
 def compare_table() -> str:
     heads = []
     for slug, name, _has_ficha, sub in OPS:
-        label = f'<a href="/mesa/{slug}/">{e(name)}</a>'
+        label = f'<a href="/casinos/{slug}/">{e(name)}</a>'
         heads.append(f'                <th scope="col">{label}<span>{e(sub)}</span></th>\n')
     body = []
     for label, cells in ROWS:
@@ -306,7 +307,7 @@ def senales_html(items: list[dict]) -> str:
         lis.append(
             f"""<li>
             <time datetime="{e(item["date"])}">{e(item["when"])}</time>
-            <a href="/senales/#{e(item["id"])}">{e(item["title"])}</a>
+            <a href="/actualidad/#{e(item["id"])}">{e(item["title"])}</a>
             <p>{e(item["line"])}</p>
           </li>"""
         )
@@ -339,39 +340,69 @@ def brand() -> str:
     return f'<a class="brand" href="/"><img src="{SATURN}" alt="" width="34" height="26" /><span>Planeta Ruleta</span></a>'
 
 
-def mast() -> str:
+TONE_INIT = """<script>
+(function () {
+  var t = null;
+  try {
+    var q = new URLSearchParams(location.search).get("tono");
+    if (q === "claro" || q === "oscuro") t = q;
+    else t = localStorage.getItem("pr-tono-v5");
+  } catch (e) {}
+  if (t !== "oscuro" && t !== "claro") t = "claro";
+  document.documentElement.setAttribute("data-tone", t);
+})();
+</script>"""
+
+MESES = (
+    "",
+    "enero",
+    "febrero",
+    "marzo",
+    "abril",
+    "mayo",
+    "junio",
+    "julio",
+    "agosto",
+    "septiembre",
+    "octubre",
+    "noviembre",
+    "diciembre",
+)
+
+
+def fecha_larga(iso: str) -> str:
+    year, month, day = iso.split("-")
+    return f"{int(day)} de {MESES[int(month)]} de {year}"
+
+
+def mast(path: str, dateline: str) -> str:
+    nav = render_chrome.load_nav()
+    chrome = render_chrome.render_nav(path, nav)
     return f"""<a class="skip" href="#contenido">Saltar al contenido</a>
-  <header class="mast">
-    <div class="wrap mast-inner">
-      {brand()}
-      <span class="tag">Inteligencia en casinos</span>
+  <header class="mast pr-mast">
+  <div class="pr-top wrap">
+    <a class="brand" href="/"><img src="{SATURN}" alt="" width="36" height="26" /><span class="brand-name">Planeta Ruleta</span></a>
+    {chrome}
+    <div class="pr-right">
+      <button class="tone" type="button" aria-label="Cambiar tono: oscuro o claro"><span class="lbl o" data-t="oscuro">Oscuro</span><span class="sw" aria-hidden="true"></span><span class="lbl o" data-t="claro">Claro</span></button>
+      <a class="pr-join" href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Súmate al canal</a>
     </div>
-    <nav class="mast-nav wrap" aria-label="Principal">
-      <a href="/#senales">Actualidad</a>
-      <a href="/mesa/" aria-current="page">Casinos</a>
-      <a href="/como-funciona/">Cómo funciona</a>
-      <a href="/sobre/">Sobre</a>
-      <a href="/guias/">Guías</a>
-      <a href="/faq/">FAQ</a>
-      <a href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Canal</a>
-    </nav>
-  </header>"""
+  </div>
+  <div class="pr-masthead wrap">
+    <p class="wordmark home" aria-hidden="true">Planeta Ruleta</p>
+    <div class="dateline">{dateline}<p class="motto">El mundo de los casinos, sin rodeos</p><span>En español, para Latinoamérica</span></div>
+  </div>
+</header>"""
 
 
-def footer() -> str:
+def footer(path: str) -> str:
+    nav = render_chrome.load_nav()
+    chrome = render_chrome.render_footer(path, nav)
     return f"""<footer class="site-foot">
     {brand()}
     <span>+18 · sin puntaje · Una licencia offshore no es una licencia local de tu país.</span>
-    <p class="foot-links">
-      <a href="/mesa/">Casinos</a> ·
-      <a href="/#senales">Actualidad</a> ·
-      <a href="/como-funciona/">Cómo funciona</a> ·
-      <a href="/sobre/">Sobre</a> ·
-      <a href="/guias/">Guías</a> ·
-      <a href="/faq/">FAQ</a> ·
-      <a href="/juego-responsable/">Juego responsable</a> ·
-      <a href="/privacidad/">Privacidad</a> ·
-      <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a><br />
+    {chrome}
+    <p class="foot-legal">
       +18 · no somos un casino · Una licencia offshore no es una licencia local de tu país. · <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a> · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
       Planeta Ruleta © <span data-year></span>
     </p>
@@ -382,7 +413,9 @@ def footer() -> str:
       const year = new Date().getFullYear();
       document.querySelectorAll("[data-year]").forEach((el) => {{ el.textContent = String(year); }});
     }})();
-  </script>"""
+  </script>
+<script src="/js/nav.js" defer></script>
+<script src="/js/tone.js" defer></script>"""
 
 
 def head(title: str, description: str, path: str, graph: list, og_type: str = "article") -> str:
@@ -392,6 +425,8 @@ def head(title: str, description: str, path: str, graph: list, og_type: str = "a
     return f"""<!DOCTYPE html>
 <html lang="es">
 <head>
+{TONE_INIT}
+
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{e(title)}</title>
@@ -416,7 +451,7 @@ def head(title: str, description: str, path: str, graph: list, og_type: str = "a
   <script type="application/ld+json">
 {ld}
   </script>
-  <meta name="theme-color" content="#0B1520" />
+  <meta name="theme-color" content="#D5E9DE" />
   <link rel="preload" href="/assets/fonts/ibarra-real-nova-600-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/assets/fonts/ibarra-real-nova-500-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/css/fonts.css" />
@@ -425,18 +460,22 @@ def head(title: str, description: str, path: str, graph: list, og_type: str = "a
   <script src="/js/config.js"></script>
   <script src="/js/canal-cta.js"></script>
   <script src="/js/analytics.min.js"></script>
+<link rel="preload" href="/assets/fonts/Gambarino-Regular.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/Switzer-Variable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/css/fonts-v5.css" />
+<link rel="stylesheet" href="/css/v5.css" />
 </head>"""
 
 
-def page(title: str, description: str, path: str, graph: list, body: str, og_type: str = "article", with_toc: bool = False) -> str:
+def page(title: str, description: str, path: str, graph: list, body: str, og_type: str = "article", with_toc: bool = False, dateline: str = "") -> str:
     wrap = "wrap with-toc" if with_toc else "wrap"
     return f"""{head(title, description, path, graph, og_type)}
 <body>
-  {mast()}
+  {mast(path, dateline)}
   <main id="contenido">
     <div class="{wrap}">
       {body}
-      {footer()}
+      {footer(path)}
     </div>
   </main>
 </body>
@@ -450,7 +489,7 @@ def otros_html(current: str | None) -> str:
         if slug == current:
             continue
         bits.append(
-            f'<li><a href="/mesa/{slug}/">{e(name)}</a><span class="tag">En la mesa · ficha</span></li>'
+            f'<li><a href="/casinos/{slug}/">{e(name)}</a><span class="tag">En la mesa · ficha</span></li>'
         )
     return f'<ul class="otros">{"".join(bits)}</ul>'
 
@@ -488,7 +527,7 @@ def fichas_item_list(url: str) -> dict:
                 "@type": "ListItem",
                 "position": i,
                 "name": name,
-                "url": f"{HOST}/mesa/{slug}/",
+                "url": f"{HOST}/casinos/{slug}/",
             }
             for i, (slug, name, _has_ficha, _sub) in enumerate(OPS, start=1)
         ],
@@ -496,7 +535,7 @@ def fichas_item_list(url: str) -> dict:
 
 
 def render_index() -> str:
-    path = "/mesa/"
+    path = "/casinos/"
     url = f"{HOST}{path}"
     title = "Casinos cripto: 6 fichas, sin ranking | Planeta Ruleta"
     description = (
@@ -558,7 +597,8 @@ def render_index() -> str:
       </section>
       {canal_cta_html("mesa-canal")}
 """
-    return page(title, description, path, graph, body, og_type="website")
+    dateline = '<span>Fecha de la página, <time datetime="2026-11-04">4 de noviembre de 2026</time></span>'
+    return page(title, description, path, graph, body, og_type="website", dateline=dateline)
 
 
 FICHAS = {
@@ -1719,7 +1759,7 @@ def index_ops_html() -> str:
     bits = []
     for slug, name, chip, chip_s, blurb in INDEX_LINES:
         bits.append(
-            "<a class=\"op-line\" href=\"/mesa/"
+            "<a class=\"op-line\" href=\"/casinos/"
             + e(slug)
             + "/\"><span class=\"who\"><span class=\"lab\">En la mesa</span><span class=\"name\">"
             + e(name)
@@ -1838,7 +1878,7 @@ _NOW = datetime.now(timezone.utc)
 
 
 def feed_row(senal_id: str) -> dict:
-    """The /senales/ feed row for a timeline item. Every mesa señal must exist there."""
+    """The /actualidad/ feed row for a timeline item. Every mesa señal must exist there."""
     global _FEED
     if _FEED is None:
         _FEED = {row["id"]: row for row in render_senales.load_feed()}
@@ -1849,12 +1889,12 @@ def feed_row(senal_id: str) -> dict:
 
 
 def timeline_expired(senal_id: str) -> bool:
-    """Same rule as /senales/: expired:true, or ends_at (UTC) at or before the render clock."""
+    """Same rule as /actualidad/: expired:true, or ends_at (UTC) at or before the render clock."""
     return render_senales.is_expired(feed_row(senal_id), _NOW)
 
 
 def timeline_badge(senal_id: str) -> str:
-    """Same EXPIRADA · Vencida DD MON markup as the /senales/ archive."""
+    """Same EXPIRADA · Vencida DD MON markup as the /actualidad/ archive."""
     row = dict(feed_row(senal_id), _expired=True)
     return render_senales.expiry_html(row)
 
@@ -1869,7 +1909,7 @@ def timeline_html(items: list[dict]) -> str:
         badge = timeline_badge(item["id"]) if expired else ""
         lis.append(
             f'<li{cls}><time datetime="{e(item["date"])}">{e(item["when"])}</time>'
-            f'<div>{badge}<div class="ev"><a href="/senales/#{e(item["id"])}">{e(item["title"])}</a></div>'
+            f'<div>{badge}<div class="ev"><a href="/actualidad/#{e(item["id"])}">{e(item["title"])}</a></div>'
             f'<div class="d">{e(item["line"])}</div></div></li>'
         )
     return (
@@ -2041,7 +2081,7 @@ def ficha_nav(data: dict) -> tuple[str, str]:
 
 def render_ficha(slug: str) -> str:
     data = FICHAS[slug]
-    path = f"/mesa/{slug}/"
+    path = f"/casinos/{slug}/"
     url = f"{HOST}{path}"
     title = data["title"]
     description = data["description"]
@@ -2077,7 +2117,7 @@ def render_ficha(slug: str) -> str:
         },
         breadcrumb_ld(
             url,
-            [("Inicio", f"{HOST}/"), ("Casinos", f"{HOST}/mesa/"), (data["name"], url)],
+            [("Inicio", f"{HOST}/"), ("Casinos", f"{HOST}/casinos/"), (data["name"], url)],
         ),
         faq_ld(url, faqs),
     ]
@@ -2087,7 +2127,7 @@ def render_ficha(slug: str) -> str:
       <div class="layout layout-wide">
       {toc}
       <div class="af-main">
-      {crumbs_html([("Inicio", "/"), ("Casinos", "/mesa/"), (data["name"], None)])}
+      {crumbs_html([("Inicio", "/"), ("Casinos", "/casinos/"), (data["name"], None)])}
       <article class="ficha">
         <header class="hero">
           <div>
@@ -2148,18 +2188,20 @@ def render_ficha(slug: str) -> str:
         </section>
       </article>
       <section class="cmp-sec" aria-labelledby="comparacion-title">
-        {fold_html("comparacion", '<h2 id="comparacion-title">Comparación declarada</h2>', '''        <p class="cmp-note">La misma tabla que en <a href="/mesa/#comparacion">la comparación de las fichas</a>. Sin insignia de ganador.</p>
+        {fold_html("comparacion", '<h2 id="comparacion-title">Comparación declarada</h2>', '''        <p class="cmp-note">La misma tabla que en <a href="/casinos/#comparacion">la comparación de las fichas</a>. Sin insignia de ganador.</p>
 ''' + compare_table())}
       </section>
       <section class="block" aria-labelledby="otros">
         {fold_html("", '<h2 id="otros">Otros en la mesa</h2>', otros_html(slug) + '''
-        <p class="after"><a href="/mesa/">Todas las fichas</a> · <a href="/#mesa">Tira corta en la home</a></p>''')}
+        <p class="after"><a href="/casinos/">Todas las fichas</a> · <a href="/#mesa">Tira corta en la home</a></p>''')}
       </section>
       {canal_cta_html("mesa-canal")}
       </div>
       </div>
 """
-    return page(title, description, path, graph, body, with_toc=True)
+    modified = data["modified"]
+    dateline = f'<span>Fecha de la ficha, <time datetime="{modified}">{fecha_larga(modified)}</time></span>'
+    return page(title, description, path, graph, body, with_toc=True, dateline=dateline)
 
 
 class _OpenCopy(HTMLParser):
@@ -2205,13 +2247,11 @@ def assert_open_compliance(text: str, slug: str, data: dict) -> None:
         raise SystemExit(f"{slug} has no open copy of: {missing}")
 
 
-def main() -> None:
-    out_index = ROOT / "mesa" / "index.html"
-    out_index.parent.mkdir(parents=True, exist_ok=True)
+def build_files() -> dict:
+    out_index = ROOT / "casinos" / "index.html"
     files = {out_index: render_index()}
     for slug in FICHAS:
-        path = ROOT / "mesa" / slug / "index.html"
-        path.parent.mkdir(parents=True, exist_ok=True)
+        path = ROOT / "casinos" / slug / "index.html"
         files[path] = render_ficha(slug)
         assert_open_compliance(files[path], slug, FICHAS[slug])
     banned = (
@@ -2235,6 +2275,58 @@ def main() -> None:
             raise SystemExit(f"missing soft canal CTA in {path}")
         if "href=\"" + SITE_CTA_TG_URL + "\"" not in text:
             raise SystemExit(f"canal CTA is not the public-channel fallback in {path}")
+        if "/mesa/" in text or 'content="#0B1520"' in text:
+            raise SystemExit(f"stale mesa path or non-v5 theme in {path}")
+        if "pr-chrome:nav" not in text or "pr-chrome:footer" not in text:
+            raise SystemExit(f"missing shared chrome markers in {path}")
+        if 'content="#D5E9DE"' not in text or "/css/v5.css" not in text:
+            raise SystemExit(f"missing v5 chrome in {path}")
+    return files
+
+
+def main(argv: list[str] | None = None) -> None:
+    check = "--check" in (argv if argv is not None else sys.argv[1:])
+    files = build_files()
+    if check:
+        drift = 0
+        nav = render_chrome.load_nav()
+        for path, text in files.items():
+            rel = path.relative_to(ROOT)
+            url_path = "/" + str(rel.parent).replace("\\", "/") + "/"
+            if url_path == "/casinos/index.html/":
+                url_path = "/casinos/"
+            if path.name == "index.html" and path.parent == ROOT / "casinos":
+                url_path = "/casinos/"
+            elif path.parent.parent == ROOT / "casinos":
+                url_path = f"/casinos/{path.parent.name}/"
+            if not path.is_file():
+                print(f"missing {rel}")
+                drift += 1
+                continue
+            published = path.read_text(encoding="utf-8")
+            problems = []
+            if "/mesa/" in published or 'content="#0B1520"' in published:
+                problems.append("published page still has a /mesa/ path or the old theme-color")
+            if render_chrome.render_nav(url_path, nav) not in published:
+                problems.append("published nav chrome drift")
+            if render_chrome.render_footer(url_path, nav) not in published:
+                problems.append("published footer chrome drift")
+            if 'content="#D5E9DE"' not in published or "/css/v5.css" not in published:
+                problems.append("published page is missing v5 chrome")
+            if f'rel="canonical" href="{HOST}{url_path}"' not in published:
+                problems.append("published canonical is not the /casinos/ URL")
+            # The generator must keep emitting the same v5 chrome contract.
+            if render_chrome.render_nav(url_path, nav) not in text:
+                problems.append("generator nav chrome drift")
+            if problems:
+                print(f"{rel}: {', '.join(problems)}")
+                drift += 1
+        if drift:
+            raise SystemExit(f"{drift} casino pages failed --check")
+        print(f"{len(files)} casino pages keep v5 chrome and /casinos/ paths")
+        return
+    for path, text in files.items():
+        path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(text, encoding="utf-8")
         print(path.relative_to(ROOT))
 

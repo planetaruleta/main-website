@@ -569,15 +569,53 @@
   <header class="mast pr-mast">
   <div class="pr-top wrap">
     <a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="36" height="26" /><span class="brand-name">Planeta Ruleta</span></a>
-    <nav aria-label="Principal">
-        <a href="/mesa/">Casinos</a>
-        <a href="/retiros/">Retiros</a>
-        <a href="/seguridad/">Seguridad</a>
-        <a href="/senales/">Actualidad</a>
-        <a href="/guias/" aria-current="page">Guías</a>
-        <a href="/guias/slots/">Slots</a>
-        <a href="/calculadoras/">Calculadoras</a>
-      </nav>
+    <!-- pr-chrome:nav -->
+    <button class="pr-menu-btn" type="button" aria-expanded="false" aria-controls="pr-nav-panel">Menú</button>
+    <nav id="pr-nav-panel" class="pr-nav" aria-label="Principal">
+      <ul class="pr-nav-list">
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/casinos/">Casinos</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-casinos" aria-label="Abrir Casinos"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-casinos">
+          <li><a href="/casinos/#comparacion">Tabla comparativa</a></li>
+          <li><a href="/casinos/rainbet/">Rainbet</a></li>
+          <li><a href="/casinos/shuffle/">Shuffle</a></li>
+          <li><a href="/casinos/stake/">Stake</a></li>
+          <li><a href="/casinos/cloudbet/">Cloudbet</a></li>
+          <li><a href="/casinos/roobet/">Roobet</a></li>
+          <li><a href="/casinos/duelbits/">Duelbits</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/guias/" aria-current="page">Guías</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-guias" aria-label="Abrir Guías"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-guias">
+          <li><a href="/guias/#bonos-y-rollover">Bonos y rollover</a></li>
+          <li><a href="/guias/#retiros-y-kyc">Retiros y KYC</a></li>
+          <li><a href="/retiros/">Retiros</a></li>
+          <li><a href="/guias/#cripto-y-pagos">Cripto y pagos</a></li>
+          <li><a href="/guias/#juegos-y-rtp">RTP y volatilidad</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/actualidad/">Actualidad</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-actualidad" aria-label="Abrir Actualidad"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-actualidad">
+          <li><a href="/actualidad/">Alertas y novedades</a></li>
+          <li><a href="/seguridad/">Seguridad y estafas</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item"><a href="/slots/">Slots</a></li>
+      <li class="pr-nav-item"><a href="/calculadoras/">Calculadoras</a></li>
+      </ul>
+    </nav>
+    <!-- /pr-chrome:nav -->
     <div class="pr-right">
       <button class="tone" type="button" aria-label="Cambiar tono: oscuro o claro"><span class="lbl o" data-t="oscuro">Oscuro</span><span class="sw" aria-hidden="true"></span><span class="lbl o" data-t="claro">Claro</span></button>
       <a class="mast-tg pr-join" href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Súmate al canal</a>
@@ -623,32 +661,32 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="/mesa/rainbet/">Rainbet</a></td>
+<td><a href="/casinos/rainbet/">Rainbet</a></td>
 <td data-label="Ayuda o términos">La ayuda dice que el equipo suele procesar las transacciones en 5 a 15 minutos. Algunas pueden pasar por una revisión de seguridad. En cripto, unas monedas se confirman enseguida y otras tardan de 5 a 45 minutos, según la comisión de red. Los términos no dan un plazo de procesamiento.</td>
 <td data-label="Home">Esta fila toma el plazo de la ayuda.</td>
 </tr>
 <tr>
-<td><a href="/mesa/cloudbet/">Cloudbet</a></td>
+<td><a href="/casinos/cloudbet/">Cloudbet</a></td>
 <td data-label="Ayuda o términos">Los términos (§7.5.11, versión del 30 sep 2026) dicen que un retiro cripto "typically" se procesa dentro de las 24 horas desde la aprobación, sujeto al KYC, y que son plazos estimados. La ayuda de cuánto tarda (4 nov 2026) dice que la mayoría se procesa al instante y que, si pasa de 24 horas desde que lo pediste, escribas a soporte. La ayuda de cómo retirar dice que, una vez confirmado, "typically" se procesa al instante.</td>
 <td data-label="Home">El plazo de esta fila es el de los términos y de la ayuda.</td>
 </tr>
 <tr>
-<td><a href="/mesa/shuffle/">Shuffle</a></td>
+<td><a href="/casinos/shuffle/">Shuffle</a></td>
 <td data-label="Ayuda o términos">Los términos (§7.2, versión del 5 nov 2025) dicen que no garantizan que un depósito o un retiro se procese "within any particular time".</td>
 <td data-label="Home">La home, leída el mismo día, dice que el 90 % de los retiros cripto se procesa en menos de un minuto. Es texto de la home. Los términos no lo convierten en plazo.</td>
 </tr>
 <tr>
-<td><a href="/mesa/stake/">Stake</a></td>
+<td><a href="/casinos/stake/">Stake</a></td>
 <td data-label="Ayuda o términos">La ayuda de retiros cripto no da horas. Dice que un monto grande puede requerir proceso manual y una retención temporal. También dice que cada transacción tiene que confirmarse, y que el número de confirmaciones cambia según la wallet.</td>
 <td data-label="Home">La ayuda no publica un plazo en horas.</td>
 </tr>
 <tr>
-<td><a href="/mesa/roobet/">Roobet</a></td>
+<td><a href="/casinos/roobet/">Roobet</a></td>
 <td data-label="Ayuda o términos">La ayuda dice que envía todos los retiros al instante, en cuanto los pides, y que no da un plazo para que lleguen a la wallet porque la blockchain tiene que confirmarlos.</td>
 <td data-label="Home">La ayuda no da un número de horas para que el retiro llegue a la wallet.</td>
 </tr>
 <tr>
-<td><a href="/mesa/duelbits/">Duelbits</a></td>
+<td><a href="/casinos/duelbits/">Duelbits</a></td>
 <td data-label="Ayuda o términos">La ayuda de datos rápidos dice que el procesamiento suele ser al instante o en pocos minutos, y el FAQ de esa página añade revisiones de seguridad o congestión de la red. La página de comisiones da tiempos por moneda (por ejemplo 10 a 30 minutos en BTC y segundos en USDT por TRC-20). Los retiros son solo en cripto. El plazo de esta fila es el de la ayuda.</td>
 <td data-label="Home">La ayuda no publica un plazo de la home.</td>
 </tr>
@@ -703,19 +741,28 @@
   </main>
 
   <footer class="site-footer">
-    <a href="/mesa/">Casinos</a> ·
+    <!-- pr-chrome:footer -->
+    <a href="/casinos/">Casinos</a> ·
+    <a href="/retiros/">Retiros</a> ·
+    <a href="/seguridad/">Seguridad</a> ·
+    <a href="/actualidad/">Actualidad</a> ·
+    <a href="/guias/">Guías</a> ·
+    <a href="/slots/">Slots</a> ·
+    <a href="/slots/gates-of-olympus/">Gates of Olympus</a> ·
+    <a href="/slots/sweet-bonanza/">Sweet Bonanza</a> ·
+    <a href="/slots/jokers-jewels/">Joker's Jewels</a> ·
+    <a href="/calculadoras/">Calculadoras</a> ·
     <a href="/como-funciona/">Cómo funciona</a> ·
     <a href="/sobre/">Sobre</a> ·
-    <a href="/guias/">Guías</a> ·
-    <a href="/guias/slots/">Slots</a> ·
-    <a href="/guias/gates-of-olympus/">Gates of Olympus</a> ·
-    <a href="/guias/sweet-bonanza/">Sweet Bonanza</a> ·
-    <a href="/guias/jokers-jewels/">Joker's Jewels</a> ·
     <a href="/faq/">FAQ</a> ·
     <a href="/juego-responsable/">Juego responsable</a> ·
     <a href="/privacidad/">Privacidad</a> ·
-    <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a><br />
-    +18 · no somos un casino · <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a> · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
+    <a href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="footer">Telegram</a> ·
+    <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a> ·
+    <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a>
+    <!-- /pr-chrome:footer -->
+    <br />
+    +18 · no somos un casino · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
     Planeta Ruleta © <span data-year></span>
   </footer>
   <script>
@@ -724,6 +771,7 @@
       document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = String(year); });
     })();
   </script>
+<script src="/js/nav.js" defer></script>
 <script src="/js/tone.js" defer></script>
 </body>
 </html>
