@@ -2,6 +2,13 @@
   "note": "The 3–4 most recent things actually shipped, newest first. Aviv's rule (22 Nov 2026): the homepage must not go more than 4 days without a visible update. After editing this file, run: python3 scripts/render_novedades.py && python3 scripts/render_novedades.py --check",
   "items": [
     {
+      "date": "2026-12-17",
+      "title": "Bono sin rollover: qué significa de verdad",
+      "href": "/guias/bono-sin-rollover/",
+      "line": "Sin rollover, también llamado wager-free, quiere decir que esa promo no multiplica el bono antes de retirar lo ganado con él.",
+      "source": "Live guide (HTTP 200 on 19 Dec 2026 ~07:58 IL, Asia/Jerusalem): https://www.planetaruleta.com/guias/bono-sin-rollover/. In origin/main 40e12bd (PR #115, merge 2026-12-17 05:40:33 -0800 = 17 Dec 2026 15:40 IL). JSON-LD datePublished and dateModified 2026-12-17; sitemap lastmod 2026-12-17; visible byline Revisado el 17 dic 2026. Title and og:title: Bono sin rollover: qué significa de verdad | Planeta Ruleta; strip title drops the site suffix (R-AK). Line is the guide's own answer sentence, verbatim. No operator names, no CTA, no new claims. Draft only; date applies only if the refresh ships with this 17 Dec lead. To stay at the 4-item cap, the 25 Nov Antes de retirar row is dropped; the 16 Dec Telegram lead moves into the older list unchanged."
+    },
+    {
       "date": "2026-12-16",
       "title": "Si para cobrar un premio que te llegó por mensaje tienes que pagar, no es un bono.",
       "href": "https://t.me/planetaruleta/48",
@@ -21,13 +28,6 @@
       "href": "/guias/progresiones-ruleta/",
       "line": "También está Martingala en la ruleta: por qué doblar no vence a la casa.",
       "source": "Live hub and martingala guide (HTTP 200 on 2 Dec 2026 08:56 IST, Asia/Jerusalem): https://www.planetaruleta.com/guias/progresiones-ruleta/ and https://www.planetaruleta.com/guias/martingala-ruleta/. Both are in origin/main 36fb56957050a70b2878fe5e0945590f21c92d24 (PR #90, merge 2026-12-01T21:41:19-08:00 = 2 Dec 2026 07:41 IST). HTTP Last-Modified on both, and on the homepage, is Wed, 02 Dec 2026 05:41:55 GMT = 2 Dec 2026 07:41 IST. JSON-LD datePublished and dateModified are 2026-12-02 on both; sitemap lastmod is 2026-12-02 on both. Visible byline on both: revisado 2 dic 2026 — cálculo editorial y supuestos de esta guía. Hub title and og:title: Progresiones en la ruleta: no cambian la ventaja de la casa (no site suffix). Hub h1: Progresiones en la ruleta: martingala, Paroli, d'Alembert y Labouchère, y por qué no cambian la ventaja de la casa. Strip title uses the title/og:title, same as the 25 NOV and 23 NOV rows (R-AK). Martingala title and og:title: Martingala en la ruleta: por qué doblar no vence a la casa. Martingala h1: Martingala en la ruleta: por qué doblar después de perder no vence a la casa. The renderer allows one href per row, so the row links the hub and the line names the martingala guide by its exact title, without guillemets (Aviv, 2 Dec: no guillemets in public copy). No amounts, no CTA, no new claims. To stay at the 3–4 item cap, the 22 NOV Calculadora: rollover de un bono row is dropped; the three kept rows are byte-for-byte from origin/main, source fields included."
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Antes de retirar: rollover y KYC",
-      "href": "/guias/antes-de-retirar-rollover-kyc/",
-      "line": "Según las páginas oficiales de seis salas: el rollover del depósito y la verificación KYC antes de retirar.",
-      "source": "Live guide (HTTP 200 on 26 Nov 2026 ~10:08 IST, Asia/Jerusalem): https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/ JSON-LD WebPage/Article dateModified 2026-11-25, datePublished 2026-10-14; visible header «Revisado el 25 nov 2026 · cada dato con su fecha de revisión.» Sitemap lastmod 2026-11-25 (one of three URLs dated 2026-11-25; the other two are /privacidad/ and /juego-responsable/, not used as the lead row). Title and og:title are «Antes de retirar: rollover y KYC | Planeta Ruleta»; the strip title drops the site suffix so it matches the other internal rows. h1 is «Antes de retirar: rollover del depósito y verificación KYC, según las páginas oficiales». The file is in PR #84 (squash 876744c2, merged 2026-11-25T15:05:41Z = 25 Nov 2026 17:05 IST); PR #83 also touched it earlier the same day. Line restates the live lead (the guide collects what six operators' official pages say about deposit rollover and KYC before withdrawal). No amounts, no CTA, no new claims."
     }
   ]
 }
