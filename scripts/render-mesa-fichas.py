@@ -1046,7 +1046,7 @@ FICHAS = {
             ),
             (
                 "¿Cloudbet pide KYC para retirar?",
-                "No para empezar: según su ayuda, sin verificar puedes depositar, apostar y retirar con topes de 2.200 USD en depósitos acumulados y 2.200 USD de retiro por día. Sus términos (§21.1.5) exigen verificar la identidad cuando tus depósitos acumulados llegan a 2.200 USD, y pueden pedirla en cualquier momento; un retiro puede rechazarse si te pidieron verificar y no lo completaste. La revisión manual puede tardar hasta 24 horas, según la ayuda (verificado el 4 nov 2026).",
+                "No para empezar: según su ayuda, sin verificar puedes depositar, apostar y retirar con topes de 2.200 USD en depósitos acumulados y 2.200 USD de retiro por día. Sus términos (§21.1.5) exigen verificar la identidad cuando tus depósitos acumulados llegan a 2.200 USD, y pueden pedirla en cualquier momento; un retiro puede rechazarse si te pidieron verificar y no lo completaste. La revisión manual puede tardar hasta 24 horas, según la ayuda (verificada el 4 nov 2026).",
             ),
             (
                 "¿Cloudbet tiene Plinko?",
