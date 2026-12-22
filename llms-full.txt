@@ -2612,7 +2612,7 @@ Ese 16077 es, según el mismo párrafo, el número de registro de la empresa. No
 
 **JSON-LD de la página de inicio, leído el 10 nov 2026:** el campo `legalName` nombra a **RBGAMING N.V.**, y el texto estructurado dice que Rainbet opera como marca de esa entidad bajo una licencia de Anjouan. Los términos nombran a Rain Group Ltd. Las dos menciones están publicadas en páginas de Rainbet. **No tenemos evidencia que aclare la relación entre ambas entidades y no resolvemos una sola razón social.**
 
-La [ficha de Rainbet](https://www.planetaruleta.com/casinos/rainbet/) reúne la fila de la ficha. Esta guía entra en lo que cada afirmación prueba y lo que no.
+La [ficha de Rainbet](https://www.planetaruleta.com/casinos/rainbet/) reúne los datos declarados del operador. Esta guía entra en lo que cada afirmación prueba y lo que no.
 
 ## 2. La licencia: qué se puede verificar y qué no
 
