@@ -37,6 +37,7 @@ FEED_PATH = ROOT / "content" / "senales.json"
 INTEL_PATH = ROOT / "content" / "intel" / "homepage-offshore-wave1-2026-09-25.json"
 HOME_PATH = ROOT / "index.html"
 ARCHIVE_PATH = ROOT / "actualidad" / "index.html"
+SITEMAP_PATH = ROOT / "sitemap.xml"
 
 HOME_LIMIT = 3
 FICHA_SLUGS = {
@@ -304,7 +305,7 @@ def render_archive(items: list[dict]) -> str:
                 '          <li class="expired-fold">',
                 '            <details class="fold" id="senales-expiradas">',
                 "              <summary>",
-                "                <h2>Señales expiradas</h2>",
+                "                <h2>Actualidad expirada</h2>",
                 f'                <span class="hint">{count} con la marca EXPIRADA, de la más nueva a la más vieja. El texto sigue en esta página.</span>',
                 "              </summary>",
                 '              <div class="fold-body">',
@@ -440,6 +441,79 @@ def collection_fecha(items: list[dict]) -> str:
     return items[0]["fecha"]
 
 
+MONTHS_LARGO = (
+    None,
+    "enero",
+    "febrero",
+    "marzo",
+    "abril",
+    "mayo",
+    "junio",
+    "julio",
+    "agosto",
+    "septiembre",
+    "octubre",
+    "noviembre",
+    "diciembre",
+)
+MONTHS_CORTO = (
+    None,
+    "ene",
+    "feb",
+    "mar",
+    "abr",
+    "may",
+    "jun",
+    "jul",
+    "ago",
+    "sep",
+    "oct",
+    "nov",
+    "dic",
+)
+
+
+def fecha_larga(iso: str) -> str:
+    year, month, day = iso.split("-")
+    return f"{int(day)} de {MONTHS_LARGO[int(month)]} de {year}"
+
+
+def fecha_media(iso: str) -> str:
+    year, month, day = iso.split("-")
+    return f"{int(day)} {MONTHS_CORTO[int(month)]} {year}"
+
+
+def replace_feed_dates(home_html: str, archive_html: str, sitemap_xml: str, fecha: str) -> tuple[str, str, str]:
+    """Keep the homepage line, /actualidad/ dateline, and sitemap lastmod on the feed date."""
+    home_pat = re.compile(
+        r'Actualización más reciente: <time datetime="[^"]+">[^<]+</time>'
+    )
+    home_new, home_n = home_pat.subn(
+        f'Actualización más reciente: <time datetime="{fecha}">{fecha_media(fecha)}</time>',
+        home_html,
+        count=1,
+    )
+    if home_n != 1:
+        raise SystemExit("homepage is missing the Actualización más reciente line")
+    archive_pat = re.compile(
+        r'Actualización más reciente, <time datetime="[^"]+">[^<]+</time>'
+    )
+    archive_new, archive_n = archive_pat.subn(
+        f'Actualización más reciente, <time datetime="{fecha}">{fecha_larga(fecha)}</time>',
+        archive_html,
+        count=1,
+    )
+    if archive_n != 1:
+        raise SystemExit("/actualidad/ is missing the Actualización más reciente dateline")
+    sitemap_pat = re.compile(
+        r"(<loc>https://www\.planetaruleta\.com/actualidad/</loc>\s*<lastmod>)[^<]+(</lastmod>)"
+    )
+    sitemap_new, sitemap_n = sitemap_pat.subn(rf"\g<1>{fecha}\2", sitemap_xml, count=1)
+    if sitemap_n != 1:
+        raise SystemExit("sitemap.xml is missing the /actualidad/ lastmod")
+    return home_new, archive_new, sitemap_new
+
+
 def assert_hero_matches_newest(home_html: str, newest: dict) -> None:
     match = re.search(
         r'class="ultima-meta">Última señal · <time datetime="([^"]+)">',
@@ -563,20 +637,26 @@ def build() -> tuple[str, str, list[dict], list[dict]]:
         archive_html, ARCHIVE_START, ARCHIVE_END, render_archive(ordered), "archive"
     )
     archive_html = replace_jsonld(archive_html, render_jsonld(ordered))
-    return home_html, archive_html, home_items, ordered
+    fecha = collection_fecha(ordered)
+    home_html, archive_html, sitemap_xml = replace_feed_dates(
+        home_html, archive_html, SITEMAP_PATH.read_text(), fecha
+    )
+    return home_html, archive_html, sitemap_xml, home_items, ordered
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Render homepage and /actualidad/ from content/senales.json")
     parser.add_argument("--check", action="store_true", help="fail if rendered HTML is stale")
     args = parser.parse_args()
-    home_html, archive_html, home_items, ordered = build()
+    home_html, archive_html, sitemap_xml, home_items, ordered = build()
     if args.check:
         stale = []
         if home_html != HOME_PATH.read_text():
             stale.append(str(HOME_PATH))
         if archive_html != ARCHIVE_PATH.read_text():
             stale.append(str(ARCHIVE_PATH))
+        if sitemap_xml != SITEMAP_PATH.read_text():
+            stale.append(str(SITEMAP_PATH))
         if stale:
             print("stale señales HTML: " + ", ".join(stale), file=sys.stderr)
             print("run: python3 scripts/render_senales.py", file=sys.stderr)
@@ -584,6 +664,7 @@ def main() -> int:
     else:
         HOME_PATH.write_text(home_html)
         ARCHIVE_PATH.write_text(archive_html)
+        SITEMAP_PATH.write_text(sitemap_xml)
     expired = [item["id"] for item in ordered if item.get("_expired")]
     listed = itemlist_rows(ordered)
     print(f"homepage ({HOME_LIMIT}): " + ", ".join(item["id"] for item in home_items))
