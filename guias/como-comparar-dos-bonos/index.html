@@ -562,15 +562,53 @@
   <header class="mast pr-mast">
   <div class="pr-top wrap">
     <a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="36" height="26" /><span class="brand-name">Planeta Ruleta</span></a>
-    <nav aria-label="Principal">
-        <a href="/mesa/">Casinos</a>
-        <a href="/retiros/">Retiros</a>
-        <a href="/seguridad/">Seguridad</a>
-        <a href="/senales/">Actualidad</a>
-        <a href="/guias/" aria-current="page">Guías</a>
-        <a href="/guias/slots/">Slots</a>
-        <a href="/calculadoras/">Calculadoras</a>
-      </nav>
+    <!-- pr-chrome:nav -->
+    <button class="pr-menu-btn" type="button" aria-expanded="false" aria-controls="pr-nav-panel">Menú</button>
+    <nav id="pr-nav-panel" class="pr-nav" aria-label="Principal">
+      <ul class="pr-nav-list">
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/casinos/">Casinos</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-casinos" aria-label="Abrir Casinos"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-casinos">
+          <li><a href="/casinos/#comparacion">Tabla comparativa</a></li>
+          <li><a href="/casinos/rainbet/">Rainbet</a></li>
+          <li><a href="/casinos/shuffle/">Shuffle</a></li>
+          <li><a href="/casinos/stake/">Stake</a></li>
+          <li><a href="/casinos/cloudbet/">Cloudbet</a></li>
+          <li><a href="/casinos/roobet/">Roobet</a></li>
+          <li><a href="/casinos/duelbits/">Duelbits</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/guias/" aria-current="page">Guías</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-guias" aria-label="Abrir Guías"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-guias">
+          <li><a href="/guias/#bonos-y-rollover">Bonos y rollover</a></li>
+          <li><a href="/guias/#retiros-y-kyc">Retiros y KYC</a></li>
+          <li><a href="/retiros/">Retiros</a></li>
+          <li><a href="/guias/#cripto-y-pagos">Cripto y pagos</a></li>
+          <li><a href="/guias/#juegos-y-rtp">RTP y volatilidad</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/actualidad/">Actualidad</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-actualidad" aria-label="Abrir Actualidad"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-actualidad">
+          <li><a href="/actualidad/">Alertas y novedades</a></li>
+          <li><a href="/seguridad/">Seguridad y estafas</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item"><a href="/slots/">Slots</a></li>
+      <li class="pr-nav-item"><a href="/calculadoras/">Calculadoras</a></li>
+      </ul>
+    </nav>
+    <!-- /pr-chrome:nav -->
     <div class="pr-right">
       <button class="tone" type="button" aria-label="Cambiar tono: oscuro o claro"><span class="lbl o" data-t="oscuro">Oscuro</span><span class="sw" aria-hidden="true"></span><span class="lbl o" data-t="claro">Claro</span></button>
       <a class="mast-tg pr-join" href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Súmate al canal</a>
@@ -683,19 +721,28 @@
   </main>
 
   <footer class="site-footer">
-    <a href="/mesa/">Casinos</a> ·
+    <!-- pr-chrome:footer -->
+    <a href="/casinos/">Casinos</a> ·
+    <a href="/retiros/">Retiros</a> ·
+    <a href="/seguridad/">Seguridad</a> ·
+    <a href="/actualidad/">Actualidad</a> ·
+    <a href="/guias/">Guías</a> ·
+    <a href="/slots/">Slots</a> ·
+    <a href="/slots/gates-of-olympus/">Gates of Olympus</a> ·
+    <a href="/slots/sweet-bonanza/">Sweet Bonanza</a> ·
+    <a href="/slots/jokers-jewels/">Joker's Jewels</a> ·
+    <a href="/calculadoras/">Calculadoras</a> ·
     <a href="/como-funciona/">Cómo funciona</a> ·
     <a href="/sobre/">Sobre</a> ·
-    <a href="/guias/">Guías</a> ·
-    <a href="/guias/slots/">Slots</a> ·
-    <a href="/guias/gates-of-olympus/">Gates of Olympus</a> ·
-    <a href="/guias/sweet-bonanza/">Sweet Bonanza</a> ·
-    <a href="/guias/jokers-jewels/">Joker's Jewels</a> ·
     <a href="/faq/">FAQ</a> ·
     <a href="/juego-responsable/">Juego responsable</a> ·
     <a href="/privacidad/">Privacidad</a> ·
-    <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a><br />
-    +18 · no somos un casino · <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a> · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
+    <a href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="footer">Telegram</a> ·
+    <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a> ·
+    <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a>
+    <!-- /pr-chrome:footer -->
+    <br />
+    +18 · no somos un casino · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
     Planeta Ruleta © <span data-year></span>
   </footer>
   <script>
@@ -704,6 +751,7 @@
       document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = String(year); });
     })();
   </script>
+<script src="/js/nav.js" defer></script>
 <script src="/js/tone.js" defer></script>
 </body>
 </html>

@@ -462,7 +462,7 @@ class CheckSite(unittest.TestCase):
     # ---- feed pages (Q3)
     def make_feed(self, modified="2026-12-01", reviewed=None, lastmod=None, sitemap=True):
         cs.FEED_PAGES = {"/guia/"}  # the throwaway site's one feed page
-        self.addCleanup(setattr, cs, "FEED_PAGES", {"/senales/"})
+        self.addCleanup(setattr, cs, "FEED_PAGES", {"/actualidad/"})
         pj = self.s.load()
         pj["pages"]["/guia/"]["type"] = "feed"
         self.s.pages_json(pj["pages"])

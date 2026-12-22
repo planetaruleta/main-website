@@ -544,15 +544,53 @@
   <header class="mast pr-mast">
   <div class="pr-top wrap">
     <a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="36" height="26" /><span class="brand-name">Planeta Ruleta</span></a>
-    <nav aria-label="Principal">
-        <a href="/mesa/">Casinos</a>
-        <a href="/retiros/">Retiros</a>
-        <a href="/seguridad/">Seguridad</a>
-        <a href="/senales/">Actualidad</a>
-        <a href="/guias/" aria-current="page">Guías</a>
-        <a href="/guias/slots/">Slots</a>
-        <a href="/calculadoras/">Calculadoras</a>
-      </nav>
+    <!-- pr-chrome:nav -->
+    <button class="pr-menu-btn" type="button" aria-expanded="false" aria-controls="pr-nav-panel">Menú</button>
+    <nav id="pr-nav-panel" class="pr-nav" aria-label="Principal">
+      <ul class="pr-nav-list">
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/casinos/">Casinos</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-casinos" aria-label="Abrir Casinos"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-casinos">
+          <li><a href="/casinos/#comparacion">Tabla comparativa</a></li>
+          <li><a href="/casinos/rainbet/">Rainbet</a></li>
+          <li><a href="/casinos/shuffle/">Shuffle</a></li>
+          <li><a href="/casinos/stake/">Stake</a></li>
+          <li><a href="/casinos/cloudbet/">Cloudbet</a></li>
+          <li><a href="/casinos/roobet/">Roobet</a></li>
+          <li><a href="/casinos/duelbits/">Duelbits</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/guias/" aria-current="page">Guías</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-guias" aria-label="Abrir Guías"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-guias">
+          <li><a href="/guias/#bonos-y-rollover">Bonos y rollover</a></li>
+          <li><a href="/guias/#retiros-y-kyc">Retiros y KYC</a></li>
+          <li><a href="/retiros/">Retiros</a></li>
+          <li><a href="/guias/#cripto-y-pagos">Cripto y pagos</a></li>
+          <li><a href="/guias/#juegos-y-rtp">RTP y volatilidad</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/actualidad/">Actualidad</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-actualidad" aria-label="Abrir Actualidad"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-actualidad">
+          <li><a href="/actualidad/">Alertas y novedades</a></li>
+          <li><a href="/seguridad/">Seguridad y estafas</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item"><a href="/slots/">Slots</a></li>
+      <li class="pr-nav-item"><a href="/calculadoras/">Calculadoras</a></li>
+      </ul>
+    </nav>
+    <!-- /pr-chrome:nav -->
     <div class="pr-right">
       <button class="tone" type="button" aria-label="Cambiar tono: oscuro o claro"><span class="lbl o" data-t="oscuro">Oscuro</span><span class="sw" aria-hidden="true"></span><span class="lbl o" data-t="claro">Claro</span></button>
       <a class="mast-tg pr-join" href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Súmate al canal</a>
@@ -586,7 +624,7 @@
     <p><strong>Nuestra traducción, no el texto del operador:</strong> el Servicio es propiedad de Rain Group Ltd, una sociedad de responsabilidad limitada registrada en Anjouan con número de registro de empresa 16077, con domicilio en Hamchako, Mustamudu, isla autónoma de Anjouan, Unión de las Comoras, licenciada en Anjouan para la prestación de juegos de azar en línea.</p>
     <p>Ese 16077 es, según el mismo párrafo, el número de registro de la empresa. No es el número de licencia.</p>
     <p><strong>JSON-LD de la página de inicio, leído el 10 nov 2026:</strong> el campo <code>legalName</code> nombra a <strong>RBGAMING N.V.</strong>, y el texto estructurado dice que Rainbet opera como marca de esa entidad bajo una licencia de Anjouan. Los términos nombran a Rain Group Ltd. Las dos menciones están publicadas en páginas de Rainbet. <strong>No tenemos evidencia que aclare la relación entre ambas entidades y no resolvemos una sola razón social.</strong></p>
-    <p>La <a href="/mesa/rainbet/">ficha de Rainbet</a> reúne la fila de la mesa. Esta guía entra en lo que cada afirmación prueba y lo que no.</p>
+    <p>La <a href="/casinos/rainbet/">ficha de Rainbet</a> reúne la fila de la mesa. Esta guía entra en lo que cada afirmación prueba y lo que no.</p>
     <h2>2. La licencia: qué se puede verificar y qué no</h2>
     <h3>2.1 El validador del sello</h3>
     <p><strong>Página de validación del sello de Anjouan, leída el 10 nov 2026.</strong> Muestra "Rain Group Ltd", el sitio registrado rainbet.com, "Operating status: VALID" y "License No. ALSI-152406029-FI2, issued by the Offshore Finance Authority of the State of Anjouan". Arriba, la misma página muestra el aviso "This seal validation page has expired since it was generated on: Jun 11, 2025" y, en la línea siguiente, dice que ese mensaje puede deberse a un intento de validación desde una página cargada hace más de 20 minutos.</p>
@@ -610,7 +648,7 @@
     <p>Si un retiro queda parado, el detalle de estados y de rollover está en <a href="/guias/retiro-pendiente-en-revision/">retiro pendiente o en revisión</a> y en <a href="/guias/antes-de-retirar-rollover-kyc/">antes de retirar: rollover y KYC</a>.</p>
     <h2>4. Sitios oficiales y copias</h2>
     <p><strong>Pie de la página de inicio de Rainbet, leído el 10 nov 2026.</strong> El pie incluye un enlace "Official Sites" que lleva a una lista de direcciones oficiales. <strong>No reproducimos esa lista ni enlazamos esa página.</strong> El modo de usarla es partir de un favorito que hayas guardado tú y comprobar que la dirección en la que estás figura en esa lista.</p>
-    <p>Un final distinto o una palabra de más no basta, por sí solo, para probar que una dirección es una copia. El patrón y cómo revisarlo están en <a href="/guias/pagar-para-retirar-bono-falso/">depositar para retirar: bono falso y clones</a>. El 1 nov 2026 publicamos una señal sobre <a href="/senales/#copias-falsas-rainbet-2026-11-01">las dos copias falsas del 1 nov</a>. Esta guía no vuelve a afirmar ni nombra aquí ningún dominio de esas copias.</p>
+    <p>Un final distinto o una palabra de más no basta, por sí solo, para probar que una dirección es una copia. El patrón y cómo revisarlo están en <a href="/guias/pagar-para-retirar-bono-falso/">depositar para retirar: bono falso y clones</a>. El 1 nov 2026 publicamos una señal sobre <a href="/actualidad/#copias-falsas-rainbet-2026-11-01">las dos copias falsas del 1 nov</a>. Esta guía no vuelve a afirmar ni nombra aquí ningún dominio de esas copias.</p>
     <h2>5. Qué no usamos y por qué</h2>
     <p>No citamos índices, notas ni recuentos de reseñas de sitios de opiniones ni de comunidades. Un número de un tercero se leería como si fuera nuestra nota. Esta página no puntúa a Rainbet y no hereda el puntaje de nadie. Tampoco usamos autodescripciones de marketing (legítimo, el más seguro, el más rápido) como si fueran hechos verificados.</p>
     <h2>6. Antes de depositar</h2>
@@ -628,7 +666,7 @@
     <h3>¿Cómo sé si estoy en el sitio oficial?</h3>
     <p>Parte de un favorito que hayas guardado y comprueba que la dirección figure en la lista de sitios oficiales que el propio pie de Rainbet enlaza como "Official Sites". Esta guía no publica esa lista. Un final distinto o una palabra de más no basta, por sí solo, para probar que una dirección es una copia.</p>
     <p>Esta guía no califica a ninguna sala: junta lo que se puede revisar y lo que no, con fecha. No garantizamos resultados. Si se te va de las manos, <a href="/juego-responsable/">busca ayuda de juego responsable</a> donde estés. +18.</p>
-    <p class="more">La ficha está en <a href="/mesa/rainbet/">Rainbet</a>. Lo que dice la ley en Colombia, sin decir si puedes jugar: <a href="/guias/rainbet-por-pais/">Rainbet en Colombia</a>.</p>
+    <p class="more">La ficha está en <a href="/casinos/rainbet/">Rainbet</a>. Lo que dice la ley en Colombia, sin decir si puedes jugar: <a href="/guias/rainbet-por-pais/">Rainbet en Colombia</a>.</p>
     <aside class="canal-cta" aria-labelledby="canal-cta-title">
       <p class="canal-kicker">Canal · +18</p>
       <p class="canal-title" id="canal-cta-title">El dato queda en la página. El aviso, en el canal.</p>
@@ -639,19 +677,28 @@
 
 
 <footer class="site-footer">
-    <a href="/mesa/">Casinos</a> ·
+    <!-- pr-chrome:footer -->
+    <a href="/casinos/">Casinos</a> ·
+    <a href="/retiros/">Retiros</a> ·
+    <a href="/seguridad/">Seguridad</a> ·
+    <a href="/actualidad/">Actualidad</a> ·
+    <a href="/guias/">Guías</a> ·
+    <a href="/slots/">Slots</a> ·
+    <a href="/slots/gates-of-olympus/">Gates of Olympus</a> ·
+    <a href="/slots/sweet-bonanza/">Sweet Bonanza</a> ·
+    <a href="/slots/jokers-jewels/">Joker's Jewels</a> ·
+    <a href="/calculadoras/">Calculadoras</a> ·
     <a href="/como-funciona/">Cómo funciona</a> ·
     <a href="/sobre/">Sobre</a> ·
-    <a href="/guias/">Guías</a> ·
-    <a href="/guias/slots/">Slots</a> ·
-    <a href="/guias/gates-of-olympus/">Gates of Olympus</a> ·
-    <a href="/guias/sweet-bonanza/">Sweet Bonanza</a> ·
-    <a href="/guias/jokers-jewels/">Joker's Jewels</a> ·
     <a href="/faq/">FAQ</a> ·
     <a href="/juego-responsable/">Juego responsable</a> ·
     <a href="/privacidad/">Privacidad</a> ·
-    <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a><br />
-    +18 · no somos un casino · <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a> · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
+    <a href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="footer">Telegram</a> ·
+    <a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1" target="_blank" rel="noopener">Ganarle a la Casa en Spotify</a> ·
+    <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a>
+    <!-- /pr-chrome:footer -->
+    <br />
+    +18 · no somos un casino · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
     Planeta Ruleta © <span data-year></span>
   </footer>
   <script>
@@ -660,6 +707,7 @@
       document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = String(year); });
     })();
   </script>
+<script src="/js/nav.js" defer></script>
 <script src="/js/tone.js" defer></script>
 </body>
 </html>

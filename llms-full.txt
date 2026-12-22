@@ -89,7 +89,7 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 
 ## Juegos y RTP
 
-6 guías. El RTP de Gates of Olympus, Sweet Bonanza y Joker's Jewels está en [slots](https://www.planetaruleta.com/guias/slots/).
+6 guías. El RTP de Gates of Olympus, Sweet Bonanza y Joker's Jewels está en [slots](https://www.planetaruleta.com/slots/).
 
 - **[RTP y volatilidad en slots](https://www.planetaruleta.com/guias/rtp-volatilidad/)**
 
@@ -141,7 +141,7 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 
   Enviar cripto que ya tienes no es comprar cripto con tarjeta en el cajero. La comisión la pone el procesador, en su pantalla.
 
-Versión corta en el [FAQ de alfabetización](https://www.planetaruleta.com/faq/#alfabetizacion). Fichas en [casinos cripto](https://www.planetaruleta.com/mesa/). Los cambios recientes de cada casino, con fecha, están en [Actualidad](https://www.planetaruleta.com/senales/).
+Versión corta en el [FAQ de alfabetización](https://www.planetaruleta.com/faq/#alfabetizacion). Fichas en [casinos cripto](https://www.planetaruleta.com/casinos/). Los cambios recientes de cada casino, con fecha, están en [Actualidad](https://www.planetaruleta.com/actualidad/).
 
 URL: https://www.planetaruleta.com/guias/
 
@@ -203,7 +203,7 @@ Un slot con buen RTP no compensa un [wagering](https://www.planetaruleta.com/faq
 
 En Planeta Ruleta trabajamos lectura de mecánicas y T&C, no puertas de "juega aquí". Si quieres revisar dudas de RTP o volatilidad, pasa por la mesa en [www.planetaruleta.com](https://www.planetaruleta.com/) o [TG @planetaruleta](https://t.me/planetaruleta). +18.
 
-Versión corta en el [FAQ: qué es el RTP y la volatilidad](https://www.planetaruleta.com/faq/#rtp-volatilidad). Ruleta: [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). Los RTP que publica el proveedor de Gates of Olympus, Sweet Bonanza y Joker's Jewels están en [slots](https://www.planetaruleta.com/guias/slots/).
+Versión corta en el [FAQ: qué es el RTP y la volatilidad](https://www.planetaruleta.com/faq/#rtp-volatilidad). Ruleta: [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). Los RTP que publica el proveedor de Gates of Olympus, Sweet Bonanza y Joker's Jewels están en [slots](https://www.planetaruleta.com/slots/).
 
 URL: https://www.planetaruleta.com/guias/rtp-volatilidad/
 
@@ -324,7 +324,7 @@ El rakeback suele ser una devolución de una parte de la ventaja de la casa sobr
 
 Para hacer esta cuenta con tus números: [calculadora de rakeback vs cashback](https://www.planetaruleta.com/guias/calculadora-rakeback-cashback/).
 
-Un ejemplo con fuente: el rakeback del [bono de bienvenida de Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/#bono).
+Un ejemplo con fuente: el rakeback del [bono de bienvenida de Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/#bono).
 
 ## Qué es el cashback en un casino
 
@@ -361,11 +361,11 @@ Cada fila cita su propia fuente; una tasa no se extiende a otros juegos, niveles
 
 | Sala | Qué dice que devuelve (texto de la sala) | Base | Condición para recibirlo | Fuente y fecha |
 | --- | --- | --- | --- | --- |
-| [Rainbet](https://www.planetaruleta.com/mesa/rainbet/) | Rakeback reclamable cada 15 minutos; una parte aporta de forma automática al Daily Reload. Tasa: no publicada en las páginas oficiales revisadas. | El total apostado, según la ayuda. | La ayuda de recompensas no fija un nivel mínimo en ese artículo. Si el reward no se reclama antes de que se desbloquee el siguiente, caduca. | Ayuda "Rewards Overview", 27 may 2026; leída el 10 nov 2026. Búsqueda en ayuda, términos e inicio: 9 nov 2026 (sin tasa base). |
-| [Shuffle](https://www.planetaruleta.com/mesa/shuffle/) | La ayuda dice que el rakeback aplica a todos los juegos de casino y que se devuelve, en efectivo, una parte de la ventaja de la casa, según lo apostado. No está disponible en apuestas deportivas. El porcentaje que publica esa ayuda no se transcribe aquí. | Ventaja de la casa sobre lo apostado, según la ayuda "How does Rakeback Work?". | Tras apostar un total de 1.000 USD se alcanza el nivel Bronze del programa VIP y se recibe rakeback en cada apuesta. Se reclama en la página VIP. | Ayuda "How does Rakeback Work?", 21 oct 2024, y "How do I earn Rakeback?", 13 abr 2026; ambas leídas el 10 nov 2026. |
-| [Stake](https://www.planetaruleta.com/mesa/stake/) | La ayuda describe el rakeback como una devolución, en efectivo, de una parte de la ventaja de la casa en juegos de casino, y un cálculo análogo sobre el rake de póker y sobre el valor teórico de las apuestas deportivas, con el método que esa ayuda declara. Las apuestas deportivas anuladas o cobradas anticipadamente no califican. El porcentaje que publica esa ayuda no se transcribe aquí. | Ventaja de la casa (o rake) sobre lo apostado, según la ayuda "What is Rakeback?". | Tras apostar un total de 10.000 USD se entra al nivel Bronze del VIP Club y se recibe rakeback en cada apuesta. Se reclama en la pestaña de rakeback de la página VIP. En el sitio global, los términos incluyen jurisdicciones excluidas; el detalle está en [Stake por país](https://www.planetaruleta.com/guias/stake-por-pais/). | Ayuda "What is Rakeback?", 24 ago 2026; leída el 10 nov 2026. |
-| [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/#bono) | En el Welcome Package, los términos describen el rakeback como la devolución de una parte de la ventaja de la casa en cada apuesta de casino elegible, a su sola discreción; una parte se acredita en la cuenta y el resto pasa al Rewards Calendar. Las apuestas deportivas no generan rakeback. El porcentaje que esos términos publican para el paquete no se transcribe aquí. | Ventaja de la casa en apuestas de casino elegibles, según §8.4.3.1. | Solo dentro del Welcome Package: programa de 30 días para usuarios nuevos, activado con el primer depósito. Fuera de ese alcance, los términos también mencionan rakeback en recompensas de lealtad, con tasas remitidas al centro de ayuda. | Términos de Cloudbet, §8.4 (Welcome Package) y §9.5 (lealtad); leídos el 10 nov 2026. |
-| [Roobet](https://www.planetaruleta.com/mesa/roobet/) | Instant Rakeback: un porcentaje de lo apostado, reclamable cada 30 minutos y que no caduca. Al reclamarlo, una parte pasa al saldo de inmediato y otra al vault, como parte de las tres reclamaciones diarias del vault. Tasa: no publicada en las páginas oficiales revisadas. | Un porcentaje de lo apostado, según la ayuda; esa ayuda no menciona la ventaja de la casa. | La ayuda "Rewards explained" no publica un nivel mínimo ni la tasa base. El vault se reclama tres veces al día, no se puede cobrar de una sola vez y lo que se desbloquea en él caduca a las 24 horas si no se reclama. | Ayuda "Rewards explained", 20 jul 2026; leída el 10 nov 2026. Búsqueda en ayuda y página VIP (sin tasa numérica visible sin sesión): 9 nov 2026. |
+| [Rainbet](https://www.planetaruleta.com/casinos/rainbet/) | Rakeback reclamable cada 15 minutos; una parte aporta de forma automática al Daily Reload. Tasa: no publicada en las páginas oficiales revisadas. | El total apostado, según la ayuda. | La ayuda de recompensas no fija un nivel mínimo en ese artículo. Si el reward no se reclama antes de que se desbloquee el siguiente, caduca. | Ayuda "Rewards Overview", 27 may 2026; leída el 10 nov 2026. Búsqueda en ayuda, términos e inicio: 9 nov 2026 (sin tasa base). |
+| [Shuffle](https://www.planetaruleta.com/casinos/shuffle/) | La ayuda dice que el rakeback aplica a todos los juegos de casino y que se devuelve, en efectivo, una parte de la ventaja de la casa, según lo apostado. No está disponible en apuestas deportivas. El porcentaje que publica esa ayuda no se transcribe aquí. | Ventaja de la casa sobre lo apostado, según la ayuda "How does Rakeback Work?". | Tras apostar un total de 1.000 USD se alcanza el nivel Bronze del programa VIP y se recibe rakeback en cada apuesta. Se reclama en la página VIP. | Ayuda "How does Rakeback Work?", 21 oct 2024, y "How do I earn Rakeback?", 13 abr 2026; ambas leídas el 10 nov 2026. |
+| [Stake](https://www.planetaruleta.com/casinos/stake/) | La ayuda describe el rakeback como una devolución, en efectivo, de una parte de la ventaja de la casa en juegos de casino, y un cálculo análogo sobre el rake de póker y sobre el valor teórico de las apuestas deportivas, con el método que esa ayuda declara. Las apuestas deportivas anuladas o cobradas anticipadamente no califican. El porcentaje que publica esa ayuda no se transcribe aquí. | Ventaja de la casa (o rake) sobre lo apostado, según la ayuda "What is Rakeback?". | Tras apostar un total de 10.000 USD se entra al nivel Bronze del VIP Club y se recibe rakeback en cada apuesta. Se reclama en la pestaña de rakeback de la página VIP. En el sitio global, los términos incluyen jurisdicciones excluidas; el detalle está en [Stake por país](https://www.planetaruleta.com/guias/stake-por-pais/). | Ayuda "What is Rakeback?", 24 ago 2026; leída el 10 nov 2026. |
+| [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/#bono) | En el Welcome Package, los términos describen el rakeback como la devolución de una parte de la ventaja de la casa en cada apuesta de casino elegible, a su sola discreción; una parte se acredita en la cuenta y el resto pasa al Rewards Calendar. Las apuestas deportivas no generan rakeback. El porcentaje que esos términos publican para el paquete no se transcribe aquí. | Ventaja de la casa en apuestas de casino elegibles, según §8.4.3.1. | Solo dentro del Welcome Package: programa de 30 días para usuarios nuevos, activado con el primer depósito. Fuera de ese alcance, los términos también mencionan rakeback en recompensas de lealtad, con tasas remitidas al centro de ayuda. | Términos de Cloudbet, §8.4 (Welcome Package) y §9.5 (lealtad); leídos el 10 nov 2026. |
+| [Roobet](https://www.planetaruleta.com/casinos/roobet/) | Instant Rakeback: un porcentaje de lo apostado, reclamable cada 30 minutos y que no caduca. Al reclamarlo, una parte pasa al saldo de inmediato y otra al vault, como parte de las tres reclamaciones diarias del vault. Tasa: no publicada en las páginas oficiales revisadas. | Un porcentaje de lo apostado, según la ayuda; esa ayuda no menciona la ventaja de la casa. | La ayuda "Rewards explained" no publica un nivel mínimo ni la tasa base. El vault se reclama tres veces al día, no se puede cobrar de una sola vez y lo que se desbloquea en él caduca a las 24 horas si no se reclama. | Ayuda "Rewards explained", 20 jul 2026; leída el 10 nov 2026. Búsqueda en ayuda y página VIP (sin tasa numérica visible sin sesión): 9 nov 2026. |
 
 ## Tabla comparativa
 
@@ -583,7 +583,7 @@ Si la promo multiplica el bono, o el depósito más el bono, esa cuenta es otra:
 
 - **Rainbet ([términos §8.2](https://rainbet.com/terms), revisado 14 oct 2026):** el retiro va sin comisión si apostaste el depósito al menos una vez; si tomaste una promoción, tienes que apostar el doble. Su [home](https://rainbet.com/) repite lo de la comisión pero no menciona la condición de la promoción (home revisada 14 oct 2026). Lee la cláusula, no solo la home.
 - **Rainbet ([home](https://rainbet.com/), revisado 14 oct 2026):** retiro mínimo de 15 USD o su equivalente.
-- **Cloudbet ([términos §8.8](https://www.cloudbet.com/en/help/terms), versión del 30 sep 2026, y [ayuda de playthrough](https://www.cloudbet.com/en/support/articles/420121-playthrough-requirement-when-withdrawing), fechada el 7 oct 2026; releídos el 23 nov 2026):** los términos piden apostar al menos el total de tus depósitos antes de retirar y dicen que Cloudbet puede reducir ese requisito a su criterio. La ayuda habla del 100 % de los depósitos y de los tips cobrados si no estás verificado, y del 25 % si estás verificado, sin aclarar qué nivel de verificación cuenta; el 25 % sale solo de la ayuda. Solo cuentan las apuestas de casino o deportes ya liquidadas, ganes o pierdas. Paso a paso: [cómo retirar de Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/#como-retirar). El paquete de bienvenida: [Bono real vs marketing de Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/#bono).
+- **Cloudbet ([términos §8.8](https://www.cloudbet.com/en/help/terms), versión del 30 sep 2026, y [ayuda de playthrough](https://www.cloudbet.com/en/support/articles/420121-playthrough-requirement-when-withdrawing), fechada el 7 oct 2026; releídos el 23 nov 2026):** los términos piden apostar al menos el total de tus depósitos antes de retirar y dicen que Cloudbet puede reducir ese requisito a su criterio. La ayuda habla del 100 % de los depósitos y de los tips cobrados si no estás verificado, y del 25 % si estás verificado, sin aclarar qué nivel de verificación cuenta; el 25 % sale solo de la ayuda. Solo cuentan las apuestas de casino o deportes ya liquidadas, ganes o pierdas. Paso a paso: [cómo retirar de Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/#como-retirar). El paquete de bienvenida: [Bono real vs marketing de Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/#bono).
 - **Stake ([ayuda de wager en cripto](https://help.stake.com/en/articles/4929043-what-is-a-wager-requirement-for-crypto) y [en moneda local](https://help.stake.com/en/articles/8226254-is-there-a-wager-requirement-for-local-currencies), revisado 8 oct 2026):** cada depósito debe apostarse al 100 % antes de retirar o hacer tip. Qué sitio de Stake aplica en tu país: [Stake por país](https://www.planetaruleta.com/guias/stake-por-pais/).
 - **Roobet (ayuda, revisado 8 y 14 oct 2026):** pide apostar al menos el 100 % del depósito en cripto antes de retirar o hacer tip.
 - **Duelbits ([términos §5.3](https://duelbits.com/en/tos), revisado 25 nov 2026):** hay que apostar al menos el 10 % del depósito antes de retirar. Los retiros son solo en cripto ([ayuda, artículo 16780663](https://help.duelbits.io/en/articles/16780663-duelbits-fast-facts-statistics) y [artículo 16798784](https://help.duelbits.io/en/articles/16798784-duelbits-fees-limits-processing-times), revisados 30 oct 2026).
@@ -620,7 +620,7 @@ Si el retiro ya está pedido, mira [qué hacer si tu retiro sigue pendiente](htt
 3. Qué documentos pide el KYC y qué pasa si no lo completas.
 4. Límites por nivel de verificación.
 
-Recuerda que apostar el depósito es exponerlo a la ventaja de la casa: ver [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/) (la cuenta en dinero) y, para slots, [RTP y volatilidad en slots](https://www.planetaruleta.com/guias/rtp-volatilidad/). Fichas de cada sala: [Rainbet](https://www.planetaruleta.com/mesa/rainbet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/), [Roobet](https://www.planetaruleta.com/mesa/roobet/), [Duelbits](https://www.planetaruleta.com/mesa/duelbits/). Dudas generales: [/faq/](https://www.planetaruleta.com/faq/).
+Recuerda que apostar el depósito es exponerlo a la ventaja de la casa: ver [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/) (la cuenta en dinero) y, para slots, [RTP y volatilidad en slots](https://www.planetaruleta.com/guias/rtp-volatilidad/). Fichas de cada sala: [Rainbet](https://www.planetaruleta.com/casinos/rainbet/), [Shuffle](https://www.planetaruleta.com/casinos/shuffle/), [Stake](https://www.planetaruleta.com/casinos/stake/), [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/), [Roobet](https://www.planetaruleta.com/casinos/roobet/), [Duelbits](https://www.planetaruleta.com/casinos/duelbits/). Dudas generales: [/faq/](https://www.planetaruleta.com/faq/).
 
 Los términos cambian. Revisa la versión vigente en la web oficial de cada sala antes de decidir. +18. Si estás persiguiendo pérdidas, o cancelas un retiro para seguir jugando, detente y [busca ayuda](https://www.planetaruleta.com/juego-responsable/).
 
@@ -675,12 +675,12 @@ Fuera de las apuestas simples, la francesa vuelve a 2,70 %: un pleno o una docen
 
 Esto sí es lo que publica cada sala en la página pública del juego, sin iniciar sesión. Las citas entre comillas van tal cual; el resto es nuestro resumen.
 
-- **Shuffle (Originals, ruleta europea):** su página dice "2.70% fixed house edge" y que la estructura europea da un RTP de 97,30 %. Coincide con el cálculo de un solo cero del punto 2. Ficha: [/mesa/shuffle/](https://www.planetaruleta.com/mesa/shuffle/).
-- **Rainbet (Originals Roulette):** su página dice "Max RTP 97.30 %". No dice si la rueda es europea, americana o francesa, así que no lo asumimos. Fíjate que dice "Max" y la página no explica a qué apuesta o variante se refiere. Ficha: [/mesa/rainbet/](https://www.planetaruleta.com/mesa/rainbet/).
+- **Shuffle (Originals, ruleta europea):** su página dice "2.70% fixed house edge" y que la estructura europea da un RTP de 97,30 %. Coincide con el cálculo de un solo cero del punto 2. Ficha: [/casinos/shuffle/](https://www.planetaruleta.com/casinos/shuffle/).
+- **Rainbet (Originals Roulette):** su página dice "Max RTP 97.30 %". No dice si la rueda es europea, americana o francesa, así que no lo asumimos. Fíjate que dice "Max" y la página no explica a qué apuesta o variante se refiere. Ficha: [/casinos/rainbet/](https://www.planetaruleta.com/casinos/rainbet/).
 - **Cloudbet:** sus páginas muestran cifras distintas para el mismo juego, así que no citamos ninguna.
 - **Stake:** no pudimos leer su página de ruleta (14 oct 2026). No citamos un RTP de ruleta.
 - **Roobet:** sin iniciar sesión, no encontramos la cifra en la página del juego ni en su ayuda.
-- **Duelbits:** no pudimos leer su página de ruleta (24 oct 2026). No citamos un RTP de ruleta. Ficha: [/mesa/duelbits/](https://www.planetaruleta.com/mesa/duelbits/).
+- **Duelbits:** no pudimos leer su página de ruleta (24 oct 2026). No citamos un RTP de ruleta. Ficha: [/casinos/duelbits/](https://www.planetaruleta.com/casinos/duelbits/).
 
 Las citas entre comillas van tal cual las publica cada sala (con punto decimal). Las cifras pueden cambiar. Revisa la ficha del juego en la web de cada sala antes de decidir.
 
@@ -1098,7 +1098,7 @@ Guía · +18 · alfabetización
 
 Actualizado: 30 oct 2026 (lista de países restringidos, ayuda sobre Sudamérica y KYC, releídas en las páginas de Cloudbet). El resto de la guía se revisó el 22 oct 2026. Editor senior · Planeta Ruleta
 
-Antes de abrir una cuenta en una sala cripto conviene saber cinco cosas: cómo es el registro, desde qué países no se puede usar, cuándo te piden verificar tu identidad (KYC), qué licencia publica y cuánto es lo mínimo para depositar y apostar. Esta guía junta lo que dicen la ayuda y los términos de Cloudbet sobre esos cinco puntos, con la fecha en que lo revisamos. Es alfabetización para mayores de 18, no consejo de apuesta ni recomendación de ninguna sala. Lo que sigue es texto de Cloudbet (ayuda y términos), resumido y traducido por nosotros; lo demás es nuestra explicación. Montos en dólares estadounidenses (USD). La ficha completa de la sala está en [/mesa/cloudbet/](https://www.planetaruleta.com/mesa/cloudbet/).
+Antes de abrir una cuenta en una sala cripto conviene saber cinco cosas: cómo es el registro, desde qué países no se puede usar, cuándo te piden verificar tu identidad (KYC), qué licencia publica y cuánto es lo mínimo para depositar y apostar. Esta guía junta lo que dicen la ayuda y los términos de Cloudbet sobre esos cinco puntos, con la fecha en que lo revisamos. Es alfabetización para mayores de 18, no consejo de apuesta ni recomendación de ninguna sala. Lo que sigue es texto de Cloudbet (ayuda y términos), resumido y traducido por nosotros; lo demás es nuestra explicación. Montos en dólares estadounidenses (USD). La ficha completa de la sala está en [/casinos/cloudbet/](https://www.planetaruleta.com/casinos/cloudbet/).
 
 ## 1. Registro: qué pide Cloudbet (ayuda y términos, revisados 22 oct 2026)
 
@@ -1156,7 +1156,7 @@ Cómo leerlo: opcional en la ayuda quiere decir que puedes empezar sin verificar
 
 Para ver cómo encaja el KYC con el retiro en otras salas, está [/guias/antes-de-retirar-rollover-kyc/](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
 
-Cómo pedir un retiro, el tope diario, el playthrough y las comisiones, paso a paso: [cómo retirar en la ficha de Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/#como-retirar).
+Cómo pedir un retiro, el tope diario, el playthrough y las comisiones, paso a paso: [cómo retirar en la ficha de Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/#como-retirar).
 
 ## 4. Licencia: qué publica Cloudbet y qué no significa (revisado 22 oct 2026)
 
@@ -1184,7 +1184,7 @@ Las citas entre comillas van tal cual las publica Cloudbet (en inglés y con pun
 
 ## 7. ¿Bono de bienvenida y giros gratis?
 
-La ayuda del Welcome Package (revisada 22 oct 2026) describe un paquete de hasta 2.500 USD en 30 días: en casino, rakeback y cash drops diarios; en deportes, un cash drop por semana. Los términos (§8.4) precisan que el rakeback es el 10 % de la ventaja de la casa de cada apuesta de casino elegible, no el 10 % de lo apostado, y que los 30 días empiezan con tu primera apuesta después del primer depósito. En ese artículo no aparecen giros gratis. Rakeback no es un match de depósito: la diferencia está en [qué es el rakeback](https://www.planetaruleta.com/guias/cashback-rakeback-lossback/). Lo que dicen los términos del paquete, en la [ficha de Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/). El apartado del paquete: [Bono real vs marketing de Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/#bono).
+La ayuda del Welcome Package (revisada 22 oct 2026) describe un paquete de hasta 2.500 USD en 30 días: en casino, rakeback y cash drops diarios; en deportes, un cash drop por semana. Los términos (§8.4) precisan que el rakeback es el 10 % de la ventaja de la casa de cada apuesta de casino elegible, no el 10 % de lo apostado, y que los 30 días empiezan con tu primera apuesta después del primer depósito. En ese artículo no aparecen giros gratis. Rakeback no es un match de depósito: la diferencia está en [qué es el rakeback](https://www.planetaruleta.com/guias/cashback-rakeback-lossback/). Lo que dicen los términos del paquete, en la [ficha de Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/). El apartado del paquete: [Bono real vs marketing de Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/#bono).
 
 ## 8. Qué revisar antes de abrir una cuenta
 
@@ -1280,8 +1280,8 @@ Hay condiciones de retiro reales, y conviene no confundirlas con el patrón de a
 
 Algunas salas ligan el retiro a apostar antes el depósito. Por ejemplo (términos y ayuda revisados el 30 oct 2026):
 
-- **[Rainbet](https://www.planetaruleta.com/mesa/rainbet/)** (términos §8.2): no cobra comisión de retiro si apostaste el depósito al menos una vez (el doble de lo habitual, si tomaste una promoción). Esa cláusula no da el monto de la comisión; según §7.2, los cargos están en su web.
-- **[Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/)** (términos §8.8): pide apostar al menos el total de tus depósitos antes de retirar, y dice que puede reducir ese requisito a su criterio. Su ayuda (actualizada el 7 oct 2026) habla del 100 % de los depósitos para cuentas sin verificar y del 25 % para las verificadas, sin aclarar qué nivel cuenta como verificado.
+- **[Rainbet](https://www.planetaruleta.com/casinos/rainbet/)** (términos §8.2): no cobra comisión de retiro si apostaste el depósito al menos una vez (el doble de lo habitual, si tomaste una promoción). Esa cláusula no da el monto de la comisión; según §7.2, los cargos están en su web.
+- **[Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/)** (términos §8.8): pide apostar al menos el total de tus depósitos antes de retirar, y dice que puede reducir ese requisito a su criterio. Su ayuda (actualizada el 7 oct 2026) habla del 100 % de los depósitos para cuentas sin verificar y del 25 % para las verificadas, sin aclarar qué nivel cuenta como verificado.
 
 Las demás salas de la mesa están en [Antes de retirar: rollover del depósito y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/). En todos esos casos se apuesta saldo que ya está en tu cuenta. Ojo: un bono sin depósito puede pedir un depósito mínimo antes de retirar lo ganado, si la oferta lo dice (Cloudbet, términos §8.7). Esa condición está escrita en la oferta y en los términos, y se cumple dentro de tu cuenta. Ninguna de las páginas que revisamos pide un pago por mensaje, por fuera de tu cuenta, para liberar un premio.
 
@@ -1291,7 +1291,7 @@ Una sala real puede pedirte documentos antes de un retiro. En la ayuda de Cloudb
 
 ### 3.3 Comisiones escritas
 
-Las comisiones existen y están en los términos. Cloudbet, por ejemplo, se reserva el derecho de cobrar hasta un 5 % sobre depósitos y retiros para cubrir costos (términos §7.1.10). Una comisión así se aplica al movimiento. En lo que revisamos, no aparece como un depósito previo que debas hacer por fuera. [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), por ejemplo, escribe que si cobra una comisión de retiro te la muestra antes de que confirmes (términos §10.7). Y sobre impuestos, Cloudbet dice que pagar los que correspondan a tus ganancias según la ley aplicable es responsabilidad tuya (términos §7.5.6); no lo plantea como un cobro de la sala para liberar un retiro.
+Las comisiones existen y están en los términos. Cloudbet, por ejemplo, se reserva el derecho de cobrar hasta un 5 % sobre depósitos y retiros para cubrir costos (términos §7.1.10). Una comisión así se aplica al movimiento. En lo que revisamos, no aparece como un depósito previo que debas hacer por fuera. [Shuffle](https://www.planetaruleta.com/casinos/shuffle/), por ejemplo, escribe que si cobra una comisión de retiro te la muestra antes de que confirmes (términos §10.7). Y sobre impuestos, Cloudbet dice que pagar los que correspondan a tus ganancias según la ley aplicable es responsabilidad tuya (términos §7.5.6); no lo plantea como un cobro de la sala para liberar un retiro.
 
 Además, Cloudbet escribe en sus términos (§7.5.5) que solo acepta retiros pedidos desde las páginas de tu cuenta, y que sus empleados y agentes no están autorizados a mover cripto de ninguna otra forma. Si alguien que dice ser soporte te pide un pago por chat para mover tu retiro, eso no figura en ninguna de las páginas que revisamos (nuestra lectura).
 
@@ -1310,7 +1310,7 @@ Las autoridades describen lo mismo:
 
 - El **FBI** (IC3) advierte que las URL mal escritas, con una pequeña diferencia respecto del sitio real, pueden ser falsas.
 - La **CFTC** dice que un link en un email puede llevarte a un sitio "look-alike" o falsificado, armado para quedarse con tu dinero o tus datos. Si recibes un aviso sobre tu cuenta, busca tú el sitio de tu proveedor y contacta a su soporte.
-- **[Stake](https://www.planetaruleta.com/mesa/stake/)**, en su propia ayuda (fechada el 24 sep 2026), avisa que hay estafadores que crean copias falsas de su sitio para robar datos de acceso, y pide revisar la dirección antes de iniciar sesión.
+- **[Stake](https://www.planetaruleta.com/casinos/stake/)**, en su propia ayuda (fechada el 24 sep 2026), avisa que hay estafadores que crean copias falsas de su sitio para robar datos de acceso, y pide revisar la dirección antes de iniciar sesión.
 
 **Ojo con las direcciones oficiales alternativas.** Una sala puede tener más de una dirección oficial. Por eso, otra terminación o una palabra pegada al nombre no prueban por sí solas que un sitio sea falso: compara la dirección con la lista que publica la propia sala. Por ejemplo, Rainbet enlaza una lista de "Official Sites" desde el pie de su web (revisada el 30 oct 2026). Abre esa lista desde tu favorito, nunca desde un link que te mandaron. Un ejemplo con una sala de la mesa: [Rainbet: sitios oficiales y copias](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/).
 
@@ -1371,7 +1371,7 @@ Guía · +18 · alfabetización
 
 **Respuesta corta:** según la [página de Plinko de Cloudbet](https://www.cloudbet.com/es/casino/provably-fair/plinko) (revisado 14 nov 2026), el juego permite elegir 8, 10, 12 o 16 filas, cuatro niveles de riesgo y 1, 5, 10, 20, 50 o 100 bolas por tirada. Cloudbet declara un RTP del 99 % y un recargo BOOST del 20 %. La lectura citada no aclara si ese RTP incluye BOOST. El RTP es un promedio teórico, no el resultado de tu sesión. +18.
 
-El Plinko de Cloudbet es un juego propio de la sala: sueltas una o varias bolas por una pirámide de clavijas y cada una cae en una casilla con un multiplicador. Esta guía junta lo que dicen las páginas de Cloudbet sobre ese juego: los ajustes, el RTP que declara, el modo BOOST y cómo comprobar una tirada con su sistema provably fair. Lo que sigue es texto de Cloudbet (página del juego, páginas de fairness y términos), resumido y traducido por nosotros; lo demás es nuestra explicación. Revisado el 30 oct 2026. Editor senior · Planeta Ruleta. Es alfabetización para mayores de 18, no consejo de apuesta ni una invitación a jugar. Montos en dólares estadounidenses (USD). Para lo general de la sala (registro, países, KYC, licencia) está la [guía de Cloudbet](https://www.planetaruleta.com/guias/cloudbet-registro-paises-kyc/) y la [bono y ficha de Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/). El paquete de bienvenida: [Bono real vs marketing de Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/#bono).
+El Plinko de Cloudbet es un juego propio de la sala: sueltas una o varias bolas por una pirámide de clavijas y cada una cae en una casilla con un multiplicador. Esta guía junta lo que dicen las páginas de Cloudbet sobre ese juego: los ajustes, el RTP que declara, el modo BOOST y cómo comprobar una tirada con su sistema provably fair. Lo que sigue es texto de Cloudbet (página del juego, páginas de fairness y términos), resumido y traducido por nosotros; lo demás es nuestra explicación. Revisado el 30 oct 2026. Editor senior · Planeta Ruleta. Es alfabetización para mayores de 18, no consejo de apuesta ni una invitación a jugar. Montos en dólares estadounidenses (USD). Para lo general de la sala (registro, países, KYC, licencia) está la [guía de Cloudbet](https://www.planetaruleta.com/guias/cloudbet-registro-paises-kyc/) y la [bono y ficha de Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/). El paquete de bienvenida: [Bono real vs marketing de Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/#bono).
 
 ## 1. Qué es el Plinko de Cloudbet (Cloudbet Originals, revisado 30 oct 2026)
 
@@ -1480,7 +1480,7 @@ Si estás persiguiendo pérdidas o subes la apuesta para recuperar, detente. +18
 ## 7. Antes de abrir una cuenta
 
 - Revisa que tu país no esté en la lista de Cloudbet y que el juego online sea legal donde estás: está en la [guía de registro, países y KYC](https://www.planetaruleta.com/guias/cloudbet-registro-paises-kyc/). Si la lista te incluye, la respuesta es no usar la sala.
-- La licencia que publica Cloudbet es de Curazao, no de tu país: [ficha de Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/).
+- La licencia que publica Cloudbet es de Curazao, no de tu país: [ficha de Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/).
 - Antes de retirar puede haber rollover del depósito y verificación de identidad: [antes de retirar](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
 - RTP, recargo BOOST y porcentajes de bono son cifras que la sala puede cambiar: revisa la página del juego el día que juegues. No garantizamos resultados.
 
@@ -1527,7 +1527,7 @@ Un retiro pendiente o en revisión suele significar que la sala todavía no lo e
 
 Depositar suele tardar segundos. Retirar tiene más pasos, y en cada uno el retiro puede quedar quieto: confirmación por email, cola de pagos, revisión de seguridad, verificación de identidad (KYC) y, al final, la red de la cripto. Esta guía explica qué suele significar cada estado, qué plazos publican las propias salas y qué revisar antes de preocuparte. Lo que sigue sale de las páginas de ayuda y los términos de cada sala, con la fecha en que lo revisamos; lo demás es nuestra explicación. Los nombres de los estados cambian de una sala a otra: guíate por lo que diga la tuya. Es alfabetización para mayores de 18, no asesoría legal ni consejo de apuesta, y no podemos decirte cómo va a terminar un caso concreto. Si todavía no pediste el retiro, empieza por [antes de retirar: rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
 
-Esta página es qué significa pendiente, en proceso o en revisión, y qué revisar mientras esperas. Por qué una sala rechaza o demora está en [por qué rechazan o demoran un retiro](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/). El mapa de las guías está en [retiros](https://www.planetaruleta.com/retiros/). Si estás en Latinoamérica, sigue en [métodos de retiro locales en Latinoamérica](https://www.planetaruleta.com/guias/retiros-metodos-locales/). La ayuda de retiros de [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/) (artículo 103213, revisada el 25 nov 2026) describe retiros en cripto.
+Esta página es qué significa pendiente, en proceso o en revisión, y qué revisar mientras esperas. Por qué una sala rechaza o demora está en [por qué rechazan o demoran un retiro](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/). El mapa de las guías está en [retiros](https://www.planetaruleta.com/retiros/). Si estás en Latinoamérica, sigue en [métodos de retiro locales en Latinoamérica](https://www.planetaruleta.com/guias/retiros-metodos-locales/). La ayuda de retiros de [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/) (artículo 103213, revisada el 25 nov 2026) describe retiros en cripto.
 
 ## 1. Primero: en qué punto está tu retiro
 
@@ -1582,12 +1582,12 @@ La home de una sala es marketing; los términos son lo que aceptaste al abrir la
 
 | Sala | Qué dicen los términos o la ayuda | Qué dice la home (marketing) |
 | --- | --- | --- |
-| [Rainbet](https://www.planetaruleta.com/mesa/rainbet/) | Sus términos no dan plazo de procesamiento de retiros. Según la ayuda, el equipo suele procesar los retiros en 5 a 15 minutos; algunos pueden pasar por una revisión de seguridad, y en cripto la confirmación de la red depende de la comisión elegida (artículo 8403745; términos y ayuda revisados 25 nov 2026). | 5 a 15 minutos "in normal conditions" (revisado 25 nov 2026). |
-| [Shuffle](https://www.planetaruleta.com/mesa/shuffle/) | Términos §7.2: no garantiza que un retiro se procese "within any particular time" (revisado 25 nov 2026). | "90% of all crypto withdrawals… in under one minute" (revisado 25 nov 2026). |
-| [Stake](https://www.planetaruleta.com/mesa/stake/) | Ayuda de retiros cripto: los retiros grandes pueden requerir proceso manual y retención temporal, sin horas (ayuda revisada 25 nov 2026). Sus términos no dan plazo de retiro (revisados 31 oct 2026). | No menciona plazos de retiro (revisada 31 oct 2026). |
-| [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/) | Términos §7.5.11: los retiros cripto "typically" se procesan dentro de las 24 horas **desde la aprobación**, sujeto al KYC; son "estimated timeframes only". Ayuda: la mayoría de los retiros cripto, al instante; si uno tarda más de 24 horas desde que lo pediste, pide escribir a soporte (revisado 25 nov 2026). Los pasos para pedir un retiro en Cloudbet: [cómo retirar de Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/#como-retirar). | "90% of our withdrawals take less than 2 minutes" (revisado 25 nov 2026). |
-| [Roobet](https://www.planetaruleta.com/mesa/roobet/) | Según la ayuda, envía los retiros al instante, apenas los pides, pero no da un plazo para que lleguen a tu wallet, porque dependen de las confirmaciones de la blockchain (artículo 4733940, revisado 25 nov 2026). Sus términos no dan un plazo de retiro (revisados 31 oct 2026). | Su home habla de "instant or near-instant payouts", sin dar un plazo en la propia home (revisada 25 nov 2026). |
-| [Duelbits](https://www.planetaruleta.com/mesa/duelbits/) | Ayuda: los retiros son solo en cripto y, según la ayuda, suelen procesarse al instante o en pocos minutos, sujetos a revisiones de seguridad o congestión de la red (artículos 16780663 y 16798784, revisados 25 nov 2026). | Sin dato |
+| [Rainbet](https://www.planetaruleta.com/casinos/rainbet/) | Sus términos no dan plazo de procesamiento de retiros. Según la ayuda, el equipo suele procesar los retiros en 5 a 15 minutos; algunos pueden pasar por una revisión de seguridad, y en cripto la confirmación de la red depende de la comisión elegida (artículo 8403745; términos y ayuda revisados 25 nov 2026). | 5 a 15 minutos "in normal conditions" (revisado 25 nov 2026). |
+| [Shuffle](https://www.planetaruleta.com/casinos/shuffle/) | Términos §7.2: no garantiza que un retiro se procese "within any particular time" (revisado 25 nov 2026). | "90% of all crypto withdrawals… in under one minute" (revisado 25 nov 2026). |
+| [Stake](https://www.planetaruleta.com/casinos/stake/) | Ayuda de retiros cripto: los retiros grandes pueden requerir proceso manual y retención temporal, sin horas (ayuda revisada 25 nov 2026). Sus términos no dan plazo de retiro (revisados 31 oct 2026). | No menciona plazos de retiro (revisada 31 oct 2026). |
+| [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/) | Términos §7.5.11: los retiros cripto "typically" se procesan dentro de las 24 horas **desde la aprobación**, sujeto al KYC; son "estimated timeframes only". Ayuda: la mayoría de los retiros cripto, al instante; si uno tarda más de 24 horas desde que lo pediste, pide escribir a soporte (revisado 25 nov 2026). Los pasos para pedir un retiro en Cloudbet: [cómo retirar de Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/#como-retirar). | "90% of our withdrawals take less than 2 minutes" (revisado 25 nov 2026). |
+| [Roobet](https://www.planetaruleta.com/casinos/roobet/) | Según la ayuda, envía los retiros al instante, apenas los pides, pero no da un plazo para que lleguen a tu wallet, porque dependen de las confirmaciones de la blockchain (artículo 4733940, revisado 25 nov 2026). Sus términos no dan un plazo de retiro (revisados 31 oct 2026). | Su home habla de "instant or near-instant payouts", sin dar un plazo en la propia home (revisada 25 nov 2026). |
+| [Duelbits](https://www.planetaruleta.com/casinos/duelbits/) | Ayuda: los retiros son solo en cripto y, según la ayuda, suelen procesarse al instante o en pocos minutos, sujetos a revisiones de seguridad o congestión de la red (artículos 16780663 y 16798784, revisados 25 nov 2026). | Sin dato |
 
 Cómo leerlo: normal es lo que tu sala escribe, contado desde donde ella lo cuenta. En Cloudbet, por ejemplo, las 24 horas corren **desde la aprobación**, no desde que tocaste retirar, y la verificación puede ir antes. Si tu retiro ya pasó lo que la sala publica, es momento de escribir a soporte con los datos del punto 8; no de volver a pedirlo.
 
@@ -1716,12 +1716,12 @@ La fecha de cada fila es el 16 dic 2026. Los plazos son los que escribe la sala,
 
 | Sala | Ayuda o términos | Home, si dice un plazo |
 | --- | --- | --- |
-| [Rainbet](https://www.planetaruleta.com/mesa/rainbet/) | La ayuda dice que el equipo suele procesar las transacciones en 5 a 15 minutos. Algunas pueden pasar por una revisión de seguridad. En cripto, unas monedas se confirman enseguida y otras tardan de 5 a 45 minutos, según la comisión de red. Los términos no dan un plazo de procesamiento. | Esta fila toma el plazo de la ayuda. |
-| [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/) | Los términos (§7.5.11, versión del 30 sep 2026) dicen que un retiro cripto "typically" se procesa dentro de las 24 horas desde la aprobación, sujeto al KYC, y que son plazos estimados. La ayuda de cuánto tarda (4 nov 2026) dice que la mayoría se procesa al instante y que, si pasa de 24 horas desde que lo pediste, escribas a soporte. La ayuda de cómo retirar dice que, una vez confirmado, "typically" se procesa al instante. | El plazo de esta fila es el de los términos y de la ayuda. |
-| [Shuffle](https://www.planetaruleta.com/mesa/shuffle/) | Los términos (§7.2, versión del 5 nov 2025) dicen que no garantizan que un depósito o un retiro se procese "within any particular time". | La home, leída el mismo día, dice que el 90 % de los retiros cripto se procesa en menos de un minuto. Es texto de la home. Los términos no lo convierten en plazo. |
-| [Stake](https://www.planetaruleta.com/mesa/stake/) | La ayuda de retiros cripto no da horas. Dice que un monto grande puede requerir proceso manual y una retención temporal. También dice que cada transacción tiene que confirmarse, y que el número de confirmaciones cambia según la wallet. | La ayuda no publica un plazo en horas. |
-| [Roobet](https://www.planetaruleta.com/mesa/roobet/) | La ayuda dice que envía todos los retiros al instante, en cuanto los pides, y que no da un plazo para que lleguen a la wallet porque la blockchain tiene que confirmarlos. | La ayuda no da un número de horas para que el retiro llegue a la wallet. |
-| [Duelbits](https://www.planetaruleta.com/mesa/duelbits/) | La ayuda de datos rápidos dice que el procesamiento suele ser al instante o en pocos minutos, y el FAQ de esa página añade revisiones de seguridad o congestión de la red. La página de comisiones da tiempos por moneda (por ejemplo 10 a 30 minutos en BTC y segundos en USDT por TRC-20). Los retiros son solo en cripto. El plazo de esta fila es el de la ayuda. | La ayuda no publica un plazo de la home. |
+| [Rainbet](https://www.planetaruleta.com/casinos/rainbet/) | La ayuda dice que el equipo suele procesar las transacciones en 5 a 15 minutos. Algunas pueden pasar por una revisión de seguridad. En cripto, unas monedas se confirman enseguida y otras tardan de 5 a 45 minutos, según la comisión de red. Los términos no dan un plazo de procesamiento. | Esta fila toma el plazo de la ayuda. |
+| [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/) | Los términos (§7.5.11, versión del 30 sep 2026) dicen que un retiro cripto "typically" se procesa dentro de las 24 horas desde la aprobación, sujeto al KYC, y que son plazos estimados. La ayuda de cuánto tarda (4 nov 2026) dice que la mayoría se procesa al instante y que, si pasa de 24 horas desde que lo pediste, escribas a soporte. La ayuda de cómo retirar dice que, una vez confirmado, "typically" se procesa al instante. | El plazo de esta fila es el de los términos y de la ayuda. |
+| [Shuffle](https://www.planetaruleta.com/casinos/shuffle/) | Los términos (§7.2, versión del 5 nov 2025) dicen que no garantizan que un depósito o un retiro se procese "within any particular time". | La home, leída el mismo día, dice que el 90 % de los retiros cripto se procesa en menos de un minuto. Es texto de la home. Los términos no lo convierten en plazo. |
+| [Stake](https://www.planetaruleta.com/casinos/stake/) | La ayuda de retiros cripto no da horas. Dice que un monto grande puede requerir proceso manual y una retención temporal. También dice que cada transacción tiene que confirmarse, y que el número de confirmaciones cambia según la wallet. | La ayuda no publica un plazo en horas. |
+| [Roobet](https://www.planetaruleta.com/casinos/roobet/) | La ayuda dice que envía todos los retiros al instante, en cuanto los pides, y que no da un plazo para que lleguen a la wallet porque la blockchain tiene que confirmarlos. | La ayuda no da un número de horas para que el retiro llegue a la wallet. |
+| [Duelbits](https://www.planetaruleta.com/casinos/duelbits/) | La ayuda de datos rápidos dice que el procesamiento suele ser al instante o en pocos minutos, y el FAQ de esa página añade revisiones de seguridad o congestión de la red. La página de comisiones da tiempos por moneda (por ejemplo 10 a 30 minutos en BTC y segundos en USDT por TRC-20). Los retiros son solo en cripto. El plazo de esta fila es el de la ayuda. | La ayuda no publica un plazo de la home. |
 
 "Suele", "typically" y "al instante" describen cómo la sala cuenta su operación. No son un reloj que puedas exigir minuto a minuto. En Cloudbet las 24 horas de los términos corren desde la aprobación, y la ayuda cuenta 24 horas desde que pediste el retiro. Las dos frases siguen publicadas.
 
@@ -1789,7 +1789,7 @@ Un casino rechaza o demora un retiro por causas que escribe en su ayuda o en sus
 
 Publicado el 16 dic 2026. Si el retiro sigue pendiente y quieres saber qué significa ese estado y qué revisar mientras esperas, esa guía es [qué significa un retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Esta página es la de las causas. Las salas operan offshore: una causa publicada no las vuelve legales, licenciadas ni autorizadas en tu país. Planeta Ruleta no procesa retiros.
 
-Fichas: [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Rainbet](https://www.planetaruleta.com/mesa/rainbet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Roobet](https://www.planetaruleta.com/mesa/roobet/) y [Duelbits](https://www.planetaruleta.com/mesa/duelbits/).
+Fichas: [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/), [Stake](https://www.planetaruleta.com/casinos/stake/), [Rainbet](https://www.planetaruleta.com/casinos/rainbet/), [Shuffle](https://www.planetaruleta.com/casinos/shuffle/), [Roobet](https://www.planetaruleta.com/casinos/roobet/) y [Duelbits](https://www.planetaruleta.com/casinos/duelbits/).
 
 1. Anota el texto exacto del estado y la hora.
 2. Mira si el depósito ya se apostó las veces que pide esa sala. La guía está en [rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
@@ -1980,7 +1980,7 @@ Verificado el 16 dic 2026, fecha de publicación de esta guía.
 - [Cloudbet, cómo retirar](https://www.cloudbet.com/en/support/articles/103213-how-do-i-withdraw-funds-from-my-cloudbet-account) (4 nov 2026) y [no veo el dinero](https://www.cloudbet.com/en/support/articles/721575-i-made-a-withdrawal-but-don-t-see-my-money).
 - [Stake, redes aceptadas](https://help.stake.com/en/articles/7980790-acceptable-blockchain-networks-for-cryptocurrencies) y [cómo retirar USDT](https://help.stake.com/en/articles/6331614-crypto-how-to-withdraw-usdt).
 
-Fichas: [Roobet](https://www.planetaruleta.com/mesa/roobet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Duelbits](https://www.planetaruleta.com/mesa/duelbits/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/) y [Rainbet](https://www.planetaruleta.com/mesa/rainbet/).
+Fichas: [Roobet](https://www.planetaruleta.com/casinos/roobet/), [Shuffle](https://www.planetaruleta.com/casinos/shuffle/), [Duelbits](https://www.planetaruleta.com/casinos/duelbits/), [Stake](https://www.planetaruleta.com/casinos/stake/), [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/) y [Rainbet](https://www.planetaruleta.com/casinos/rainbet/).
 
 Ninguna de las páginas citadas promete recuperar una cripto enviada por la red equivocada. El explorador muestra el estado de la transacción.
 
@@ -2026,7 +2026,7 @@ El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/). El plazo es
 
 Según sus términos (§8.1), leídos el 16 dic 2026, el retiro mínimo por transacción es de 15 USD o el equivalente en otra moneda. La excepción que escribe la cláusula es el cierre de cuenta: ahí se puede retirar el saldo completo. El §8.2 dice que no hay comisión de retiro si apostaste el depósito al menos una vez, y que si tomaste una promoción hay que apostar el doble. Eso no cambia el mínimo de 15 USD: es otra condición, anterior.
 
-La ficha está en [Rainbet](https://www.planetaruleta.com/mesa/rainbet/). El mínimo de esta guía es el del §8.1.
+La ficha está en [Rainbet](https://www.planetaruleta.com/casinos/rainbet/). El mínimo de esta guía es el del §8.1.
 
 ## 2. Stake: un mínimo por moneda, y una comisión aparte
 
@@ -2058,7 +2058,7 @@ Según la ayuda "Crypto: What are the withdrawal limits?", leída el 16 dic 2026
 | POL | 3.56742532 | 0.97322515 |
 | TRUMP | 0.50000000 | 0.10000000 |
 
-La ayuda no dice si esa comisión cambia al elegir otra red de la misma moneda. La página de cómo retirar USDT pide elegir la cadena y muestra el mínimo y la comisión en el flujo, con un enlace a esta tabla. La ficha está en [Stake](https://www.planetaruleta.com/mesa/stake/).
+La ayuda no dice si esa comisión cambia al elegir otra red de la misma moneda. La página de cómo retirar USDT pide elegir la cadena y muestra el mínimo y la comisión en el flujo, con un enlace a esta tabla. La ficha está en [Stake](https://www.planetaruleta.com/casinos/stake/).
 
 ## 3. Duelbits: mínimo en dólares, según moneda y red
 
@@ -2077,13 +2077,13 @@ Según la ayuda de comisiones, mínimos y tiempos (fechada 3 oct 2026, leída el
 | BNB (BSC) | 25 USD |
 | LTC, SOL, DOGE, XRP, TRX, SHIB, USDT en TRC-20, USDC en Solana, TRUMP | 10 USD |
 
-El mínimo de depósito no es el de retiro. En la misma página, USDT en BSC tiene 10 USD de depósito y 50 USD de retiro; USDC en Solana tiene 1 USD de depósito y 10 USD de retiro; SHIB tiene 10 USD en los dos. La ficha está en [Duelbits](https://www.planetaruleta.com/mesa/duelbits/).
+El mínimo de depósito no es el de retiro. En la misma página, USDT en BSC tiene 10 USD de depósito y 50 USD de retiro; USDC en Solana tiene 1 USD de depósito y 10 USD de retiro; SHIB tiene 10 USD en los dos. La ficha está en [Duelbits](https://www.planetaruleta.com/casinos/duelbits/).
 
 ## 4. Donde no hay una cifra única
 
-- **Shuffle** (términos §10.6, versión del 5 nov 2025): el mínimo de cada método de pago se muestra en el cajero en el momento del pedido. No publica un número en esa cláusula. El §10.7 dice que puede cobrar una comisión, mostrada antes de confirmar, y que la comisión del banco o del proveedor no es de Shuffle. La ficha está en [Shuffle](https://www.planetaruleta.com/mesa/shuffle/).
-- **Cloudbet** (ayuda de cómo retirar, 4 nov 2026): el mínimo depende de la criptomoneda. Antes de confirmar se muestra la comisión de red. No hay, en esa página, un mínimo en dólares que sirva para todas las monedas. El tope de 2.200 USD por día (sin verificar o en nivel 1) es un máximo diario, no un mínimo. La ficha está en [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/).
-- **Roobet**: la ayuda de retiro en cripto (24 jul 2026) no da un mínimo. La de comisiones (28 may 2026) dice que Roobet no cobra comisión de retiro y que la comisión de red se ve al pie del cajero. La de retiro con tarjeta dice que el monto de Visa y Mastercard tiene que ser mayor de 15 USD. Eso es la tarjeta, no el cajero cripto. La ficha está en [Roobet](https://www.planetaruleta.com/mesa/roobet/).
+- **Shuffle** (términos §10.6, versión del 5 nov 2025): el mínimo de cada método de pago se muestra en el cajero en el momento del pedido. No publica un número en esa cláusula. El §10.7 dice que puede cobrar una comisión, mostrada antes de confirmar, y que la comisión del banco o del proveedor no es de Shuffle. La ficha está en [Shuffle](https://www.planetaruleta.com/casinos/shuffle/).
+- **Cloudbet** (ayuda de cómo retirar, 4 nov 2026): el mínimo depende de la criptomoneda. Antes de confirmar se muestra la comisión de red. No hay, en esa página, un mínimo en dólares que sirva para todas las monedas. El tope de 2.200 USD por día (sin verificar o en nivel 1) es un máximo diario, no un mínimo. La ficha está en [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/).
+- **Roobet**: la ayuda de retiro en cripto (24 jul 2026) no da un mínimo. La de comisiones (28 may 2026) dice que Roobet no cobra comisión de retiro y que la comisión de red se ve al pie del cajero. La de retiro con tarjeta dice que el monto de Visa y Mastercard tiene que ser mayor de 15 USD. Eso es la tarjeta, no el cajero cripto. La ficha está en [Roobet](https://www.planetaruleta.com/casinos/roobet/).
 
 Shuffle, Cloudbet y el retiro en cripto de Roobet no publican un mínimo único en las páginas citadas. El número, cuando existe, está en el cajero.
 
@@ -2152,7 +2152,7 @@ Antes de mirar métodos, mira el dominio. Stake no es un solo sitio:
 
 Son sitios distintos, con sus propios términos. Lo que dice la ayuda de uno no vale para otro. Si estás en uno de los países de esa lista, esta guía no te explica cómo usar Stake.com: la respuesta es no usarlo. Esta guía no explica cómo entrar a un sitio que no está disponible donde estás ni cómo evitar un bloqueo.
 
-Cada sitio, con su operador y su regulador: [Stake por país](https://www.planetaruleta.com/guias/stake-por-pais/). La ficha es [Stake](https://www.planetaruleta.com/mesa/stake/). El mapa de las guías de retiro está en [retiros](https://www.planetaruleta.com/retiros/). Un retiro en efectivo local no es un envío de USDT ni una compra con tarjeta: [depósito cripto o compra con tarjeta](https://www.planetaruleta.com/guias/deposito-cripto-o-tarjeta/).
+Cada sitio, con su operador y su regulador: [Stake por país](https://www.planetaruleta.com/guias/stake-por-pais/). La ficha es [Stake](https://www.planetaruleta.com/casinos/stake/). El mapa de las guías de retiro está en [retiros](https://www.planetaruleta.com/retiros/). Un retiro en efectivo local no es un envío de USDT ni una compra con tarjeta: [depósito cripto o compra con tarjeta](https://www.planetaruleta.com/guias/deposito-cripto-o-tarjeta/).
 
 ## 2. Colombia (stake.com.co): Efecty, Nequi, Bre-B
 
@@ -2253,7 +2253,7 @@ No encontramos un artículo de ayuda que explique ese mensaje exacto. Estas son 
 
 ## 10. Otras salas de la mesa
 
-Rainbet, Shuffle, Roobet, Cloudbet y Duelbits publican sus propios métodos y reglas en moneda local o en cripto; lo que dice cada una, con fecha, está en su ficha: [Rainbet](https://www.planetaruleta.com/mesa/rainbet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/), [Roobet](https://www.planetaruleta.com/mesa/roobet/) y [Duelbits](https://www.planetaruleta.com/mesa/duelbits/). Pagar en moneda local no es una licencia local: offshore no es un casino regulado en tu país.
+Rainbet, Shuffle, Roobet, Cloudbet y Duelbits publican sus propios métodos y reglas en moneda local o en cripto; lo que dice cada una, con fecha, está en su ficha: [Rainbet](https://www.planetaruleta.com/casinos/rainbet/), [Shuffle](https://www.planetaruleta.com/casinos/shuffle/), [Stake](https://www.planetaruleta.com/casinos/stake/), [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/), [Roobet](https://www.planetaruleta.com/casinos/roobet/) y [Duelbits](https://www.planetaruleta.com/casinos/duelbits/). Pagar en moneda local no es una licencia local: offshore no es un casino regulado en tu país.
 
 ## 11. Si el juego dejó de ser juego
 
@@ -2612,7 +2612,7 @@ Ese 16077 es, según el mismo párrafo, el número de registro de la empresa. No
 
 **JSON-LD de la página de inicio, leído el 10 nov 2026:** el campo `legalName` nombra a **RBGAMING N.V.**, y el texto estructurado dice que Rainbet opera como marca de esa entidad bajo una licencia de Anjouan. Los términos nombran a Rain Group Ltd. Las dos menciones están publicadas en páginas de Rainbet. **No tenemos evidencia que aclare la relación entre ambas entidades y no resolvemos una sola razón social.**
 
-La [ficha de Rainbet](https://www.planetaruleta.com/mesa/rainbet/) reúne la fila de la mesa. Esta guía entra en lo que cada afirmación prueba y lo que no.
+La [ficha de Rainbet](https://www.planetaruleta.com/casinos/rainbet/) reúne la fila de la mesa. Esta guía entra en lo que cada afirmación prueba y lo que no.
 
 ## 2. La licencia: qué se puede verificar y qué no
 
@@ -2651,7 +2651,7 @@ Si un retiro queda parado, el detalle de estados y de rollover está en [retiro 
 
 **Pie de la página de inicio de Rainbet, leído el 10 nov 2026.** El pie incluye un enlace "Official Sites" que lleva a una lista de direcciones oficiales. **No reproducimos esa lista ni enlazamos esa página.** El modo de usarla es partir de un favorito que hayas guardado tú y comprobar que la dirección en la que estás figura en esa lista.
 
-Un final distinto o una palabra de más no basta, por sí solo, para probar que una dirección es una copia. El patrón y cómo revisarlo están en [depositar para retirar: bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/). El 1 nov 2026 publicamos una señal sobre [las dos copias falsas del 1 nov](https://www.planetaruleta.com/senales/#copias-falsas-rainbet-2026-11-01). Esta guía no vuelve a afirmar ni nombra aquí ningún dominio de esas copias.
+Un final distinto o una palabra de más no basta, por sí solo, para probar que una dirección es una copia. El patrón y cómo revisarlo están en [depositar para retirar: bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/). El 1 nov 2026 publicamos una señal sobre [las dos copias falsas del 1 nov](https://www.planetaruleta.com/actualidad/#copias-falsas-rainbet-2026-11-01). Esta guía no vuelve a afirmar ni nombra aquí ningún dominio de esas copias.
 
 ## 5. Qué no usamos y por qué
 
@@ -2687,7 +2687,7 @@ Parte de un favorito que hayas guardado y comprueba que la dirección figure en 
 
 Esta guía no califica a ninguna sala: junta lo que se puede revisar y lo que no, con fecha. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
 
-La ficha está en [Rainbet](https://www.planetaruleta.com/mesa/rainbet/). Lo que dice la ley en Colombia, sin decir si puedes jugar: [Rainbet en Colombia](https://www.planetaruleta.com/guias/rainbet-por-pais/).
+La ficha está en [Rainbet](https://www.planetaruleta.com/casinos/rainbet/). Lo que dice la ley en Colombia, sin decir si puedes jugar: [Rainbet en Colombia](https://www.planetaruleta.com/guias/rainbet-por-pais/).
 
 URL: https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/
 
@@ -3009,7 +3009,7 @@ Leídas el 17 dic 2026, salvo la ayuda de Stake, que está citada desde la guía
 - [Ethereum.org, gas](https://ethereum.org/developers/docs/gas/). El gas de una transferencia se paga en ETH.
 - [Tron, modelo de recursos](https://developers.tron.network/docs/resource-model). Energía y ancho de banda.
 
-Fichas, para leer lo que cada sala publica en su propia página, con la fecha de esa ficha: [Rainbet](https://www.planetaruleta.com/mesa/rainbet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/), [Roobet](https://www.planetaruleta.com/mesa/roobet/) y [Duelbits](https://www.planetaruleta.com/mesa/duelbits/). Esta guía no copia sus comisiones.
+Fichas, para leer lo que cada sala publica en su propia página, con la fecha de esa ficha: [Rainbet](https://www.planetaruleta.com/casinos/rainbet/), [Shuffle](https://www.planetaruleta.com/casinos/shuffle/), [Stake](https://www.planetaruleta.com/casinos/stake/), [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/), [Roobet](https://www.planetaruleta.com/casinos/roobet/) y [Duelbits](https://www.planetaruleta.com/casinos/duelbits/). Esta guía no copia sus comisiones.
 
 ## Preguntas frecuentes
 
@@ -3105,7 +3105,7 @@ Leídas o consultadas el 17 dic 2026.
 - [Ethereum.org, gas](https://ethereum.org/developers/docs/gas/). Página con última actualización del 23 nov 2026, leída el 17 dic 2026. El ejemplo de 21.000 de gas es el de una transferencia de ETH, no el de USDT.
 - Blockscout, estadística `gas_prices` a las 12:26:12 UTC, y las dos transacciones enlazadas arriba. El contrato es el que Tether publica para Ethereum.
 
-Fichas, sin copiar sus comisiones: [Rainbet](https://www.planetaruleta.com/mesa/rainbet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/), [Roobet](https://www.planetaruleta.com/mesa/roobet/) y [Duelbits](https://www.planetaruleta.com/mesa/duelbits/).
+Fichas, sin copiar sus comisiones: [Rainbet](https://www.planetaruleta.com/casinos/rainbet/), [Shuffle](https://www.planetaruleta.com/casinos/shuffle/), [Stake](https://www.planetaruleta.com/casinos/stake/), [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/), [Roobet](https://www.planetaruleta.com/casinos/roobet/) y [Duelbits](https://www.planetaruleta.com/casinos/duelbits/).
 
 ## Preguntas frecuentes
 
@@ -3191,7 +3191,7 @@ Leídas el 17 dic 2026.
 - [MetaMask, clipboard hacking](https://support.metamask.io/stay-safe/protect-yourself/wallet-and-hardware/clipboard-hacking/). Sustitución de la dirección copiada, la prueba del bloc de notas y el límite de esa prueba.
 - [MetaMask, address poisoning](https://support.metamask.io/stay-safe/protect-yourself/wallet-and-hardware/address-poisoning-scams/). Direcciones que copian el principio y el final, y el aviso antes de firmar.
 
-Fichas de la mesa, por si la dirección que comparas es la de un cajero y quieres la página de esa sala, no un mensaje: [Rainbet](https://www.planetaruleta.com/mesa/rainbet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/), [Roobet](https://www.planetaruleta.com/mesa/roobet/) y [Duelbits](https://www.planetaruleta.com/mesa/duelbits/). Entra desde un favorito. El mapa de clones está en [seguridad](https://www.planetaruleta.com/seguridad/).
+Fichas de la mesa, por si la dirección que comparas es la de un cajero y quieres la página de esa sala, no un mensaje: [Rainbet](https://www.planetaruleta.com/casinos/rainbet/), [Shuffle](https://www.planetaruleta.com/casinos/shuffle/), [Stake](https://www.planetaruleta.com/casinos/stake/), [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/), [Roobet](https://www.planetaruleta.com/casinos/roobet/) y [Duelbits](https://www.planetaruleta.com/casinos/duelbits/). Entra desde un favorito. El mapa de clones está en [seguridad](https://www.planetaruleta.com/seguridad/).
 
 ## Preguntas frecuentes
 
@@ -3261,7 +3261,7 @@ Esta guía no fija una comisión de tarjeta porque no leímos hoy la pantalla de
 - [Cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/). Cómo se lee la comisión de red, con las fuentes de Tron y de Ethereum del 17 dic 2026.
 - [Mínimo de retiro](https://www.planetaruleta.com/guias/minimo-de-retiro-cripto/). El mínimo y la comisión de la sala, leídos el 16 dic 2026, no son el precio de una compra con tarjeta.
 
-Fichas, para lo que cada sala escribió en su propia página: [Rainbet](https://www.planetaruleta.com/mesa/rainbet/), [Shuffle](https://www.planetaruleta.com/mesa/shuffle/), [Stake](https://www.planetaruleta.com/mesa/stake/), [Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/), [Roobet](https://www.planetaruleta.com/mesa/roobet/) y [Duelbits](https://www.planetaruleta.com/mesa/duelbits/).
+Fichas, para lo que cada sala escribió en su propia página: [Rainbet](https://www.planetaruleta.com/casinos/rainbet/), [Shuffle](https://www.planetaruleta.com/casinos/shuffle/), [Stake](https://www.planetaruleta.com/casinos/stake/), [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/), [Roobet](https://www.planetaruleta.com/casinos/roobet/) y [Duelbits](https://www.planetaruleta.com/casinos/duelbits/).
 
 ## Preguntas frecuentes
 
@@ -3337,7 +3337,7 @@ Según la ayuda de Rainbet, [How to Make a Fiat Withdraw](https://help.rainbet.c
 - Mínimo de retiro con AstroPay: $50; la ayuda no aclara la moneda. Comisión: 0,5% de la operación.
 - Necesitas una cuenta activa de AstroPay y estar en una región donde AstroPay opere.
 
-La [ficha de Rainbet](https://www.planetaruleta.com/mesa/rainbet/) tiene estos mismos datos, con su propia fecha de revisión.
+La [ficha de Rainbet](https://www.planetaruleta.com/casinos/rainbet/) tiene estos mismos datos, con su propia fecha de revisión.
 
 Fuente: lo que dice Rainbet en su ayuda, artículo 15254950 ([How to Make a Fiat Withdraw](https://help.rainbet.com/en/articles/15254950-how-to-make-a-fiat-withdraw)), revisado el 10 de diciembre de 2026.
 

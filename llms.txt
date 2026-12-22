@@ -17,7 +17,7 @@ El texto de las guías, sin el menú del sitio, está en [llms-full.txt](https:/
 ## Guías
 
 - [Guías de casinos cripto](https://www.planetaruleta.com/guias/): Índice para leer un casino cripto: RTP, rollover, rakeback, promos y retiros. No inventa porcentajes y no abre un depósito.
-- [RTP de slots](https://www.planetaruleta.com/guias/slots/): RTP de Pragmatic Play para Gates of Olympus, Sweet Bonanza y Joker's Jewels, y el 99 % que Cloudbet declara en su Plinko. No es un ranking.
+- [RTP de slots](https://www.planetaruleta.com/slots/): RTP de Pragmatic Play para Gates of Olympus, Sweet Bonanza y Joker's Jewels, y el 99 % que Cloudbet declara en su Plinko. No es un ranking.
 - [RTP y volatilidad en slots](https://www.planetaruleta.com/guias/rtp-volatilidad/): Qué es el RTP y la volatilidad de un slot, y por qué ninguno dice que el juego está por pagar.
 - [Max bet y contribución al rollover](https://www.planetaruleta.com/guias/max-bet-contribucion-bono/): Tope de apuesta bajo un bono y qué porcentaje de cada juego cuenta para el rollover. El número lo fijan los términos y condiciones.
 - [Cashback, rakeback y lossback](https://www.planetaruleta.com/guias/cashback-rakeback-lossback/): Qué es el rakeback, en qué se diferencia del cashback y el lossback, y qué publica cada sala. El porcentaje, cuando la sala lo publica, está en sus términos o en su ayuda.
@@ -59,17 +59,17 @@ El texto de las guías, sin el menú del sitio, está en [llms-full.txt](https:/
 
 ## Casinos
 
-- [Casinos cripto: 6 fichas](https://www.planetaruleta.com/mesa/): Fichas de Rainbet, Shuffle, Stake, Cloudbet, Roobet y Duelbits: licencia que declaran, KYC y bono. Comparación sin puntaje y con el enlace de afiliado inactivo.
-- [Ficha de Rainbet](https://www.planetaruleta.com/mesa/rainbet/): Licencia de Anjouan que Rainbet declara, welcome x40 o un camino sin ese rollover (la ayuda muestra solo el x40; la ficha no resuelve cuál aplica) y KYC con documento, selfie y domicilio. Sin puntaje. Una licencia offshore no es una licencia local de tu país.
-- [Ficha de Shuffle](https://www.planetaruleta.com/mesa/shuffle/): Rakeback de casino y licencia de Curaçao que Shuffle publica, y KYC antes del primer retiro. Sin puntaje. Una licencia offshore no es una licencia local de tu país.
-- [Ficha de Stake](https://www.planetaruleta.com/mesa/stake/): El help publica el welcome como rakeback, y la licencia se cita desde un certificado de Curaçao porque el pie del sitio no muestra el número de licencia (revisado 31 oct 2026). Sin puntaje. Una licencia offshore no es una licencia local de tu país. Sus Terms (§14.3, revisado 30 oct 2026) excluyen a Argentina, Colombia, México y Perú, entre otros países.
-- [Ficha de Cloudbet](https://www.planetaruleta.com/mesa/cloudbet/): Welcome y rakeback de casino que el help de Cloudbet declara, y la licencia de Curaçao que publica. Sin puntaje. Una licencia offshore no es una licencia local de tu país.
-- [Ficha de Roobet](https://www.planetaruleta.com/mesa/roobet/): Rakeback instantáneo y un boost de 24 horas al registrarse, según el help. Sus términos y su home declaran una licencia de Curaçao (OGL/2024/687/0427) y su home lista un sportsbook; no tenemos captura del registro del regulador para ese número. Sin puntaje.
-- [Ficha de Duelbits](https://www.planetaruleta.com/mesa/duelbits/): Licencia CGA OGL/2024/1507/0838, Liquid Entertainment N.V. Sin método fiat de México ni Argentina; retiros solo en cripto. Sin puntaje. El enlace de afiliado no está activo.
+- [Casinos cripto: 6 fichas](https://www.planetaruleta.com/casinos/): Fichas de Rainbet, Shuffle, Stake, Cloudbet, Roobet y Duelbits: licencia que declaran, KYC y bono. Comparación sin puntaje y con el enlace de afiliado inactivo.
+- [Ficha de Rainbet](https://www.planetaruleta.com/casinos/rainbet/): Licencia de Anjouan que Rainbet declara, welcome x40 o un camino sin ese rollover (la ayuda muestra solo el x40; la ficha no resuelve cuál aplica) y KYC con documento, selfie y domicilio. Sin puntaje. Una licencia offshore no es una licencia local de tu país.
+- [Ficha de Shuffle](https://www.planetaruleta.com/casinos/shuffle/): Rakeback de casino y licencia de Curaçao que Shuffle publica, y KYC antes del primer retiro. Sin puntaje. Una licencia offshore no es una licencia local de tu país.
+- [Ficha de Stake](https://www.planetaruleta.com/casinos/stake/): El help publica el welcome como rakeback, y la licencia se cita desde un certificado de Curaçao porque el pie del sitio no muestra el número de licencia (revisado 31 oct 2026). Sin puntaje. Una licencia offshore no es una licencia local de tu país. Sus Terms (§14.3, revisado 30 oct 2026) excluyen a Argentina, Colombia, México y Perú, entre otros países.
+- [Ficha de Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/): Welcome y rakeback de casino que el help de Cloudbet declara, y la licencia de Curaçao que publica. Sin puntaje. Una licencia offshore no es una licencia local de tu país.
+- [Ficha de Roobet](https://www.planetaruleta.com/casinos/roobet/): Rakeback instantáneo y un boost de 24 horas al registrarse, según el help. Sus términos y su home declaran una licencia de Curaçao (OGL/2024/687/0427) y su home lista un sportsbook; no tenemos captura del registro del regulador para ese número. Sin puntaje.
+- [Ficha de Duelbits](https://www.planetaruleta.com/casinos/duelbits/): Licencia CGA OGL/2024/1507/0838, Liquid Entertainment N.V. Sin método fiat de México ni Argentina; retiros solo en cripto. Sin puntaje. El enlace de afiliado no está activo.
 
 ## Actualidad
 
-- [Actualidad de casinos cripto](https://www.planetaruleta.com/senales/): Lo último de los casinos cripto, con fecha: promos, términos de bono, cambios de lobby, KYC y sitios falsos. No es un pronóstico ni un tip. No publica códigos.
+- [Actualidad de casinos cripto](https://www.planetaruleta.com/actualidad/): Lo último de los casinos cripto, con fecha: promos, términos de bono, cambios de lobby, KYC y sitios falsos. No es un pronóstico ni un tip. No publica códigos.
 
 ## El proyecto
 
