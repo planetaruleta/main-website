@@ -1581,7 +1581,7 @@ Si elegiste una red distinta de la que acepta tu wallet o exchange, el problema 
 
 ## 3. Cuánto es normal: lo que publica cada sala
 
-La home de una sala es marketing; los términos son lo que aceptaste al abrir la cuenta. Esto es lo que publica cada una de las siete fichas (fecha de revisión en cada fila):
+La home de una sala es marketing; los términos son lo que aceptaste al abrir la cuenta. Esto es lo que publica cada una de las seis fichas (fecha de revisión en cada fila):
 
 | Sala | Qué dicen los términos o la ayuda | Qué dice la home (marketing) |
 | --- | --- | --- |
