@@ -1140,6 +1140,10 @@ html body .timeline > li {
   border-top: 2px solid var(--rule) !important;
   background: transparent !important;
 }
+html body .timeline > li.expired-fold {
+  display: block !important;
+  grid-template-columns: none !important;
+}
 html body .timeline time {
   font-family: "Gambarino", Georgia, serif !important;
   font-size: 46px !important;
@@ -1373,6 +1377,52 @@ html body .calc-arrow {
 html body .calc-tile:hover .calc-arrow,
 html body .calc-tile:focus-visible .calc-arrow { transform: translateX(5px); }
 html body .calc-all { margin: 12px 0 0; font-size: 15px; }
+html body .cell-date {
+  display: block;
+  margin-top: .28rem;
+  color: var(--muted);
+  font-size: .78rem;
+  font-weight: 450;
+  line-height: 1.35;
+}
+html body .guia-quick {
+  list-style: none;
+  margin: 22px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  border-top: 2px solid var(--rule);
+  border-bottom: 2px solid var(--rule);
+}
+html body .guia-quick > li { margin: 0; padding: 0; border-bottom: 1px solid var(--line); }
+html body .guia-quick > li:nth-child(3n+2),
+html body .guia-quick > li:nth-child(3n+3) { border-left: 1px solid var(--line); }
+html body .guia-quick a {
+  display: block;
+  padding: 22px 20px;
+  color: var(--text) !important;
+  text-decoration: none !important;
+  font-family: "Gambarino", Georgia, serif;
+  font-size: clamp(22px, 2.2vw, 28px);
+  line-height: 1.1;
+}
+html body .guia-quick a:hover,
+html body .guia-quick a:focus-visible {
+  background: rgba(16, 36, 31, .07);
+  text-decoration: underline !important;
+  text-underline-offset: 5px;
+  outline: none;
+}
+html[data-tone="oscuro"] body .guia-quick a:hover,
+html[data-tone="oscuro"] body .guia-quick a:focus-visible { background: rgba(241, 235, 221, .08); }
+html body .guia-quick a:focus-visible { box-shadow: inset 0 0 0 3px var(--accent); }
+@media (max-width: 720px) {
+  html body .guia-quick { grid-template-columns: 1fr; }
+  html body .guia-quick > li:nth-child(3n+2),
+  html body .guia-quick > li:nth-child(3n+3) { border-left: 0; }
+  html body .guia-quick a { padding: 18px 4px; }
+}
 @media (prefers-reduced-motion: reduce) {
   html body .calc-tile, html body .calc-arrow { transition: none; }
 }

@@ -48,7 +48,7 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 
 - **[Cuánto tarda un retiro cripto](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/)**
 
-  Dos relojes: el de la sala y el de la red. Lo que publica cada sala de la mesa, con la fecha en que lo leímos.
+  Dos relojes: el de la sala y el de la red. Lo que publica cada sala de las fichas, con la fecha en que lo leímos.
 - **[Por qué rechazan o demoran un retiro](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/)**
 
   Causas por sala: monto, KYC, depósito sin apostar y revisión de seguridad. Qué significa pendiente y qué revisar mientras esperas está en la otra guía.
@@ -201,7 +201,7 @@ Un slot con buen RTP no compensa un [wagering](https://www.planetaruleta.com/faq
 
 ## Dónde seguir
 
-En Planeta Ruleta trabajamos lectura de mecánicas y T&C, no puertas de "juega aquí". Si quieres revisar dudas de RTP o volatilidad, pasa por la mesa en [www.planetaruleta.com](https://www.planetaruleta.com/) o [TG @planetaruleta](https://t.me/planetaruleta). +18.
+En Planeta Ruleta trabajamos lectura de mecánicas y T&C, no puertas de "juega aquí". Si quieres revisar dudas de RTP o volatilidad, pasa por Casinos en [www.planetaruleta.com](https://www.planetaruleta.com/) o [TG @planetaruleta](https://t.me/planetaruleta). +18.
 
 Versión corta en el [FAQ: qué es el RTP y la volatilidad](https://www.planetaruleta.com/faq/#rtp-volatilidad). Ruleta: [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). Los RTP que publica el proveedor de Gates of Olympus, Sweet Bonanza y Joker's Jewels están en [slots](https://www.planetaruleta.com/slots/).
 
@@ -357,7 +357,7 @@ Igual que con cashback:
 
 ## Qué publican las salas sobre su rakeback
 
-Cada fila cita su propia fuente; una tasa no se extiende a otros juegos, niveles ni salas. El orden es el de la mesa, no un ranking. **Esta guía no transcribe el porcentaje de ninguna sala**, aunque alguna lo publique: la cifra está en la fuente, se revisa ahí y caduca. Donde la página revisada no publica una tasa, lo decimos. No hay un mejor rakeback.
+Cada fila cita su propia fuente; una tasa no se extiende a otros juegos, niveles ni salas. El orden es el de las fichas, no un ranking. **Esta guía no transcribe el porcentaje de ninguna sala**, aunque alguna lo publique: la cifra está en la fuente, se revisa ahí y caduca. Donde la página revisada no publica una tasa, lo decimos. No hay un mejor rakeback.
 
 | Sala | Qué dice que devuelve (texto de la sala) | Base | Condición para recibirlo | Fuente y fecha |
 | --- | --- | --- | --- | --- |
@@ -489,7 +489,7 @@ Un desfase de horas entre tu reloj y el del casino explica tickets de "no me acr
 
 ## Dónde seguir
 
-Si quieres que te ayudemos a **leer** una promo (alfabetización, no puerta de depósito ni links de referido): mesa en [www.planetaruleta.com](https://www.planetaruleta.com/) o [TG @planetaruleta](https://t.me/planetaruleta). +18.
+Si quieres que te ayudemos a **leer** una promo (alfabetización, no puerta de depósito ni links de referido): Casinos en [www.planetaruleta.com](https://www.planetaruleta.com/) o [TG @planetaruleta](https://t.me/planetaruleta). +18.
 
 Versión corta en el [FAQ: cómo se lee una promo](https://www.planetaruleta.com/faq/#leer-promo).
 
@@ -1283,7 +1283,7 @@ Algunas salas ligan el retiro a apostar antes el depósito. Por ejemplo (términ
 - **[Rainbet](https://www.planetaruleta.com/casinos/rainbet/)** (términos §8.2): no cobra comisión de retiro si apostaste el depósito al menos una vez (el doble de lo habitual, si tomaste una promoción). Esa cláusula no da el monto de la comisión; según §7.2, los cargos están en su web.
 - **[Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/)** (términos §8.8): pide apostar al menos el total de tus depósitos antes de retirar, y dice que puede reducir ese requisito a su criterio. Su ayuda (actualizada el 7 oct 2026) habla del 100 % de los depósitos para cuentas sin verificar y del 25 % para las verificadas, sin aclarar qué nivel cuenta como verificado.
 
-Las demás salas de la mesa están en [Antes de retirar: rollover del depósito y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/). En todos esos casos se apuesta saldo que ya está en tu cuenta. Ojo: un bono sin depósito puede pedir un depósito mínimo antes de retirar lo ganado, si la oferta lo dice (Cloudbet, términos §8.7). Esa condición está escrita en la oferta y en los términos, y se cumple dentro de tu cuenta. Ninguna de las páginas que revisamos pide un pago por mensaje, por fuera de tu cuenta, para liberar un premio.
+Las demás salas de las fichas están en [Antes de retirar: rollover del depósito y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/). En todos esos casos se apuesta saldo que ya está en tu cuenta. Ojo: un bono sin depósito puede pedir un depósito mínimo antes de retirar lo ganado, si la oferta lo dice (Cloudbet, términos §8.7). Esa condición está escrita en la oferta y en los términos, y se cumple dentro de tu cuenta. Ninguna de las páginas que revisamos pide un pago por mensaje, por fuera de tu cuenta, para liberar un premio.
 
 ### 3.2 Verificar tu identidad (KYC)
 
@@ -1312,7 +1312,7 @@ Las autoridades describen lo mismo:
 - La **CFTC** dice que un link en un email puede llevarte a un sitio "look-alike" o falsificado, armado para quedarse con tu dinero o tus datos. Si recibes un aviso sobre tu cuenta, busca tú el sitio de tu proveedor y contacta a su soporte.
 - **[Stake](https://www.planetaruleta.com/casinos/stake/)**, en su propia ayuda (fechada el 24 sep 2026), avisa que hay estafadores que crean copias falsas de su sitio para robar datos de acceso, y pide revisar la dirección antes de iniciar sesión.
 
-**Ojo con las direcciones oficiales alternativas.** Una sala puede tener más de una dirección oficial. Por eso, otra terminación o una palabra pegada al nombre no prueban por sí solas que un sitio sea falso: compara la dirección con la lista que publica la propia sala. Por ejemplo, Rainbet enlaza una lista de "Official Sites" desde el pie de su web (revisada el 30 oct 2026). Abre esa lista desde tu favorito, nunca desde un link que te mandaron. Un ejemplo con una sala de la mesa: [Rainbet: sitios oficiales y copias](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/).
+**Ojo con las direcciones oficiales alternativas.** Una sala puede tener más de una dirección oficial. Por eso, otra terminación o una palabra pegada al nombre no prueban por sí solas que un sitio sea falso: compara la dirección con la lista que publica la propia sala. Por ejemplo, Rainbet enlaza una lista de "Official Sites" desde el pie de su web (revisada el 30 oct 2026). Abre esa lista desde tu favorito, nunca desde un link que te mandaron. Un ejemplo con una sala de las fichas: [Rainbet: sitios oficiales y copias](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/).
 
 ## 5. Cómo revisarlo antes de iniciar sesión o pagar
 
@@ -1578,7 +1578,7 @@ Si elegiste una red distinta de la que acepta tu wallet o exchange, el problema 
 
 ## 3. Cuánto es normal: lo que publica cada sala
 
-La home de una sala es marketing; los términos son lo que aceptaste al abrir la cuenta. Esto es lo que publica cada una de las seis de la mesa (fecha de revisión en cada fila):
+La home de una sala es marketing; los términos son lo que aceptaste al abrir la cuenta. Esto es lo que publica cada una de las seis fichas (fecha de revisión en cada fila):
 
 | Sala | Qué dicen los términos o la ayuda | Qué dice la home (marketing) |
 | --- | --- | --- |
@@ -1688,7 +1688,7 @@ Guía · +18 · alfabetización
 
 Revisado el 16 dic 2026
 
-Un retiro cripto tiene dos relojes, y no corren juntos. El primero es el de la sala: cola, revisión y, si la pide, la verificación de identidad. El segundo empieza cuando ya existe un TXID: es el de la red, hasta que tu wallet muestra el saldo. Ningún plazo de la home es una garantía. Lo de abajo es lo que publica cada sala de la mesa, leído el 16 dic 2026.
+Un retiro cripto tiene dos relojes, y no corren juntos. El primero es el de la sala: cola, revisión y, si la pide, la verificación de identidad. El segundo empieza cuando ya existe un TXID: es el de la red, hasta que tu wallet muestra el saldo. Ningún plazo de la home es una garantía. Lo de abajo es lo que publica cada sala de las fichas, leído el 16 dic 2026.
 
 Publicado el 16 dic 2026. Planeta Ruleta no es un casino: no procesamos retiros ni podemos acelerarlos. Que una sala publique un plazo no la vuelve legal, licenciada ni autorizada en tu país.
 
@@ -2251,7 +2251,7 @@ No encontramos un artículo de ayuda que explique ese mensaje exacto. Estas son 
 - El SMS de Efecty que describe Stake Colombia llega al número registrado en tu cuenta, con el convenio 112371. Compáralo con la ayuda del sitio y no compartas el PIN.
 - Entra solo desde un favorito que guardaste tú, nunca desde un link que te mandaron: hay sitios que copian marcas conocidas.
 
-## 10. Otras salas de la mesa
+## 10. Otras salas de las fichas
 
 Rainbet, Shuffle, Roobet, Cloudbet y Duelbits publican sus propios métodos y reglas en moneda local o en cripto; lo que dice cada una, con fecha, está en su ficha: [Rainbet](https://www.planetaruleta.com/casinos/rainbet/), [Shuffle](https://www.planetaruleta.com/casinos/shuffle/), [Stake](https://www.planetaruleta.com/casinos/stake/), [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/), [Roobet](https://www.planetaruleta.com/casinos/roobet/) y [Duelbits](https://www.planetaruleta.com/casinos/duelbits/). Pagar en moneda local no es una licencia local: offshore no es un casino regulado en tu país.
 
@@ -2291,7 +2291,7 @@ No encontramos un artículo de ayuda sobre ese mensaje exacto. Las causas que no
 
 ### ¿Hay que apostar el depósito antes de retirar?
 
-Según su ayuda, sí: stake.com.co y Stake.com (en moneda local) piden apostar el 100 % de lo depositado antes de retirar, y en stake.pe lo pide el artículo del 3 jun 2026, anterior al cambio de plataforma del 1 oct. Las otras salas de la mesa, en la guía [antes de retirar](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
+Según su ayuda, sí: stake.com.co y Stake.com (en moneda local) piden apostar el 100 % de lo depositado antes de retirar, y en stake.pe lo pide el artículo del 3 jun 2026, anterior al cambio de plataforma del 1 oct. Las otras salas de las fichas, en la guía [antes de retirar](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
 
 ### ¿Stake cobra impuestos al retirar?
 
@@ -2612,7 +2612,7 @@ Ese 16077 es, según el mismo párrafo, el número de registro de la empresa. No
 
 **JSON-LD de la página de inicio, leído el 10 nov 2026:** el campo `legalName` nombra a **RBGAMING N.V.**, y el texto estructurado dice que Rainbet opera como marca de esa entidad bajo una licencia de Anjouan. Los términos nombran a Rain Group Ltd. Las dos menciones están publicadas en páginas de Rainbet. **No tenemos evidencia que aclare la relación entre ambas entidades y no resolvemos una sola razón social.**
 
-La [ficha de Rainbet](https://www.planetaruleta.com/casinos/rainbet/) reúne la fila de la mesa. Esta guía entra en lo que cada afirmación prueba y lo que no.
+La [ficha de Rainbet](https://www.planetaruleta.com/casinos/rainbet/) reúne los datos declarados del operador. Esta guía entra en lo que cada afirmación prueba y lo que no.
 
 ## 2. La licencia: qué se puede verificar y qué no
 
@@ -2797,7 +2797,7 @@ El paso a paso de las dos multiplicaciones, cuando ya sabes que la base es el bo
 
 ## No es el rollover del depósito para poder retirar
 
-Otra regla, con otro nombre parecido: algunas salas piden que apuestes el depósito (a menudo una vez) antes de retirar, aunque no tomes promo. Eso no se calcula como 30x o 40x del bono. Lo que encontramos sobre esta regla en las salas de la mesa, con la fecha en que se leyó, está en [antes de retirar: rollover del depósito y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
+Otra regla, con otro nombre parecido: algunas salas piden que apuestes el depósito (a menudo una vez) antes de retirar, aunque no tomes promo. Eso no se calcula como 30x o 40x del bono. Lo que encontramos sobre esta regla en las salas de las fichas, con la fecha en que se leyó, está en [antes de retirar: rollover del depósito y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
 
 Si además comparas dos ofertas, la base entra en la hoja junto con el tope de apuesta y los juegos que no cuentan: [cómo comparar dos bonos](https://www.planetaruleta.com/guias/como-comparar-dos-bonos/) y [max bet y contribución](https://www.planetaruleta.com/guias/max-bet-contribucion-bono/). El grupo está en [bonos y rollover](https://www.planetaruleta.com/guias/#bonos-y-rollover).
 
@@ -2849,7 +2849,7 @@ Las otras reglas no se borran solas. Puede quedar un techo de cuánto puedes ret
 - **Tope de retiro.** En el ejemplo, de 180 de ganancia con un tope de 100, retiras 100 y 80 no salen. Sin ese tope, lo que puedes retirar se acerca más a lo que promete el banner. Con tope, el banner y lo que sale pueden no coincidir.
 - **Apuesta máxima y juegos excluidos.** Aunque no haya múltiplo, la promo puede limitar el giro o el juego. Cómo se lee eso está en [max bet y contribución](https://www.planetaruleta.com/guias/max-bet-contribucion-bono/).
 - **Plazo, opt-in y mínimo de retiro.** Puede haber un plazo para usarlo, un opt-in para activarlo y un mínimo para retirar. Ninguno de los tres se borra porque no haya rollover.
-- **Rollover del depósito.** Una sala puede pedirte apostar el depósito antes de cualquier retiro, con promo o sin ella. Eso no lo cancela la frase sin rollover. Lo que encontramos sobre esta regla en las salas de la mesa está en [antes de retirar](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
+- **Rollover del depósito.** Una sala puede pedirte apostar el depósito antes de cualquier retiro, con promo o sin ella. Eso no lo cancela la frase sin rollover. Lo que encontramos sobre esta regla en las salas de las fichas está en [antes de retirar](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
 - **El saldo del premio.** A veces lo ganado con el bono se puede retirar y a veces una parte se queda como saldo que no se cobra. Si los términos no dicen que se convierte en saldo retirable, no lo des por hecho.
 
 Un cashback o un rakeback pueden pagarse en efectivo o en bono. Si el premio es un bono, esta página aplica. Si es efectivo, la guía es [cashback, rakeback y lossback](https://www.planetaruleta.com/guias/cashback-rakeback-lossback/). Para leer el banner contra la cláusula, [cómo leer una promo](https://www.planetaruleta.com/guias/como-leer-una-promo-casino/). Para poner las dos ofertas en números, [cómo comparar dos bonos](https://www.planetaruleta.com/guias/como-comparar-dos-bonos/). El grupo está en [bonos y rollover](https://www.planetaruleta.com/guias/#bonos-y-rollover).
@@ -3191,7 +3191,7 @@ Leídas el 17 dic 2026.
 - [MetaMask, clipboard hacking](https://support.metamask.io/stay-safe/protect-yourself/wallet-and-hardware/clipboard-hacking/). Sustitución de la dirección copiada, la prueba del bloc de notas y el límite de esa prueba.
 - [MetaMask, address poisoning](https://support.metamask.io/stay-safe/protect-yourself/wallet-and-hardware/address-poisoning-scams/). Direcciones que copian el principio y el final, y el aviso antes de firmar.
 
-Fichas de la mesa, por si la dirección que comparas es la de un cajero y quieres la página de esa sala, no un mensaje: [Rainbet](https://www.planetaruleta.com/casinos/rainbet/), [Shuffle](https://www.planetaruleta.com/casinos/shuffle/), [Stake](https://www.planetaruleta.com/casinos/stake/), [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/), [Roobet](https://www.planetaruleta.com/casinos/roobet/) y [Duelbits](https://www.planetaruleta.com/casinos/duelbits/). Entra desde un favorito. El mapa de clones está en [seguridad](https://www.planetaruleta.com/seguridad/).
+Fichas de casinos, por si la dirección que comparas es la de un cajero y quieres la página de esa sala, no un mensaje: [Rainbet](https://www.planetaruleta.com/casinos/rainbet/), [Shuffle](https://www.planetaruleta.com/casinos/shuffle/), [Stake](https://www.planetaruleta.com/casinos/stake/), [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/), [Roobet](https://www.planetaruleta.com/casinos/roobet/) y [Duelbits](https://www.planetaruleta.com/casinos/duelbits/). Entra desde un favorito. El mapa de clones está en [seguridad](https://www.planetaruleta.com/seguridad/).
 
 ## Preguntas frecuentes
 
@@ -3251,7 +3251,7 @@ El procesador suele pedir documentos. Esa verificación es de él. No es el KYC 
 - **Efectivo local** (un punto de pago, una transferencia en moneda de tu país). No es un envío de USDT ni una compra con tarjeta internacional. Lo que publican los sitios de Stake para Colombia y Perú está en [métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/), con la fecha de esa guía.
 - **Un mensaje que te pide depositar para poder retirar.** No es ninguno de los dos botones del cajero. No pagues. La guía es [depositar para retirar](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/).
 
-Si una ficha de la mesa nombra un socio de pago o una tarjeta, esa frase es de la ficha, con su fecha. No la repetimos aquí como una lectura de hoy.
+Si una ficha de casino nombra un socio de pago o una tarjeta, esa frase es de la ficha, con su fecha. No la repetimos aquí como una lectura de hoy.
 
 ## Fuentes
 

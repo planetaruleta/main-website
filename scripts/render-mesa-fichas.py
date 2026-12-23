@@ -26,12 +26,12 @@ HOST = "https://www.planetaruleta.com"
 ORG_ID = f"{HOST}/#organization"
 
 OPS = [
-    ("rainbet", "Rainbet", True, "En la mesa"),
-    ("shuffle", "Shuffle", True, "En la mesa"),
-    ("stake", "Stake", True, "En la mesa"),
-    ("cloudbet", "Cloudbet", True, "En la mesa"),
-    ("roobet", "Roobet", True, "En la mesa"),
-    ("duelbits", "Duelbits", True, "En la mesa"),
+    ("rainbet", "Rainbet", True, "En Casinos"),
+    ("shuffle", "Shuffle", True, "En Casinos"),
+    ("stake", "Stake", True, "En Casinos"),
+    ("cloudbet", "Cloudbet", True, "En Casinos"),
+    ("roobet", "Roobet", True, "En Casinos"),
+    ("duelbits", "Duelbits", True, "En Casinos"),
 ]
 
 ROWS = [
@@ -41,7 +41,7 @@ ROWS = [
             "Welcome: x40 sobre depósito+bono, o camino sin ese rollover. Race, torneo y RakeBoosts son señales, no este chip. (ver aviso: la ayuda muestra un solo camino)",
             "Rakeback 5% del house edge (Bronze), cash, casino. Level Up es señal aparte (aprox). Bono de primer depósito: las bases no están publicadas.",
             "Rakeback 3.5% del house edge (welcome), vía código. No es un match con WR fijo.",
-            "≤$2.5k/30d · 10% RB. Tal cual la celda (25 NOV 2026). Sin WR en la celda.",
+            "≤$2.5k/30d · 10% RB. Tal cual la celda. Sin WR en la celda.",
             "Instant RB · +10% welcome 24h. Tal cual la celda (30 SEP 2026). Sin WR en la celda.",
             "Rakeback: las cifras de la ayuda no cuadran (5% por ventana / máximo recurrente 25%). Bono de bienvenida en giros: fuente de terceros, no de primera mano · 24 OCT 2026. Sin requisito de apuesta en la celda.",
         ],
@@ -52,7 +52,7 @@ ROWS = [
             "FAQ 25 SEP 2026: BTC, ETH, LTC, XRP, SOL, TRX, BNB, USDT, USDC. Retiro AstroPay: AR, CL, CO, EC, MX, UY (ayuda 29 MAY 2026). Redes: no verificado · 03 OCT 2026.",
             "Clase: crypto · fiat/cards · ARS (Mercado Pago, NaranjaX, transferencia; ayuda 14 OCT 2026). Lista y redes: no verificado · 03 OCT 2026. USDT solo en el ejemplo de rakeback.",
             "Clase: crypto · fiat · Chile: Subtel ordenó bloquear stake.com (01 SEP 2026). Lista y redes: no verificado · 03 OCT 2026. BTC solo en el ejemplo de rakeback.",
-            "Clase: crypto · buy card (Swapped) · la ayuda lista métodos locales solo para comprar cripto vía Swapped (tercero): SPEI MX, PSE CO, Khipu/Webpay CL; AR y PE no figuran en la tabla del artículo 103366. Lista y redes: en la ayuda de Cloudbet · 23 NOV 2026.",
+            "Clase: crypto · buy card (Swapped) · la ayuda lista métodos locales solo para comprar cripto vía Swapped (tercero): SPEI MX, PSE CO, Khipu/Webpay CL; AR y PE no figuran en la tabla del artículo 103366. Lista y redes: en la ayuda de Cloudbet (23 nov 2026).",
             "Clase: crypto · fiat+Swapped · AR: transferencia con DNI (ayuda 18 JUN 2025) · fiat: 1% por depósito (T&C 9.7). Lista y redes: no verificado · 03 OCT 2026.",
             "Clase: crypto · compra fiat vía tercero (PIX BR, tarjetas). Sin método fiat MX/AR; MXN/ARS/CLP solo como moneda de referencia. Retiros solo crypto. Redes: no verificado · 24 OCT 2026. Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.",
         ],
@@ -63,7 +63,7 @@ ROWS = [
             "ID + selfie + prueba de domicilio (Sumsub, nombrado en el AML). Terms §20: pueden restringir si el ID no se completa en 72 h; la verificación puede tardar hasta 7 días hábiles.",
             "ID de gobierno antes del primer retiro (Terms). Help: email → datos → ID → prueba de domicilio.",
             "Help 24 ago 2026: pasaporte, DNI ambos lados o licencia ambos lados. Cuándo lo exigen: no verificado · 25 SEP 2026.",
-            "Niveles · L2 ID + prueba de domicilio + face (Sumsub). Disparador, texto de Cloudbet (Terms §21.1.5, 25 NOV 2026): verificación al llegar a 2.200 USD depositados en total o superarlos.",
+            "Niveles · L2 ID + prueba de domicilio + face (Sumsub). Disparador, texto de Cloudbet (Terms §21.1.5, 25 nov 2026): verificación al llegar a 2.200 USD depositados en total o superarlos.",
             "L2 ID (pasaporte, licencia o documento de gobierno). Más detalle del disparador: no verificado · 03 OCT 2026.",
             "Controles reforzados alrededor de 2.000 EUR acumulados; pueden pedirlos en cualquier momento. Ayuda, artículo 16335255 · 24 OCT 2026.",
         ],
@@ -82,7 +82,7 @@ ROWS = [
     (
         "Licencia",
         [
-            "Registro de anjouangaming.com: Rain Group Ltd, ALSI-152406029-FI2, estado \"valid\", vencimiento 13 jun 2027; revisado 10 nov 2026. Observación del registro, no confirmación de validez jurídica.",
+            "Registro de anjouangaming.com: Rain Group Ltd, ALSI-152406029-FI2, estado \"valid\", vencimiento 13 jun 2027; verificado el 10 nov 2026. Observación del registro, no confirmación de validez jurídica.",
             "Curaçao Gaming Authority, OGL/2024/1337/0628, Natural Nine B.V. (160998). /info/license dice \"Gaming Control Board\"; Terms y el certificado CGA dicen \"Gaming Authority\". Certificado Active.",
             "Curaçao-class por certificado CGA: OGL/2024/1451/0918, Active, otorgado 09/06/2025. Pie del sitio: Medium Rare N.V., sin número de licencia (31 OCT 2026).",
             "Curaçao Gaming Authority, OGL/2024/328/0599, Halcyon Super Holdings B.V. (148526). Help, 03 OCT 2026. Una licencia offshore no es una licencia local de tu país.",
@@ -91,7 +91,7 @@ ROWS = [
         ],
     ),
     (
-        "En la mesa",
+        "En Casinos",
         [
             "sí",
             "sí",
@@ -108,7 +108,7 @@ ROWS = [
             "28 SEP 2026 (rakeback). Level Up: 02 OCT 2026.",
             "25 SEP 2026",
             "23 NOV 2026 (bono, criptos, depósito y apuesta mínimos, retiros). KYC, métodos de pago y países: 04 NOV 2026. Licencia y sportsbook: 03 OCT 2026.",
-            "30 SEP 2026 (bono, KYC, métodos). Sportsbook y licencia rechequeados: 31 OCT 2026.",
+            "30 SEP 2026 (bono, KYC, métodos). Sportsbook y licencia verificados el 31 OCT 2026.",
             "24 OCT 2026 (licencia, métodos, países, retiros). Bono de bienvenida y licencia de Anjouan en .io: fuente de terceros. · Plazo y mínimos de retiro: ayuda 16780663 y 16798784, 30 OCT 2026. · Rollover del depósito (§5.3) y plazos indicativos (§7.3): términos, 25 NOV 2026.",
         ],
     ),
@@ -149,8 +149,13 @@ def compare_table() -> str:
         for (_slug, name, _has_ficha, _sub), cell in zip(OPS, cells):
             cell_body, has_warn = peel_warn(cell)
             note = warn_html() if has_warn else ""
+            cell_date = ""
+            if name == "Cloudbet" and label == "Tipo de bono real":
+                cell_date = '<span class="cell-date">25 nov 2026</span>'
+            elif name == "Cloudbet" and label in {"Criptos / redes", "KYC"}:
+                cell_date = '<span class="cell-date">4 nov 2026</span>'
             tds.append(
-                f'                <td data-op="{e(name)}"><span class="op-name">{e(name)}</span>{e(cell_body)}{note}</td>\n'
+                f'                <td data-op="{e(name)}"><span class="op-name">{e(name)}</span>{e(cell_body)}{note}{cell_date}</td>\n'
             )
         body.append(
             "              <tr>\n"
@@ -162,7 +167,7 @@ def compare_table() -> str:
         <p class="scroll-hint">Desliza para comparar</p>
         <div class="cmp-scroll">
           <table class="cmp">
-            <caption>Misma tabla en la mesa y al pie de cada ficha. Sin insignia de ganador. Si el dato no está en la mesa ni en una señal, la celda dice no verificado.</caption>
+            <caption>Misma tabla en Casinos y al pie de cada ficha. Sin insignia de ganador. Si el dato no está en la ficha ni en Actualidad, la celda dice no verificado.</caption>
             <thead>
               <tr>
                 <th scope="col">Dato</th>
@@ -294,9 +299,9 @@ def fuentes_html(links: list[tuple[str, str]], plain: str = "") -> str:
 def senales_block(data: dict) -> str:
     items = data["senales"]
     if not items:
-        return "<p>No hay señales de este operador en el archivo. No es un hub por operador.</p>"
+        return "<p>No hay actualidad de este operador en el archivo. No es un hub por operador.</p>"
     return (
-        "<p>Salen del archivo de señales. No es un hub por operador.</p>\n          "
+        "<p>Salen del archivo de Actualidad. No es un hub por operador.</p>\n          "
         + senales_html(items)
     )
 
@@ -489,7 +494,7 @@ def otros_html(current: str | None) -> str:
         if slug == current:
             continue
         bits.append(
-            f'<li><a href="/casinos/{slug}/">{e(name)}</a><span class="tag">En la mesa · ficha</span></li>'
+            f'<li><a href="/casinos/{slug}/">{e(name)}</a><span class="tag">Ficha de casino</span></li>'
         )
     return f'<ul class="otros">{"".join(bits)}</ul>'
 
@@ -497,10 +502,10 @@ def otros_html(current: str | None) -> str:
 INDEX_FAQS = [
     (
         "¿Estas fichas son un ranking?",
-        "No. No hay puntaje ni puesto. La comparación repite hechos declarados en la mesa o en las señales. Si el dato no está, la celda dice no verificado.",
+        "No. No hay puntaje ni puesto. La comparación repite hechos declarados en las fichas o en Actualidad. Si el dato no está, la celda dice no verificado.",
     ),
     (
-        "¿Qué fichas están en la mesa?",
+        "¿Qué fichas están en Casinos?",
         "Seis: Rainbet, Shuffle, Stake, Cloudbet, Roobet y Duelbits. No hay puntaje ni enlace de afiliado.",
     ),
     (
@@ -509,7 +514,7 @@ INDEX_FAQS = [
     ),
     (
         "¿Una licencia offshore es una licencia local?",
-        "No. Una licencia offshore no es una licencia local de tu país. La mesa no ordena filas por licencia local. +18.",
+        "No. Una licencia offshore no es una licencia local de tu país. Casinos no ordena filas por licencia local. +18.",
     ),
 ]
 
@@ -566,7 +571,7 @@ def render_index() -> str:
       {crumbs_html([("Inicio", "/"), ("Casinos", None)])}
       <header class="hero">
         <div>
-          <p class="eyebrow">En la mesa</p>
+          <p class="eyebrow">Casinos</p>
           <h1>Casinos cripto: lo que declara cada ficha</h1>
           <p class="lede">Seis fichas: Rainbet, Shuffle, Stake, Cloudbet, Roobet y Duelbits. La comparación repite lo declarado. Sin puntaje.</p>
           <p class="lede lede-next">El enlace de afiliado no está activo. Una licencia offshore no es una licencia local de tu país. +18.</p>
@@ -579,7 +584,7 @@ def render_index() -> str:
         {hero_art()}
       </header>
       <section class="know" aria-labelledby="operadores-title">
-        <h2 id="operadores-title">Lo que importa en la mesa</h2>
+        <h2 id="operadores-title">Lo que importa de cada casino</h2>
         <div class="op-index">
           {index_ops_html()}
         </div>
@@ -588,7 +593,7 @@ def render_index() -> str:
       {affiliate_html()}
       <section class="cmp-sec" id="comparacion" aria-labelledby="comparacion-title">
         <h2 id="comparacion-title">Comparación declarada</h2>
-        <p class="cmp-note">Las seis fichas. Hechos de la mesa y de las señales. Hueco = no verificado, con fecha.</p>
+        <p class="cmp-note">Las seis fichas. Hechos de las fichas y de Actualidad. Hueco = no verificado, con fecha.</p>
         {compare_table()}
       </section>
       <section class="block" id="faq" aria-labelledby="faq-title">
@@ -604,20 +609,20 @@ def render_index() -> str:
 FICHAS = {
     "rainbet": {
         "name": "Rainbet",
-        "h1": "Rainbet: ficha de la mesa",
+        "h1": "Rainbet: ficha de casino",
         "title": "Rainbet: licencia, KYC y welcome (ficha) | Planeta Ruleta",
         "description": "Rainbet declara licencia de Anjouan y un welcome x40 o sin ese rollover. Sin puntaje. Una licencia offshore no es una licencia local de tu país. +18.",
         "modified": "2026-11-04",
         "lede": [
-            "Rainbet está en la mesa como operador crypto/offshore: la casa declara licencia de Anjouan y un welcome con dos caminos.",
+            "Rainbet está en Casinos como operador crypto/offshore: la casa declara licencia de Anjouan y un welcome con dos caminos.",
             "Esta ficha no pone nota ni abre un depósito. Junta la fila, las señales y lo que sigue sin verificar. Revisar la ley local es responsabilidad tuya. +18.",
         ],
         "sheet": [
-            ("Empresa", "Los términos de rainbet.com (revisado 10 nov 2026) nombran a Rain Group Ltd, con registro de empresa 16077; el JSON-LD de su homepage (revisado 10 nov 2026) dice que RBGAMING N.V. opera Rainbet. No tenemos evidencia que aclare la relación entre ambas entidades."),
-            ("Licencia", "En el registro de anjouangaming.com (revisado 10 nov 2026) figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com, con estado \"valid\" y vencimiento 13 jun 2027. Esta observación del registro no confirma su validez jurídica ni supone una licencia local de tu país."),
+            ("Empresa", "Los términos de rainbet.com (verificado el 10 nov 2026) nombran a Rain Group Ltd, con registro de empresa 16077; el JSON-LD de su homepage (verificado el 10 nov 2026) dice que RBGAMING N.V. opera Rainbet. No tenemos evidencia que aclare la relación entre ambas entidades."),
+            ("Licencia", "En el registro de anjouangaming.com (verificado el 10 nov 2026) figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com, con estado \"valid\" y vencimiento 13 jun 2027. Esta observación del registro no confirma su validez jurídica ni supone una licencia local de tu país."),
             ("Monedas", "FAQ de rainbet.com, 25 SEP 2026: BTC, ETH, LTC, XRP, SOL, TRX, BNB, USDT y USDC. Redes: no verificado · 03 OCT 2026."),
             ("Idiomas", "JSON-LD knowsLanguage: en, ar, es, fr, ja, pt, ru, tr, zh (homepage, 03 OCT 2026)."),
-            ("Última revisión", "Fila de la mesa: 25 SEP 2026. RakeBoosts: 05 OCT 2026. Señales de lobby: Daily Race 03 OCT 2026, Daily Race 26 SEP 2026 y torneo Gates of Olympus 30 SEP 2026. Brewers–Rays: 22 OCT 2026. Huecos marcados al armar la ficha: 03 OCT 2026."),
+            ("Última revisión", "Fila de la ficha: 25 SEP 2026. RakeBoosts: 05 OCT 2026. Señales de lobby: Daily Race 03 OCT 2026, Daily Race 26 SEP 2026 y torneo Gates of Olympus 30 SEP 2026. Brewers–Rays: 22 OCT 2026. Huecos marcados al armar la ficha: 03 OCT 2026."),
         ],
         "licencia_note_html": '<p>Qué se puede verificar y qué no: <a href="/guias/rainbet-que-se-puede-verificar/">Rainbet, licencia y sitios oficiales</a>.</p>',
         "fuentes": [
@@ -636,17 +641,17 @@ FICHAS = {
         "plata": [
             "El FAQ declara criptos, entre ellas USDT, y también bank transfers, cards y gift cards. La tira de la home sigue en la clase crypto · fiat/cards. La tabla de esta ficha lista las criptos del FAQ. Redes: no verificado.",
             "Ese \"bank transfer\" es una frase del operador; no encontramos a qué bancos o países aplica.",
-            "Moneda local, país por país (ayuda de Rainbet \"How to Make a Fiat Withdraw\", 29 MAY 2026, revisada el 15 OCT 2026). Para retirar, AstroPay figura en Argentina, Chile, Colombia, Ecuador, México y Uruguay. Mínimo $50 (la ayuda no aclara la moneda) y una comisión del 0,5% de la operación. Necesitas una cuenta activa de AstroPay y estar en una región donde AstroPay opere. Perú no figura en esa lista. Para depositar en moneda local no encontramos un artículo en la ayuda (búsqueda del 15 OCT 2026). Pagar o cobrar en moneda local no es una licencia local. Fuente: ayuda de Rainbet.",
-            "En la homepage también está escrito un mínimo de retiro de 15 USD y apostar 1x el depósito antes de retirar. No es un plazo. Los 5 a 15 minutos de la home y de la ayuda (según Rainbet es lo habitual, con posibles revisiones de seguridad) no entran como SLA: el retiro de la mesa sigue en sin dato.",
+            "Moneda local, país por país (ayuda de Rainbet \"How to Make a Fiat Withdraw\", 29 MAY 2026, verificada el 15 OCT 2026). Para retirar, AstroPay figura en Argentina, Chile, Colombia, Ecuador, México y Uruguay. Mínimo $50 (la ayuda no aclara la moneda) y una comisión del 0,5% de la operación. Necesitas una cuenta activa de AstroPay y estar en una región donde AstroPay opere. Perú no figura en esa lista. Para depositar en moneda local no encontramos un artículo en la ayuda (búsqueda del 15 OCT 2026). Pagar o cobrar en moneda local no es una licencia local. Fuente: ayuda de Rainbet.",
+            "En la homepage también está escrito un mínimo de retiro de 15 USD y apostar 1x el depósito antes de retirar. No es un plazo. Los 5 a 15 minutos de la home y de la ayuda (según Rainbet es lo habitual, con posibles revisiones de seguridad) no entran como SLA: el retiro de la ficha sigue en sin dato.",
         ],
         "retiro_html": '<h3 id="como-retirar">Cómo retirar</h3><div class="prose"><p>Guías con la lectura del 16 dic 2026: <a href="/retiros/">retiros</a>, <a href="/guias/minimo-de-retiro-cripto/">mínimo de retiro</a> y <a href="/guias/cuanto-tarda-un-retiro-cripto/">cuánto tarda</a>, <a href="/guias/retiro-pendiente-en-revision/">qué significa pendiente</a> y <a href="/guias/retiro-en-revision-y-rechazo/">por qué rechazan o demoran</a>.</p></div>',
         "bono": [
             "El chip de la fila es el welcome, no el race ni los RakeBoosts. Camino A: 40x sobre depósito+bono (100% / 50% / 100% + 20 tiradas, mínimo 30 USD, máximo 700 USD por tramo, apuesta máxima 2% del depósito según T&C (la ayuda dice 1%), slots con RTP mayor a 97,4% fuera). Camino B: sin ese rollover; se desbloquea al jugar. Hay que optar en promotions antes de depositar. Fuente: homepage, 25 SEP 2026.",
             "El Daily Race del 03 OCT (ventana distinta del 26 SEP) y el torneo Gates of Olympus 2500 del 30 SEP son señales de lobby, con ventana publicada. No reemplazan el chip.",
-            "RakeBoosts (help Rewards overview, revisado 5 oct 2026; el artículo figura actualizado el 27 may 2026): Daily Reload +15% por 60 min; Daily Bonus, Weekly Bonus y Monthly Bonus +10% por 60 min cada uno; Affiliate Code Redemption +20% por 72 h; New Signup Bonus +15% por 24 h. No se suman ni se encolan: solo aplica el porcentaje más alto. El rakeback se reclama cada 15 min sobre el total apostado. El Daily Reload se puede reclamar 3 veces por día (cada 8 h) y vence si no se reclama dentro de 24 h. Un reward sin reclamar vence cuando se desbloquea el siguiente. Es un boost al rakeback, no un porcentaje del depósito. Ese artículo no publica la tasa base de rakeback ni cómo se calcula el boost: no hay conversión a dólares. No reemplaza el chip de welcome.",
+            "RakeBoosts (help Rewards overview, verificado el 5 oct 2026; el artículo figura actualizado el 27 may 2026): Daily Reload +15% por 60 min; Daily Bonus, Weekly Bonus y Monthly Bonus +10% por 60 min cada uno; Affiliate Code Redemption +20% por 72 h; New Signup Bonus +15% por 24 h. No se suman ni se encolan: solo aplica el porcentaje más alto. El rakeback se reclama cada 15 min sobre el total apostado. El Daily Reload se puede reclamar 3 veces por día (cada 8 h) y vence si no se reclama dentro de 24 h. Un reward sin reclamar vence cuando se desbloquea el siguiente. Es un boost al rakeback, no un porcentaje del depósito. Ese artículo no publica la tasa base de rakeback ni cómo se calcula el boost: no hay conversión a dólares. No reemplaza el chip de welcome.",
             "Brewers–Rays (página de la promo, captura 22 OCT 2026): si los Brewers ganan la serie en 5 juegos o menos, la ganancia extra se acredita como apuesta gratis (free bet), no en efectivo. Máximo 500 USD, cupón mínimo 5 USD, solo el mercado de la serie, sin combinadas. Cierra el sáb 31 OCT 2026 a las 17:00 hora Guatemala. No reemplaza el chip de welcome.",
             ],
-        "kyc": "KYC declarado: documento de identidad, selfie y prueba de domicilio. Sumsub está nombrado en el AML, no en Terms §20. Terms §20: pueden restringir la cuenta si el ID no se completa en 72 horas; la verificación puede tardar hasta 7 días hábiles; el equipo de KYC habla de 24 horas una vez Temporarily Approved. Fuente: Terms y AML, revisión de mesa 25 SEP 2026 / rechequeo 03 OCT 2026.",
+        "kyc": "KYC declarado: documento de identidad, selfie y prueba de domicilio. Sumsub está nombrado en el AML, no en Terms §20. Terms §20: pueden restringir la cuenta si el ID no se completa en 72 horas; la verificación puede tardar hasta 7 días hábiles; el equipo de KYC habla de 24 horas una vez Temporarily Approved. Fuente: Terms y AML, revisión de la ficha 25 SEP 2026 / rechequeo 03 OCT 2026.",
         "offshore": "Rainbet publica una licencia de Anjouan. Una licencia offshore no es una licencia local de tu país. No convierte a esta página en un casino. No hay puntaje, no hay puesto y no hay instrucciones para saltar un bloqueo. +18.",
         "senales": [
             {
@@ -661,14 +666,14 @@ FICHAS = {
                 "date": "2026-10-05",
                 "when": "05 OCT 2026 · Bono",
                 "title": "RakeBoosts: boost al rakeback, no un % del depósito",
-                "line": "Help Rewards overview, revisado 05 OCT 2026. No se suman: solo el % más alto. La tasa base no está publicada. No es el chip de welcome.",
+                "line": "Help Rewards overview, verificado el 05 OCT 2026. No se suman: solo el % más alto. La tasa base no está publicada. No es el chip de welcome.",
             },
             {
                 "id": "lobby-rainbet-daily-race-2026-10-03",
                 "date": "2026-10-03",
                 "when": "03 OCT 2026 · Lobby",
                 "title": "Daily Race 03 OCT: race por volumen en una ventana de 24 h",
-                "line": "Página daily-race verificada el 03 OCT 2026. Ventana distinta del 26 SEP. 200 lugares. Escalera de página 1 sin signo de moneda (#1=4000). No publicamos pozo total. No es el chip de bono de la mesa.",
+                "line": "Página daily-race verificada el 03 OCT 2026. Ventana distinta del 26 SEP. 200 lugares. Escalera de página 1 sin signo de moneda (#1=4000). No publicamos pozo total. No es el chip de bono de la ficha.",
             },
             {
                 "id": "lobby-rainbet-gates-olympus-40k-2026-09-30",
@@ -682,7 +687,7 @@ FICHAS = {
                 "date": "2026-09-26",
                 "when": "26 SEP 2026 · Lobby",
                 "title": "Daily Race: race por volumen en una ventana de 24 h",
-                "line": "Página daily-race verificada el 26 SEP 2026. 200 lugares. No publicamos pozo total. No es el chip de bono de la mesa.",
+                "line": "Página daily-race verificada el 26 SEP 2026. 200 lugares. No publicamos pozo total. No es el chip de bono de la ficha.",
             },
             {
                 "id": "bono-rainbet-x40-dual-2026-09-25",
@@ -695,11 +700,11 @@ FICHAS = {
         "faqs": [
             (
                 "¿Qué licencia publica Rainbet?",
-                "En el registro de anjouangaming.com (revisado 10 nov 2026) figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com, con estado \"valid\" y vencimiento 13 jun 2027. Esta observación del registro no confirma su validez jurídica ni supone una licencia local de tu país. Los términos de rainbet.com (revisado 10 nov 2026) nombran a Rain Group Ltd, con registro de empresa 16077; el JSON-LD de su homepage (revisado 10 nov 2026) dice que RBGAMING N.V. opera Rainbet. No tenemos evidencia que aclare la relación entre ambas entidades. +18.",
+                "En el registro de anjouangaming.com (verificado el 10 nov 2026) figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com, con estado \"valid\" y vencimiento 13 jun 2027. Esta observación del registro no confirma su validez jurídica ni supone una licencia local de tu país. Los términos de rainbet.com (verificado el 10 nov 2026) nombran a Rain Group Ltd, con registro de empresa 16077; el JSON-LD de su homepage (verificado el 10 nov 2026) dice que RBGAMING N.V. opera Rainbet. No tenemos evidencia que aclare la relación entre ambas entidades. +18.",
             ),
             (
                 "¿El bono de la ficha es el Daily Race, el torneo o los RakeBoosts?",
-                "No. El chip de la mesa sigue siendo el welcome: x40 sobre depósito+bono, o el camino sin ese rollover. El Daily Race (03 OCT 2026, y la ventana anterior del 26 SEP 2026) y el torneo Gates of Olympus 2500 (30 SEP 2026) son señales de lobby. Los RakeBoosts del 05 OCT 2026 son un boost al rakeback, no un porcentaje del depósito: no se suman y la tasa base no está publicada en ese help. Brewers–Rays (22 OCT 2026) es una free bet de la serie, no efectivo, y tampoco reemplaza el chip. (ver aviso: la ayuda muestra un solo camino)",
+                "No. El chip de la ficha sigue siendo el welcome: x40 sobre depósito+bono, o el camino sin ese rollover. El Daily Race (03 OCT 2026, y la ventana anterior del 26 SEP 2026) y el torneo Gates of Olympus 2500 (30 SEP 2026) son señales de lobby. Los RakeBoosts del 05 OCT 2026 son un boost al rakeback, no un porcentaje del depósito: no se suman y la tasa base no está publicada en ese help. Brewers–Rays (22 OCT 2026) es una free bet de la serie, no efectivo, y tampoco reemplaza el chip. (ver aviso: la ayuda muestra un solo camino)",
             ),
             (
                 "¿El depósito es por CBU, como en un casino local?",
@@ -713,20 +718,20 @@ FICHAS = {
     },
     "shuffle": {
         "name": "Shuffle",
-        "h1": "Shuffle: ficha de la mesa",
+        "h1": "Shuffle: ficha de casino",
         "title": "Shuffle: licencia, KYC y rakeback (ficha) | Planeta Ruleta",
         "description": "Rakeback 5% del house edge (Bronze) y licencia Curaçao OGL/2024/1337/0628. Sin puntaje. Una licencia offshore no es una licencia local de tu país. +18.",
         "modified": "2026-11-04",
         "lede": [
-            "Shuffle está en la mesa como operador crypto/offshore, con licencia de Curaçao publicada a nombre de Natural Nine B.V.",
+            "Shuffle está en Casinos como operador crypto/offshore, con licencia de Curaçao publicada a nombre de Natural Nine B.V.",
             "El dato de bono que la fila defiende es rakeback de casino. El Level Up es otra señal, con números aproximados. Revisar la ley local es responsabilidad tuya. +18.",
         ],
         "sheet": [
             ("Empresa", "Natural Nine B.V. (160998), Korporaalweg 10, Willemstad. Declarado en /info/license, Terms y homepage."),
             ("Licencia", "Curaçao Gaming Authority, OGL/2024/1337/0628, Natural Nine B.V. (160998). /info/license dice \"Gaming Control Board\"; Terms y el certificado CGA dicen \"Gaming Authority\". Certificado Active. Una licencia offshore no es una licencia local de tu país."),
-            ("Monedas", "La celda de métodos es la clase: crypto · fiat/cards. No hay catálogo de monedas ni de redes en la mesa. USDT aparece en el ejemplo de rakeback (1000 USDT), no como lista. Catálogo: no verificado · 03 OCT 2026."),
+            ("Monedas", "La celda de métodos es la clase: crypto · fiat/cards. No hay catálogo de monedas ni de redes en la ficha. USDT aparece en el ejemplo de rakeback (1000 USDT), no como lista. Catálogo: no verificado · 03 OCT 2026."),
             ("Idiomas", "no verificado · 03 OCT 2026. Esta ficha está en español de Latinoamérica; eso no dice qué idiomas publica el operador."),
-            ("Última revisión", "Rakeback re-verificado 28 SEP 2026. Level Up: 02 OCT 2026. KYC: 25 SEP 2026. MXN por SPEI: 22 OCT 2026. Huecos marcados al armar la ficha: 03 OCT 2026."),
+            ("Última revisión", "Rakeback verificado el 28 SEP 2026. Level Up: 02 OCT 2026. KYC: 25 SEP 2026. MXN por SPEI: 22 OCT 2026. Huecos marcados al armar la ficha: 03 OCT 2026."),
         ],
         "fuentes": [
             ("shuffle.com", "https://shuffle.com/"),
@@ -746,15 +751,15 @@ FICHAS = {
         ],
         "plata_title": "Cómo entra y sale el dinero",
         "plata": [
-            "La homepage declara depósitos fiat con tarjeta, Apple Pay y Google Pay, vía socios de pago, más la clase crypto. Los Terms hablan de retiros fiat. La celda de la mesa no lista monedas.",
-            "Pesos (ARS): según el artículo de ayuda de Shuffle sobre Mercado Pago, NaranjaX y transferencia (actualizado el 14 OCT 2026, revisado el 15 OCT 2026), depositas en ARS por transferencia inmediata, Mercado Pago o NaranjaX al CBU/CVU o alias que te muestran en cada depósito, y retiras solo por transferencia a un CBU o CVU de 22 dígitos (sin alias) a tu nombre, con el mismo CUIT/CUIL de tu cuenta. Mínimo 7.500 ARS y máximo 7.500.000 ARS por operación, en los dos sentidos. Según ese artículo, Shuffle no cobra comisión por depositar ni retirar en ARS. Antes de cobrar te piden un documento con foto. Casi instantáneo es lo que dice la ayuda, no un plazo. Que acepte pesos no cambia la licencia: sigue siendo Curaçao. Una licencia offshore no es una licencia local de tu país. Otros países: en la ayuda de Shuffle no encontramos artículos de moneda local para Chile, Colombia o Perú (búsqueda del 15 OCT 2026); Brasil tiene uno propio (BRL con PIX). Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país. Pagar en moneda local no es una licencia local. Fuente: ayuda de Shuffle.",
+            "La homepage declara depósitos fiat con tarjeta, Apple Pay y Google Pay, vía socios de pago, más la clase crypto. Los Terms hablan de retiros fiat. La celda de la ficha no lista monedas.",
+            "Pesos (ARS): según el artículo de ayuda de Shuffle sobre Mercado Pago, NaranjaX y transferencia (actualizado el 14 OCT 2026, verificado el 15 OCT 2026), depositas en ARS por transferencia inmediata, Mercado Pago o NaranjaX al CBU/CVU o alias que te muestran en cada depósito, y retiras solo por transferencia a un CBU o CVU de 22 dígitos (sin alias) a tu nombre, con el mismo CUIT/CUIL de tu cuenta. Mínimo 7.500 ARS y máximo 7.500.000 ARS por operación, en los dos sentidos. Según ese artículo, Shuffle no cobra comisión por depositar ni retirar en ARS. Antes de cobrar te piden un documento con foto. Casi instantáneo es lo que dice la ayuda, no un plazo. Que acepte pesos no cambia la licencia: sigue siendo Curaçao. Una licencia offshore no es una licencia local de tu país. Otros países: en la ayuda de Shuffle no encontramos artículos de moneda local para Chile, Colombia o Perú (búsqueda del 15 OCT 2026); Brasil tiene uno propio (BRL con PIX). Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país. Pagar en moneda local no es una licencia local. Fuente: ayuda de Shuffle.",
             "Pesos mexicanos (MXN), ayuda de Shuffle sobre pesos mexicanos (MXN), artículo 17684669, captura 22 OCT 2026. Depósitos por SPEI y retiros por transferencia bancaria (CLABE): mínimo 90 MXN y máximo 20 mil MXN por transacción, sin comisión de Shuffle, disponible 24/7. Para retirar hace falta la verificación de nivel 2, con identificación con foto válida, y la CLABE a nombre del titular de la cuenta. El depósito también tiene que salir de una cuenta a ese mismo nombre. Según Shuffle, el retiro aprobado llega en pocos minutos; no lo comprobamos. La búsqueda del 15 OCT 2026 no encontró este artículo. Que acepte MXN no cambia la licencia: sigue siendo Curaçao, no una licencia de México. No reemplaza el chip de rakeback.",
             "USDT está en el ejemplo de rakeback del help (1000 USDT a 2% de house edge → 1 USDT). Eso no es un catálogo de redes.",
-            "Antes de retirar hay que apostar 1x el depósito (help de coin-mixing, 28 jul 2026). No hay horas de pago: el retiro de la mesa sigue en sin dato. Que el pago en pesos pase por CBU/CVU no lo convierte en un casino regulado en Argentina.",
+            "Antes de retirar hay que apostar 1x el depósito (help de coin-mixing, 28 jul 2026). No hay horas de pago: el retiro de la ficha sigue en sin dato. Que el pago en pesos pase por CBU/CVU no lo convierte en un casino regulado en Argentina.",
         ],
         "retiro_html": '<h3 id="como-retirar">Cómo retirar</h3><div class="prose"><p>Guías con la lectura del 16 dic 2026: <a href="/retiros/">retiros</a>, <a href="/guias/cuanto-tarda-un-retiro-cripto/">cuánto tarda</a> y <a href="/guias/txid-y-red-equivocada/">TXID y red equivocada</a>, <a href="/guias/retiro-pendiente-en-revision/">qué significa pendiente</a> y <a href="/guias/retiro-en-revision-y-rechazo/">por qué rechazan o demoran</a>.</p></div>',
         "bono": [
-            "Chip de la fila: rakeback de casino = 5% del house edge, en cash, no en sports, y no es un match de depósito. Ejemplo declarado: apostar 1000 USDT en un juego con 2% de house edge devuelve 1 USDT, se gane o se pierda. Se desbloquea al apostar 1.000 USD en total (Bronze) y se reclama en la página VIP. Help del 21 oct 2024, re-verificado 28 SEP 2026.",
+            "Chip de la fila: rakeback de casino = 5% del house edge, en cash, no en sports, y no es un match de depósito. Ejemplo declarado: apostar 1000 USDT en un juego con 2% de house edge devuelve 1 USDT, se gane o se pierda. Se desbloquea al apostar 1.000 USD en total (Bronze) y se reclama en la página VIP. Help del 21 oct 2024, verificado el 28 SEP 2026.",
             "Las bases de un bono de primer depósito con rollover no están publicadas. No inventamos un Nx.",
             "Level Up (02 OCT 2026) es otra señal: al subir de rango se abren Rank Up, Level Up Reload y Recent Play. Los montos del escalón 1 están publicados como aproximados (Silver ≈ 25 USD, Gold ≈ 210 USD, y el resto en la señal). No reemplaza el chip. La promo figura desde el 1 nov 2024 hasta el 2 nov 2026.",
             ],
@@ -773,7 +778,7 @@ FICHAS = {
                 "date": "2026-10-02",
                 "when": "02 OCT 2026 · Bono",
                 "title": "Level Up ≠ solo rakeback: paquete aprox",
-                "line": "Help y promo oficiales. Números aproximados en el escalón 1. No es el rakeback 5% HE. Leído el 02 OCT 2026.",
+                "line": "Help y promo oficiales. Números aproximados en el escalón 1. No es el rakeback 5% HE. Verificado el 02 OCT 2026.",
             },
             {
                 "id": "bono-shuffle-rakeback-5pct-he-2026-09-25",
@@ -793,10 +798,10 @@ FICHAS = {
         "faqs": [
             (
                 "¿El rakeback de Shuffle es un bono de bienvenida con rollover?",
-                "No. El help, re-verificado el 28 SEP 2026, dice 5% del house edge en cash, en juegos de casino, no en sports, y no es un depósito match. Las bases de un bono de primer depósito con rollover no están publicadas.",
+                "No. El help, verificado el 28 SEP 2026, dice 5% del house edge en cash, en juegos de casino, no en sports, y no es un depósito match. Las bases de un bono de primer depósito con rollover no están publicadas.",
             ),
             (
-                "¿Level Up reemplaza al chip de la mesa?",
+                "¿Level Up reemplaza al chip de la ficha?",
                 "No. El Level Up del 02 OCT 2026 es una señal aparte: Rank Up, Level Up Reload y Recent Play, con montos aproximados. El chip de la fila sigue siendo rakeback 5% HE (Bronze).",
             ),
             (
@@ -811,20 +816,20 @@ FICHAS = {
     },
     "stake": {
         "name": "Stake",
-        "h1": "Stake: ficha de la mesa",
+        "h1": "Stake: ficha de casino",
         "title": "Stake: licencia, KYC y rakeback (ficha) | Planeta Ruleta",
-        "description": "Según sus Terms (§14.3, revisado 30 oct 2026), Stake.com no se puede usar desde Argentina, Colombia, México ni Perú. Licencia de Curazao. +18.",
+        "description": "Según sus Terms (§14.3, verificados el 30 oct 2026), Stake.com no se puede usar desde Argentina, Colombia, México ni Perú. Licencia de Curazao. +18.",
         "modified": "2026-11-04",
         "lede": [
-            "Stake está en la mesa como operador crypto/offshore. Los Terms de Stake.com (§14.3, revisado 30 oct 2026) listan a Argentina, Colombia, México y Perú, junto con otros países, como \"Prohibited Jurisdictions\": desde ahí no se puede usar Stake.com.",
-            "La licencia que citamos sale de un certificado de la Curaçao Gaming Authority (CGA): el número de licencia no aparece en los Terms de Stake.com (revisado 30 oct 2026) ni en el texto del pie del sitio (revisado 31 oct 2026). Revisar la ley local es responsabilidad tuya. +18.",
+            "Stake está en Casinos como operador crypto/offshore. Los Terms de Stake.com (§14.3, verificados el 30 oct 2026) listan a Argentina, Colombia, México y Perú, junto con otros países, como \"Prohibited Jurisdictions\": desde ahí no se puede usar Stake.com.",
+            "La licencia que citamos sale de un certificado de la Curaçao Gaming Authority (CGA): el número de licencia no aparece en los Terms de Stake.com (verificados el 30 oct 2026) ni en el texto del pie del sitio (verificado el 31 oct 2026). Revisar la ley local es responsabilidad tuya. +18.",
         ],
         "sheet": [
-            ("Empresa", "Medium Rare N.V. (145353), en el certificado CGA de stake.com. Los Terms de Stake.com (§2.1, revisado 30 oct 2026) también dicen que, al registrarte, el contrato es con Medium Rare N.V.; el número de licencia no aparece en ese texto."),
+            ("Empresa", "Medium Rare N.V. (145353), en el certificado CGA de stake.com. Los Terms de Stake.com (§2.1, verificados el 30 oct 2026) también dicen que, al registrarte, el contrato es con Medium Rare N.V.; el número de licencia no aparece en ese texto."),
             ("Licencia", "Curaçao-class. Certificado CGA OGL/2024/1451/0918, otorgado el 09/06/2025, estado Active. Es certificado del regulador, no una frase leída en el footer de stake.com. Una licencia offshore no es una licencia local de tu país."),
             ("Monedas", "La celda de métodos es la clase: crypto · fiat. No hay catálogo de monedas ni de redes. BTC aparece en el ejemplo de rakeback, no como lista. Catálogo: no verificado · 03 OCT 2026."),
             ("Idiomas", "no verificado · 03 OCT 2026. Esta ficha está en español de Latinoamérica; eso no dice qué idiomas publica el operador."),
-            ("Última revisión", "Mesa y señal de welcome: 25 SEP 2026 (help fechado 24 ago 2026). Huecos marcados al armar la ficha: 03 OCT 2026."),
+            ("Última revisión", "Ficha y señal de welcome: 25 SEP 2026 (help fechado 24 ago 2026). Huecos marcados al armar la ficha: 03 OCT 2026."),
         ],
         "licencia_note_html": '<p>Stake.com no es el sitio de PBA, ni stake.mx, ni stake.com.co, ni stake.pe: ver <a href="/guias/stake-por-pais/">Stake por país</a>.</p>',
         "fuentes": [
@@ -844,19 +849,19 @@ FICHAS = {
         ],
         "plata_title": "Cómo entra y sale el dinero",
         "plata": [
-            "El help declara retiros crypto y reglas de apuesta para moneda local / FIAT. La celda de la mesa es crypto · fiat, sin lista de monedas.",
-            "Moneda local, país por país (ayuda de Stake.com: artículos de depósito y de retiro con tarjeta, del 24 y el 22 AGO 2026, revisados el 15 OCT 2026). Chile: el 1 sep 2026, Subtel ordenó bloquear stake.com en Chile junto con otros 41 sitios (comunicado de Subtel, revisado 4 nov 2026). México, Colombia, Perú y Argentina: no encontramos un método de pago en moneda local en la ayuda (búsqueda del 15 OCT 2026), y los cuatro están entre las \"Prohibited Jurisdictions\" de los Terms de Stake.com (§14.3, revisado 30 oct 2026). La tabla de la ayuda de tarjetas lista monedas de la región: Costa Rica, Guatemala, Honduras, Jamaica, Nicaragua, Trinidad y Tobago, y dólares en Ecuador, Panamá, Paraguay, República Dominicana, El Salvador y Uruguay. Pagar en moneda local no es una licencia local. Fuente: ayuda y Terms de Stake.com.",
+            "El help declara retiros crypto y reglas de apuesta para moneda local / FIAT. La celda de la ficha es crypto · fiat, sin lista de monedas.",
+            "Moneda local, país por país (ayuda de Stake.com: artículos de depósito y de retiro con tarjeta, del 24 y el 22 AGO 2026, verificados el 15 OCT 2026). Chile: el 1 sep 2026, Subtel ordenó bloquear stake.com en Chile junto con otros 41 sitios (comunicado de Subtel, verificado el 4 nov 2026). México, Colombia, Perú y Argentina: no encontramos un método de pago en moneda local en la ayuda (búsqueda del 15 OCT 2026), y los cuatro están entre las \"Prohibited Jurisdictions\" de los Terms de Stake.com (§14.3, verificados el 30 oct 2026). La tabla de la ayuda de tarjetas lista monedas de la región: Costa Rica, Guatemala, Honduras, Jamaica, Nicaragua, Trinidad y Tobago, y dólares en Ecuador, Panamá, Paraguay, República Dominicana, El Salvador y Uruguay. Pagar en moneda local no es una licencia local. Fuente: ayuda y Terms de Stake.com.",
             "BTC está en el ejemplo de rakeback (1 BTC apostado a 2% de house edge → 0,0007 BTC). Eso no es un catálogo de redes.",
-            "Antes de retirar hay que apostar el 100% del depósito, en crypto y en moneda local (help del 24 ago 2026). En crypto no hay plazo en horas: montos grandes pueden ir a proceso manual y la red tiene sus confirmaciones. En moneda local, la ayuda habla de hasta 3 días hábiles para banco o tarjeta. El retiro de la mesa sigue en sin dato. Pagar en moneda local no es una licencia local.",
+            "Antes de retirar hay que apostar el 100% del depósito, en crypto y en moneda local (help del 24 ago 2026). En crypto no hay plazo en horas: montos grandes pueden ir a proceso manual y la red tiene sus confirmaciones. En moneda local, la ayuda habla de hasta 3 días hábiles para banco o tarjeta. El retiro de la ficha sigue en sin dato. Pagar en moneda local no es una licencia local.",
         ],
         "retiro_html": '<h3 id="como-retirar">Cómo retirar</h3><div class="prose"><p>Guías con la lectura del 16 dic 2026: <a href="/retiros/">retiros</a>, <a href="/guias/minimo-de-retiro-cripto/">mínimo de retiro</a> y <a href="/guias/txid-y-red-equivocada/">TXID y red equivocada</a>, <a href="/guias/retiro-pendiente-en-revision/">qué significa pendiente</a> y <a href="/guias/retiro-en-revision-y-rechazo/">por qué rechazan o demoran</a>.</p></div>',
         "bono": [
             "Chip de la fila: el welcome desbloquea rakeback Bronze, 3.5% del house edge, con un código. No es un match de depósito con rollover fijo. Ejemplo declarado: 1 BTC apostado a 2% de house edge → 0,0007 BTC de rakeback. Help actualizado el 24 ago 2026.",
             "Según la ayuda, el rollover de un deposit-bonus varía. El help da un ejemplo de 30x y no fija un producto de match. No lo copiamos como chip.",
-            "No hay señal de race ni de level-up de Stake en la mesa.",
+            "No hay señal de race ni de level-up de Stake en la ficha.",
         ],
         "kyc": "El help Proof of Identity (24 ago 2026) acepta pasaporte, documento nacional de ambos lados o licencia de ambos lados, fotografiado y con vigencia de al menos 3 meses. En qué momento lo exigen no quedó en ese fetch: no verificado · 25 SEP 2026. Fuente: help.stake.com.",
-        "offshore": "La celda dice Curaçao-class porque el certificado CGA de stake.com está Active (certificado revisado 31 oct 2026). El pie del sitio nombra a Medium Rare N.V. como dueña y operadora, pero no muestra un número de licencia (revisado 31 oct 2026). Una licencia offshore no es una licencia local de tu país. Esta ficha no pone nota y no explica cómo evadir un bloqueo. +18.",
+        "offshore": "La celda dice Curaçao-class porque el certificado CGA de stake.com está Active (certificado verificado el 31 oct 2026). El pie del sitio nombra a Medium Rare N.V. como dueña y operadora, pero no muestra un número de licencia (verificado el 31 oct 2026). Una licencia offshore no es una licencia local de tu país. Esta ficha no pone nota y no explica cómo evadir un bloqueo. +18.",
         "senales": [
             {
                 "id": "bono-stake-rakeback-welcome-2026-09-25",
@@ -869,11 +874,11 @@ FICHAS = {
         "faqs": [
             (
                 "¿El welcome de Stake es un match de depósito?",
-                "No, en lo publicado en el help (24 ago 2026; mesa 25 SEP 2026). El welcome desbloquea rakeback Bronze: 3.5% del house edge, con un código. El rollover de un deposit-bonus varía; el help da un ejemplo 30x y no fija un match.",
+                "No, en lo publicado en el help (24 ago 2026; ficha 25 SEP 2026). El welcome desbloquea rakeback Bronze: 3.5% del house edge, con un código. El rollover de un deposit-bonus varía; el help da un ejemplo 30x y no fija un match.",
             ),
             (
                 "¿De dónde sale la licencia si el pie del sitio no la muestra?",
-                "Del certificado CGA de stake.com: Medium Rare N.V. (145353), OGL/2024/1451/0918, otorgado el 09/06/2025, estado Active. El pie del sitio nombra a Medium Rare N.V. y su número de registro 145353, pero no un número de licencia (revisado 31 oct 2026). Por eso la celda dice Curaçao-class.",
+                "Del certificado CGA de stake.com: Medium Rare N.V. (145353), OGL/2024/1451/0918, otorgado el 09/06/2025, estado Active. El pie del sitio nombra a Medium Rare N.V. y su número de registro 145353, pero no un número de licencia (verificado el 31 oct 2026). Por eso la celda dice Curaçao-class.",
             ),
             (
                 "¿Cuándo piden el documento?",
@@ -881,30 +886,30 @@ FICHAS = {
             ),
             (
                 "¿Hay plazo de retiro o enlace de afiliado?",
-                "En crypto, la ayuda no da horas de pago: los montos grandes pueden ir a proceso manual. En moneda local, según la ayuda, el retiro a banco o a tarjeta puede tardar hasta 3 días hábiles; en tarjeta, contados desde que Stake lo procesa (artículos 8222426 y 13903305, revisado 30 oct 2026). El retiro de la mesa sigue en sin dato. Antes de retirar hay que apostar el 100% del depósito (help de crypto y de moneda local, 24 ago 2026). El enlace de afiliado de esta ficha no está activo.",
+                "En crypto, la ayuda no da horas de pago: los montos grandes pueden ir a proceso manual. En moneda local, según la ayuda, el retiro a banco o a tarjeta puede tardar hasta 3 días hábiles; en tarjeta, contados desde que Stake lo procesa (artículos 8222426 y 13903305, verificado el 30 oct 2026). El retiro de la ficha sigue en sin dato. Antes de retirar hay que apostar el 100% del depósito (help de crypto y de moneda local, 24 ago 2026). El enlace de afiliado de esta ficha no está activo.",
             ),
         ],
     },
     "cloudbet": {
         "name": "Cloudbet",
-        "h1": "Bono Cloudbet y ficha de la mesa: paquete, KYC y retiro",
-        "h1_visible": "Bono Cloudbet y ficha de la mesa: paquete, KYC y retiro",
+        "h1": "Bono Cloudbet y ficha de casino: paquete, KYC y retiro",
+        "h1_visible": "Bono Cloudbet y ficha de casino: paquete, KYC y retiro",
         "title": "Bono Cloudbet: paquete de bienvenida, KYC y retiro",
         "description": "Bono de bienvenida de Cloudbet según sus términos: paquete, rakeback y cash drops. Qué dicen sus páginas sobre México, KYC y retiro. +18.",
         "modified": "2026-11-23",
         "lede": [
-            "Según sus términos (§8.4, revisados el 25 nov 2026), el bono de bienvenida de Cloudbet es un paquete de hasta 2.500 USD en 30 días, contados desde tu primera apuesta después del primer depósito: rakeback del 10 % de la ventaja de la casa en apuestas de casino elegibles y cash drops. Lo que pasa a su calendario se reclama en 24 horas o se pierde. Ese artículo no publica un Nx. +18.",
-            "Cloudbet está en la mesa como operador crypto/offshore. Esta ficha no pone nota ni abre un depósito. Los hechos salen de la versión /en del sitio, de sus términos y de su ayuda.",
+            "Según sus términos (§8.4, verificados el 25 nov 2026), el bono de bienvenida de Cloudbet es un paquete de hasta 2.500 USD en 30 días, contados desde tu primera apuesta después del primer depósito: rakeback del 10 % de la ventaja de la casa en apuestas de casino elegibles y cash drops. Lo que pasa a su calendario se reclama en 24 horas o se pierde. Ese artículo no publica un Nx. +18.",
+            "Cloudbet está en Casinos como operador crypto/offshore. Esta ficha no pone nota ni abre un depósito. Los hechos salen de la versión /en del sitio, de sus términos y de su ayuda.",
         ],
         "mexico_html": """<section class="block" aria-labelledby="mexico">
           <h2 id="mexico">México: qué dicen las páginas de Cloudbet</h2>
           <div class="prose">
             <p>México es un mercado de Latinoamérica entre otros. Esto es lo que dicen las páginas de Cloudbet sobre ese mercado.</p>
             <ul>
-              <li>México no está entre las 22 jurisdicciones que listan sus términos (§7.1.3, revisados el 25 nov 2026). La misma cláusula excluye también cualquier jurisdicción donde su oferta sea ilegal y deja en ti confirmar si el juego online es legal donde estás.</li>
-              <li>Sus términos (§21.1.5, revisados el 25 nov 2026) exigen verificar tu identidad cuando tus depósitos acumulados llegan a 2.200 USD, y pueden pedirte la verificación en cualquier momento. Su ayuda de niveles de verificación (artículo 415596, "What are Cloudbet's verification levels?", revisada el 25 nov 2026) describe el nivel 2 como foto del documento, prueba de domicilio y verificación de rostro. Para empezar no necesitas ningún nivel.</li>
-              <li>Su ayuda de métodos de pago (artículo 103366, fechada el 7 oct 2026, revisada el 25 nov 2026) dice que Cloudbet acepta depósitos en criptomonedas y que, si no tienes cripto, la compra pasa por Swapped, un proveedor tercero. La tabla de Swapped en esa ayuda incluye SPEI en la fila de México.</li>
-              <li>Su ayuda de retiros (artículo 103213, revisada el 25 nov 2026) describe retiros en cripto.</li>
+              <li>México no está entre las 22 jurisdicciones que listan sus términos (§7.1.3, verificados el 25 nov 2026). La misma cláusula excluye también cualquier jurisdicción donde su oferta sea ilegal y deja en ti confirmar si el juego online es legal donde estás.</li>
+              <li>Sus términos (§21.1.5, verificados el 25 nov 2026) exigen verificar tu identidad cuando tus depósitos acumulados llegan a 2.200 USD, y pueden pedirte la verificación en cualquier momento. Su ayuda de niveles de verificación (artículo 415596, "What are Cloudbet's verification levels?", verificada el 25 nov 2026) describe el nivel 2 como foto del documento, prueba de domicilio y verificación de rostro. Para empezar no necesitas ningún nivel.</li>
+              <li>Su ayuda de métodos de pago (artículo 103366, fechada el 7 oct 2026, verificada el 25 nov 2026) dice que Cloudbet acepta depósitos en criptomonedas y que, si no tienes cripto, la compra pasa por Swapped, un proveedor tercero. La tabla de Swapped en esa ayuda incluye SPEI en la fila de México.</li>
+              <li>Su ayuda de retiros (artículo 103213, verificada el 25 nov 2026) describe retiros en cripto.</li>
             </ul>
             <p>Una licencia offshore no es una licencia local de tu país.</p>
             <p>Revisar la ley local es responsabilidad tuya. +18.</p>
@@ -954,24 +959,24 @@ FICHAS = {
         ],
         "plata_title": "Cómo entra y sale el dinero",
         "plata": [
-            "La celda de métodos es crypto · buy card (Swapped). El help, artículo actualizado el 7 OCT 2026, revisado el 25 nov 2026, dice que el depósito con tarjeta pasa por Swapped: se elige depositar con tarjeta y después Swapped.",
-            "Criptomonedas (ayuda \"What currencies are accepted on Cloudbet?\" y términos §7.3.1, revisados 23 nov 2026): Cloudbet lista 29 criptomonedas, cada una con sus redes. Bitcoin (BTC) se acepta por Bitcoin Mainnet y por BNB Smart Chain. Bitcoin Cash (BCH) también está en esa lista, por Bitcoin Cash Mainnet y por BNB Smart Chain. Las versiones \"bridged\" o \"wrapped\" (por ejemplo USDC.e) no se aceptan. No copiamos el catálogo completo: cada moneda se acepta solo por las redes que lista esa ayuda.",
-            "Moneda local, país por país (ayuda y T&C de Cloudbet, revisados el 25 nov 2026). Cloudbet recibe cripto. Si no tienes, su ayuda dice que puedes comprarla dentro del sitio con un tercero, Swapped. La tabla de esa ayuda (\"Which payment methods does Cloudbet accept?\") lista, entre otros, SPEI en México, PSE en Colombia y Khipu o Webpay en Chile, además de Visa y Mastercard. Argentina y Perú no figuran en la tabla del artículo 103366; la ayuda remite a la lista completa de Swapped; de esa lista solo revisamos la fila de México. Eso es comprar cripto con un tercero, no un depósito en moneda local en Cloudbet. Los T&C (7.3.1) dicen que pueden aceptar, a su criterio, \"fiat currency\" según tu jurisdicción y los métodos disponibles. Pagar en moneda local no es una licencia local. Fuente: ayuda y T&C de Cloudbet.",
+            "La celda de métodos es crypto · buy card (Swapped). El help, artículo actualizado el 7 OCT 2026, verificado el 25 nov 2026, dice que el depósito con tarjeta pasa por Swapped: se elige depositar con tarjeta y después Swapped.",
+            "Criptomonedas (ayuda \"What currencies are accepted on Cloudbet?\" y términos §7.3.1, verificados el 23 nov 2026): Cloudbet lista 29 criptomonedas, cada una con sus redes. Bitcoin (BTC) se acepta por Bitcoin Mainnet y por BNB Smart Chain. Bitcoin Cash (BCH) también está en esa lista, por Bitcoin Cash Mainnet y por BNB Smart Chain. Las versiones \"bridged\" o \"wrapped\" (por ejemplo USDC.e) no se aceptan. No copiamos el catálogo completo: cada moneda se acepta solo por las redes que lista esa ayuda.",
+            "Moneda local, país por país (ayuda y T&C de Cloudbet, verificados el 25 nov 2026). Cloudbet recibe cripto. Si no tienes, su ayuda dice que puedes comprarla dentro del sitio con un tercero, Swapped. La tabla de esa ayuda (\"Which payment methods does Cloudbet accept?\") lista, entre otros, SPEI en México, PSE en Colombia y Khipu o Webpay en Chile, además de Visa y Mastercard. Argentina y Perú no figuran en la tabla del artículo 103366; la ayuda remite a la lista completa de Swapped; de esa lista solo revisamos la fila de México. Eso es comprar cripto con un tercero, no un depósito en moneda local en Cloudbet. Los T&C (7.3.1) dicen que pueden aceptar, a su criterio, \"fiat currency\" según tu jurisdicción y los métodos disponibles. Pagar en moneda local no es una licencia local. Fuente: ayuda y T&C de Cloudbet.",
             "El retiro de la fila sigue sin dato. El marketing de velocidad de retiro no entra como SLA. Pagar en moneda local no es una licencia local.",
         ],
         "bono": [
-            "Chip de la fila: paquete de bienvenida de hasta 2.500 USD en un programa de 30 días, y 10% del house edge en cada apuesta de casino elegible. Las apuestas de sports no suman rakeback. Terms §8.4, revisados 25 nov 2026.",
+            "Chip de la fila: paquete de bienvenida de hasta 2.500 USD en un programa de 30 días, y 10% del house edge en cada apuesta de casino elegible. Las apuestas de sports no suman rakeback. Terms §8.4, verificados el 25 nov 2026.",
             "El período de 30 días empieza al hacer la primera apuesta después de ese depósito (§8.4.2), no desde la hora del depósito. No hay un Nx de rollover publicado para este paquete. No inventamos uno.",
-            "Cómo se cobra (ayuda y términos §8.4.3, revisados 23 nov 2026). El paquete no se entrega de una vez: se va ganando mientras apuestas. En casino suma rakeback y un cash drop diario; en deportes, un cash drop por semana, que se desbloquea los viernes a las 00:00 UTC. Del rakeback y del cash drop diario, la mitad va directo a tu saldo y el resto pasa al Rewards Calendar: lo que se desbloquea ahí hay que reclamarlo dentro de las 24 horas o se pierde. El monto de cada cash drop lo fija Cloudbet a su criterio según tu actividad; sus términos no dan una fórmula. Al terminar llega el Cash Vault, que según la ayuda es la recompensa más grande del paquete. El paquete termina a los 30 días o al llegar a 2.500 USD, lo que pase primero, y se calcula en USDT. Para cobrar el rakeback hace falta haber juntado al menos 1 USD.",
-            "No es un bono de depósito. La ayuda de Cloudbet (\"Do you offer a first deposit bonus?\", revisada 23 nov 2026) dice que no tiene un bono de depósito tradicional: el paquete se activa con el primer depósito, de cualquier monto, sin código. Rakeback no es un match: la diferencia está en la guía de cashback, rakeback y lossback.",
-            "Giros gratis. Su ayuda y sus términos (§8.4) describen el paquete de bienvenida con rakeback y cash drops; los giros no figuran en esa lista. Sus términos de free spins (revisados 23 nov 2026) dicen que solo los recibe quien fue avisado por Cloudbet o usó un código válido, que el número de giros lo fija Cloudbet y que el requisito de apuesta del bono se ve en el menú Rewards cuando ese bono se acredita. Duran 7 días desde que se acreditan, salvo que el menú Rewards diga otra cosa; lo que ganas con ellos entra como fondos de bono, y una vez activado ese bono hay 24 horas para cumplir el requisito. Las apuestas en slots cuentan el 100 %, otros juegos de casino el 10 % y los provably fair no cuentan. Hace falta verificar el teléfono. Perú figura en su lista de países excluidos de las ofertas de giros, aunque no esté en la lista de países restringidos de la sala. El 23 nov 2026 no había una oferta pública de giros en su página de promociones: no tenemos dato de cuántos giros da ni con qué requisito.",
-            "Bono sin depósito. Sus términos (§8.7) tienen una cláusula general: las ganancias de un bono sin depósito solo se retiran después de cumplir su requisito de apuesta y las condiciones de la oferta, como un depósito mínimo. En su página de promociones y en su centro de ayuda, revisados el 23 nov 2026, no había una oferta sin depósito: no figuraba entre las promociones publicadas. Si te la ofrecen por mensaje privado o en un sitio que no es el de Cloudbet, lee primero la guía sobre bonos falsos que piden pagar para retirar.",
+            "Cómo se cobra (ayuda y términos §8.4.3, verificados el 23 nov 2026). El paquete no se entrega de una vez: se va ganando mientras apuestas. En casino suma rakeback y un cash drop diario; en deportes, un cash drop por semana, que se desbloquea los viernes a las 00:00 UTC. Del rakeback y del cash drop diario, la mitad va directo a tu saldo y el resto pasa al Rewards Calendar: lo que se desbloquea ahí hay que reclamarlo dentro de las 24 horas o se pierde. El monto de cada cash drop lo fija Cloudbet a su criterio según tu actividad; sus términos no dan una fórmula. Al terminar llega el Cash Vault, que según la ayuda es la recompensa más grande del paquete. El paquete termina a los 30 días o al llegar a 2.500 USD, lo que pase primero, y se calcula en USDT. Para cobrar el rakeback hace falta haber juntado al menos 1 USD.",
+            "No es un bono de depósito. La ayuda de Cloudbet (\"Do you offer a first deposit bonus?\", verificada el 23 nov 2026) dice que no tiene un bono de depósito tradicional: el paquete se activa con el primer depósito, de cualquier monto, sin código. Rakeback no es un match: la diferencia está en la guía de cashback, rakeback y lossback.",
+            "Giros gratis. Su ayuda y sus términos (§8.4) describen el paquete de bienvenida con rakeback y cash drops; los giros no figuran en esa lista. Sus términos de free spins (verificados el 23 nov 2026) dicen que solo los recibe quien fue avisado por Cloudbet o usó un código válido, que el número de giros lo fija Cloudbet y que el requisito de apuesta del bono se ve en el menú Rewards cuando ese bono se acredita. Duran 7 días desde que se acreditan, salvo que el menú Rewards diga otra cosa; lo que ganas con ellos entra como fondos de bono, y una vez activado ese bono hay 24 horas para cumplir el requisito. Las apuestas en slots cuentan el 100 %, otros juegos de casino el 10 % y los provably fair no cuentan. Hace falta verificar el teléfono. Perú figura en su lista de países excluidos de las ofertas de giros, aunque no esté en la lista de países restringidos de la sala. El 23 nov 2026 no había una oferta pública de giros en su página de promociones: no tenemos dato de cuántos giros da ni con qué requisito.",
+            "Bono sin depósito. Sus términos (§8.7) tienen una cláusula general: las ganancias de un bono sin depósito solo se retiran después de cumplir su requisito de apuesta y las condiciones de la oferta, como un depósito mínimo. En su página de promociones y en su centro de ayuda, verificados el 23 nov 2026, no había una oferta sin depósito: no figuraba entre las promociones publicadas. Si te la ofrecen por mensaje privado o en un sitio que no es el de Cloudbet, lee primero la guía sobre bonos falsos que piden pagar para retirar.",
             "Monster Mash (página de la promo, captura 22 OCT 2026) es una señal de lobby: pozo de 2.000 USD, top 30, apuesta mínima 1 USD, ranking por el multiplicador más alto de una sola jugada, pago en USDT. Ventana: 22 OCT 01:00 → 24 OCT 00:59 hora Guatemala. No reemplaza el chip.",
         ],
-        "retiro_html": '<h3 id="como-retirar">Cómo retirar de Cloudbet, paso a paso</h3><div class="prose retiro" id="como-retirar-bloque"><p><small>Ayuda de Cloudbet y sus términos (versión del 30 sep 2026), revisados 23 nov 2026. Lo que dice Cloudbet va con su página y su fecha; lo demás es nuestra explicación.</small></p><p><strong>Paso a paso</strong> (ayuda "How do I withdraw funds from my Cloudbet account?"; la página no muestra fecha):</p><ol><li>Selecciona el ícono de tu perfil y después "Withdraw".</li><li>Elige la moneda.</li><li>Completa lo que te pida: la red, la dirección de la billetera que recibe, el monto y, si activaste la verificación en dos pasos (2FA), el código.</li><li>Selecciona "Withdraw" y después "Confirm".</li><li>Confirma el retiro: con el link del email que te manda Cloudbet, si te registraste con email, o en Telegram, si te registraste ahí.</li></ol><p>La misma ayuda dice que, antes de confirmar, te muestra la comisión que cobra la red; que el mínimo de retiro cambia según la cripto (su página de comisiones tiene una tabla por moneda y red; no copiamos esas cifras), y que Cloudbet no responde por pérdidas si cargas un dato incorrecto. Nuestra recomendación: copia la dirección desde tu billetera y revisa que la red sea la misma en los dos lados.</p><p><strong>Cuánto puedes retirar por día</strong> (ayuda "What is my maximum daily withdrawal limit on Cloudbet?", fechada el 7 oct 2026):</p><ul><li>Sin verificar o con nivel 1: 2.200 USD por día.</li><li>Con nivel 2: sin tope diario, aunque los retiros grandes pasan por una revisión adicional. La ayuda no publica a partir de qué monto.</li></ul><p>Si mandaste tus documentos y están en revisión, el tope de 2.200 USD por día sigue hasta que te aprueben: según la ayuda, mandar los documentos no lo quita. Si llegas al tope a las 10:00, se renueva a las 10:00 del día siguiente (ayuda sobre el error "Withdrawal limit reached", fechada el 2 sep 2026). Este tope de retiro (2.200 USD por día) es distinto del tope de depósito sin nivel 2 (2.200 USD acumulados de por vida): los dos están en <a href="#riesgo">Condiciones y riesgo</a>, en esta ficha.</p><p><strong>Playthrough: cuánto hay que apostar antes de retirar.</strong> Los términos y la ayuda de Cloudbet no dan la misma cifra:</p><ul><li><strong>Términos (§8.8, versión del 30 sep 2026):</strong> al menos el total de tus depósitos, y Cloudbet puede reducir ese requisito a su criterio.</li><li><strong>Ayuda ("Playthrough requirement when withdrawing", fechada el 7 oct 2026):</strong> sin verificar, el 100 % de tus depósitos y de los tips que cobraste; verificado, el 25 %. Solo cuentan las apuestas de casino o deportes ya liquidadas, ganes o pierdas. El avance se ve al elegir la moneda en la pantalla de retiro.</li></ul><p>La ayuda del playthrough no dice qué nivel cuenta como verificado. En otro artículo de la ayuda ("How to check my current verification level", fechado el 2 feb 2026), la etiqueta "Account Verified" de tu perfil es la verificación completa: teléfono, documento y comprobante de domicilio. Cómo es en otras salas: <a href="/guias/antes-de-retirar-rollover-kyc/">antes de retirar: rollover y KYC</a>. Nuestra lectura: apostar el depósito es exponerlo a <a href="/guias/rtp-ventaja-casa-ruleta/">la ventaja de la casa</a>.</p><p><strong>Comisiones: tres páginas de Cloudbet, dos versiones.</strong></p><ul><li><strong>Términos (§7.1.10):</strong> Cloudbet se reserva el derecho de aplicar un cargo de hasta 5 % sobre depósitos y retiros para cubrir costos de transacción ("a handling charge of up to 5% on deposits and withdrawals").</li><li><strong>Página de comisiones cripto (sin fecha en la página):</strong> "Cloudbet does not charge deposit fees". En cada retiro se paga una comisión fija para cubrir el costo de mover la cripto; la fija la red y, según esa página, "can fluctuate without notice".</li><li><strong>Ayuda ("How do I check the withdrawal network fee?", fechada el 11 abr 2025):</strong> la comisión de retiro la cobra la red y cambia según la cripto y la red; "Cloudbet doesn’t charge any additional withdrawal fees".</li></ul><p>No conciliamos esas versiones: te mostramos las tres páginas. Según la ayuda, la comisión de red se muestra antes de confirmar; revisa esa cifra antes de seleccionar "Confirm".</p><p><strong>Cuánto tarda, según Cloudbet.</strong> Sus términos (§7.5.11) dicen que los retiros cripto "typically" se procesan dentro de las 24 horas desde la aprobación, sujeto a que se completen los controles de KYC que correspondan, y que son "estimated timeframes only". La ayuda "How do I withdraw funds from my Cloudbet account?" dice que los retiros "typically" se procesan al instante una vez confirmados, y la ayuda "How long will my withdrawal take?", que la mayoría de los retiros cripto se procesa al instante; si el tuyo tarda más de 24 horas desde que lo pediste, la ayuda pide escribir a soporte. Las demoras que nombra la ayuda (fechada el 14 oct 2025) son la congestión de la red, una revisión de seguridad (sobre todo en retiros más grandes de lo habitual) y el mantenimiento de billeteras. Es lo que publica la sala, no un plazo garantizado.</p><p>Según la ayuda (fechada el 19 ago 2026), un retiro se puede cancelar mientras no salió a la blockchain, y cancelarlo para pedir otro no lo acelera: la nueva solicitud va al final de la cola. Qué significa cada estado y qué hacer si tarda: <a href="/guias/retiro-pendiente-en-revision/">retiro pendiente o en revisión</a>.</p><p><strong>Qué puede frenar o rechazar un retiro</strong> (ayuda y términos de Cloudbet):</p><ul><li>Playthrough sin completar: según la ayuda, no puedes retirar esa moneda hasta completarlo.</li><li>Tope diario: sin nivel 2, 2.200 USD por día (ver arriba).</li><li>Link de confirmación vencido: el link del email vale una hora, según la ayuda sobre los emails de confirmación (fechada el 13 oct 2026); si vence, el retiro se rechaza y hay que pedirlo de nuevo y confirmarlo desde tu email (ayuda fechada el 29 ene 2026).</li><li>Verificación pedida y no completada: según la ayuda, el retiro puede rechazarse, y Cloudbet también puede cancelarlo.</li><li>Un depósito anterior todavía pendiente: la ayuda lo nombra entre las razones más comunes por las que Cloudbet cancela un retiro.</li><li>Dirección señalada: los términos (§7.3.11) dicen que no procesan retiros a una dirección que identifiquen como sancionada, bloqueada, asociada a actividad ilícita o señalada por su política AML/KYC, y que eso puede llevar a suspender la cuenta.</li><li>Jurisdicción prohibida: según la ayuda (fechada el 3 oct 2026), si te conectas desde una jurisdicción prohibida tienes que retirar tu saldo elegible y después la cuenta se cierra.</li></ul><p><strong>Retiros solo desde tu cuenta.</strong> Los términos (§7.5.5) dicen que solo aceptan pedidos de retiro hechos desde las páginas de tu cuenta ("My Account") y que sus empleados y agentes no están autorizados a mover cripto de ninguna otra forma. Nuestra lectura: si alguien te escribe por chat, WhatsApp o Telegram para liberar un retiro, no es el canal que nombran sus términos. Más en <a href="/guias/pagar-para-retirar-bono-falso/">depositar para retirar</a>.</p><p><strong>¿En pesos o a una cuenta bancaria?</strong> Los términos (§7.3.1) dicen que Cloudbet puede aceptar, a su criterio, depósitos y retiros en las criptos que lista "and in fiat currency", según tu jurisdicción y los métodos que tengas disponibles. La ayuda de métodos de pago (fechada el 7 oct 2026) describe depósitos en cripto y la compra de cripto dentro del sitio con un tercero, Swapped. En las páginas de ayuda que revisamos no hay un retiro en moneda fiat ni por un método local para Latinoamérica. Esta ficha no te promete un retiro en pesos ni a una cuenta bancaria.</p><p>Los términos cambian: revisa la versión vigente en la web de Cloudbet antes de pedir un retiro. No garantizamos resultados. +18. Si se te va de las manos, <a href="/juego-responsable/">busca ayuda de juego responsable</a> donde estés.</p><p>Guías con la lectura del 16 dic 2026, además de este paso a paso: <a href="/retiros/">retiros</a>, <a href="/guias/cuanto-tarda-un-retiro-cripto/">cuánto tarda</a>, <a href="/guias/retiro-en-revision-y-rechazo/">revisión o rechazo</a>, <a href="/guias/minimo-de-retiro-cripto/">mínimo de retiro</a> y <a href="/guias/retiro-pendiente-en-revision/">qué significa pendiente</a>.</p></div>',
-        "kyc_guide_html": '<div class="prose"><p>Registro en corto (ayuda, revisada 25 nov 2026): te registras con email y contraseña, o con Google o GitHub, y activas la cuenta desde el email de confirmación. Registrarte no es verificarte: sin nivel 2 rigen los topes de 2.200 USD. Depósito mínimo: su ayuda en español dice "Todos los depósitos deben ser de mínimo $1 USD" y, más abajo, que la mayoría está por debajo de 1 USD, "por lo general de $0,10 a $0,50 USD o su equivalente". El monto mínimo exacto de cada moneda aparece en la pantalla de depósito. Apuesta mínima: en deportes, su ayuda y sus términos dan cifras distintas. En casino no encontramos un mínimo general publicado en su ayuda ni en sus términos, y para esports su ayuda no publica un mínimo aparte (revisado 23 nov 2026).</p><p>El paso a paso del registro, la lista completa de países restringidos, los documentos del KYC, el depósito y la apuesta mínima están en la <a href="/guias/cloudbet-registro-paises-kyc/">guía de registro, países y KYC de Cloudbet</a>.</p></div>',
-        "juegos_guide_html": '<div class="prose"><p>Casino con bitcoin y otras criptos: la ayuda de Cloudbet (revisada 4 nov 2026) agrupa el casino en Originals, slots, casino en vivo, juegos de mesa RNG, crash y arcade, con más de 100 estudios. Según esa ayuda, la verificación provably fair aplica a sus Originals: Mines, Dice, Advance Dice y Plinko.</p><p>Plinko en Cloudbet: filas, niveles, RTP declarado, BOOST con recargo y cómo verificar una tirada, según las páginas de Cloudbet, están en la <a href="/guias/plinko-cloudbet/">guía de Plinko en Cloudbet</a>. Aquí no repetimos esas cifras.</p></div>',
-        "kyc": "KYC declarado por niveles. Level 2: foto del documento, prueba de domicilio y verificación de rostro. Sumsub está en Terms §21.1.3; el artículo de niveles no lo nombra. El help dice que verificar es opcional y que pueden pedir la verificación en cualquier momento. Hasta completar el Level 2, el help publica un tope de 2.200 USD en depósitos acumulados de por vida y de 2.200 USD por día en retiros; esos topes no están en la celda de la tabla. Disparador fijo: según sus términos (§21.1.5), Cloudbet pide verificar tu identidad cuando tus depósitos acumulados llegan a 2.200 USD o los superan; hasta completarla, depósitos y retiros pueden quedar restringidos y los fondos, bloqueados. Fuente: help y Terms (versión del 30 SEP 2026), revisados 25 nov 2026.",
+        "retiro_html": '<h3 id="como-retirar">Cómo retirar de Cloudbet, paso a paso</h3><div class="prose retiro" id="como-retirar-bloque"><p><small>Ayuda de Cloudbet y sus términos (versión del 30 sep 2026), verificados el 23 nov 2026. Lo que dice Cloudbet va con su página y su fecha; lo demás es nuestra explicación.</small></p><p><strong>Paso a paso</strong> (ayuda "How do I withdraw funds from my Cloudbet account?"; la página no muestra fecha):</p><ol><li>Selecciona el ícono de tu perfil y después "Withdraw".</li><li>Elige la moneda.</li><li>Completa lo que te pida: la red, la dirección de la billetera que recibe, el monto y, si activaste la verificación en dos pasos (2FA), el código.</li><li>Selecciona "Withdraw" y después "Confirm".</li><li>Confirma el retiro: con el link del email que te manda Cloudbet, si te registraste con email, o en Telegram, si te registraste ahí.</li></ol><p>La misma ayuda dice que, antes de confirmar, te muestra la comisión que cobra la red; que el mínimo de retiro cambia según la cripto (su página de comisiones tiene una tabla por moneda y red; no copiamos esas cifras), y que Cloudbet no responde por pérdidas si cargas un dato incorrecto. Nuestra recomendación: copia la dirección desde tu billetera y revisa que la red sea la misma en los dos lados.</p><p><strong>Cuánto puedes retirar por día</strong> (ayuda "What is my maximum daily withdrawal limit on Cloudbet?", fechada el 7 oct 2026):</p><ul><li>Sin verificar o con nivel 1: 2.200 USD por día.</li><li>Con nivel 2: sin tope diario, aunque los retiros grandes pasan por una revisión adicional. La ayuda no publica a partir de qué monto.</li></ul><p>Si mandaste tus documentos y están en revisión, el tope de 2.200 USD por día sigue hasta que te aprueben: según la ayuda, mandar los documentos no lo quita. Si llegas al tope a las 10:00, se renueva a las 10:00 del día siguiente (ayuda sobre el error "Withdrawal limit reached", fechada el 2 sep 2026). Este tope de retiro (2.200 USD por día) es distinto del tope de depósito sin nivel 2 (2.200 USD acumulados de por vida): los dos están en <a href="#riesgo">Condiciones y riesgo</a>, en esta ficha.</p><p><strong>Playthrough: cuánto hay que apostar antes de retirar.</strong> Los términos y la ayuda de Cloudbet no dan la misma cifra:</p><ul><li><strong>Términos (§8.8, versión del 30 sep 2026):</strong> al menos el total de tus depósitos, y Cloudbet puede reducir ese requisito a su criterio.</li><li><strong>Ayuda ("Playthrough requirement when withdrawing", fechada el 7 oct 2026):</strong> sin verificar, el 100 % de tus depósitos y de los tips que cobraste; verificado, el 25 %. Solo cuentan las apuestas de casino o deportes ya liquidadas, ganes o pierdas. El avance se ve al elegir la moneda en la pantalla de retiro.</li></ul><p>La ayuda del playthrough no dice qué nivel cuenta como verificado. En otro artículo de la ayuda ("How to check my current verification level", fechado el 2 feb 2026), la etiqueta "Account Verified" de tu perfil es la verificación completa: teléfono, documento y comprobante de domicilio. Cómo es en otras salas: <a href="/guias/antes-de-retirar-rollover-kyc/">antes de retirar: rollover y KYC</a>. Nuestra lectura: apostar el depósito es exponerlo a <a href="/guias/rtp-ventaja-casa-ruleta/">la ventaja de la casa</a>.</p><p><strong>Comisiones: tres páginas de Cloudbet, dos versiones.</strong></p><ul><li><strong>Términos (§7.1.10):</strong> Cloudbet se reserva el derecho de aplicar un cargo de hasta 5 % sobre depósitos y retiros para cubrir costos de transacción ("a handling charge of up to 5% on deposits and withdrawals").</li><li><strong>Página de comisiones cripto (sin fecha en la página):</strong> "Cloudbet does not charge deposit fees". En cada retiro se paga una comisión fija para cubrir el costo de mover la cripto; la fija la red y, según esa página, "can fluctuate without notice".</li><li><strong>Ayuda ("How do I check the withdrawal network fee?", fechada el 11 abr 2025):</strong> la comisión de retiro la cobra la red y cambia según la cripto y la red; "Cloudbet doesn’t charge any additional withdrawal fees".</li></ul><p>No conciliamos esas versiones: te mostramos las tres páginas. Según la ayuda, la comisión de red se muestra antes de confirmar; revisa esa cifra antes de seleccionar "Confirm".</p><p><strong>Cuánto tarda, según Cloudbet.</strong> Sus términos (§7.5.11) dicen que los retiros cripto "typically" se procesan dentro de las 24 horas desde la aprobación, sujeto a que se completen los controles de KYC que correspondan, y que son "estimated timeframes only". La ayuda "How do I withdraw funds from my Cloudbet account?" dice que los retiros "typically" se procesan al instante una vez confirmados, y la ayuda "How long will my withdrawal take?", que la mayoría de los retiros cripto se procesa al instante; si el tuyo tarda más de 24 horas desde que lo pediste, la ayuda pide escribir a soporte. Las demoras que nombra la ayuda (fechada el 14 oct 2025) son la congestión de la red, una revisión de seguridad (sobre todo en retiros más grandes de lo habitual) y el mantenimiento de billeteras. Es lo que publica la sala, no un plazo garantizado.</p><p>Según la ayuda (fechada el 19 ago 2026), un retiro se puede cancelar mientras no salió a la blockchain, y cancelarlo para pedir otro no lo acelera: la nueva solicitud va al final de la cola. Qué significa cada estado y qué hacer si tarda: <a href="/guias/retiro-pendiente-en-revision/">retiro pendiente o en revisión</a>.</p><p><strong>Qué puede frenar o rechazar un retiro</strong> (ayuda y términos de Cloudbet):</p><ul><li>Playthrough sin completar: según la ayuda, no puedes retirar esa moneda hasta completarlo.</li><li>Tope diario: sin nivel 2, 2.200 USD por día (ver arriba).</li><li>Link de confirmación vencido: el link del email vale una hora, según la ayuda sobre los emails de confirmación (fechada el 13 oct 2026); si vence, el retiro se rechaza y hay que pedirlo de nuevo y confirmarlo desde tu email (ayuda fechada el 29 ene 2026).</li><li>Verificación pedida y no completada: según la ayuda, el retiro puede rechazarse, y Cloudbet también puede cancelarlo.</li><li>Un depósito anterior todavía pendiente: la ayuda lo nombra entre las razones más comunes por las que Cloudbet cancela un retiro.</li><li>Dirección señalada: los términos (§7.3.11) dicen que no procesan retiros a una dirección que identifiquen como sancionada, bloqueada, asociada a actividad ilícita o señalada por su política AML/KYC, y que eso puede llevar a suspender la cuenta.</li><li>Jurisdicción prohibida: según la ayuda (fechada el 3 oct 2026), si te conectas desde una jurisdicción prohibida tienes que retirar tu saldo elegible y después la cuenta se cierra.</li></ul><p><strong>Retiros solo desde tu cuenta.</strong> Los términos (§7.5.5) dicen que solo aceptan pedidos de retiro hechos desde las páginas de tu cuenta ("My Account") y que sus empleados y agentes no están autorizados a mover cripto de ninguna otra forma. Nuestra lectura: si alguien te escribe por chat, WhatsApp o Telegram para liberar un retiro, no es el canal que nombran sus términos. Más en <a href="/guias/pagar-para-retirar-bono-falso/">depositar para retirar</a>.</p><p><strong>¿En pesos o a una cuenta bancaria?</strong> Los términos (§7.3.1) dicen que Cloudbet puede aceptar, a su criterio, depósitos y retiros en las criptos que lista "and in fiat currency", según tu jurisdicción y los métodos que tengas disponibles. La ayuda de métodos de pago (fechada el 7 oct 2026) describe depósitos en cripto y la compra de cripto dentro del sitio con un tercero, Swapped. En las páginas de ayuda que revisamos no hay un retiro en moneda fiat ni por un método local para Latinoamérica. Esta ficha no te promete un retiro en pesos ni a una cuenta bancaria.</p><p>Los términos cambian: revisa la versión vigente en la web de Cloudbet antes de pedir un retiro. No garantizamos resultados. +18. Si se te va de las manos, <a href="/juego-responsable/">busca ayuda de juego responsable</a> donde estés.</p><p>Guías con la lectura del 16 dic 2026, además de este paso a paso: <a href="/retiros/">retiros</a>, <a href="/guias/cuanto-tarda-un-retiro-cripto/">cuánto tarda</a>, <a href="/guias/retiro-en-revision-y-rechazo/">revisión o rechazo</a>, <a href="/guias/minimo-de-retiro-cripto/">mínimo de retiro</a> y <a href="/guias/retiro-pendiente-en-revision/">qué significa pendiente</a>.</p></div>',
+        "kyc_guide_html": '<div class="prose"><p>Registro en corto (ayuda, verificada el 25 nov 2026): te registras con email y contraseña, o con Google o GitHub, y activas la cuenta desde el email de confirmación. Registrarte no es verificarte: sin nivel 2 rigen los topes de 2.200 USD. Depósito mínimo: su ayuda en español dice "Todos los depósitos deben ser de mínimo $1 USD" y, más abajo, que la mayoría está por debajo de 1 USD, "por lo general de $0,10 a $0,50 USD o su equivalente". El monto mínimo exacto de cada moneda aparece en la pantalla de depósito. Apuesta mínima: en deportes, su ayuda y sus términos dan cifras distintas. En casino no encontramos un mínimo general publicado en su ayuda ni en sus términos, y para esports su ayuda no publica un mínimo aparte (verificado el 23 nov 2026).</p><p>El paso a paso del registro, la lista completa de países restringidos, los documentos del KYC, el depósito y la apuesta mínima están en la <a href="/guias/cloudbet-registro-paises-kyc/">guía de registro, países y KYC de Cloudbet</a>.</p></div>',
+        "juegos_guide_html": '<div class="prose"><p>Casino con bitcoin y otras criptos: la ayuda de Cloudbet (verificada el 4 nov 2026) agrupa el casino en Originals, slots, casino en vivo, juegos de mesa RNG, crash y arcade, con más de 100 estudios. Según esa ayuda, la verificación provably fair aplica a sus Originals: Mines, Dice, Advance Dice y Plinko.</p><p>Plinko en Cloudbet: filas, niveles, RTP declarado, BOOST con recargo y cómo verificar una tirada, según las páginas de Cloudbet, están en la <a href="/guias/plinko-cloudbet/">guía de Plinko en Cloudbet</a>. Aquí no repetimos esas cifras.</p></div>',
+        "kyc": "KYC declarado por niveles. Level 2: foto del documento, prueba de domicilio y verificación de rostro. Sumsub está en Terms §21.1.3; el artículo de niveles no lo nombra. El help dice que verificar es opcional y que pueden pedir la verificación en cualquier momento. Hasta completar el Level 2, el help publica un tope de 2.200 USD en depósitos acumulados de por vida y de 2.200 USD por día en retiros; esos topes no están en la celda de la tabla. Disparador fijo: según sus términos (§21.1.5), Cloudbet pide verificar tu identidad cuando tus depósitos acumulados llegan a 2.200 USD o los superan; hasta completarla, depósitos y retiros pueden quedar restringidos y los fondos, bloqueados. Fuente: help y Terms (versión del 30 SEP 2026), verificados el 25 nov 2026.",
         "offshore": "Cloudbet publica Curaçao Gaming Authority, OGL/2024/328/0599, a nombre de Halcyon Super Holdings B.V. (148526). Una licencia offshore no es una licencia local de tu país. Esta ficha no rankea operadores y no explica cómo evadir un bloqueo. +18.",
         "senales": [
             {
@@ -985,7 +990,7 @@ FICHAS = {
         "faqs": [
             (
                 "¿El bono de Cloudbet es un match con rollover?",
-                "No, en lo publicado en Terms §8.4 (revisados 25 nov 2026). Es un paquete de hasta 2.500 USD en 30 días y un rakeback del 10% del house edge en apuestas de casino elegibles. Ese artículo no publica un Nx. Los 30 días empiezan con la primera apuesta después del depósito.",
+                "No, en lo publicado en Terms §8.4 (verificados el 25 nov 2026). Es un paquete de hasta 2.500 USD en 30 días y un rakeback del 10% del house edge en apuestas de casino elegibles. Ese artículo no publica un Nx. Los 30 días empiezan con la primera apuesta después del depósito.",
             ),
             (
                 "¿Las apuestas de sports suman rakeback?",
@@ -997,79 +1002,79 @@ FICHAS = {
             ),
             (
                 "¿Puedo depositar en Cloudbet en moneda local o desde mi banco?",
-                "Según su ayuda de métodos de pago (artículo 103366, fechada el 7 oct 2026, revisada el 25 nov 2026), Cloudbet acepta depósitos en criptomonedas. Si no tienes cripto, la compra pasa por Swapped, un proveedor tercero; su tabla lista métodos por país, entre ellos SPEI en México. Sus términos (§7.3.1, revisados el 25 nov 2026) dicen que también pueden aceptar moneda fiat, a su criterio, según tu jurisdicción y los métodos disponibles. Pagar en moneda local no es una licencia local. +18.",
+                "Según su ayuda de métodos de pago (artículo 103366, fechada el 7 oct 2026, verificada el 25 nov 2026), Cloudbet acepta depósitos en criptomonedas. Si no tienes cripto, la compra pasa por Swapped, un proveedor tercero; su tabla lista métodos por país, entre ellos SPEI en México. Sus términos (§7.3.1, verificados el 25 nov 2026) dicen que también pueden aceptar moneda fiat, a su criterio, según tu jurisdicción y los métodos disponibles. Pagar en moneda local no es una licencia local. +18.",
             ),
             (
                 "¿Desde qué países no se puede usar Cloudbet?",
-                "Su ayuda (fechada el 30 SEP 2026) y sus Terms (§7.1.3) listan 22 jurisdicciones restringidas, entre ellas Estados Unidos y sus territorios, Reino Unido, España, Francia, Alemania, Países Bajos, Australia, Japón y Cuba. Revisado 25 nov 2026. La lista completa y cómo leerla están en la guía de registro, países y KYC de Cloudbet. Revisar la ley local es responsabilidad tuya. +18.",
+                "Su ayuda (fechada el 30 SEP 2026) y sus Terms (§7.1.3) listan 22 jurisdicciones restringidas, entre ellas Estados Unidos y sus territorios, Reino Unido, España, Francia, Alemania, Países Bajos, Australia, Japón y Cuba. Verificado el 25 nov 2026. La lista completa y cómo leerla están en la guía de registro, países y KYC de Cloudbet. Revisar la ley local es responsabilidad tuya. +18.",
             ),
             (
                 "¿México está en la lista de países restringidos de Cloudbet?",
-                "No. Sus términos (§7.1.3, revisados el 25 nov 2026) listan 22 jurisdicciones restringidas y México no está entre ellas. La misma cláusula excluye también cualquier país donde su oferta sea ilegal y dice que confirmar si el juego online es legal donde estás es responsabilidad tuya. Eso no es una licencia local. +18.",
+                "No. Sus términos (§7.1.3, verificados el 25 nov 2026) listan 22 jurisdicciones restringidas y México no está entre ellas. La misma cláusula excluye también cualquier país donde su oferta sea ilegal y dice que confirmar si el juego online es legal donde estás es responsabilidad tuya. Eso no es una licencia local. +18.",
             ),
             (
                 "¿Cloudbet acepta jugadores de Sudamérica?",
-                "Su ayuda (fechada el 11 JUN 2026, revisada 25 nov 2026) dice que ningún país de Sudamérica está en su lista de jurisdicciones restringidas. Eso no es una licencia local ni dice que el juego online sea legal donde estás. +18.",
+                "Su ayuda (fechada el 11 JUN 2026, verificada el 25 nov 2026) dice que ningún país de Sudamérica está en su lista de jurisdicciones restringidas. Eso no es una licencia local ni dice que el juego online sea legal donde estás. +18.",
             ),
             (
                 "¿Cómo funciona el bono de bienvenida de Cloudbet?",
-                "Según su ayuda y sus términos (§8.4, revisados el 23 nov 2026), es un paquete de hasta 2.500 USD que se va ganando en 30 días: rakeback del 10 % del house edge y cash drops diarios en casino, y un cash drop semanal en deportes, más un Cash Vault al final. Se activa con el primer depósito, de cualquier monto. Parte de lo que ganas pasa a un calendario y hay que reclamarlo dentro de las 24 horas o se pierde. Su ayuda de seguimiento cuenta los 30 días desde el primer depósito; los términos, desde la primera apuesta después de ese depósito. +18.",
+                "Según su ayuda y sus términos (§8.4, verificados el 23 nov 2026), es un paquete de hasta 2.500 USD que se va ganando en 30 días: rakeback del 10 % del house edge y cash drops diarios en casino, y un cash drop semanal en deportes, más un Cash Vault al final. Se activa con el primer depósito, de cualquier monto. Parte de lo que ganas pasa a un calendario y hay que reclamarlo dentro de las 24 horas o se pierde. Su ayuda de seguimiento cuenta los 30 días desde el primer depósito; los términos, desde la primera apuesta después de ese depósito. +18.",
             ),
             (
                 "¿Cloudbet da giros gratis?",
-                "No como parte del paquete de bienvenida. Su ayuda y sus términos (§8.4) describen ese paquete con rakeback y cash drops, sin giros. Según sus términos de free spins (revisados el 23 nov 2026), los giros llegan solo si Cloudbet te avisa o si usas un código válido; duran 7 días desde que se acreditan, salvo que el menú Rewards diga otra cosa, lo que ganas entra como bono con requisito de apuesta y piden verificar el teléfono. Perú está en su lista de países excluidos de esas ofertas. El 23 nov 2026 no había una oferta pública de giros en su página de promociones: no tenemos dato de cuántos da ni con qué requisito.",
+                "No como parte del paquete de bienvenida. Su ayuda y sus términos (§8.4) describen ese paquete con rakeback y cash drops, sin giros. Según sus términos de free spins (verificados el 23 nov 2026), los giros llegan solo si Cloudbet te avisa o si usas un código válido; duran 7 días desde que se acreditan, salvo que el menú Rewards diga otra cosa, lo que ganas entra como bono con requisito de apuesta y piden verificar el teléfono. Perú está en su lista de países excluidos de esas ofertas. El 23 nov 2026 no había una oferta pública de giros en su página de promociones: no tenemos dato de cuántos da ni con qué requisito.",
             ),
             (
                 "¿Cloudbet tiene bono sin depósito?",
-                "No encontramos uno vigente: no figuraba entre las promociones de su página de promociones ni en su centro de ayuda (revisados el 23 nov 2026). Sus términos (§8.7) solo traen una regla general: las ganancias de un bono sin depósito se retiran después de cumplir su requisito de apuesta y las condiciones de la oferta, como un depósito mínimo. Aparte, su ayuda dice que no tiene un bono de depósito tradicional, sino el paquete de bienvenida. Si alguien te ofrece un bono a cambio de pagar para retirar, es la señal de alerta que explicamos en la guía de bonos falsos.",
+                "No encontramos uno vigente: no figuraba entre las promociones de su página de promociones ni en su centro de ayuda (verificados el 23 nov 2026). Sus términos (§8.7) solo traen una regla general: las ganancias de un bono sin depósito se retiran después de cumplir su requisito de apuesta y las condiciones de la oferta, como un depósito mínimo. Aparte, su ayuda dice que no tiene un bono de depósito tradicional, sino el paquete de bienvenida. Si alguien te ofrece un bono a cambio de pagar para retirar, es la señal de alerta que explicamos en la guía de bonos falsos.",
             ),
             (
                 "¿Cómo me registro en Cloudbet?",
-                "Según su ayuda (revisada el 25 nov 2026), con email y contraseña, o con una cuenta de Google o GitHub; después activas la cuenta desde el email de confirmación. Verificar la identidad es otro paso y, hasta el nivel 2, rigen los topes de 2.200 USD. Antes de registrarte, revisa que tu país no esté en su lista de jurisdicciones restringidas. El paso a paso está en la guía de registro, países y KYC de Cloudbet. +18.",
+                "Según su ayuda (verificada el 25 nov 2026), con email y contraseña, o con una cuenta de Google o GitHub; después activas la cuenta desde el email de confirmación. Verificar la identidad es otro paso y, hasta el nivel 2, rigen los topes de 2.200 USD. Antes de registrarte, revisa que tu país no esté en su lista de jurisdicciones restringidas. El paso a paso está en la guía de registro, países y KYC de Cloudbet. +18.",
             ),
             (
                 "¿Cuál es el depósito mínimo en Cloudbet?",
-                "Depende de la cripto y de la red. Su ayuda en español (revisada el 23 nov 2026) dice primero: \"Todos los depósitos deben ser de mínimo $1 USD\". Más abajo, la misma página dice: \"La mayoría está por debajo de $1 USD (por lo general de $0,10 a $0,50 USD o su equivalente)\". Las dos frases siguen publicadas y no las conciliamos. Según esa ayuda, el monto mínimo exacto de cada moneda se ve en la pantalla de depósito antes de enviar, y \"Los depósitos por debajo de ese monto no se tramitarán ni se acreditarán en tu cuenta\".",
+                "Depende de la cripto y de la red. Su ayuda en español (verificada el 23 nov 2026) dice primero: \"Todos los depósitos deben ser de mínimo $1 USD\". Más abajo, la misma página dice: \"La mayoría está por debajo de $1 USD (por lo general de $0,10 a $0,50 USD o su equivalente)\". Las dos frases siguen publicadas y no las conciliamos. Según esa ayuda, el monto mínimo exacto de cada moneda se ve en la pantalla de depósito antes de enviar, y \"Los depósitos por debajo de ese monto no se tramitarán ni se acreditarán en tu cuenta\".",
             ),
             (
                 "¿Cuál es la apuesta mínima en Cloudbet?",
-                "En deportes, su ayuda en español dice: \"La apuesta mínima estándar es de 0,10 USD (o su equivalente en criptomoneda). Algunos eventos pueden requerir un mínimo más alto, dependiendo del mercado.\" Sus términos (§13.1, publicados en inglés) dicen otra cifra: \"minimum stake of 0.0000001 cryptocurrency or equivalent in fiat in odds betting\". Las dos páginas no coinciden (revisado 23 nov 2026). En casino no encontramos un mínimo general publicado en su ayuda ni en sus términos. Para esports, su ayuda no publica un mínimo aparte (búsqueda en su centro de ayuda, 23 nov 2026).",
+                "En deportes, su ayuda en español dice: \"La apuesta mínima estándar es de 0,10 USD (o su equivalente en criptomoneda). Algunos eventos pueden requerir un mínimo más alto, dependiendo del mercado.\" Sus términos (§13.1, publicados en inglés) dicen otra cifra: \"minimum stake of 0.0000001 cryptocurrency or equivalent in fiat in odds betting\". Las dos páginas no coinciden (verificado el 23 nov 2026). En casino no encontramos un mínimo general publicado en su ayuda ni en sus términos. Para esports, su ayuda no publica un mínimo aparte (búsqueda en su centro de ayuda, 23 nov 2026).",
             ),
             (
                 "¿Cómo retiro dinero de Cloudbet y cuánto tarda?",
-                "En cripto, desde tu perfil en \"Withdraw\": eliges moneda y red, pegas la dirección y confirmas con el link del email (o en Telegram, si te registraste ahí); sus términos (§7.5.11) dicen que los retiros cripto \"typically\" se procesan dentro de las 24 horas desde la aprobación, sujeto al KYC, y su ayuda, que la mayoría se procesa al instante y que, si uno tarda más de 24 horas desde que lo pediste, hay que escribir a soporte: es lo que publica la sala, no un plazo garantizado. Sin nivel 2 de verificación el tope de retiro es de 2.200 USD por día; el paso a paso, el playthrough y las comisiones están en Cómo retirar de Cloudbet, en esta ficha (revisado 23 nov 2026).",
+                "En cripto, desde tu perfil en \"Withdraw\": eliges moneda y red, pegas la dirección y confirmas con el link del email (o en Telegram, si te registraste ahí); sus términos (§7.5.11) dicen que los retiros cripto \"typically\" se procesan dentro de las 24 horas desde la aprobación, sujeto al KYC, y su ayuda, que la mayoría se procesa al instante y que, si uno tarda más de 24 horas desde que lo pediste, hay que escribir a soporte: es lo que publica la sala, no un plazo garantizado. Sin nivel 2 de verificación el tope de retiro es de 2.200 USD por día; el paso a paso, el playthrough y las comisiones están en Cómo retirar de Cloudbet, en esta ficha (verificado el 23 nov 2026).",
             ),
             (
                 "¿Cloudbet pide KYC para retirar?",
-                "No para empezar: según su ayuda, sin verificar puedes depositar, apostar y retirar con topes de 2.200 USD en depósitos acumulados y 2.200 USD de retiro por día. Sus términos (§21.1.5) exigen verificar la identidad cuando tus depósitos acumulados llegan a 2.200 USD, y pueden pedirla en cualquier momento; un retiro puede rechazarse si te pidieron verificar y no lo completaste. La revisión manual puede tardar hasta 24 horas, según la ayuda (revisado 4 nov 2026).",
+                "No para empezar: según su ayuda, sin verificar puedes depositar, apostar y retirar con topes de 2.200 USD en depósitos acumulados y 2.200 USD de retiro por día. Sus términos (§21.1.5) exigen verificar la identidad cuando tus depósitos acumulados llegan a 2.200 USD, y pueden pedirla en cualquier momento; un retiro puede rechazarse si te pidieron verificar y no lo completaste. La revisión manual puede tardar hasta 24 horas, según la ayuda (verificada el 4 nov 2026).",
             ),
             (
                 "¿Cloudbet tiene Plinko?",
-                "Sí. Su ayuda (revisada el 4 nov 2026) lo lista entre sus juegos arcade y entre los Originals con verificación provably fair. RTP declarado, filas, niveles, BOOST y cómo verificar una tirada: Cloudbet Plinko: RTP, BOOST y verificación.",
+                "Sí. Su ayuda (verificada el 4 nov 2026) lo lista entre sus juegos arcade y entre los Originals con verificación provably fair. RTP declarado, filas, niveles, BOOST y cómo verificar una tirada: Cloudbet Plinko: RTP, BOOST y verificación.",
                 ("/guias/plinko-cloudbet/", "Cloudbet Plinko: RTP, BOOST y verificación"),
             ),
             (
                 "¿Cloudbet es un casino de bitcoin?",
-                "Es un casino y sportsbook cripto: su ayuda \"What currencies are accepted on Cloudbet?\" y sus términos (§7.3.1, revisados el 23 nov 2026) listan 29 criptomonedas, cada una con sus redes. Bitcoin (BTC) se acepta por Bitcoin Mainnet y por BNB Smart Chain. Bitcoin Cash (BCH) también está en esa lista, por Bitcoin Cash Mainnet y por BNB Smart Chain. Las versiones \"bridged\" o \"wrapped\" (por ejemplo USDC.e) no se aceptan. No copiamos el catálogo completo: cada moneda se acepta solo por las redes que lista esa ayuda. Si no tienes cripto, la compra con tarjeta o método local pasa por un tercero, Swapped. Sus términos (revisados 4 nov 2026) dicen que tiene licencia de la Curaçao Gaming Authority (OGL/2024/328/0599); no es una licencia de tu país. +18.",
+                "Es un casino y sportsbook cripto: su ayuda \"What currencies are accepted on Cloudbet?\" y sus términos (§7.3.1, verificados el 23 nov 2026) listan 29 criptomonedas, cada una con sus redes. Bitcoin (BTC) se acepta por Bitcoin Mainnet y por BNB Smart Chain. Bitcoin Cash (BCH) también está en esa lista, por Bitcoin Cash Mainnet y por BNB Smart Chain. Las versiones \"bridged\" o \"wrapped\" (por ejemplo USDC.e) no se aceptan. No copiamos el catálogo completo: cada moneda se acepta solo por las redes que lista esa ayuda. Si no tienes cripto, la compra con tarjeta o método local pasa por un tercero, Swapped. Sus términos (verificados el 4 nov 2026) dicen que tiene licencia de la Curaçao Gaming Authority (OGL/2024/328/0599); no es una licencia de tu país. +18.",
             ),
         ],
     },
     "roobet": {
         "name": "Roobet",
-        "h1": "Roobet: ficha de la mesa",
+        "h1": "Roobet: ficha de casino",
         "title": "Roobet: licencia, KYC y rakeback (ficha) | Planeta Ruleta",
         "description": "Instant rakeback y +10% por 24 h al registrarse. Licencia de Curaçao según sus términos. Una licencia offshore no es una licencia local de tu país. +18.",
         "modified": "2026-11-04",
         "lede": [
-            "Roobet está en la mesa como operador crypto/offshore. El help declara instant rakeback y, al registrarse, un boost de +10% durante 24 horas.",
-            "Esta ficha no pone nota ni abre un depósito. La licencia sale de sus términos (§1) y del pie de su home; el sportsbook, de su home (revisados 31 oct 2026). No tenemos captura del registro del regulador de Curaçao para ese número. Revisar la ley local es responsabilidad tuya. +18.",
+            "Roobet está en Casinos como operador crypto/offshore. El help declara instant rakeback y, al registrarse, un boost de +10% durante 24 horas.",
+            "Esta ficha no pone nota ni abre un depósito. La licencia sale de sus términos (§1) y del pie de su home; el sportsbook, de su home (verificados el 31 oct 2026). No tenemos captura del registro del regulador de Curaçao para ese número. Revisar la ley local es responsabilidad tuya. +18.",
         ],
         "sheet": [
             ("Empresa", "Raw Entertainment B.V., Reg No 157205, según sus términos y el pie de su home (31 OCT 2026)."),
             ("Licencia", "\"licensed to conduct online gaming operations by the Government of Curacao\", OGL/2024/687/0427, según el pie de su home; sus términos (§1) dan el mismo número (31 OCT 2026). Sin captura del registro del regulador. El artículo Welcome dice \"fully licensed and regulated\" y no nombra autoridad ni número (31 OCT 2026). Una licencia offshore no es una licencia local de tu país."),
             ("Monedas", "La celda de la tabla es la clase crypto · fiat+Swapped. El help de depósito nombra criptos; no las copiamos como catálogo. Redes: no verificado · 03 OCT 2026."),
             ("Idiomas", "no verificado · 03 OCT 2026. Esta ficha está en español de Latinoamérica; eso no dice qué idiomas publica el operador."),
-            ("Última revisión", "Bono, KYC y métodos de la fila: 30 SEP 2026. Licencia y sportsbook rechequeados el 31 OCT 2026: ver filas de arriba. Heat Check: 22 OCT 2026."),
+            ("Última revisión", "Bono, KYC y métodos de la fila: 30 SEP 2026. Licencia y sportsbook verificados el 31 OCT 2026: ver filas de arriba. Heat Check: 22 OCT 2026."),
         ],
         "fuentes": [
             ("roobet.com", "https://roobet.com/"),
@@ -1083,8 +1088,8 @@ FICHAS = {
         ],
         "plata_title": "Cómo entra y sale el dinero",
         "plata": [
-            "El help declara fiat y crypto, y compra de cripto vía Swapped (tarjeta, Apple Pay y Google Pay). La celda de la mesa se queda en la clase crypto · fiat+Swapped.",
-            "Moneda local, país por país (ayuda y T&C de Roobet, revisados el 15 OCT 2026). Argentina: depósito por \"Bank Transfer\" desde la opción \"Cash\", con tu número de DNI. Transfieres el monto exacto a los datos bancarios que te muestran, y la acreditación puede tardar hasta 1 hora (ayuda \"Bank Transfer Argentina Deposit\", 18 JUN 2025). Ese artículo no dice moneda ni límites. Retiro con AstroPay: se pide desde \"Cash\" con el número de teléfono de tu cuenta AstroPay (ayuda, 24 JUL 2026). Ese artículo no lista países. México, Chile, Colombia y Perú: no encontramos un artículo de moneda local (búsqueda del 15 OCT 2026). Comisiones fiat, según los T&C: 1% de comisión en todos los depósitos FIAT exitosos, descontado del monto depositado (9.7); y si llegas a 10 o más retiros fiat en 30 días corridos, pagas un 2% por cada retiro adicional, incluido el décimo (10.8). Además, el proveedor de pago puede cobrar lo suyo (9.3). Nicaragua figura entre los territorios restringidos de Roobet (T&C 3.5 y ayuda del 25 AGO 2026). Aparte, varios proveedores de juegos bloquean países de la región según el proveedor o el juego: Argentina (a veces solo algunas provincias), Chile, Colombia, Ecuador, México, Perú y Uruguay aparecen en esa lista (ayuda \"Regional restrictions by game provider\", 1 SEP 2026). Eso limita juegos, no la cuenta. Pagar en moneda local no es una licencia local. Fuente: ayuda y T&C de Roobet.",
+            "El help declara fiat y crypto, y compra de cripto vía Swapped (tarjeta, Apple Pay y Google Pay). La celda de la ficha se queda en la clase crypto · fiat+Swapped.",
+            "Moneda local, país por país (ayuda y T&C de Roobet, verificados el 15 OCT 2026). Argentina: depósito por \"Bank Transfer\" desde la opción \"Cash\", con tu número de DNI. Transfieres el monto exacto a los datos bancarios que te muestran, y la acreditación puede tardar hasta 1 hora (ayuda \"Bank Transfer Argentina Deposit\", 18 JUN 2025). Ese artículo no dice moneda ni límites. Retiro con AstroPay: se pide desde \"Cash\" con el número de teléfono de tu cuenta AstroPay (ayuda, 24 JUL 2026). Ese artículo no lista países. México, Chile, Colombia y Perú: no encontramos un artículo de moneda local (búsqueda del 15 OCT 2026). Comisiones fiat, según los T&C: 1% de comisión en todos los depósitos FIAT exitosos, descontado del monto depositado (9.7); y si llegas a 10 o más retiros fiat en 30 días corridos, pagas un 2% por cada retiro adicional, incluido el décimo (10.8). Además, el proveedor de pago puede cobrar lo suyo (9.3). Nicaragua figura entre los territorios restringidos de Roobet (T&C 3.5 y ayuda del 25 AGO 2026). Aparte, varios proveedores de juegos bloquean países de la región según el proveedor o el juego: Argentina (a veces solo algunas provincias), Chile, Colombia, Ecuador, México, Perú y Uruguay aparecen en esa lista (ayuda \"Regional restrictions by game provider\", 1 SEP 2026). Eso limita juegos, no la cuenta. Pagar en moneda local no es una licencia local. Fuente: ayuda y T&C de Roobet.",
             "El artículo de depósito en cripto nombra un conjunto de monedas. No entra como catálogo de la tabla ni como lista de redes. Redes: no verificado · 03 OCT 2026.",
             "El retiro de la fila sigue sin dato. Pagar en moneda local no es una licencia local.",
         ],
@@ -1094,7 +1099,7 @@ FICHAS = {
             "Heat Check (página de la promo, captura 22 OCT 2026) es una señal aparte: hasta 1.110 USD en free bets, no en efectivo, apuesta mínima 10 USD a cuota 1,70 o más. El encabezado dice 4 NOV y los términos dicen 3 NOV, sin zona horaria: verifica la fecha en los términos. No reemplaza el chip.",
         ],
         "kyc": "KYC declarado en Level 2 (help del 23 jul 2026): pasaporte, licencia de conducir o documento de gobierno, con captura de frente y dorso. Ese artículo no da un umbral. Cuándo lo exigen: no verificado · 03 OCT 2026. Fuente: help.roobet.com.",
-        "offshore": "Según sus términos (§1) y el pie de su home (revisados 31 oct 2026), Raw Entertainment B.V. tiene licencia del Gobierno de Curaçao, OGL/2024/687/0427. Es lo que declara el operador; no tenemos captura del registro del regulador de Curaçao para ese número. \"Fully licensed and regulated\" en el artículo Welcome no nombra un registro (revisado 31 oct 2026). Una licencia offshore no es una licencia local de tu país. La misma home lista \"Sportsbook\" y \"Sports Betting\"; no abrimos el sportsbook con sesión iniciada. Esta ficha no rankea operadores y no explica cómo evadir un bloqueo. +18.",
+        "offshore": "Según sus términos (§1) y el pie de su home (verificados el 31 oct 2026), Raw Entertainment B.V. tiene licencia del Gobierno de Curaçao, OGL/2024/687/0427. Es lo que declara el operador; no tenemos captura del registro del regulador de Curaçao para ese número. \"Fully licensed and regulated\" en el artículo Welcome no nombra un registro (verificado el 31 oct 2026). Una licencia offshore no es una licencia local de tu país. La misma home lista \"Sportsbook\" y \"Sports Betting\"; no abrimos el sportsbook con sesión iniciada. Esta ficha no rankea operadores y no explica cómo evadir un bloqueo. +18.",
         "senales": [
             {
                 "id": "bono-roobet-heat-check-2026-10-22",
@@ -1111,21 +1116,21 @@ FICHAS = {
             ),
             (
                 "¿Roobet tiene sportsbook?",
-                "Su home (revisada 31 oct 2026) lista \"Sportsbook\" y \"Sports Betting\". No abrimos el sportsbook con sesión iniciada ni revisamos sus mercados.",
+                "Su home (verificada el 31 oct 2026) lista \"Sportsbook\" y \"Sports Betting\". No abrimos el sportsbook con sesión iniciada ni revisamos sus mercados.",
             ),
             (
                 "¿Qué licencia publica?",
-                "Según sus términos (§1) y el pie de su home (revisados 31 oct 2026), Raw Entertainment B.V. tiene licencia del Gobierno de Curaçao, OGL/2024/687/0427. Es lo que declara el operador; no tenemos captura del registro del regulador de Curaçao para ese número. Una licencia offshore no es una licencia local de tu país. +18.",
+                "Según sus términos (§1) y el pie de su home (verificados el 31 oct 2026), Raw Entertainment B.V. tiene licencia del Gobierno de Curaçao, OGL/2024/687/0427. Es lo que declara el operador; no tenemos captura del registro del regulador de Curaçao para ese número. Una licencia offshore no es una licencia local de tu país. +18.",
             ),
             (
                 "¿Hay enlace de afiliado o depósito por CBU?",
-                "No. El espacio de afiliado dice enlace de afiliado no activo. La celda de métodos es crypto · fiat+Swapped, no un cajero por CBU. El retiro de la mesa sigue sin dato.",
+                "No. El espacio de afiliado dice enlace de afiliado no activo. La celda de métodos es crypto · fiat+Swapped, no un cajero por CBU. El retiro de la ficha sigue sin dato.",
             ),
         ],
     },
     "duelbits": {
         "name": "Duelbits",
-        "h1": "Duelbits: ficha de la mesa",
+        "h1": "Duelbits: ficha de casino",
         "title": "Duelbits: licencia, KYC y métodos (ficha) | Planeta Ruleta",
         "description": "Duelbits: licencia CGA OGL/2024/1507/0838. Sin puntaje. Una licencia offshore no es una licencia local de tu país. +18.",
         "modified": "2026-11-04",
@@ -1150,12 +1155,12 @@ FICHAS = {
         "plata_title": "Cómo entra y sale el dinero",
         "plata": [
             "La lista de cripto de esta revisión es BTC, ETH, LTC, SOL, XRP, DOGE, TRX, BNB, USDT, USDC, DAI, SHIB, APE y TRUMP. El depósito en moneda fiat, cuando existe, es una compra de cripto con un tercero (PIX en Brasil, tarjetas y otros). No hay un método de depósito en pesos mexicanos ni en pesos argentinos. MXN, ARS y CLP solo se muestran como moneda de referencia. Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.",
-            "Los retiros son solo en cripto. Términos §5.3, revisado 25 nov 2026: hay que apostar al menos el 10 % del depósito antes de retirar. Es una condición, no un plazo. Términos §7.3, revisado 25 nov 2026: los plazos de retiro son solo indicativos y no están garantizados. Sobre el tiempo, la ayuda dice que los retiros suelen procesarse al instante o en pocos minutos, sujetos a revisiones de seguridad o congestión de la red (artículos 16780663 y 16798784, revisado 30 oct 2026).",
+            "Los retiros son solo en cripto. Términos §5.3, verificado el 25 nov 2026: hay que apostar al menos el 10 % del depósito antes de retirar. Es una condición, no un plazo. Términos §7.3, verificado el 25 nov 2026: los plazos de retiro son solo indicativos y no están garantizados. Sobre el tiempo, la ayuda dice que los retiros suelen procesarse al instante o en pocos minutos, sujetos a revisiones de seguridad o congestión de la red (artículos 16780663 y 16798784, verificado el 30 oct 2026).",
             "Países aceptados, según el centro de ayuda (artículo 16451925, que toma la lista de los términos §3.2): México, Argentina, Colombia, Chile, Perú y Brasil. Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país. La lista de restringidos incluye España y Estados Unidos, y también Aruba, Australia, Bélgica, Bonaire, Cuba, Curaçao, Francia, Irán, Italia, Myanmar, Países Bajos, Corea del Norte, Portugal, Saba, Singapur, San Eustaquio (Statia), San Martín (St Martin), Sudán, Siria, Reino Unido, Yemen, y Crimea, Donetsk y Luhansk. Que acepte jugadores de México o Argentina no es una licencia local.",
         ],
         "retiro_html": '<h3 id="como-retirar">Cómo retirar</h3><div class="prose"><p>Guías con la lectura del 16 dic 2026: <a href="/retiros/">retiros</a>, <a href="/guias/minimo-de-retiro-cripto/">mínimo de retiro</a> y <a href="/guias/txid-y-red-equivocada/">TXID y red equivocada</a>, <a href="/guias/retiro-pendiente-en-revision/">qué significa pendiente</a> y <a href="/guias/retiro-en-revision-y-rechazo/">por qué rechazan o demoran</a>.</p></div>',
         "bono": [
-            "Las cifras de rakeback del centro de ayuda no cuadran. La página \"Fast Facts\" (16780663) dice 5% en cada ventana (instantáneo, diario, semanal y mensual) y, a la vez, un máximo recurrente del 25%. Otro artículo (5351533) reparte las ventanas de otra forma. No elegimos una cifra. El programa VIP se llama Ace's Lounge. Revisado el 24 OCT 2026.",
+            "Las cifras de rakeback del centro de ayuda no cuadran. La página \"Fast Facts\" (16780663) dice 5% en cada ventana (instantáneo, diario, semanal y mensual) y, a la vez, un máximo recurrente del 25%. Otro artículo (5351533) reparte las ventanas de otra forma. No elegimos una cifra. El programa VIP se llama Ace's Lounge. Verificado el 24 OCT 2026.",
             "Una fuente de terceros (rollshark, términos de julio de 2026) describe un bono de bienvenida en giros, sin bono sobre el depósito. No lo leímos en Duelbits y no es el dato principal.",
         ],
         "kyc": "KYC: según el centro de ayuda (artículo 16335255, 24 OCT 2026), la verificación reforzada se hace en general al llegar a unos 2.000 EUR acumulados en depósitos o retiros, y Duelbits puede pedirla en cualquier momento. El centro de ayuda dice que el saldo se pierde tras 12 meses seguidos sin actividad (artículo 17027063) y que no ofrece límites de depósito (artículo 16758548). Sí ofrece autoexclusión por 1 semana, 1 mes, 6 meses o de forma permanente (Fast Facts, 16780663).",
@@ -1169,7 +1174,7 @@ FICHAS = {
             ),
             (
                 "¿Hay depósito en pesos de México o Argentina?",
-                "No hay un método fiat de México ni de Argentina en la lista revisada el 24 OCT 2026. MXN, ARS y CLP solo se muestran como moneda de referencia. El depósito fiat, cuando existe, es una compra de cripto con un tercero. Los retiros son solo en cripto.",
+                "No hay un método fiat de México ni de Argentina en la lista verificada el 24 OCT 2026. MXN, ARS y CLP solo se muestran como moneda de referencia. El depósito fiat, cuando existe, es una compra de cripto con un tercero. Los retiros son solo en cripto.",
             ),
             (
                 "¿En qué países no se puede usar?",
@@ -1246,7 +1251,7 @@ INDEX_LINES = [
         "Stake",
         "3.5%",
         "HE · vía código",
-        "Welcome publicado como rakeback 3.5% HE. La licencia citada es el certificado CGA: el pie del sitio no muestra el número de licencia (revisado 31 oct 2026).",
+        "Welcome publicado como rakeback 3.5% HE. La licencia citada es el certificado CGA: el pie del sitio no muestra el número de licencia (verificado el 31 oct 2026).",
     ),
     (
         "cloudbet",
@@ -1260,7 +1265,7 @@ INDEX_LINES = [
         "Roobet",
         "+10%",
         "instant RB · 24 h",
-        "Instant rakeback y un boost de +10% por 24 h al registrarse. Licencia de Curaçao y sportsbook según su home (revisada 31 oct 2026).",
+        "Instant rakeback y un boost de +10% por 24 h al registrarse. Licencia de Curaçao y sportsbook según su home (verificada el 31 oct 2026).",
     ),
     (
         "duelbits",
@@ -1284,7 +1289,7 @@ VISUAL = {
         ],
         "seals": [
             ("Licencia", ["Anjouan · declarada", "Una licencia offshore no es una licencia local de tu país."]),
-            ("Revisión", ["Fila 25 SEP 2026", "señales 26 SEP–22 OCT"]),
+            ("Revisión", ["Fila 25 SEP 2026", "actualidad 26 SEP–22 OCT"]),
         ],
         "facts": [
             ("Welcome", "x40", "ó camino sin WR"),
@@ -1433,7 +1438,7 @@ VISUAL = {
             ("Depósito", "Crypto + fiat", "ARS: Mercado Pago · NaranjaX · transferencia · tarjeta · Apple Pay · Google Pay"),
             ("KYC", "ID de gobierno", "antes del primer retiro"),
             ("Retiro", "1× depósito", "help coin-mixing"),
-            ("Proceso", "Sin SLA", "retiro de la mesa: sin dato"),
+            ("Proceso", "Sin SLA", "retiro de la ficha: sin dato"),
         ],
         "caveat_strong": "Pesos por CBU/CVU ≠ casino regulado en Argentina.",
         "caveat": "Offshore no es un casino regulado en tu país.",
@@ -1445,7 +1450,7 @@ VISUAL = {
     "stake": {
         "meta": [
             ("Operador", "crypto/offshore"),
-            ("Revisión mesa", "25 SEP 2026"),
+            ("Revisión ficha", "25 SEP 2026"),
             ("Help", "24 AGO 2026"),
         ],
         "seals": [
@@ -1484,7 +1489,7 @@ VISUAL = {
             },
         ],
         "hinge_n": "Qué no es",
-        "hinge": "No es un match de depósito con rollover fijo. No hay señal de race ni de level-up en la mesa.",
+        "hinge": "No es un match de depósito con rollover fijo. No hay señal de race ni de level-up en la ficha.",
         "rows": [
             (
                 "Tipos",
@@ -1761,7 +1766,7 @@ def index_ops_html() -> str:
         bits.append(
             "<a class=\"op-line\" href=\"/casinos/"
             + e(slug)
-            + "/\"><span class=\"who\"><span class=\"lab\">En la mesa</span><span class=\"name\">"
+            + "/\"><span class=\"who\"><span class=\"lab\">En Casinos</span><span class=\"name\">"
             + e(name)
             + "</span></span><span class=\"n\">"
             + e(chip)
@@ -1901,7 +1906,7 @@ def timeline_badge(senal_id: str) -> str:
 
 def timeline_html(items: list[dict]) -> str:
     if not items:
-        return '<p class="sub">No hay señales de este operador en el archivo. No es un hub por operador.</p>'
+        return '<p class="sub">No hay actualidad de este operador en el archivo. No es un hub por operador.</p>'
     lis = []
     for item in items:
         expired = timeline_expired(item["id"])
@@ -1913,7 +1918,7 @@ def timeline_html(items: list[dict]) -> str:
             f'<div class="d">{e(item["line"])}</div></div></li>'
         )
     return (
-        '<p class="sub">Salen del archivo de señales. No es un hub por operador.</p>'
+        '<p class="sub">Salen del archivo de Actualidad. No es un hub por operador.</p>'
         f'<ul class="tl">{"".join(lis)}</ul>'
     )
 
@@ -2019,7 +2024,7 @@ def signals_section(data: dict) -> str:
     if not items:
         return (
             '<section class="sig" aria-labelledby="senales">\n'
-            '          <h2 id="senales">Señales observadas</h2>\n'
+            '          <h2 id="senales">Actualidad observada</h2>\n'
             '          <div class="sig-grid">\n'
             f"            <div>{timeline_html(items)}</div>\n"
             f"            {quote}\n"
@@ -2029,10 +2034,10 @@ def signals_section(data: dict) -> str:
     html_bits = timeline_html(items)
     sub, ul = html_bits.split("</p>", 1)
     sub = sub + "</p>"
-    folded = fold_html("senales-lista", "<h3>Señales del archivo</h3>", ul)
+    folded = fold_html("senales-lista", "<h3>Actualidad del archivo</h3>", ul)
     return (
         '<section class="sig" aria-labelledby="senales">\n'
-        '          <h2 id="senales">Señales observadas</h2>\n'
+        '          <h2 id="senales">Actualidad observada</h2>\n'
         '          <div class="sig-grid">\n'
         "            <div>\n"
         f"              {sub}\n"
@@ -2046,7 +2051,7 @@ def signals_section(data: dict) -> str:
 
 def ficha_nav(data: dict) -> tuple[str, str]:
     items = [
-        ("importa", "Lo que importa en la mesa", "Importa"),
+        ("importa", "Lo que importa de este casino", "Importa"),
         ("bono", "Bono real vs marketing", "Bono"),
         ("juegos", "Juegos y jackpots", "Juegos"),
         ("plata", data["plata_title"], "Dinero"),
@@ -2056,10 +2061,10 @@ def ficha_nav(data: dict) -> tuple[str, str]:
     items.extend(
         [
             ("riesgo", "Condiciones y riesgo", "Riesgo"),
-            ("senales", "Señales observadas", "Señales"),
+            ("senales", "Actualidad observada", "Señales"),
             ("faq", "Preguntas", "Preguntas"),
             ("comparacion-title", "Comparación declarada", "Comparación"),
-            ("otros", "Otros en la mesa", "Otros"),
+            ("otros", "Otros casinos", "Otros"),
         ]
     )
     toc_lis = "\n".join(
@@ -2131,7 +2136,7 @@ def render_ficha(slug: str) -> str:
       <article class="ficha">
         <header class="hero">
           <div>
-            <p class="eyebrow">En la mesa · +18</p>
+            <p class="eyebrow">Ficha de casino · +18</p>
             <h1>{e(data.get("h1_visible") or data["name"])}</h1>
             {lede_html(data["lede"])}
             {meta_html(visual["meta"])}
@@ -2141,7 +2146,7 @@ def render_ficha(slug: str) -> str:
         </header>
         {chips}
         <section class="know" aria-labelledby="importa">
-          <h2 id="importa">Lo que importa en la mesa</h2>
+          <h2 id="importa">Lo que importa de este casino</h2>
           {facts_html(visual["facts"])}
         </section>
         <section class="bonus" aria-labelledby="bono">
@@ -2192,7 +2197,7 @@ def render_ficha(slug: str) -> str:
 ''' + compare_table())}
       </section>
       <section class="block" aria-labelledby="otros">
-        {fold_html("", '<h2 id="otros">Otros en la mesa</h2>', otros_html(slug) + '''
+        {fold_html("", '<h2 id="otros">Otros casinos</h2>', otros_html(slug) + '''
         <p class="after"><a href="/casinos/">Todas las fichas</a> · <a href="/#mesa">Tira corta en la home</a></p>''')}
       </section>
       {canal_cta_html("mesa-canal")}

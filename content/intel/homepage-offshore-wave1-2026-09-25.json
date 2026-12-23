@@ -219,6 +219,42 @@
   ],
   "senales_timeline": [
     {
+      "id": "lobby-rainbet-christmas-cash-bonanza-2026-12-19",
+      "tipo": "lobby",
+      "fecha": "2026-12-19",
+      "status": "ready",
+      "ends_at": "2027-01-01T04:59:00Z"
+    },
+    {
+      "id": "lobby-shuffle-sleigh-race-2026-12-18",
+      "tipo": "lobby",
+      "fecha": "2026-12-18",
+      "status": "ready",
+      "ends_at": "2026-12-19T00:03:00Z",
+      "expired": true
+    },
+    {
+      "id": "seguridad-pagar-para-cobrar-2026-12-16",
+      "tipo": "seguridad",
+      "fecha": "2026-12-16",
+      "status": "ready"
+    },
+    {
+      "id": "bono-drops-codigo-rainbet-shuffle-2026-12-16",
+      "tipo": "bono",
+      "fecha": "2026-12-16",
+      "status": "ready",
+      "expired": true
+    },
+    {
+      "id": "lobby-roobet-giant-daily-rush-2026-11-16",
+      "tipo": "lobby",
+      "fecha": "2026-11-16",
+      "status": "ready",
+      "ends_at": "2026-11-19T04:59:00Z",
+      "expired": true
+    },
+    {
       "id": "copias-falsas-rainbet-2026-11-01",
       "tipo": "editorial",
       "fecha": "2026-11-01",

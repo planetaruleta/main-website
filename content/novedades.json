@@ -2,6 +2,13 @@
   "note": "The 3–4 most recent things actually shipped, newest first. Aviv's rule (22 Nov 2026): the homepage must not go more than 4 days without a visible update. After editing this file, run: python3 scripts/render_novedades.py && python3 scripts/render_novedades.py --check",
   "items": [
     {
+      "date": "2026-12-19",
+      "title": "Rainbet Christmas Cash Bonanza: torneo de $100.000",
+      "href": "/actualidad/#lobby-rainbet-christmas-cash-bonanza-2026-12-19",
+      "line": "Ventana publicada por Rainbet: del 16 dic 00:01 al 31 dic 23:59 (UTC-5). El detalle, con fuente, está en Actualidad.",
+      "source": "Canal post n.º 53, 19 dic 2026, and Rainbet promotions page plus Rainbet official Telegram post n.º 784. Homepage Novedades lead for the 19 Dec Actualidad item. Link is the in-page archive anchor. Date is the canal post day. To stay at the 4-item cap, the 2 Dec progresiones row is dropped."
+    },
+    {
       "date": "2026-12-17",
       "title": "Bono sin rollover: qué significa de verdad",
       "href": "/guias/bono-sin-rollover/",
@@ -21,13 +28,6 @@
       "href": "/retiros/",
       "line": "Ningún plazo es una garantía. Antes de retirar suele haber dos pasos: el rollover del depósito y la verificación KYC.",
       "source": "Draft hub /retiros/ in PR #101 (head e05f25a4, not yet live). Title and og:title: Retiros y pagos en casinos online | Planeta Ruleta; strip title drops the site suffix (R-AK). Line restates the hub answer: Ningún plazo es una garantía. Antes de que corra el reloj del retiro suele haber dos pasos: apostar el depósito una cantidad de veces (rollover) y verificar tu identidad (KYC). Date is the publish day of the new hub (R-AI(2)); valid only if PR #101 merges on 10 Dec 2026 (R-AK(3)). To stay at the 4-item cap, the 22 NOV Calculadora: rakeback vs cashback row is dropped; the 2 Dec lead moves into the older list unchanged."
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Progresiones en la ruleta: no cambian la ventaja de la casa",
-      "href": "/guias/progresiones-ruleta/",
-      "line": "También está Martingala en la ruleta: por qué doblar no vence a la casa.",
-      "source": "Live hub and martingala guide (HTTP 200 on 2 Dec 2026 08:56 IST, Asia/Jerusalem): https://www.planetaruleta.com/guias/progresiones-ruleta/ and https://www.planetaruleta.com/guias/martingala-ruleta/. Both are in origin/main 36fb56957050a70b2878fe5e0945590f21c92d24 (PR #90, merge 2026-12-01T21:41:19-08:00 = 2 Dec 2026 07:41 IST). HTTP Last-Modified on both, and on the homepage, is Wed, 02 Dec 2026 05:41:55 GMT = 2 Dec 2026 07:41 IST. JSON-LD datePublished and dateModified are 2026-12-02 on both; sitemap lastmod is 2026-12-02 on both. Visible byline on both: revisado 2 dic 2026 — cálculo editorial y supuestos de esta guía. Hub title and og:title: Progresiones en la ruleta: no cambian la ventaja de la casa (no site suffix). Hub h1: Progresiones en la ruleta: martingala, Paroli, d'Alembert y Labouchère, y por qué no cambian la ventaja de la casa. Strip title uses the title/og:title, same as the 25 NOV and 23 NOV rows (R-AK). Martingala title and og:title: Martingala en la ruleta: por qué doblar no vence a la casa. Martingala h1: Martingala en la ruleta: por qué doblar después de perder no vence a la casa. The renderer allows one href per row, so the row links the hub and the line names the martingala guide by its exact title, without guillemets (Aviv, 2 Dec: no guillemets in public copy). No amounts, no CTA, no new claims. To stay at the 3–4 item cap, the 22 NOV Calculadora: rollover de un bono row is dropped; the three kept rows are byte-for-byte from origin/main, source fields included."
     }
   ]
 }
