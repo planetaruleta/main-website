@@ -290,9 +290,9 @@
       "legacy_lastmod": null,
       "legacy_visible_header": null,
       "reread": {
-        "date": "2026-12-16",
-        "log": "content/reread/guias-gates-of-olympus-2026-12-16.md",
-        "log_sha256": "0cb4c732586e7a8c93cb7620bb9df28a27eee562713df50bc562b230e4b0feea"
+        "date": "2026-12-23",
+        "log": "content/reread/slots-gates-of-olympus-2026-12-23.md",
+        "log_sha256": "79e35a66e8b19b810b7c13148a584dfc1f25a579b9c3ea13d1b4e6b2eadb6eda"
       },
       "jsonld_types": [
         "Answer",
@@ -313,9 +313,9 @@
       "legacy_lastmod": null,
       "legacy_visible_header": null,
       "reread": {
-        "date": "2026-12-16",
-        "log": "content/reread/guias-jokers-jewels-2026-12-16.md",
-        "log_sha256": "92f5d420570065f4e58a05bdef5182ec437549d4344dffda1e7ec2c26c70f483"
+        "date": "2026-12-23",
+        "log": "content/reread/slots-jokers-jewels-2026-12-23.md",
+        "log_sha256": "751608c791d653576d9460ed98d0922148de83460e0fb06b9dde5fcd26d91906"
       },
       "jsonld_types": [
         "Answer",
@@ -563,9 +563,9 @@
       "legacy_lastmod": null,
       "legacy_visible_header": null,
       "reread": {
-        "date": "2026-12-16",
-        "log": "content/reread/guias-slots-2026-12-16.md",
-        "log_sha256": "94e721b3d0eff0600c926b4d9c3ca12ee12a7cba025b450ac525ff9bd95a9e03"
+        "date": "2026-12-23",
+        "log": "content/reread/slots-hub-2026-12-23.md",
+        "log_sha256": "2ad252bf1c8b339df11bc3f69eb5a2849c9f323cee27d65d0d69c6b2b84e4578"
       },
       "jsonld_types": [
         "BreadcrumbList",
@@ -602,9 +602,9 @@
       "legacy_lastmod": null,
       "legacy_visible_header": null,
       "reread": {
-        "date": "2026-12-16",
-        "log": "content/reread/guias-sweet-bonanza-2026-12-16.md",
-        "log_sha256": "069a6603efa11c3873e625277f42a8eedf4a7c462dc4317fcb78b217030a9b1a"
+        "date": "2026-12-23",
+        "log": "content/reread/slots-sweet-bonanza-2026-12-23.md",
+        "log_sha256": "5b6ff940025ad99809a0631925f4e79461b52470da16e4640d4baf5382b2d8a1"
       },
       "jsonld_types": [
         "Answer",
@@ -1080,6 +1080,144 @@
         "date": "2026-12-23",
         "log": "content/reread/casinos-goated-2026-12-23.md",
         "log_sha256": "81b8f665e6832cfccf432bc64ee10c62700b8f962d37446d388007fc9a2f4854"
+      },
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/slots/sugar-rush/": {
+      "file": "slots/sugar-rush/index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": null,
+      "legacy_visible_header": null,
+      "reread": {
+        "date": "2026-12-23",
+        "log": "content/reread/slots-sugar-rush-2026-12-23.md",
+        "log_sha256": "4ada44d850ffde4d0396108f17ee5735e3d2a3cf8b99c5e6772f3821a6050f9b"
+      },
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/slots/aviator/": {
+      "file": "slots/aviator/index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": null,
+      "legacy_visible_header": null,
+      "reread": {
+        "date": "2026-12-23",
+        "log": "content/reread/slots-aviator-2026-12-23.md",
+        "log_sha256": "794b3d4e278828645ce68495530af9d16d0e0a9b478ed682004b7ca5d0a167d4"
+      },
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/slots/wanted-dead-or-a-wild/": {
+      "file": "slots/wanted-dead-or-a-wild/index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": null,
+      "legacy_visible_header": null,
+      "reread": {
+        "date": "2026-12-23",
+        "log": "content/reread/slots-wanted-dead-or-a-wild-2026-12-23.md",
+        "log_sha256": "83fc35ace9b16aae983cb4a6737a259eff0e0bd41296dfc31c9f4080cd6401e5"
+      },
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/slots/chicken-road/": {
+      "file": "slots/chicken-road/index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": null,
+      "legacy_visible_header": null,
+      "reread": {
+        "date": "2026-12-23",
+        "log": "content/reread/slots-chicken-road-2026-12-23.md",
+        "log_sha256": "cf6ced8bcd16000d08f6aea71044f6fabc5e55a426a94334a556213a98b6c188"
+      },
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/slots/the-dog-house-megaways/": {
+      "file": "slots/the-dog-house-megaways/index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": null,
+      "legacy_visible_header": null,
+      "reread": {
+        "date": "2026-12-23",
+        "log": "content/reread/slots-the-dog-house-megaways-2026-12-23.md",
+        "log_sha256": "49e0496bed85f098878ceeb7f30e503efe14407b4aa8716dfeaa297f9ab9817e"
+      },
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/slots/mines/": {
+      "file": "slots/mines/index.html",
+      "legacy_date_modified": null,
+      "legacy_lastmod": null,
+      "legacy_visible_header": null,
+      "reread": {
+        "date": "2026-12-23",
+        "log": "content/reread/slots-mines-2026-12-23.md",
+        "log_sha256": "dad45c34fef580e9ff5a007fd2ff95ae634526ddaae68bcd8aac7f9f759e8882"
       },
       "jsonld_types": [
         "Answer",
