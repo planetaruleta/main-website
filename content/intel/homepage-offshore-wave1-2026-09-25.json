@@ -219,6 +219,13 @@
   ],
   "senales_timeline": [
     {
+      "id": "lobby-shuffle-gates-of-waifu-2500-2026-12-22",
+      "tipo": "lobby",
+      "fecha": "2026-12-22",
+      "status": "ready",
+      "ends_at": "2026-12-28T00:00:00Z"
+    },
+    {
       "id": "lobby-rainbet-christmas-cash-bonanza-2026-12-19",
       "tipo": "lobby",
       "fecha": "2026-12-19",

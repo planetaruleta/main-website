@@ -2,6 +2,13 @@
   "note": "The 3–4 most recent things actually shipped, newest first. Aviv's rule (22 Nov 2026): the homepage must not go more than 4 days without a visible update. After editing this file, run: python3 scripts/render_novedades.py && python3 scripts/render_novedades.py --check",
   "items": [
     {
+      "date": "2026-12-22",
+      "title": "Shuffle Gates of Waifu 2500: pozo de $20.000",
+      "href": "/actualidad/#lobby-shuffle-gates-of-waifu-2500-2026-12-22",
+      "line": "Ventana publicada por Shuffle: del 21 dic 00:00 UTC al 28 dic 00:00 UTC. El detalle, con fuente, está en Actualidad.",
+      "source": "Canal post n.º 54, 22 dic 2026. Homepage Novedades lead for the 22 Dec Actualidad item. Link is the in-page archive anchor. Date is the canal post day. To stay at the 4-item cap, the 10 Dec Retiros row is dropped."
+    },
+    {
       "date": "2026-12-19",
       "title": "Rainbet Christmas Cash Bonanza: torneo de $100.000",
       "href": "/actualidad/#lobby-rainbet-christmas-cash-bonanza-2026-12-19",
@@ -21,13 +28,6 @@
       "href": "https://t.me/planetaruleta/48",
       "line": "Telegram, post n.º 48: las señales de este patrón y por qué nunca hay que pagar ni depositar para desbloquear un retiro prometido por mensaje.",
       "source": "Public Telegram preview https://t.me/s/planetaruleta fetched 16 Dec 2026 13:09 IL (Asia/Jerusalem): data-post planetaruleta/48, time datetime=2026-12-16T06:01:08+00:00 = 16 Dec 2026 08:01 IL. Public link https://t.me/planetaruleta/48 (HTTP 200 on 16 Dec 2026). First line of the post, quoted exactly (R-AK(2)): Si para cobrar un premio que te llegó por mensaje tienes que pagar, no es un bono. The link opens the Telegram post itself (R-AK(1)); the line says so in visible text. Date is the post datetime converted to IL (R-AK(3)), not the date of the related guide /guias/pagar-para-retirar-bono-falso/ (datePublished and sitemap lastmod 2026-10-30). Line restates the post: Señales que se repiten en este patrón; Nunca pagues ni deposites para desbloquear un retiro que te prometieron por mensaje. No amounts, no operator names, no CTA, no new claims. Precedent: the 21 NOV row in the first strip (PR #77) linked https://t.me/planetaruleta/45 the same way. To stay at the 4-item cap, the 23 NOV Bono Cloudbet row is dropped; the 10 Dec lead moves into the older list unchanged, and the 2 Dec and 25 Nov rows stay byte-for-byte from origin/main 1abc192, source fields included. Homepage masthead dateline set to 16 de diciembre de 2026 to equal the newest Novedades date (Peter's written ruling 10 Dec 2026, rulebook v1.92)."
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Retiros y pagos en casinos online",
-      "href": "/retiros/",
-      "line": "Ningún plazo es una garantía. Antes de retirar suele haber dos pasos: el rollover del depósito y la verificación KYC.",
-      "source": "Draft hub /retiros/ in PR #101 (head e05f25a4, not yet live). Title and og:title: Retiros y pagos en casinos online | Planeta Ruleta; strip title drops the site suffix (R-AK). Line restates the hub answer: Ningún plazo es una garantía. Antes de que corra el reloj del retiro suele haber dos pasos: apostar el depósito una cantidad de veces (rollover) y verificar tu identidad (KYC). Date is the publish day of the new hub (R-AI(2)); valid only if PR #101 merges on 10 Dec 2026 (R-AK(3)). To stay at the 4-item cap, the 22 NOV Calculadora: rakeback vs cashback row is dropped; the 2 Dec lead moves into the older list unchanged."
     }
   ]
 }
