@@ -1,0 +1,281 @@
+/* Casino pages. Loaded after v5.css. Tokens follow the approved light and dark set.
+   The existing Claro/Oscuro switch writes data-tone and localStorage pr-tono-v5. */
+
+:root,
+html[data-tone="claro"] {
+  --bg: #D5E9DE;
+  --card: #F6FBF8;
+  --tint: #C2DDCF;
+  --ink: #10241F;
+  --dim: #3D574F;
+  --cop: #8A4A24;
+  --line: rgba(16, 36, 31, .24);
+  --deep: #1F4A43;
+  --btn: #10241F;
+  --btnf: #EAF4EE;
+  --text: #10241F;
+  --mute: #3D574F;
+  --muted: #3D574F;
+  --copper: #8A4A24;
+}
+
+html[data-tone="oscuro"],
+html.oscuro,
+html[data-tone="oscuro"].oscuro {
+  --bg: #1F4A43;
+  --card: #2A5A52;
+  --tint: #336960;
+  --ink: #F1EBDD;
+  --dim: #C9DAD2;
+  --cop: #F0B48F;
+  --line: rgba(241, 235, 221, .28);
+  --deep: #14342F;
+  --btn: #B7E8D4;
+  --btnf: #10241F;
+  --text: #F1EBDD;
+  --mute: #C9DAD2;
+  --muted: #C9DAD2;
+  --copper: #F0B48F;
+}
+
+html body {
+  background: var(--bg) !important;
+  color: var(--ink) !important;
+  font-family: "Switzer", system-ui, sans-serif !important;
+  font-size: 17px !important;
+  line-height: 1.55 !important;
+}
+
+html body .pr-masthead .wordmark { display: none !important; }
+html body .casino-dateline { padding-top: 0; }
+html body .casino-dateline .dateline { border-top: 0; }
+
+html body h1,
+html body h2,
+html body h3,
+html body .big,
+html body .fact .n,
+html body .lede {
+  font-family: "Gambarino", Georgia, serif !important;
+}
+
+html body main h1 {
+  font-size: clamp(38px, 5.4vw, 78px) !important;
+  line-height: 1.02 !important;
+}
+html body main h2 { font-size: clamp(30px, 3.4vw, 42px) !important; }
+html body main h3 { font-size: 24px !important; }
+
+html body .k,
+html body .fact .k,
+html body .eyebrow,
+html body .band .k {
+  color: var(--cop) !important;
+  font-family: "Switzer", system-ui, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+html body .sm,
+html body .fact .s,
+html body .source-line,
+html body .cmp-note,
+html body .cmp caption {
+  color: var(--dim) !important;
+  font-size: 15px !important;
+  line-height: 1.45 !important;
+}
+
+html body .pr-join {
+  background: var(--btn) !important;
+  color: var(--btnf) !important;
+  border-radius: 999px !important;
+}
+
+html body .ficha .hero {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.35fr) minmax(16rem, 1fr) !important;
+  gap: 28px 36px !important;
+  align-items: start;
+}
+html body .ficha .hero .lede {
+  font-size: clamp(22px, 2.2vw, 30px) !important;
+  line-height: 1.28 !important;
+  color: var(--ink) !important;
+}
+html body .card.facts,
+html body .card.tg,
+html body .cmp-card,
+html body .kyc .card {
+  background: var(--card) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 10px !important;
+  padding: 8px 16px 12px !important;
+}
+html body .card.facts {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 0;
+}
+html body .fact {
+  display: grid !important;
+  grid-template-columns: 22px minmax(0, 1fr) !important;
+  gap: 2px 10px !important;
+  padding: 12px 0 !important;
+  border-bottom: 1px solid var(--line) !important;
+  text-align: left !important;
+}
+html body .fact:last-child { border-bottom: 0 !important; }
+html body .fact-ico {
+  grid-row: 1 / span 3;
+  width: 22px;
+  height: 22px;
+  margin-top: 2px;
+  color: var(--cop);
+}
+html body .fact .k,
+html body .fact .n,
+html body .fact .s { grid-column: 2; }
+html body .fact .n {
+  font-size: clamp(22px, 2.4vw, 30px) !important;
+  line-height: 1.15 !important;
+  color: var(--ink) !important;
+}
+
+html body .jump,
+html body .chips.jump {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  gap: 8px 18px !important;
+  overflow-x: auto !important;
+  padding: 8px 0 12px !important;
+  border-bottom: 1px solid var(--line);
+}
+html body .jump a {
+  flex: 0 0 auto;
+  color: var(--ink) !important;
+  font-size: 15px !important;
+  text-decoration: none !important;
+  border-bottom: 2px solid transparent;
+}
+html body .jump a:hover { border-bottom-color: var(--cop); }
+
+html body .band {
+  margin: 16px 0;
+  padding: 18px 20px;
+  background: var(--deep);
+  color: #F1EBDD;
+  border-radius: 10px;
+}
+html body .band p { color: #F1EBDD !important; margin: 0; }
+html body .band .k { color: #F0B48F !important; margin-bottom: 6px; }
+
+html body .bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 12px 0 16px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+html body .bar span {
+  display: block;
+  padding: 12px 14px;
+  font-size: 15px;
+  font-weight: 600;
+}
+html body .bar .a { background: var(--tint); color: var(--ink); }
+html body .bar .b { background: #8A4A24; color: #FFF7F1; }
+
+html body details.faq summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+}
+html body details.faq summary::after {
+  content: "+";
+  color: var(--cop);
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 1;
+}
+html body details.faq[open] summary::after { content: "–"; }
+html body .faq-canal {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(16rem, .8fr);
+  gap: 24px;
+  align-items: start;
+}
+html body .card.tg .canal-cta {
+  margin: 0 !important;
+  padding: 8px 0 !important;
+  border: 0 !important;
+}
+
+html body .cmp-cards { display: none; }
+html body .cmp-card.is-current { background: var(--tint) !important; }
+
+@media (max-width: 900px) {
+  html body .ficha .hero,
+  html body .faq-canal,
+  html body .bar {
+    grid-template-columns: 1fr !important;
+  }
+  html body main h1 { font-size: clamp(32px, 8vw, 44px) !important; }
+}
+
+@media (max-width: 720px) {
+  html body .ficha-rewrite h1 {
+    font-size: 30px !important;
+    line-height: 1.12 !important;
+  }
+  html body .ficha-rewrite .lede {
+    font-size: 18px !important;
+    line-height: 1.32 !important;
+  }
+  html body .scroll-hint,
+  html body .cmp-scroll { display: none !important; }
+  html body .cmp-cards {
+    display: grid !important;
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-top: 12px;
+  }
+  html body .cmp-card h3 { margin: 4px 0 8px; font-size: 24px !important; }
+  html body .cmp-card h3 a { color: var(--ink); text-decoration: none; }
+  html body .cmp-card dl { margin: 0; }
+  html body .cmp-card-row {
+    display: grid;
+    grid-template-columns: 7.4rem minmax(0, 1fr);
+    gap: 4px 12px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  html body .cmp-card dt {
+    margin: 0;
+    color: var(--cop);
+    font-size: 15px;
+    font-weight: 600;
+  }
+  html body .cmp-card dd {
+    margin: 0;
+    color: var(--ink);
+    font-size: 15px;
+    line-height: 1.4;
+  }
+}
+
+@media (min-width: 721px) and (max-width: 1099px) {
+  html body .cmp-cards {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  html body .cmp-scroll { display: none !important; }
+}
+
+@media (min-width: 1100px) {
+  html body .cmp-cards { display: none !important; }
+  html body .cmp-scroll { display: block !important; overflow-x: auto; }
+}

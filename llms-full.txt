@@ -83,9 +83,9 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 - **[Depositar para retirar: bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/)**
 
   Si te piden por mensaje depositar o pagar para liberar un retiro, no sigas. El patrón del bono falso, los sitios clon y cómo revisar el dominio.
-- **[Rainbet: qué se puede verificar y qué no](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/)**
+- **[¿Rainbet es confiable? Licencia, dueño y qué pudimos verificar](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/)**
 
-  Qué publica Rainbet sobre su empresa, su licencia y sus retiros, qué aparece en páginas de terceros, y qué no pudimos confirmar.
+  Licencia de Anjouan, dueño y qué pudimos verificar, y qué no. Sin puntaje ni veredicto.
 
 ## Juegos y RTP
 
@@ -2587,7 +2587,7 @@ URL: https://www.planetaruleta.com/guias/stake-por-pais/
 
 Guía · +18 · alfabetización
 
-# Rainbet: qué se puede verificar sobre su empresa, licencia, retiros y sitios oficiales, y qué no
+# ¿Rainbet es confiable? Licencia, dueño y qué pudimos verificar
 
 revisado 10 nov 2026. Lecturas de términos, validador del sello, página de registro, ayuda y pie del sitio. Editor senior · Planeta Ruleta
 
@@ -2595,17 +2595,35 @@ Es alfabetización para mayores de 18, no una recomendación de sala, no un punt
 
 ## Lo corto
 
-- **Según sus términos (leídos el 10 nov 2026),** el servicio es propiedad de Rain Group Ltd, una sociedad registrada en Anjouan con número de registro de empresa 16077, y el texto afirma que está licenciada en Anjouan para juegos de azar en línea. Es lo que declara el operador, no una confirmación nuestra. El JSON-LD de su página de inicio nombra además a RBGAMING N.V.; no tenemos evidencia que aclare la relación entre ambas entidades.
-- **Licencia, como observación del registro:** en el registro de anjouangaming.com (revisado 10 nov 2026) figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com, con estado "valid" y vencimiento 13 jun 2027. Esta observación del registro no confirma su validez jurídica ni supone una licencia de Argentina ni de otro país de LatAm.
-- **16077 es el número de registro de la empresa, no el número de licencia.** El número de licencia que publican el validador del sello y esa página de registro es ALSI-152406029-FI2.
-- **Sobre retiros y KYC, los términos fijan** un mínimo de 15 USD (o equivalente), la ausencia de comisión de retiro si el depósito se apuesta al menos una vez (el doble si hay una promo), un "1x wager lock" en depósitos cripto, y verificaciones de identidad que pueden pedirse antes de un retiro o en cualquier momento. El plazo de 5–15 minutos de su ayuda no es un plazo garantizado: el mismo pasaje admite revisiones de seguridad.
-- **Usa solo los sitios que figuren en la lista de direcciones oficiales del pie del propio sitio de Rainbet, partiendo de un favorito que hayas guardado.** Un final distinto o una palabra de más no basta, por sí solo, para probar que una dirección es una copia.
+- **Licencia, como observación del registro:** en el registro de anjouangaming.com, leído el 23 dic 2026, figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com, con estado "valid" y vencimiento 13 jun 2027. Esta observación no confirma su validez jurídica. Una licencia de Anjouan no es una licencia local de tu país.
+- **Dueño, según lo que publica Rainbet:** los términos, leídos el 23 dic 2026, nombran a Rain Group Ltd, con registro de empresa 16077. El JSON-LD de la página de inicio, leído el mismo día, nombra a RBGAMING N.V. El pie de esa página dice que Rainbet es un nombre de marca de Rain Group Ltd. No tenemos evidencia que aclare la relación entre ambas entidades.
+- **Si buscas si Rainbet es confiable, esta guía no responde con un sí ni con un no.** Junta lo publicado, lo que aparece en el registro y lo que no pudimos confirmar. Sin puntaje ni veredicto.
 
-Si buscas si Rainbet es confiable, esta guía no responde con un sí ni con un no. Junta lo que Rainbet publica sobre su empresa, su licencia y sus retiros, lo que aparece en páginas de terceros que pudimos leer, y lo que no pudimos confirmar. Es alfabetización para mayores de 18, no una recomendación de sala, no un puntaje y no una conclusión sobre si es legal apostar donde vives. Cuando citamos una página, es lo que esa fuente publica, no una garantía nuestra. Lo demás es nuestra explicación. Cuando falta evidencia, lo decimos.
+Si buscas si Rainbet es confiable, esta guía no responde con un sí ni con un no. Junta lo que Rainbet publica sobre su licencia y su dueño, lo que aparece en el registro de Anjouan y lo que no pudimos confirmar. Es alfabetización para mayores de 18, no una recomendación de sala, no un puntaje y no una conclusión sobre si es legal apostar donde vives. Cuando citamos una página, es lo que esa fuente publica, no una garantía nuestra. Cuando falta evidencia, lo decimos.
 
-## 1. Qué publica Rainbet sobre sí misma (términos)
+Retiros, mínimo, comisiones y KYC: [ficha de Rainbet](https://www.planetaruleta.com/casinos/rainbet/).
 
-**Términos de Rainbet, leídos el 10 nov 2026.** El preámbulo identifica al titular y declara una licencia en Anjouan. Conservamos la grafía y los errores tipográficos del original en la cita en inglés.
+## 1. La licencia de Rainbet
+
+### 1.1 El validador del sello
+
+**Página de validación del sello de Anjouan, leída el 10 nov 2026.** Muestra "Rain Group Ltd", el sitio registrado rainbet.com, "Operating status: VALID" y "License No. ALSI-152406029-FI2, issued by the Offshore Finance Authority of the State of Anjouan". Arriba, la misma página muestra el aviso "This seal validation page has expired since it was generated on: Jun 11, 2025" y, en la línea siguiente, dice que ese mensaje puede deberse a un intento de validación desde una página cargada hace más de 20 minutos.
+
+Citamos "VALID" solo junto con ese aviso de caducidad de la página de validación. **No leemos "VALID" como una confirmación nuestra de que la licencia está vigente**, ni el aviso de junio de 2025 como una prueba de que la licencia haya vencido. Son textos de esa página, no un veredicto nuestro. El vencimiento que aparece en la página de registro (apartado 1.2) es un dato distinto; no los mezclamos.
+
+### 1.2 La página de registro
+
+**Observación de una página de registro en anjouangaming.com, leída el 23 dic 2026.** En el registro embebido figura Rain Group Ltd, estado "valid", número ALSI-152406029-FI2, tipo b2c, emisión 14 jun 2024, vencimiento 13 jun 2027, dominio asociado rainbet.com. El estado se cita en minúsculas, tal como aparece ahí.
+
+Pudimos comprobar que ese dato está publicado en esa página. Esta observación del registro no confirma la validez jurídica de la licencia: muestra lo que esa página publica, no un dictamen nuestro ni de una autoridad de tu país.
+
+### 1.3 Qué no es una licencia de Anjouan
+
+Aunque se confirmara su validez jurídica, una licencia de Anjouan no es una licencia local de tu país. No es un permiso local, no dice si apostar en línea es legal donde vives y no acredita retiros, saldos ni seguridad de una cuenta. Esta guía no concluye sobre la legalidad en un país concreto.
+
+## 2. Quién es el dueño de Rainbet
+
+**Términos de Rainbet, leídos el 23 dic 2026.** El preámbulo identifica al titular y declara una licencia en Anjouan. Conservamos la grafía y los errores tipográficos del original en la cita en inglés.
 
 > The Service is owned by Rain Group Ltd, a limited liability company registered in Anjouan with company registration number 16077, with registered address atHamchako, Mustamudu, Antonomous Island of Anjouan Union of Comoros, licensed in Anjouan for the provision of online games of chance.
 
@@ -2613,52 +2631,24 @@ Si buscas si Rainbet es confiable, esta guía no responde con un sí ni con un n
 
 Ese 16077 es, según el mismo párrafo, el número de registro de la empresa. No es el número de licencia.
 
-**JSON-LD de la página de inicio, leído el 10 nov 2026:** el campo `legalName` nombra a **RBGAMING N.V.**, y el texto estructurado dice que Rainbet opera como marca de esa entidad bajo una licencia de Anjouan. Los términos nombran a Rain Group Ltd. Las dos menciones están publicadas en páginas de Rainbet. **No tenemos evidencia que aclare la relación entre ambas entidades y no resolvemos una sola razón social.**
+**JSON-LD de la página de inicio, leído el 23 dic 2026:** el campo `legalName` nombra a **RBGAMING N.V.**, y el texto estructurado dice que RBGAMING N.V. opera Rainbet desde la isla autónoma de Anjouan. Los términos nombran a Rain Group Ltd. El pie de la página de inicio, leído el 23 dic 2026, dice que Rainbet es un nombre de marca de Rain Group Ltd. Las menciones están publicadas en páginas de Rainbet. **No tenemos evidencia que aclare la relación entre Rain Group Ltd y RBGAMING N.V. y no resolvemos una sola razón social.**
 
-La [ficha de Rainbet](https://www.planetaruleta.com/casinos/rainbet/) reúne los datos declarados del operador. Esta guía entra en lo que cada afirmación prueba y lo que no.
+## 3. Qué está confirmado y qué no
 
-## 2. La licencia: qué se puede verificar y qué no
-
-### 2.1 El validador del sello
-
-**Página de validación del sello de Anjouan, leída el 10 nov 2026.** Muestra "Rain Group Ltd", el sitio registrado rainbet.com, "Operating status: VALID" y "License No. ALSI-152406029-FI2, issued by the Offshore Finance Authority of the State of Anjouan". Arriba, la misma página muestra el aviso "This seal validation page has expired since it was generated on: Jun 11, 2025" y, en la línea siguiente, dice que ese mensaje puede deberse a un intento de validación desde una página cargada hace más de 20 minutos.
-
-Citamos "VALID" solo junto con ese aviso de caducidad de la página de validación. **No leemos "VALID" como una confirmación nuestra de que la licencia está vigente**, ni el aviso de junio de 2025 como una prueba de que la licencia haya vencido. Son textos de esa página, no un veredicto nuestro. El vencimiento que aparece en la página de registro (apartado 2.2) es un dato distinto; no los mezclamos.
-
-### 2.2 La página de registro
-
-**Observación de una página de registro en anjouangaming.com, leída el 10 nov 2026.** En el registro embebido figura Rain Group Ltd, estado "valid", número ALSI-152406029-FI2, tipo b2c, emisión 14 jun 2024, vencimiento 13 jun 2027, dominio asociado rainbet.com. El estado se cita en minúsculas, tal como aparece ahí.
-
-Pudimos comprobar que esa fila está publicada en esa página. Esta observación del registro no confirma la validez jurídica de la licencia: muestra lo que esa página publica, no un dictamen nuestro ni de una autoridad de tu país.
-
-### 2.3 Qué significaría, y qué no, una licencia de Anjouan
-
-Aunque se confirmara su validez jurídica, una licencia de Anjouan no es una licencia del registro de tu país. No es un permiso local, no dice si apostar en línea es legal donde vives y no acredita retiros, saldos ni seguridad de una cuenta. Esta guía no concluye sobre la legalidad en un país concreto.
-
-## 3. Retiros y KYC según sus términos
-
-**Términos de Rainbet, §8 y §20.1, leídos el 10 nov 2026.** Condiciones contractuales descritas, no una recomendación de apostar para desbloquear fondos ni un plazo que te podamos garantizar.
-
-- **§8.1.** El retiro mínimo por operación es de 15 USD (o el equivalente en otra moneda), salvo cierre de cuenta, en cuyo caso el texto permite retirar el saldo completo.
-- **§8.2.** No hay comisiones de retiro si se apuesta (rollover) el depósito al menos una vez. Si se opta por una de las promociones, el texto exige apostar el doble de esa cantidad habitual.
-- **§8.3.** Se reservan pedir documento de identidad, confirmación de domicilio u otros procedimientos (selfie, llamada de verificación, etc.) antes de conceder un retiro, y también en cualquier momento de la relación.
-- **§8.4.** Los retiros deben ir al mismo método con el que se depositó, salvo que, a su criterio y con comprobaciones adicionales, acepten otro.
-- **§8.7.** Todos los depósitos cripto quedan sujetos a un "1x wager lock".
-- **§20.1 (KYC).** Pueden pedir documentación para determinar identidad y ubicación en cualquier momento. Si la verificación de identidad no se completa en 72 horas, se reservan restringir el servicio, los pagos, los retiros y el acceso a fondos. El análisis puede tardar hasta 7 días hábiles. El texto lista, entre los documentos a cargar, una identificación oficial con foto, una selfie con ese documento y un extracto bancario o factura de servicios. Con estado "Temporarily Approved", el tope de depósito agregado es de 500 EUR y no se pueden completar retiros. El mismo apartado dice que no superar la verificación de identidad conlleva la confiscación de los fondos, y que no superar el proceso KYC o presentar documentos falsificados conlleva el cierre permanente de la cuenta y la pérdida de todos los fondos.
-
-**Ayuda "How much time does it take for a withdrawal?", 25 may 2026, leída el 10 nov 2026.** El artículo dice: "Our team typically processes all transactions within 5–15 minutes. While certain withdrawals may occasionally undergo a standard security review, rest assured that these are handled promptly and will still be completed within moments." En cripto, añade que la confirmación en red puede tardar de 5 a 45 minutos, según la red y la comisión. **Ese "typically" no es un plazo garantizado:** el mismo pasaje admite revisiones de seguridad. La homepage repite la franja de 5 a 15 minutos; no la usamos como un compromiso más firme que el de la ayuda.
-
-Si un retiro queda parado, el detalle de estados y de rollover está en [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/) y en [antes de retirar: rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
+- **Publicado por Rainbet, leído el 23 dic 2026:** los términos nombran a Rain Group Ltd, registro 16077, y dicen que está licenciada en Anjouan. El JSON-LD nombra a RBGAMING N.V. El pie nombra a Rain Group Ltd.
+- **Observación del registro, leído el 23 dic 2026:** Rain Group Ltd, ALSI-152406029-FI2, estado "valid", vencimiento 13 jun 2027, dominio rainbet.com. No es un dictamen de validez jurídica.
+- **No confirmado:** la relación entre Rain Group Ltd y RBGAMING N.V. Tampoco confirmamos la validez jurídica de la licencia, ni si apostar en línea es legal donde vives.
+- **Validador del sello:** la última lectura de esa página es del 10 nov 2026. Esa lectura no se repitió el 23 dic 2026.
 
 ## 4. Sitios oficiales y copias
 
 **Pie de la página de inicio de Rainbet, leído el 10 nov 2026.** El pie incluye un enlace "Official Sites" que lleva a una lista de direcciones oficiales. **No reproducimos esa lista ni enlazamos esa página.** El modo de usarla es partir de un favorito que hayas guardado tú y comprobar que la dirección en la que estás figura en esa lista.
 
-Un final distinto o una palabra de más no basta, por sí solo, para probar que una dirección es una copia. El patrón y cómo revisarlo están en [depositar para retirar: bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/). El 1 nov 2026 publicamos una señal sobre [las dos copias falsas del 1 nov](https://www.planetaruleta.com/actualidad/#copias-falsas-rainbet-2026-11-01). Esta guía no vuelve a afirmar ni nombra aquí ningún dominio de esas copias.
+Un final distinto o una palabra de más no basta, por sí solo, para probar que una dirección es una copia. El patrón y cómo revisarlo están en [depositar para retirar: bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/). El 1 nov 2026 publicamos un aviso sobre [las dos copias falsas del 1 nov](https://www.planetaruleta.com/actualidad/#copias-falsas-rainbet-2026-11-01). Esta guía no vuelve a afirmar ni nombra aquí ningún dominio de esas copias.
 
 ## 5. Qué no usamos y por qué
 
-No citamos índices, notas ni recuentos de reseñas de sitios de opiniones ni de comunidades. Un número de un tercero se leería como si fuera nuestra nota. Esta página no puntúa a Rainbet y no hereda el puntaje de nadie. Tampoco usamos autodescripciones de marketing (legítimo, el más seguro, el más rápido) como si fueran hechos verificados.
+No citamos índices, notas ni recuentos de reseñas de sitios de opiniones ni de comunidades. Un número de un tercero se leería como si fuera nuestra nota. Esta página no puntúa a Rainbet y no hereda el puntaje de nadie. Tampoco usamos autodescripciones de marketing (legítimo, el más seguro, el más rápido) como si fueran hechos verificados. El artículo de ayuda "Why players trust Rainbet" es una autodescripción de marketing y no lo usamos como prueba.
 
 ## 6. Antes de depositar
 
@@ -2668,21 +2658,21 @@ Esta guía no califica a ninguna sala: junta lo que se puede revisar y lo que no
 
 ## 7. Preguntas frecuentes
 
+### ¿Rainbet es confiable?
+
+Esta guía no responde con un sí ni con un no. Junta lo que Rainbet publica sobre su licencia y su dueño, lo que aparece en el registro de Anjouan y lo que no pudimos confirmar. No hay puntaje ni veredicto. Una licencia de Anjouan no es una licencia local de tu país. +18.
+
 ### ¿Quién es el dueño de Rainbet?
 
-Según los términos de Rainbet, leídos el 10 nov 2026, el servicio es propiedad de Rain Group Ltd, registrada en Anjouan con número de empresa 16077. El JSON-LD de la página de inicio, leído el mismo día, nombra a RBGAMING N.V. como razón social. Las dos menciones están publicadas en páginas de Rainbet; no tenemos evidencia que aclare la relación entre ambas entidades.
+Según los términos de Rainbet, leídos el 23 dic 2026, el servicio es propiedad de Rain Group Ltd, registrada en Anjouan con número de empresa 16077. El JSON-LD de la página de inicio, leído el mismo día, nombra a RBGAMING N.V. como razón social. El pie de la página de inicio, leído el 23 dic 2026, dice que Rainbet es un nombre de marca de Rain Group Ltd. No tenemos evidencia que aclare la relación entre Rain Group Ltd y RBGAMING N.V.
 
 ### ¿Rainbet tiene licencia?
 
-Rainbet declara, en sus términos, estar licenciada en Anjouan para juegos de azar en línea. En el registro de anjouangaming.com (revisado 10 nov 2026) figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com, con estado "valid" y vencimiento 13 jun 2027. Esta observación del registro no confirma su validez jurídica ni supone una licencia de Argentina ni de otro país de LatAm. Esta respuesta no es un sí ni un no.
+Rainbet declara, en sus términos, estar licenciada en Anjouan para juegos de azar en línea. En el registro de anjouangaming.com, leído el 23 dic 2026, figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com, con estado "valid" y vencimiento 13 jun 2027. Esta observación del registro no confirma su validez jurídica. Una licencia de Anjouan no es una licencia local de tu país. Esta respuesta no es un sí ni un no.
 
 ### ¿16077 es el número de licencia?
 
-No. Según los términos de Rainbet, 16077 es el número de registro de la empresa. El número de licencia que publican el validador del sello y la página de registro es ALSI-152406029-FI2.
-
-### ¿Cuánto tarda un retiro en Rainbet?
-
-La ayuda de Rainbet del 25 may 2026, leída el 10 nov 2026, dice que el equipo suele procesar las transacciones en 5–15 minutos, y en el mismo pasaje advierte que algunos retiros pueden pasar por una revisión de seguridad. En cripto, la confirmación en red puede tardar de 5 a 45 minutos. No es un plazo garantizado. Los términos, además, permiten pedir verificación de identidad antes de un retiro y describen un estado "Temporarily Approved" en el que no se pueden completar retiros.
+No. Según los términos de Rainbet, leídos el 23 dic 2026, 16077 es el número de registro de la empresa. El número de licencia que publica el registro de Anjouan es ALSI-152406029-FI2.
 
 ### ¿Cómo sé si estoy en el sitio oficial?
 
@@ -2690,7 +2680,7 @@ Parte de un favorito que hayas guardado y comprueba que la dirección figure en 
 
 Esta guía no califica a ninguna sala: junta lo que se puede revisar y lo que no, con fecha. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
 
-La ficha está en [Rainbet](https://www.planetaruleta.com/casinos/rainbet/). Lo que dice la ley en Colombia, sin decir si puedes jugar: [Rainbet en Colombia](https://www.planetaruleta.com/guias/rainbet-por-pais/).
+Bono, retiros, países y KYC: [ficha de Rainbet](https://www.planetaruleta.com/casinos/rainbet/). Lo que dice la ley en Colombia, sin decir si puedes jugar: [Rainbet en Colombia](https://www.planetaruleta.com/guias/rainbet-por-pais/).
 
 URL: https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/
 
@@ -3483,7 +3473,7 @@ Señal del 1 nov 2026 (confianza media en uno de los dos dominios): dos copias f
 
 Guía publicada: [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/), revisada el 30 oct 2026.
 
-Guía publicada: [Rainbet: qué se puede verificar y qué no](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/), revisada el 10 nov 2026.
+Guía publicada: [¿Rainbet es confiable? Licencia, dueño y qué pudimos verificar](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/), revisada el 10 nov 2026.
 
 Revisado el 10 dic 2026.
 
