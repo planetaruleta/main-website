@@ -1,6 +1,18 @@
 {
   "senales": [
     {
+      "id": "lobby-shuffle-gates-of-waifu-2500-2026-12-22",
+      "fecha": "2026-12-22",
+      "operador": "Shuffle",
+      "categoria": "Lobby",
+      "kicker": "Shuffle · Lobby",
+      "titulo": "Shuffle Gates of Waifu 2500: pozo de $20.000, ventana publicada del 21 dic 00:00 UTC al 28 dic 00:00 UTC",
+      "resumen": "Nota del canal (Telegram n.º 54, 22 dic 2026): Shuffle publica la promo \"$20,000 - Gates of Waifu 2500!\". El pozo es de $20.000 USD, repartido entre los 1.000 mejores multiplicadores individuales en Gates of Waifu 2500. Apuesta mínima $0,40 USD. Solo Real Play.\nVentana publicada por Shuffle: del 21 dic 00:00 UTC al 28 dic 00:00 UTC. Elegibilidad: rango Wood o superior. Las cuentas en modo Rollover quedan fuera. Los términos de la promo no aclaran si el premio entra en efectivo o bono con rollover, ni listan países elegibles. Solo suma si ya ibas a jugar ese volumen.",
+      "numero": "$20.000",
+      "ends_at": "2026-12-28T00:00:00Z",
+      "fuentes_html": "Fuente · <a href=\"https://t.me/planetaruleta/54\" target=\"_blank\" rel=\"noopener\">Telegram · post n.º 54</a> · 22 DIC 2026"
+    },
+    {
       "id": "lobby-rainbet-christmas-cash-bonanza-2026-12-19",
       "fecha": "2026-12-19",
       "operador": "Rainbet",
