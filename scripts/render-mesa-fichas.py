@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render mesa fichas for the six offshore operators.
+"""Render mesa fichas for the seven offshore operators.
 
 Facts come from the homepage intel JSON, the señales archive, and the 03 OCT 2026
 fact-check of official help, terms, and licence pages. HTML in /casinos/ is the
@@ -32,6 +32,7 @@ OPS = [
     ("cloudbet", "Cloudbet", True, "En Casinos"),
     ("roobet", "Roobet", True, "En Casinos"),
     ("duelbits", "Duelbits", True, "En Casinos"),
+    ("goated", "Goated", True, "En Casinos"),
 ]
 
 ROWS = [
@@ -44,6 +45,7 @@ ROWS = [
             "≤$2.5k/30d · 10% RB. Tal cual la celda. Sin WR en la celda.",
             "Instant RB · +10% welcome 24h. Tal cual la celda (30 SEP 2026). Sin WR en la celda.",
             "Rakeback: las cifras de la ayuda no cuadran (5% por ventana / máximo recurrente 25%). Bono de bienvenida en giros: fuente de terceros, no de primera mano · 24 OCT 2026. Sin requisito de apuesta en la celda.",
+            "Bono de primer depósito: 100% hasta $1.000 USD, mínimo $20, rollover x35 sobre depósito + bono. Rakeback desde Bronze 1: la tasa base no está declarada en la ayuda de Goated (leída el 23 dic 2026).",
         ],
     ),
     (
@@ -55,6 +57,7 @@ ROWS = [
             "Clase: crypto · buy card (Swapped) · la ayuda lista métodos locales solo para comprar cripto vía Swapped (tercero): SPEI MX, PSE CO, Khipu/Webpay CL; AR y PE no figuran en la tabla del artículo 103366. Lista y redes: en la ayuda de Cloudbet (23 nov 2026).",
             "Clase: crypto · fiat+Swapped · AR: transferencia con DNI (ayuda 18 JUN 2025) · fiat: 1% por depósito (T&C 9.7). Lista y redes: no verificado · 03 OCT 2026.",
             "Clase: crypto · compra fiat vía tercero (PIX BR, tarjetas). Sin método fiat MX/AR; MXN/ARS/CLP solo como moneda de referencia. Retiros solo crypto. Redes: no verificado · 24 OCT 2026. Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.",
+            "USDC en ETH/SOL/BSC, USDT en ETH/SOL/Tron/BSC, BTC, ETH, SOL, XRP con tag, TRX, LTC, BNB. Compra con tarjeta vía Onramper. Métodos de pago locales de LatAm: no declarado en la ayuda de Goated (leída el 23 dic 2026). Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.",
         ],
     ),
     (
@@ -66,6 +69,7 @@ ROWS = [
             "Niveles · L2 ID + prueba de domicilio + face (Sumsub). Disparador, texto de Cloudbet (Terms §21.1.5, 25 nov 2026): verificación al llegar a 2.200 USD depositados en total o superarlos.",
             "L2 ID (pasaporte, licencia o documento de gobierno). Más detalle del disparador: no verificado · 03 OCT 2026.",
             "Controles reforzados alrededor de 2.000 EUR acumulados; pueden pedirlos en cualquier momento. Ayuda, artículo 16335255 · 24 OCT 2026.",
+            "Nivel 1 (nombre legal, fecha de nacimiento y dirección) obligatorio antes de depositar, retirar o usar vault. Nivel 2 (documento) y Nivel 3 (domicilio) solo si el equipo lo pide; los retiros se pausan hasta aprobar. Ayuda, 21 dic 2026.",
         ],
     ),
     (
@@ -77,6 +81,7 @@ ROWS = [
             "Sportsbook declarado: /en/sports, título \"Crypto Sports Betting\". 03 OCT 2026.",
             "Sportsbook listado en su home (31 OCT 2026).",
             "Sportsbook declarado en la ayuda (Fast Facts, 16780663). 24 OCT 2026.",
+            "Sportsbook declarado: el sitio lista Sports y los términos remiten a Sportsbook Rules. 23 dic 2026.",
         ],
     ),
     (
@@ -88,11 +93,13 @@ ROWS = [
             "Curaçao Gaming Authority, OGL/2024/328/0599, Halcyon Super Holdings B.V. (148526). Help, 03 OCT 2026. Una licencia offshore no es una licencia local de tu país.",
             "Curaçao, OGL/2024/687/0427, Raw Entertainment B.V. (157205), según sus términos y el pie de su home (31 OCT 2026). Sin captura del registro del regulador. Una licencia offshore no es una licencia local de tu país.",
             "Curaçao Gaming Authority, OGL/2024/1507/0838, Liquid Entertainment N.V. (153298). Certificado CGA: activa, otorgada el 01/11/2024. Una licencia offshore no es una licencia local de tu país.",
+            "Registro de anjouangaming.com: Mirai Kaze Ltd, ALSI-202411063-FI2, del 4 nov 2024 al 3 nov 2027; verificado el 23 dic 2026. Observación del registro, no confirmación de validez jurídica. Una licencia de Anjouan no es una licencia local de tu país.",
         ],
     ),
     (
         "En Casinos",
         [
+            "sí",
             "sí",
             "sí",
             "sí",
@@ -108,8 +115,9 @@ ROWS = [
             "28 SEP 2026 (rakeback). Level Up: 02 OCT 2026.",
             "25 SEP 2026",
             "23 NOV 2026 (bono, criptos, depósito y apuesta mínimos, retiros). KYC, métodos de pago y países: 04 NOV 2026. Licencia y sportsbook: 03 OCT 2026.",
-            "30 SEP 2026 (bono, KYC, métodos). Sportsbook y licencia verificados el 31 OCT 2026.",
+            "30 SEP 2026 (bono, KYC, métodos). Sportsbook y licencia: verificados el 31 OCT 2026.",
             "24 OCT 2026 (licencia, métodos, países, retiros). Bono de bienvenida y licencia de Anjouan en .io: fuente de terceros. · Plazo y mínimos de retiro: ayuda 16780663 y 16798784, 30 OCT 2026. · Rollover del depósito (§5.3) y plazos indicativos (§7.3): términos, 25 NOV 2026.",
+            "23 dic 2026 (términos, ayuda, registro de Anjouan).",
         ],
     ),
 ]
@@ -506,7 +514,7 @@ INDEX_FAQS = [
     ),
     (
         "¿Qué fichas están en Casinos?",
-        "Seis: Rainbet, Shuffle, Stake, Cloudbet, Roobet y Duelbits. No hay puntaje ni enlace de afiliado.",
+        "Siete: Rainbet, Shuffle, Stake, Cloudbet, Roobet, Duelbits y Goated. No hay puntaje ni enlace de afiliado.",
     ),
     (
         "¿El enlace de afiliado está activo?",
@@ -542,9 +550,9 @@ def fichas_item_list(url: str) -> dict:
 def render_index() -> str:
     path = "/casinos/"
     url = f"{HOST}{path}"
-    title = "Casinos cripto: 6 fichas, sin ranking | Planeta Ruleta"
+    title = "Casinos cripto: 7 fichas, sin ranking | Planeta Ruleta"
     description = (
-        "Seis fichas de casinos cripto offshore: Rainbet, Shuffle, Stake, Cloudbet, Roobet y Duelbits. "
+        "Siete fichas de casinos cripto offshore: Rainbet, Shuffle, Stake, Cloudbet, Roobet, Duelbits y Goated. "
         "Licencia que declaran, KYC y bono. Comparación sin puntaje. +18."
     )
     graph = [
@@ -569,31 +577,32 @@ def render_index() -> str:
     ]
     body = f"""
       {crumbs_html([("Inicio", "/"), ("Casinos", None)])}
-      <header class="hero">
-        <div>
+      <header class="hero hub-split">
+          <div>
           <p class="eyebrow">Casinos</p>
           <h1>Casinos cripto: lo que declara cada ficha</h1>
-          <p class="lede">Seis fichas: Rainbet, Shuffle, Stake, Cloudbet, Roobet y Duelbits. La comparación repite lo declarado. Sin puntaje.</p>
+          <p class="lede">Siete fichas: Rainbet, Shuffle, Stake, Cloudbet, Roobet, Duelbits y Goated. La comparación repite lo declarado. Sin puntaje.</p>
           <p class="lede lede-next">El enlace de afiliado no está activo. Una licencia offshore no es una licencia local de tu país. +18.</p>
-          <p class="meta"><b>Operadores</b> seis · <b>Sin puntaje</b> · <b>Afiliado</b> no activo</p>
+          </div>
+          <aside class="hub-side">
+<p class="meta"><b>Siete operadores</b> · <b>Sin puntaje</b> · <b>Afiliado</b> no activo</p>
           <div class="seals">
             <div class="seal"><span class="ring" aria-hidden="true"></span><span><b>Sin puntaje</b>no hay puesto<br>no hay ganador</span></div>
             <div class="seal"><span class="ring" aria-hidden="true"></span><span><b>Afiliado</b>enlace no activo<br>sin puerta de depósito</span></div>
           </div>
-        </div>
-        {hero_art()}
-      </header>
+          </aside>
+        </header>
       <section class="know" aria-labelledby="operadores-title">
         <h2 id="operadores-title">Lo que importa de cada casino</h2>
         <div class="op-index">
           {index_ops_html()}
         </div>
-        <p class="sub">La tira corta sigue en <a href="/#mesa">la home</a>. Los seis nombres abren su ficha.</p>
+        <p class="sub">La tira corta sigue en <a href="/#mesa">la home</a>. Los siete nombres abren su ficha. Antes de retirar, <a href="/retiros/">retiros</a>. Para clones y bonos falsos, <a href="/seguridad/">seguridad</a>. Las cuentas están en <a href="/calculadoras/">calculadoras</a>.</p>
       </section>
       {affiliate_html()}
       <section class="cmp-sec" id="comparacion" aria-labelledby="comparacion-title">
         <h2 id="comparacion-title">Comparación declarada</h2>
-        <p class="cmp-note">Las seis fichas. Hechos de las fichas y de Actualidad. Hueco = no verificado, con fecha.</p>
+        <p class="cmp-note">Las siete fichas. Hechos de las fichas y de Actualidad. Hueco = no verificado, con fecha. La fecha de esta página es el 4 nov 2026. Cada dato trae la suya en la fila Última revisión.</p>
         {compare_table()}
       </section>
       <section class="block" id="faq" aria-labelledby="faq-title">
@@ -645,6 +654,7 @@ FICHAS = {
             "En la homepage también está escrito un mínimo de retiro de 15 USD y apostar 1x el depósito antes de retirar. No es un plazo. Los 5 a 15 minutos de la home y de la ayuda (según Rainbet es lo habitual, con posibles revisiones de seguridad) no entran como SLA: el retiro de la ficha sigue en sin dato.",
         ],
         "retiro_html": '<h3 id="como-retirar">Cómo retirar</h3><div class="prose"><p>Guías con la lectura del 16 dic 2026: <a href="/retiros/">retiros</a>, <a href="/guias/minimo-de-retiro-cripto/">mínimo de retiro</a> y <a href="/guias/cuanto-tarda-un-retiro-cripto/">cuánto tarda</a>, <a href="/guias/retiro-pendiente-en-revision/">qué significa pendiente</a> y <a href="/guias/retiro-en-revision-y-rechazo/">por qué rechazan o demoran</a>.</p></div>',
+        "after_faq_html": '<p class="sub">También en el sitio: <a href="/retiros/">Retiros y pagos</a>, <a href="/seguridad/">Seguridad y estafas</a> y <a href="/guias/rainbet-por-pais/">Rainbet en Colombia</a>, primero la ley, sin botón para jugar.</p>',
         "bono": [
             "El chip de la fila es el welcome, no el race ni los RakeBoosts. Camino A: 40x sobre depósito+bono (100% / 50% / 100% + 20 tiradas, mínimo 30 USD, máximo 700 USD por tramo, apuesta máxima 2% del depósito según T&C (la ayuda dice 1%), slots con RTP mayor a 97,4% fuera). Camino B: sin ese rollover; se desbloquea al jugar. Hay que optar en promotions antes de depositar. Fuente: homepage, 25 SEP 2026.",
             "El Daily Race del 03 OCT (ventana distinta del 26 SEP) y el torneo Gates of Olympus 2500 del 30 SEP son señales de lobby, con ventana publicada. No reemplazan el chip.",
@@ -977,6 +987,7 @@ FICHAS = {
         "kyc_guide_html": '<div class="prose"><p>Registro en corto (ayuda, verificada el 25 nov 2026): te registras con email y contraseña, o con Google o GitHub, y activas la cuenta desde el email de confirmación. Registrarte no es verificarte: sin nivel 2 rigen los topes de 2.200 USD. Depósito mínimo: su ayuda en español dice "Todos los depósitos deben ser de mínimo $1 USD" y, más abajo, que la mayoría está por debajo de 1 USD, "por lo general de $0,10 a $0,50 USD o su equivalente". El monto mínimo exacto de cada moneda aparece en la pantalla de depósito. Apuesta mínima: en deportes, su ayuda y sus términos dan cifras distintas. En casino no encontramos un mínimo general publicado en su ayuda ni en sus términos, y para esports su ayuda no publica un mínimo aparte (verificado el 23 nov 2026).</p><p>El paso a paso del registro, la lista completa de países restringidos, los documentos del KYC, el depósito y la apuesta mínima están en la <a href="/guias/cloudbet-registro-paises-kyc/">guía de registro, países y KYC de Cloudbet</a>.</p></div>',
         "juegos_guide_html": '<div class="prose"><p>Casino con bitcoin y otras criptos: la ayuda de Cloudbet (verificada el 4 nov 2026) agrupa el casino en Originals, slots, casino en vivo, juegos de mesa RNG, crash y arcade, con más de 100 estudios. Según esa ayuda, la verificación provably fair aplica a sus Originals: Mines, Dice, Advance Dice y Plinko.</p><p>Plinko en Cloudbet: filas, niveles, RTP declarado, BOOST con recargo y cómo verificar una tirada, según las páginas de Cloudbet, están en la <a href="/guias/plinko-cloudbet/">guía de Plinko en Cloudbet</a>. Aquí no repetimos esas cifras.</p></div>',
         "kyc": "KYC declarado por niveles. Level 2: foto del documento, prueba de domicilio y verificación de rostro. Sumsub está en Terms §21.1.3; el artículo de niveles no lo nombra. El help dice que verificar es opcional y que pueden pedir la verificación en cualquier momento. Hasta completar el Level 2, el help publica un tope de 2.200 USD en depósitos acumulados de por vida y de 2.200 USD por día en retiros; esos topes no están en la celda de la tabla. Disparador fijo: según sus términos (§21.1.5), Cloudbet pide verificar tu identidad cuando tus depósitos acumulados llegan a 2.200 USD o los superan; hasta completarla, depósitos y retiros pueden quedar restringidos y los fondos, bloqueados. Fuente: help y Terms (versión del 30 SEP 2026), verificados el 25 nov 2026.",
+        "kyc_html": ' Registro, países restringidos y los niveles, en una guía aparte: <a href="/guias/cloudbet-registro-paises-kyc/">Cloudbet, registro y KYC</a>.',
         "offshore": "Cloudbet publica Curaçao Gaming Authority, OGL/2024/328/0599, a nombre de Halcyon Super Holdings B.V. (148526). Una licencia offshore no es una licencia local de tu país. Esta ficha no rankea operadores y no explica cómo evadir un bloqueo. +18.",
         "senales": [
             {
@@ -1186,6 +1197,74 @@ FICHAS = {
             ),
         ],
     },
+    "goated": {
+        "name": "Goated",
+        "h1": "Goated: ficha de casino",
+        "title": "Goated: licencia, KYC y retiro (ficha) | Planeta Ruleta",
+        "description": "Goated: licencia de Anjouan ALSI-202411063-FI2, KYC Nivel 1 antes del depósito y retiro 1x. Sin puntaje. Una licencia offshore no es una licencia local de tu país. +18.",
+        "modified": "2026-12-23",
+        "published": "2026-12-23",
+        "reviewed": "2026-12-23",
+        "lede": [
+            "Goated es un casino cripto operado por Mirai Kaze Ltd. Los términos nombran la licencia de Anjouan ALSI-202411063-FI2. Una licencia de Anjouan no es una licencia local de ningún país de Latinoamérica.",
+            "El 21 dic 2026 Dana White anunció la compra. El precio, el vendedor y el porcentaje de participación no se revelaron. Sin nota y sin enlace de afiliado. Revisar la ley local es responsabilidad tuya. +18.",
+        ],
+        "sheet": [
+            ("Empresa", "Mirai Kaze Ltd, registro 16180, Hamchako, Mutsamudu, Anjouan. Términos de Goated, leídos el 23 dic 2026."),
+            ("Licencia", "Anjouan, ALSI-202411063-FI2. Registro oficial verificado el 23 dic 2026: del 4 nov 2024 al 3 nov 2027. Observación del registro, no confirmación de validez jurídica. Una licencia de Anjouan no es una licencia local de tu país."),
+            ("Monedas", "USDC en Ethereum, Solana y BNB Smart Chain. USDT en Ethereum, Solana, Tron y BNB Smart Chain. BTC, ETH, SOL, XRP con tag obligatorio, TRX, LTC y BNB. Compra con tarjeta vía Onramper. Métodos de pago locales de LatAm: no declarado en la ayuda de Goated (leída el 23 dic 2026). Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país."),
+            ("Idiomas", "La ayuda y el sitio, leídos el 23 dic 2026, están en inglés, japonés, portugués y ruso. No hay interfaz en español."),
+            ("Última revisión", "23 dic 2026. Términos, ayuda de países, KYC, depósitos, bono, VIP y Dana Race, y el registro de Anjouan."),
+        ],
+        "fuentes": [
+            ("goated.com", "https://www.goated.com/"),
+            ("Términos", "https://www.goated.com/policies/terms"),
+            ("Ayuda: países", "https://www.goated.com/help/article/19194853-where-can-i-play-on-goated"),
+            ("Ayuda: depósitos", "https://www.goated.com/help/article/9378854-deposits-and-withdrawals-on-goated"),
+            ("Registro de Anjouan", "https://anjouangaming.com/license-register/"),
+        ],
+        "plata_title": "Cómo entra y sale el dinero",
+        "plata": [
+            "Según la ayuda de depósitos y retiros, leída el 23 dic 2026: USDC en Ethereum, Solana y BNB Smart Chain; USDT en Ethereum, Solana, Tron y BNB Smart Chain; BTC, ETH, SOL, XRP con destination tag obligatorio, TRX, LTC y BNB. Si no tienes cripto, Wallet y Buy crypto abre Onramper para pagar con tarjeta o transferencia. Los precios y métodos de Onramper varían por país. Métodos de pago locales de LatAm: no declarado en la ayuda de Goated (leída el 23 dic 2026). Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.",
+            "Cada retiro pide el código de dos factores. La comisión de red se cobra aparte del monto. Según la ayuda de coin mixing, leída el 23 dic 2026, hay que apostar el 100% de cada depósito antes de retirar o enviar propinas. El umbral de revisión manual: no declarado en la ayuda de Goated (leída el 23 dic 2026). El estado actual de un token $GOATED: no declarado en la ayuda de Goated (leída el 23 dic 2026).",
+            "Lista propia de Goated, ayuda del 21 dic 2026, leída el 23 dic 2026: bloqueo por IP en Estados Unidos, Reino Unido, Australia, Países Bajos y España. Hay 24 jurisdicciones donde no se puede completar la verificación Nivel 1; de la región LatAm figuran Cuba y Puerto Rico. México, Colombia, Perú, Chile, Argentina, Brasil, Uruguay, Ecuador y Venezuela no aparecen en esa lista propia. Que un país no figure no es una licencia local. Situación regulatoria local de esos países: no verificado. Los términos §7.4, leídos el 23 dic 2026, tratan como incumplimiento ocultar la ubicación. Esta ficha no explica cómo evadir un bloqueo.",
+        ],
+        "retiro_html": '<h3 id="como-retirar">Cómo retirar</h3><p>Guía de esta sala: <a href="/guias/goated-casino/">Goated Casino: licencia, países, KYC y retiro</a>. Mapas generales: <a href="/retiros/">retiros</a>, <a href="/guias/minimo-de-retiro-cripto/">mínimo de retiro</a> y <a href="/guias/txid-y-red-equivocada/">TXID y red equivocada</a>.</p>',
+        "bono": [
+            "Según la ayuda del bono de primer depósito, leída el 23 dic 2026: 100% hasta $1.000 USD, depósito mínimo $20, hay que pedirlo a soporte en vivo antes de apostar. Rollover x35 sobre depósito más bono. La contribución es apuesta x (ventaja de la casa / 0,04). Apuesta máxima $10 durante el rollover. Las apuestas deportivas no cuentan.",
+            "Rakeback desde Bronze 1. La tasa base no está declarada en la ayuda de Goated (leída el 23 dic 2026). Boosts: +15% por 24 h al registrarse, +20% por 72 h con código referido, +10% por 1 h tras el bono diario, semanal o mensual. Lossback estándar de 5% sobre pérdida neta desde Platinum, y uno único en Gold si wallet y vault suman $10 o menos.",
+        ],
+        "kyc": "Según la ayuda de verificación, leída el 23 dic 2026: el Nivel 1 pide nombre legal completo, fecha de nacimiento y dirección, y es obligatorio antes de depositar, retirar o usar vault. El Nivel 2 (documento de identidad) y el Nivel 3 (comprobante de domicilio) solo se piden si el equipo lo solicita. Mientras tanto, los retiros quedan pausados hasta aprobar.",
+        "offshore": "Según los términos de Goated, leídos el 23 dic 2026, el operador es Mirai Kaze Ltd y la licencia es ALSI-202411063-FI2 de Anjouan. El registro oficial, verificado el 23 dic 2026, la lista del 4 nov 2024 al 3 nov 2027. Una licencia offshore no es una licencia local de tu país. Esta ficha no rankea operadores y no explica cómo evadir un bloqueo. +18.",
+        "senales": [
+            {
+                "id": "lobby-goated-dana-race-2026-12-23",
+                "date": "2026-12-23",
+                "when": "23 DIC 2026",
+                "title": "Goated: Dana White anuncia la compra y abre la Dana Race de $1.000.000",
+                "line": "Ventana publicada por Goated del 21 dic 2026 16:00 UTC al 4 feb 2027 16:00 UTC. Precio, vendedor y porcentaje de participación no se revelaron.",
+            }
+        ],
+        "faqs": [
+            (
+                "¿Qué licencia publica Goated?",
+                "Los términos nombran a Mirai Kaze Ltd, registro 16180, y la licencia de Anjouan ALSI-202411063-FI2. El registro oficial, verificado el 23 dic 2026, la lista del 4 nov 2024 al 3 nov 2027. Una licencia de Anjouan no es una licencia local de tu país. +18.",
+            ),
+            (
+                "¿Goated pide KYC antes del primer depósito?",
+                "Sí. Según la ayuda, leída el 23 dic 2026, el Nivel 1 (nombre legal, fecha de nacimiento y dirección) es obligatorio antes de depositar, retirar o usar vault. El Nivel 2 y el Nivel 3 solo si el equipo lo pide.",
+            ),
+            (
+                "¿Hay métodos de pago locales de LatAm?",
+                "No declarado en la ayuda de Goated (leída el 23 dic 2026). La ayuda lista cripto y compra con tarjeta vía Onramper. Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.",
+            ),
+            (
+                "¿Hay enlace de afiliado?",
+                "No. El espacio está en la ficha y dice enlace de afiliado no activo. Esta página no abre una puerta de depósito.",
+            ),
+        ],
+        "kyc_guide_html": '<div class="prose"><p>Lectura larga: <a href="/guias/goated-casino/">Goated Casino: licencia, países, KYC y retiro</a>. Actualidad del 23 dic 2026: <a href="/actualidad/#lobby-goated-dana-race-2026-12-23">Dana Race</a>.</p></div>',
+    },
 }
 
 
@@ -1274,6 +1353,13 @@ INDEX_LINES = [
         "retiros solo en cripto",
         "Certificado OGL/2024/1507/0838, activa. Sin método fiat de México ni Argentina. Las cifras de rakeback de la ayuda no cuadran entre sí.",
     ),
+    (
+        "goated",
+        "Goated",
+        "x35",
+        "D+B · primer depósito",
+        "Bono de primer depósito 100% hasta $1.000, rollover x35. Licencia de Anjouan ALSI-202411063-FI2. KYC Nivel 1 antes del primer depósito.",
+    ),
 ]
 
 GAP = "Huecos marcados a propósito: sin fuente, no hay dato."
@@ -1285,7 +1371,7 @@ VISUAL = {
         "meta": [
             ("Operador", "crypto/offshore"),
             ("Revisión fila", "25 SEP 2026"),
-            ("Señales", "26 SEP–22 OCT"),
+            ("Actualidad", "26 SEP–22 OCT"),
         ],
         "seals": [
             ("Licencia", ["Anjouan · declarada", "Una licencia offshore no es una licencia local de tu país."]),
@@ -1753,6 +1839,83 @@ VISUAL = {
         "big_label": "EUR acumulados, cifra aproximada",
         "kyc_note": "Pueden pedir la verificación en cualquier momento. Centro de ayuda, artículo 16335255 · 24 OCT 2026.",
     },
+    "goated": {
+        "meta": [
+            ("Operador", "casino cripto"),
+            ("Revisión", "23 dic 2026"),
+            ("Licencia", "Anjouan"),
+        ],
+        "seals": [
+            ("Licencia", ["Anjouan · ALSI-202411063-FI2", "Una licencia offshore no es una licencia local de tu país."]),
+            ("Revisión", ["23 dic 2026", "sin nota · +18"]),
+        ],
+        "facts": [
+            ("Licencia", "Anjouan", "ALSI-202411063-FI2"),
+            ("KYC", "Nivel 1", "antes del primer depósito"),
+            ("Antes de retirar", "1x", "cada depósito · ayuda de coin mixing"),
+            ("Bono", "x35", "depósito + bono · primer depósito"),
+        ],
+        "bonus_sub": "El chip es el bono de primer depósito. El rakeback no tiene tasa base publicada.",
+        "paths": [
+            {
+                "lab": "Ayuda · 6 dic 2026",
+                "big": "x35",
+                "title": "Primer depósito",
+                "items": [
+                    "100% hasta $1.000 USD",
+                    "Mínimo $20",
+                    "Pedirlo a soporte antes de apostar",
+                    "Apuesta máxima $10 en el rollover",
+                ],
+            },
+            {
+                "lab": "Ayuda · rakeback",
+                "big": "Bronze 1",
+                "title": "Rakeback, sin tasa base",
+                "items": [
+                    "Empieza en Bronze 1",
+                    "Tasa base no declarada en la ayuda",
+                    "Boosts +15% / +20% / +10%",
+                    "No es el dato principal del chip",
+                ],
+            },
+        ],
+        "hinge_n": "Qué no es",
+        "hinge": "El 100% hasta $1.000 no es rakeback. La tasa base de rakeback no está declarada en la ayuda de Goated (leída el 23 dic 2026).",
+        "rows": [
+            (
+                "Tipos",
+                "Sportsbook: el sitio lista Sports · 23 dic 2026",
+                "Catálogo: originales, slots y casino en vivo, según el sitio",
+            ),
+            (
+                "Vistos",
+                "Dana Race del 23 dic 2026 en Actualidad",
+                "No hay ranking de más jugados",
+            ),
+            (
+                "Jackpot",
+                "Historial de jackpots progresivos: hueco · 23 dic 2026",
+                "Sin pozo en esta ficha",
+            ),
+        ],
+        "side": [
+            ("1x", "Del depósito", "Antes de retirar · ayuda de coin mixing"),
+            ("crypto", "Retiros", "2FA obligatorio · comisión de red aparte"),
+        ],
+        "stages": [
+            ("Depósito", "Crypto", "tarjeta vía Onramper · sin método local declarado"),
+            ("KYC", "Nivel 1", "antes de depositar, retirar o usar vault"),
+            ("Retiro", "Crypto", "2FA · comisión de red aparte"),
+            ("Proceso", "Minutos, según la ayuda", "los montos mayores pasan a revisión · umbral no declarado"),
+        ],
+        "caveat_strong": "Completa el Nivel 1 antes de depositar.",
+        "caveat": "Hay que apostar 1x cada depósito antes de retirar. El umbral de revisión manual no está declarado en la ayuda de Goated (leída el 23 dic 2026).",
+        "chain": ["Nivel 1", "Nivel 2 o 3 si lo piden"],
+        "big": "Nivel 1",
+        "big_label": "antes del primer depósito",
+        "kyc_note": "Nombre legal, fecha de nacimiento y dirección. Ayuda de verificación, leída el 23 dic 2026.",
+    },
 }
 
 
@@ -1942,12 +2105,43 @@ def annex_html(data: dict) -> str:
         </details>"""
 
 
+def reviewed_html(data: dict) -> str:
+    iso = data.get("reviewed")
+    if not iso:
+        return ""
+    return (
+        f'<p class="fecha" data-reviewed><time datetime="{e(iso)}">'
+        f"Revisado el {fecha_corta_es(iso)}</time></p>"
+    )
+
+
+def fecha_corta_es(iso: str) -> str:
+    year, month, day = iso.split("-")
+    corto = ("", "ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic")
+    return f"{int(day)} {corto[int(month)]} {year}"
+
+
 def lede_html(paragraphs: list[str]) -> str:
     bits = []
     for i, paragraph in enumerate(paragraphs):
         cls = "lede" if i == 0 else "lede lede-next"
         bits.append(f'<p class="{cls}">{e(paragraph)}</p>')
     return "".join(bits)
+
+
+def plata_money_html(data: dict) -> str:
+    """Keep the published money block: Brazil warning as a link, retirar notes in the same prose."""
+    bits = []
+    for paragraph in data["plata"]:
+        body, has_warn = peel_warn(paragraph)
+        bits.append(f"<p>{e(body)}</p>")
+        if has_warn:
+            bits.append(warn_html())
+    retiro = data.get("retiro_html") or ""
+    if 'class="prose retiro"' in retiro:
+        return f'<div class="prose">{"".join(bits)}</div>{retiro}'
+    inner = retiro.replace('<div class="prose">', "").replace("</div>", "")
+    return f'<div class="prose">{"".join(bits)}{inner}</div>'
 
 
 def prose_html(paragraphs: list[str]) -> str:
@@ -1961,7 +2155,8 @@ def prose_html(paragraphs: list[str]) -> str:
 
 
 def kyc_prose(data: dict) -> str:
-    parts = [f"<p>{e(data['kyc'])}</p>"]
+    extra = data.get("kyc_html") or ""
+    parts = [f"<p>{e(data['kyc'])}{extra}</p>"]
     parts.extend(f"<p>{e(p)}</p>" for p in data.get("riesgo", []))
     extra = data.get("riesgo_html")
     if extra:
@@ -2061,7 +2256,7 @@ def ficha_nav(data: dict) -> tuple[str, str]:
     items.extend(
         [
             ("riesgo", "Condiciones y riesgo", "Riesgo"),
-            ("senales", "Actualidad observada", "Señales"),
+            ("senales", "Actualidad observada", "Actualidad"),
             ("faq", "Preguntas", "Preguntas"),
             ("comparacion-title", "Comparación declarada", "Comparación"),
             ("otros", "Otros casinos", "Otros"),
@@ -2134,21 +2329,21 @@ def render_ficha(slug: str) -> str:
       <div class="af-main">
       {crumbs_html([("Inicio", "/"), ("Casinos", "/casinos/"), (data["name"], None)])}
       <article class="ficha">
-        <header class="hero">
+        <header class="hero hub-split">
           <div>
             <p class="eyebrow">Ficha de casino · +18</p>
             <h1>{e(data.get("h1_visible") or data["name"])}</h1>
             {lede_html(data["lede"])}
-            {meta_html(visual["meta"])}
-            {seals_html(visual["seals"])}
+            {reviewed_html(data)}
           </div>
-          {hero_art()}
+          <aside class="hub-side">
+<h2 id="importa">Lo que importa de este casino</h2>
+{facts_html(visual["facts"])}
+{meta_html(visual["meta"])}
+            {seals_html(visual["seals"])}
+          </aside>
         </header>
         {chips}
-        <section class="know" aria-labelledby="importa">
-          <h2 id="importa">Lo que importa de este casino</h2>
-          {facts_html(visual["facts"])}
-        </section>
         <section class="bonus" aria-labelledby="bono">
           <h2 id="bono">Bono real vs marketing</h2>
           <p class="sub">{e(visual["bonus_sub"])}</p>
@@ -2166,7 +2361,7 @@ def render_ficha(slug: str) -> str:
           <h2 id="plata">{e(data["plata_title"])}</h2>
           {flow_html(visual["stages"])}
           <p class="caveat"><strong>{e(visual["caveat_strong"])}</strong> {e(visual["caveat"])}</p>
-          {prose_html(data["plata"])}{data.get("retiro_html", "")}
+          {plata_money_html(data)}
         </section>
         {mexico_section(data.get("mexico_html") or "")}<section class="kyc" aria-labelledby="riesgo">
           <div class="kyc-grid">
@@ -2187,6 +2382,7 @@ def render_ficha(slug: str) -> str:
           {annex_html(data)}
           {affiliate_html()}
         </section>
+        {data.get("after_faq_html", "")}
         <section class="block" id="faq" aria-labelledby="faq-title">
           <h2 id="faq-title">Preguntas</h2>
           {faq_html(faqs)}
@@ -2243,7 +2439,7 @@ def assert_open_compliance(text: str, slug: str, data: dict) -> None:
         "no es un enlace de afiliado y no abre un depósito.",
         data["offshore"],
     ]
-    if slug == "cloudbet":
+    if slug in {"cloudbet", "goated"}:
         needles.append("Revisar la ley local es responsabilidad tuya. +18.")
     parser = _OpenCopy(tuple(needles))
     parser.feed(text)

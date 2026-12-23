@@ -2,6 +2,13 @@
   "note": "The 3–4 most recent things actually shipped, newest first. Aviv's rule (22 Nov 2026): the homepage must not go more than 4 days without a visible update. After editing this file, run: python3 scripts/render_novedades.py && python3 scripts/render_novedades.py --check",
   "items": [
     {
+      "date": "2026-12-23",
+      "title": "Goated: Dana White anuncia la compra y abre la Dana Race de $1.000.000",
+      "href": "/actualidad/#lobby-goated-dana-race-2026-12-23",
+      "line": "Ventana publicada por Goated del 21 dic 2026 16:00 UTC al 4 feb 2027 16:00 UTC. El detalle, con fuente, está en Actualidad, en la guía y en la ficha.",
+      "source": "Homepage Novedades lead for the 23 Dec Actualidad item. Links the in-page archive anchor. Date is the publication day of the guide and ficha. To stay at the 4-item cap, the 16 Dec Telegram row is dropped."
+    },
+    {
       "date": "2026-12-22",
       "title": "Shuffle Gates of Waifu 2500: pozo de $20.000",
       "href": "/actualidad/#lobby-shuffle-gates-of-waifu-2500-2026-12-22",
@@ -21,13 +28,6 @@
       "href": "/guias/bono-sin-rollover/",
       "line": "Sin rollover, también llamado wager-free, quiere decir que esa promo no multiplica el bono antes de retirar lo ganado con él.",
       "source": "Live guide (HTTP 200 on 19 Dec 2026 ~07:58 IL, Asia/Jerusalem): https://www.planetaruleta.com/guias/bono-sin-rollover/. In origin/main 40e12bd (PR #115, merge 2026-12-17 05:40:33 -0800 = 17 Dec 2026 15:40 IL). JSON-LD datePublished and dateModified 2026-12-17; sitemap lastmod 2026-12-17; visible byline Revisado el 17 dic 2026. Title and og:title: Bono sin rollover: qué significa de verdad | Planeta Ruleta; strip title drops the site suffix (R-AK). Line is the guide's own answer sentence, verbatim. No operator names, no CTA, no new claims. Draft only; date applies only if the refresh ships with this 17 Dec lead. To stay at the 4-item cap, the 25 Nov Antes de retirar row is dropped; the 16 Dec Telegram lead moves into the older list unchanged."
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Si para cobrar un premio que te llegó por mensaje tienes que pagar, no es un bono.",
-      "href": "https://t.me/planetaruleta/48",
-      "line": "Telegram, post n.º 48: las señales de este patrón y por qué nunca hay que pagar ni depositar para desbloquear un retiro prometido por mensaje.",
-      "source": "Public Telegram preview https://t.me/s/planetaruleta fetched 16 Dec 2026 13:09 IL (Asia/Jerusalem): data-post planetaruleta/48, time datetime=2026-12-16T06:01:08+00:00 = 16 Dec 2026 08:01 IL. Public link https://t.me/planetaruleta/48 (HTTP 200 on 16 Dec 2026). First line of the post, quoted exactly (R-AK(2)): Si para cobrar un premio que te llegó por mensaje tienes que pagar, no es un bono. The link opens the Telegram post itself (R-AK(1)); the line says so in visible text. Date is the post datetime converted to IL (R-AK(3)), not the date of the related guide /guias/pagar-para-retirar-bono-falso/ (datePublished and sitemap lastmod 2026-10-30). Line restates the post: Señales que se repiten en este patrón; Nunca pagues ni deposites para desbloquear un retiro que te prometieron por mensaje. No amounts, no operator names, no CTA, no new claims. Precedent: the 21 NOV row in the first strip (PR #77) linked https://t.me/planetaruleta/45 the same way. To stay at the 4-item cap, the 23 NOV Bono Cloudbet row is dropped; the 10 Dec lead moves into the older list unchanged, and the 2 Dec and 25 Nov rows stay byte-for-byte from origin/main 1abc192, source fields included. Homepage masthead dateline set to 16 de diciembre de 2026 to equal the newest Novedades date (Peter's written ruling 10 Dec 2026, rulebook v1.92)."
     }
   ]
 }

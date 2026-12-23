@@ -9,7 +9,8 @@
       "stake",
       "cloudbet",
       "roobet",
-      "duelbits"
+      "duelbits",
+      "goated"
     ],
     "candidatos_sin_ficha": [],
     "note": "Editorial profiles for all six. No numeric scores, no affiliate URL, no /casinos/ play pages. sheet_ready stays false. Cloudbet jurisdiccion stays null on this strip (licence is on the ficha, not an Ámbito column). Regenerate HTML with scripts/render-mesa-fichas.py."
@@ -218,6 +219,13 @@
     }
   ],
   "senales_timeline": [
+    {
+      "id": "lobby-goated-dana-race-2026-12-23",
+      "tipo": "lobby",
+      "fecha": "2026-12-23",
+      "status": "ready",
+      "ends_at": "2027-02-04T16:00:00Z"
+    },
     {
       "id": "lobby-shuffle-gates-of-waifu-2500-2026-12-22",
       "tipo": "lobby",

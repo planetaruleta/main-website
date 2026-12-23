@@ -47,6 +47,7 @@ FICHA_SLUGS = {
     "Cloudbet": "cloudbet",
     "Roobet": "roobet",
     "Duelbits": "duelbits",
+    "Goated": "goated",
 }
 MONTHS = (
     None,

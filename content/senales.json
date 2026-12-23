@@ -1,6 +1,18 @@
 {
   "senales": [
     {
+      "id": "lobby-goated-dana-race-2026-12-23",
+      "fecha": "2026-12-23",
+      "operador": "Goated",
+      "categoria": "Lobby",
+      "kicker": "Goated · Lobby",
+      "titulo": "Goated: Dana White anuncia la compra y abre la Dana Race de $1.000.000",
+      "resumen": "El 21 dic 2026 Dana White anunció la compra de Goated. El precio, el vendedor y el porcentaje de participación no se revelaron. Goated abrió la Dana Race de $1.000.000 en USDC para el top 1.000.\nVentana publicada por Goated del 21 dic 2026 16:00 UTC al 4 feb 2027 16:00 UTC. Cuentan apuestas de casino en dinero real y packs. Sportsbook, saldos promo y bonos sticky no cuentan. Una licencia de Anjouan no es una licencia local. Guía: /guias/goated-casino/. Ficha: /casinos/goated/.",
+      "numero": "$1.000.000",
+      "ends_at": "2027-02-04T16:00:00Z",
+      "fuentes_html": "Fuentes · <a href=\"https://x.com/danawhite/status/2135057718427660393\" target=\"_blank\" rel=\"noopener\">Dana White en X</a> · <a href=\"https://www.goated.com/help/article/19194810-1-000-000-dana-white-race\" target=\"_blank\" rel=\"noopener\">ayuda de la Dana Race</a> · <a href=\"/guias/goated-casino/\">guía de Goated</a> · <a href=\"/casinos/goated/\">ficha de Goated</a> · 23 DIC 2026"
+    },
+    {
       "id": "lobby-shuffle-gates-of-waifu-2500-2026-12-22",
       "fecha": "2026-12-22",
       "operador": "Shuffle",
