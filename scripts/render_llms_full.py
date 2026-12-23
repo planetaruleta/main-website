@@ -54,6 +54,7 @@ PAGES: list[tuple[str, str]] = [
     ("guias/costo-de-enviar-usdt/index.html", f"{ORIGIN}/guias/costo-de-enviar-usdt/"),
     ("guias/verificar-direccion-de-wallet/index.html", f"{ORIGIN}/guias/verificar-direccion-de-wallet/"),
     ("guias/deposito-cripto-o-tarjeta/index.html", f"{ORIGIN}/guias/deposito-cripto-o-tarjeta/"),
+    ("guias/goated-casino/index.html", f"{ORIGIN}/guias/goated-casino/"),
 ]
 
 VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}

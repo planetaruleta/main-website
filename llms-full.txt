@@ -112,7 +112,7 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 
 ## Por país
 
-3 guías
+4 guías
 
 - **[Stake por país](https://www.planetaruleta.com/guias/stake-por-pais/)**
 
@@ -123,6 +123,9 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 - **[Rainbet en Colombia](https://www.planetaruleta.com/guias/rainbet-por-pais/)**
 
   Qué dice la ley de Colombia, qué dice Rainbet y qué todavía no sabemos. Primero la ley, sin botón para jugar.
+- **[Goated Casino: licencia, países, KYC y retiro](https://www.planetaruleta.com/guias/goated-casino/)**
+
+  Operador, licencia de Anjouan, lista propia de países, KYC antes del depósito y retiro 1x. Una licencia de Anjouan no es una licencia local.
 
 ## Cripto y pagos
 
@@ -3280,6 +3283,181 @@ Porque el procesador es otra empresa. Su verificación no es la de la sala y no 
 Ningún botón del cajero cambia la ventaja de la casa ni convierte un envío en una compra segura. Si el juego se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/). +18.
 
 URL: https://www.planetaruleta.com/guias/deposito-cripto-o-tarjeta/
+
+Guía · +18 · alfabetización
+
+# Goated Casino: licencia, países, KYC y retiro
+
+Goated es un casino cripto operado por Mirai Kaze Ltd, con licencia de Anjouan ALSI-202411063-FI2. El 21 de diciembre de 2026 Dana White anunció que lo había comprado. El precio, el vendedor y el porcentaje de participación no se revelaron. Esa compra no es una señal de confianza ni de seguridad. Una licencia de Anjouan no es una licencia local en ningún país de Latinoamérica. Esta guía no dice que Goated sea legal, esté disponible ni autorizado en un país concreto. +18.
+
+Revisado el 23 dic 2026
+
+## 1. Lo esencial
+
+- **Qué es.** Casino cripto y sportsbook. El operador, según los términos leídos el 23 dic 2026, es Mirai Kaze Ltd, registro 16180, en Anjouan.
+- **Licencia.** ALSI-202411063-FI2. El registro oficial de Anjouan, verificado el 23 dic 2026, la lista del 4 nov 2024 al 3 nov 2027. Es una observación del registro, no un dictamen jurídico.
+- **Dana White.** Anunció la compra el 21 dic 2026. Precio, vendedor y porcentaje de participación: no revelados.
+- **Países.** Goated publica su propia lista de bloqueo por IP y de verificación restringida. Eso no equivale a una licencia local. Países de LatAm sin verificación regulatoria propia: no verificado.
+- **KYC.** Nivel 1 antes del primer depósito. Nombre legal, fecha de nacimiento y dirección.
+- **Retiro.** Cripto, 2FA, comisión de red aparte, y apostar 1x cada depósito antes de retirar.
+
+La ficha corta está en [Goated](https://www.planetaruleta.com/casinos/goated/). El aviso del 23 dic 2026 está en [Actualidad](https://www.planetaruleta.com/actualidad/#lobby-goated-dana-race-2026-12-23).
+
+## 2. Qué pasó el 21 de diciembre
+
+El 21 dic 2026 Dana White publicó en X que había comprado un casino y sportsbook llamado Goated, y presentó la Dana Race. Goated lo confirmó el mismo día. El 22 dic 2026 Goated anunció como nuevo CEO a Tim Poster, ex copropietario del Golden Nugget.
+
+Qué no se reveló: el precio, el vendedor y el porcentaje de participación. No usamos la compra como prueba de confianza ni de seguridad.
+
+Según un vocero de UFC citado por la prensa el 22 y 23 dic 2026, la compra es una inversión personal y el sportsbook no aceptará apuestas de deportes de combate, incluidos UFC, Power Slap y boxeo. Esa frase no aparece en las páginas de ayuda de Goated leídas el 23 dic 2026.
+
+Fuentes del anuncio: [post de Dana White, 21 dic 2026](https://x.com/danawhite/status/2135057718427660393), [post de Goated, 21 dic 2026](https://x.com/goatedcom/status/2135072293932126539) y [post del nuevo CEO, 22 dic 2026](https://x.com/goatedcom/status/2135282731005497816).
+
+## 3. Dana Race de $1.000.000
+
+Según la ayuda de Goated, leída el 23 dic 2026: ventana publicada por Goated del 21 dic 2026 16:00 UTC al 4 feb 2027 16:00 UTC. Pozo de $1.000.000 en USDC entre el top 1.000. El ranking es por monto apostado.
+
+- 1.º: $120.000
+- 2.º: $60.000
+- 3.º: $30.000
+- 4.º al 10.º: $10.000
+- 11.º al 25.º: $8.000
+- 26.º al 50.º: $4.000
+- 51.º al 100.º: $2.000
+- 101.º al 250.º: $800
+- 251.º al 500.º: $500
+- 501.º al 750.º: $360
+- 751.º al 1.000.º: $260
+
+Abierta a cuentas nuevas y existentes. El post de Goated del 22 dic 2026 lo dijo para todos los jugadores. Cuentan las apuestas de casino en dinero real y los packs. No cuentan sportsbook, saldos promo ni apuestas con bono sticky.
+
+El código DANA no se puede editar una vez fijado. Se puede aplicar en cuentas con menos de 7 días y menos de $10.000 apostados. Esta guía no empuja a usar el código.
+
+Fuente: [ayuda de la Dana Race, 22 dic 2026](https://www.goated.com/help/article/19194810-1-000-000-dana-white-race) y [post de Goated, 22 dic 2026](https://x.com/goatedcom/status/2135421385665323284).
+
+## 4. Licencia y operador
+
+Según los términos de Goated, leídos el 23 dic 2026, el sitio lo opera Mirai Kaze Ltd, registro 16180, Hamchako, Mutsamudu, Anjouan. La licencia declarada es ALSI-202411063-FI2.
+
+Registro oficial de Anjouan, verificado el 23 dic 2026: Mirai Kaze Ltd, ALSI-202411063-FI2, del 4 nov 2024 al 3 nov 2027, dominio goated.com. Esa lectura muestra lo que el registro publica. No confirma validez jurídica ni una licencia de tu país.
+
+Una licencia de Anjouan no es una licencia local en ningún país de Latinoamérica. Revisar la ley local es responsabilidad tuya.
+
+## 5. Países y acceso en Latinoamérica
+
+Hay que separar dos cosas.
+
+### a) Lista propia de Goated
+
+Según la ayuda "Where can I play on Goated?", del 21 dic 2026, leída el 23 dic 2026:
+
+- Bloqueo por IP: Estados Unidos, Reino Unido, Australia, Países Bajos y España.
+- 24 jurisdicciones restringidas para completar la verificación Nivel 1: Afghanistan, Australia, Austria, Belarus, Comoros, Congo (Democratic Republic of the), Cuba, Curaçao, France, Germany, Iran, Iraq, Liberia, Netherlands, North Korea, Puerto Rico, South Sudan, Spain, Sudan, Syria, United Kingdom, United States, U.S. Virgin Islands y Zimbabwe.
+- De la región LatAm, en esa lista de verificación solo figura Puerto Rico.
+- México, Colombia, Perú, Chile, Argentina, Brasil, Uruguay, Ecuador y Venezuela no aparecen en esa lista propia.
+
+Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.
+
+### b) Situación regulatoria local
+
+Una licencia de Anjouan no equivale a una licencia local. Esta guía no afirma disponibilidad legal en ningún país de Latinoamérica. México, Colombia, Perú, Chile, Argentina, Brasil, Uruguay, Ecuador y Venezuela: no verificado. Puerto Rico: no verificado como licencia local; sí figura en la lista propia de verificación de Goated.
+
+Términos §7.4, leídos el 23 dic 2026: ocultar la ubicación con VPN o proxy, o dar datos falsos de residencia, incumple los términos. Esta guía no explica cómo evadir un bloqueo.
+
+## 6. KYC antes del primer depósito
+
+Según la ayuda "When do I need to verify my account?", del 21 dic 2026, leída el 23 dic 2026:
+
+- **Nivel 1.** Nombre legal completo, fecha de nacimiento y dirección. Obligatorio antes de depositar, retirar o usar vault.
+- **Nivel 2.** Documento de identidad. Solo si el equipo lo solicita. Mientras tanto, retiros y propinas quedan pausados hasta aprobar Nivel 1 y Nivel 2.
+- **Nivel 3.** Comprobante de domicilio. Solo si el equipo lo solicita.
+
+## 7. Depósitos, redes y retiro 1x
+
+Según la ayuda de depósitos y retiros, del 6 oct 2026, leída el 23 dic 2026:
+
+- USDC: Ethereum, Solana, BNB Smart Chain.
+- USDT: Ethereum, Solana, Tron, BNB Smart Chain.
+- BTC, ETH, SOL, TRX, LTC, BNB.
+- XRP: destination tag obligatorio.
+- Compra con tarjeta o transferencia vía Onramper. Precios y métodos los pone Onramper y varían por país.
+
+Métodos de pago locales de LatAm: no declarado en la ayuda de Goated (leída el 23 dic 2026). Cada retiro pide 2FA. La comisión de red se cobra aparte. Según la ayuda de coin mixing, leída el 23 dic 2026, hay que apostar 1x cada depósito antes de retirar o enviar propinas. Umbral de revisión manual: no declarado en la ayuda de Goated (leída el 23 dic 2026). Estado actual de un token $GOATED: no declarado en la ayuda de Goated (leída el 23 dic 2026).
+
+## 8. Bono de primer depósito
+
+Según la ayuda del 6 dic 2026, leída el 23 dic 2026: 100% hasta $1.000 USD, depósito mínimo $20. Hay que pedirlo a soporte en vivo antes de apostar. Rollover x35 sobre depósito más bono. Contribución = apuesta x (ventaja de la casa / 0,04). Apuesta máxima $10 durante el rollover. Las apuestas deportivas no cuentan. No hay bono de registro sin depósito.
+
+## 9. VIP, rakeback, lossback e idioma
+
+Según la ayuda VIP, leída el 23 dic 2026: 9 niveles, de Copper a Diamond. Rakeback desde Bronze 1. La tasa base no está declarada en la ayuda de Goated (leída el 23 dic 2026).
+
+Boosts de rakeback, ayuda del 2 nov 2026: +15% por 24 h al registrarse, +20% por 72 h con código referido, +10% por 1 h tras el bono diario, semanal o mensual. El boost sube el rakeback en ese porcentaje; no suma puntos porcentuales.
+
+Lossback, ayuda del 13 nov 2026: 5% estándar sobre pérdida neta desde Platinum. En Gold hay uno único, si wallet y vault suman $10 o menos.
+
+VIP transfer, ayuda del 14 dic 2026: hay una meta de apuesta en 30 días. No se combina con el bono de primer depósito.
+
+Idioma: la ayuda y el sitio, leídos el 23 dic 2026, están en inglés, japonés, portugués y ruso. No hay interfaz en español.
+
+## 10. Preguntas frecuentes
+
+### ¿Goated Casino es confiable?
+
+Esta guía no responde con un sí ni con un no. Junta lo que Goated publica sobre operador, licencia, países, KYC y retiros, leído el 23 dic 2026. Una licencia de Anjouan no es una licencia local de tu país. No hay puntaje.
+
+### ¿Goated tiene licencia?
+
+Los términos nombran a Mirai Kaze Ltd, registro 16180, y la licencia de Anjouan ALSI-202411063-FI2. El registro oficial, verificado el 23 dic 2026, la lista del 4 nov 2024 al 3 nov 2027. Esa observación no confirma validez jurídica ni una licencia local en Latinoamérica.
+
+### ¿Dana White compró Goated?
+
+El 21 dic 2026 Dana White publicó que había comprado Goated. Goated lo confirmó el mismo día. El precio, el vendedor y el porcentaje de participación no se revelaron. Esa compra no es una señal de confianza ni de seguridad.
+
+### ¿Qué es la Dana Race de Goated?
+
+Según la ayuda de Goated, leída el 23 dic 2026, es una carrera de 45 días con pozo de $1.000.000 en USDC para el top 1.000. Ventana publicada por Goated del 21 dic 2026 16:00 UTC al 4 feb 2027 16:00 UTC. Cuentan apuestas de casino en dinero real y packs. Sportsbook, saldos promo y bonos sticky no cuentan.
+
+### ¿En qué países de Latinoamérica se puede usar Goated?
+
+La lista propia de Goated, leída el 23 dic 2026, no nombra a México, Colombia, Perú, Chile, Argentina, Brasil, Uruguay, Ecuador ni Venezuela. Puerto Rico sí figura entre las 24 jurisdicciones que no pueden completar el Nivel 1. Que un país no esté en esa lista no es una licencia local. La situación regulatoria de cada país: no verificado.
+
+### ¿Goated pide KYC antes del primer depósito?
+
+Sí. Según la ayuda, leída el 23 dic 2026, el Nivel 1 pide nombre legal completo, fecha de nacimiento y dirección, y es obligatorio antes de depositar, retirar o usar vault. El Nivel 2 y el Nivel 3 solo si el equipo lo pide; los retiros se pausan hasta aprobar.
+
+### ¿Cómo se retira en Goated?
+
+Según la ayuda, leída el 23 dic 2026, el retiro es en cripto, pide 2FA y cobra la comisión de red aparte. Hay que apostar 1x cada depósito antes de retirar o enviar propinas. El umbral de revisión manual: no declarado en la ayuda de Goated (leída el 23 dic 2026).
+
+## 11. Fuentes y fechas
+
+Lectura del 23 dic 2026.
+
+- [Dana White en X, 21 dic 2026](https://x.com/danawhite/status/2135057718427660393)
+- [Goated en X, 21 dic 2026](https://x.com/goatedcom/status/2135072293932126539)
+- [Goated en X, nuevo CEO, 22 dic 2026](https://x.com/goatedcom/status/2135282731005497816)
+- [Goated en X, Dana Race abierta, 22 dic 2026](https://x.com/goatedcom/status/2135421385665323284)
+- [Términos de Goated](https://www.goated.com/policies/terms) (Mirai Kaze Ltd, registro 16180, ALSI-202411063-FI2, §7.3 y §7.4)
+- [Where can I play on Goated?, 21 dic 2026](https://www.goated.com/help/article/19194853-where-can-i-play-on-goated)
+- [When do I need to verify my account?, 21 dic 2026](https://www.goated.com/help/article/19194857-when-do-i-need-to-verify-my-account)
+- [Account verification](https://www.goated.com/help/article/9378765-account-verification)
+- [Deposits and withdrawals, 6 oct 2026](https://www.goated.com/help/article/9378854-deposits-and-withdrawals-on-goated)
+- [Coin mixing / 1x, 21 abr 2025](https://www.goated.com/help/article/10718049-coin-mixing-withdrawal-wager-requirement)
+- [Bono de primer depósito, 6 dic 2026](https://www.goated.com/help/article/16424322-100-first-deposit-bonus-up-to-1-000-usd)
+- [VIP Program Overview, 13 nov 2026](https://www.goated.com/help/article/9449782-vip-program-overview)
+- [Rakeback Boost, 2 nov 2026](https://www.goated.com/help/article/17664443-rakeback-boost)
+- [Lossback, 13 nov 2026](https://www.goated.com/help/article/10998930-lossback)
+- [VIP Transfer, 14 dic 2026](https://www.goated.com/help/article/9671083-vip-transfer)
+- [Dana White Race, 22 dic 2026](https://www.goated.com/help/article/19194810-1-000-000-dana-white-race)
+- [Registro de licencias de Anjouan](https://anjouangaming.com/license-register/)
+- Prensa, 22 y 23 dic 2026: [RG.org](https://rg.org/news/gambling-industry/ufc-ceo-dana-white-buys-offshore-casino-goated-launches-goated-us), [GamblingNews](https://www.gamblingnews.com/news/former-golden-nugget-owners-head-dana-whites-new-goated-casino/), [Cryptocasinos](https://cryptocasinos.com/news/industry-business/dana-white-buys-goated-crypto-casino/), [FIGHT.TV](https://www.fight.tv/post/dana-white-buys-goated-crypto-casino-sportsbook).
+
+Esta guía no califica a ninguna sala. No es consejo de apuesta. Si el juego se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/). +18.
+
+Ficha: [Goated](https://www.planetaruleta.com/casinos/goated/). Actualidad: [avisos con fecha](https://www.planetaruleta.com/actualidad/).
+
+URL: https://www.planetaruleta.com/guias/goated-casino/
 
 # Retiros en casinos cripto
 
