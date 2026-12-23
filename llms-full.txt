@@ -1581,7 +1581,7 @@ Si elegiste una red distinta de la que acepta tu wallet o exchange, el problema 
 
 ## 3. Cuánto es normal: lo que publica cada sala
 
-La home de una sala es marketing; los términos son lo que aceptaste al abrir la cuenta. Esto es lo que publica cada una de las seis fichas (fecha de revisión en cada fila):
+La home de una sala es marketing; los términos son lo que aceptaste al abrir la cuenta. Esto es lo que publica cada una de las siete fichas (fecha de revisión en cada fila):
 
 | Sala | Qué dicen los términos o la ayuda | Qué dice la home (marketing) |
 | --- | --- | --- |
@@ -3320,18 +3320,18 @@ Según la ayuda de Goated, leída el 23 dic 2026: ventana publicada por Goated d
 - 1.º: $120.000
 - 2.º: $60.000
 - 3.º: $30.000
-- 4.º al 10.º: $10.000
-- 11.º al 25.º: $8.000
-- 26.º al 50.º: $4.000
-- 51.º al 100.º: $2.000
-- 101.º al 250.º: $800
-- 251.º al 500.º: $500
-- 501.º al 750.º: $360
-- 751.º al 1.000.º: $260
+- 4.º al 10.º: $10.000 cada uno
+- 11.º al 25.º: $8.000 cada uno
+- 26.º al 50.º: $4.000 cada uno
+- 51.º al 100.º: $2.000 cada uno
+- 101.º al 250.º: $800 cada uno
+- 251.º al 500.º: $500 cada uno
+- 501.º al 750.º: $360 cada uno
+- 751.º al 1.000.º: $260 cada uno
 
 Abierta a cuentas nuevas y existentes. El post de Goated del 22 dic 2026 lo dijo para todos los jugadores. Cuentan las apuestas de casino en dinero real y los packs. No cuentan sportsbook, saldos promo ni apuestas con bono sticky.
 
-El código DANA no se puede editar una vez fijado. Se puede aplicar en cuentas con menos de 7 días y menos de $10.000 apostados. Esta guía no empuja a usar el código.
+El código DANA no se puede cambiar una vez fijado en la cuenta. Si una cuenta nueva no tiene código de referido, se puede agregar por soporte en vivo si tiene hasta 7 días de antigüedad y menos de $10.000 apostados; no es requisito para entrar en la carrera. Esta guía no empuja a usar el código.
 
 Fuente: [ayuda de la Dana Race, 22 dic 2026](https://www.goated.com/help/article/19194810-1-000-000-dana-white-race) y [post de Goated, 22 dic 2026](https://x.com/goatedcom/status/2135421385665323284).
 
@@ -3353,14 +3353,14 @@ Según la ayuda "Where can I play on Goated?", del 21 dic 2026, leída el 23 dic
 
 - Bloqueo por IP: Estados Unidos, Reino Unido, Australia, Países Bajos y España.
 - 24 jurisdicciones restringidas para completar la verificación Nivel 1: Afghanistan, Australia, Austria, Belarus, Comoros, Congo (Democratic Republic of the), Cuba, Curaçao, France, Germany, Iran, Iraq, Liberia, Netherlands, North Korea, Puerto Rico, South Sudan, Spain, Sudan, Syria, United Kingdom, United States, U.S. Virgin Islands y Zimbabwe.
-- De la región LatAm, en esa lista de verificación solo figura Puerto Rico.
+- De la región LatAm y Caribe hispanohablante, en esa lista de verificación figuran Cuba y Puerto Rico (además de Curaçao y las Islas Vírgenes de EE. UU. en el Caribe).
 - México, Colombia, Perú, Chile, Argentina, Brasil, Uruguay, Ecuador y Venezuela no aparecen en esa lista propia.
 
-Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.
+Atención (25 nov 2026): el [Ministerio de Salud de Brasil](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude) indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.
 
 ### b) Situación regulatoria local
 
-Una licencia de Anjouan no equivale a una licencia local. Esta guía no afirma disponibilidad legal en ningún país de Latinoamérica. México, Colombia, Perú, Chile, Argentina, Brasil, Uruguay, Ecuador y Venezuela: no verificado. Puerto Rico: no verificado como licencia local; sí figura en la lista propia de verificación de Goated.
+Una licencia de Anjouan no equivale a una licencia local. Esta guía no afirma disponibilidad legal en ningún país de Latinoamérica. México, Colombia, Perú, Chile, Argentina, Brasil, Uruguay, Ecuador y Venezuela: no verificado. Cuba y Puerto Rico: no verificado como licencia local; ambos figuran en la lista propia de verificación de Goated.
 
 Términos §7.4, leídos el 23 dic 2026: ocultar la ubicación con VPN o proxy, o dar datos falsos de residencia, incumple los términos. Esta guía no explica cómo evadir un bloqueo.
 
@@ -3420,7 +3420,7 @@ Según la ayuda de Goated, leída el 23 dic 2026, es una carrera de 45 días con
 
 ### ¿En qué países de Latinoamérica se puede usar Goated?
 
-La lista propia de Goated, leída el 23 dic 2026, no nombra a México, Colombia, Perú, Chile, Argentina, Brasil, Uruguay, Ecuador ni Venezuela. Puerto Rico sí figura entre las 24 jurisdicciones que no pueden completar el Nivel 1. Que un país no esté en esa lista no es una licencia local. La situación regulatoria de cada país: no verificado.
+La lista propia de Goated, leída el 23 dic 2026, no nombra a México, Colombia, Perú, Chile, Argentina, Brasil, Uruguay, Ecuador ni Venezuela. Cuba y Puerto Rico sí figuran entre las 24 jurisdicciones que no pueden completar el Nivel 1. Que un país no esté en esa lista no es una licencia local. La situación regulatoria de cada país: no verificado.
 
 ### ¿Goated pide KYC antes del primer depósito?
 
@@ -3441,11 +3441,11 @@ Lectura del 23 dic 2026.
 - [Términos de Goated](https://www.goated.com/policies/terms) (Mirai Kaze Ltd, registro 16180, ALSI-202411063-FI2, §7.3 y §7.4)
 - [Where can I play on Goated?, 21 dic 2026](https://www.goated.com/help/article/19194853-where-can-i-play-on-goated)
 - [When do I need to verify my account?, 21 dic 2026](https://www.goated.com/help/article/19194857-when-do-i-need-to-verify-my-account)
-- [Account verification](https://www.goated.com/help/article/9378765-account-verification)
+- [Account verification, 27 feb 2025](https://www.goated.com/help/article/9378765-account-verification)
 - [Deposits and withdrawals, 6 oct 2026](https://www.goated.com/help/article/9378854-deposits-and-withdrawals-on-goated)
 - [Coin mixing / 1x, 21 abr 2025](https://www.goated.com/help/article/10718049-coin-mixing-withdrawal-wager-requirement)
 - [Bono de primer depósito, 6 dic 2026](https://www.goated.com/help/article/16424322-100-first-deposit-bonus-up-to-1-000-usd)
-- [VIP Program Overview, 13 nov 2026](https://www.goated.com/help/article/9449782-vip-program-overview)
+- [VIP Program Overview, 14 nov 2026](https://www.goated.com/help/article/9449782-vip-program-overview)
 - [Rakeback Boost, 2 nov 2026](https://www.goated.com/help/article/17664443-rakeback-boost)
 - [Lossback, 13 nov 2026](https://www.goated.com/help/article/10998930-lossback)
 - [VIP Transfer, 14 dic 2026](https://www.goated.com/help/article/9671083-vip-transfer)
