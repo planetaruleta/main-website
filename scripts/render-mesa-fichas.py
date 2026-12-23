@@ -626,7 +626,7 @@ def render_index() -> str:
       {affiliate_html()}
       <section class="cmp-sec" id="comparacion" aria-labelledby="comparacion-title">
         <h2 id="comparacion-title">Comparación declarada</h2>
-        <p class="cmp-note">Las siete fichas. Hechos de las fichas y de Actualidad. Hueco = no verificado, con fecha. La fecha de esta página es el 4 nov 2026. Cada dato trae la suya en la fila Última revisión.</p>
+        <p class="cmp-note">Las siete fichas. Hechos de las fichas y de Actualidad. Dato sin confirmar = no verificado, con fecha. La fecha de esta página es el 4 nov 2026. Cada dato trae la suya en Última revisión.</p>
         {compare_table()}
       </section>
       <section class="block" id="faq" aria-labelledby="faq-title">
@@ -948,7 +948,7 @@ FICHAS = {
         "sections_html": """<section class="block" aria-labelledby="giros">
           <h2 id="giros">¿Cloudbet da giros gratis?</h2>
           <div class="prose">
-            <p>No como parte del paquete de bienvenida. Según los términos de free spins de Cloudbet, leídos el 23 dic 2026, los giros solo los recibe quien fue avisado por Cloudbet o usó un código válido, y Cloudbet decide cuántos da. Duran 7 días desde que se acreditan, salvo que el menú Rewards diga otra cosa. Lo que ganas entra como fondos de bono, y una vez activado ese bono tienes 24 horas para cumplir su requisito de apuesta. Las apuestas en slots cuentan 100%, otros juegos de casino 10% y los juegos provably fair no cuentan. Piden verificar el teléfono. Perú, Nicaragua y Panamá están en su lista de países excluidos de las ofertas de giros. El 23 dic 2026 su página de promociones no mostraba una oferta pública de giros gratis, así que no hay un dato público de cuántos da ni con qué requisito.</p>
+            <p>No como parte del paquete de bienvenida. Según los términos de free spins de Cloudbet, leídos el 23 dic 2026, los giros solo los recibe quien fue avisado por Cloudbet o usó un código válido, y Cloudbet decide cuántos da. Duran 7 días desde que se acreditan, salvo que el menú Rewards diga otra cosa. Lo que ganas entra como fondos de bono, y una vez activado ese bono tienes 24 horas para cumplir su requisito de apuesta. Las apuestas en slots cuentan 100%, otros juegos de casino 10% y los juegos provably fair no cuentan. Piden verificar el teléfono. Perú, Nicaragua, Panamá y Cuba están en su lista de países excluidos de las ofertas de giros. El 23 dic 2026 su página de promociones no mostraba una oferta pública de giros gratis, así que no hay un dato público de cuántos da ni con qué requisito.</p>
           </div>
         </section>
         <section class="block" aria-labelledby="sin-deposito">
@@ -987,7 +987,7 @@ FICHAS = {
           <h2 id="kyc">KYC, registro y países</h2>
           <div class="prose">
             <p>El nivel 2 es documento con foto, prueba de domicilio y verificación de rostro, según la ayuda de niveles, leída el 23 dic 2026. Los términos (§21.1.5, leídos el 23 dic 2026) exigen verificar la identidad cuando los depósitos acumulados llegan a 2.200 USD o los superan, y pueden pedirla en cualquier momento. Sin nivel 2, la ayuda publica un tope de 2.200 USD en depósitos acumulados y de 2.200 USD de retiro por día.</p>
-            <p>La lista de jurisdicciones restringidas, términos §7.1.3 y ayuda, leídas el 23 dic 2026, no nombra ningún país de habla hispana de Latinoamérica. La misma cláusula excluye cualquier lugar donde la oferta sea ilícita, y deja en ti confirmar si el juego es legal donde estás. Eso es lo que publica el operador, no una licencia local. Una licencia offshore no es una licencia local de tu país.</p>
+            <p>La lista de jurisdicciones restringidas, términos §7.1.3 y ayuda, leídos el 23 dic 2026, incluye a Cuba (además de Estados Unidos y sus territorios, y Curazao); no nombra otros países de habla hispana de Latinoamérica. La misma cláusula excluye cualquier lugar donde la oferta sea ilícita, y deja en ti confirmar si el juego es legal donde estás. Eso es lo que publica el operador, no una licencia local. Una licencia offshore no es una licencia local de tu país.</p>
             <p>En la tabla de Swapped, el método para México es SPEI; el de Colombia, PSE; el de Chile, Khipu o Webpay. Brasil figura con Pix. Argentina y Perú no están en esa tabla. Es comprar cripto con un tercero, no un depósito en moneda local en Cloudbet. Ayuda de métodos de pago, leída el 23 dic 2026.</p>
             <p>Registro, países y KYC, con el detalle: <a href="/guias/cloudbet-registro-paises-kyc/">registro, países y KYC de Cloudbet</a>.</p>
           </div>
@@ -1038,7 +1038,7 @@ FICHAS = {
             ),
             (
                 "¿Desde qué países restringe Cloudbet el registro?",
-                "Sus términos, §7.1.3, y su ayuda de jurisdicciones, leídos el 23 dic 2026, publican la lista restringida. Ningún país de habla hispana de Latinoamérica está nombrado. La misma cláusula excluye cualquier lugar donde la oferta sea ilícita. La lista completa está en la guía de registro, países y KYC. Revisar la ley local es responsabilidad tuya. +18.",
+                "Sus términos, §7.1.3, y su ayuda de jurisdicciones, leídos el 23 dic 2026, publican la lista restringida. Entre los países de habla hispana de Latinoamérica nombra a Cuba (y también incluye a Estados Unidos y sus territorios, y a Curazao). La misma cláusula excluye cualquier lugar donde la oferta sea ilícita. La lista completa está en la guía de registro, países y KYC. Revisar la ley local es responsabilidad tuya. +18.",
             ),
         ],
     },
@@ -1933,18 +1933,27 @@ def seals_html(seals: list[tuple[str, list[str]]]) -> str:
     return f'<div class="seals">{"".join(bits)}</div>'
 
 
-FACT_ICON = (
-    '<svg class="fact-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" '
-    'stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'
-    '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 1.5"/></svg>'
-)
+def fact_icon(index: int) -> str:
+    """Four distinct 1.7px copper marks for the hero fact card, in row order."""
+    paths = (
+        '<rect x="4" y="10" width="16" height="10" rx="1.5"/><path d="M4 10h16M12 10v10M12 10c-2.2-3.2-5.2-3.2-5.2-1.2S9.4 10 12 10c2.2-3.2 5.2-3.2 5.2-1.2S14.6 10 12 10"/>',
+        '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.2"/><path d="M12 4v3.2M12 16.8V20M4 12h3.2M16.8 12H20M6.4 6.4l2.2 2.2M15.4 15.4l2.2 2.2M17.6 6.4l-2.2 2.2M8.6 15.4l-2.2 2.2"/>',
+        '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 1.5"/><path d="M16.5 7.5 18 6"/>',
+        '<rect x="3.5" y="6" width="17" height="12" rx="1.6"/><circle cx="9" cy="12" r="2"/><path d="M13.2 10.4h4.2M13.2 13.6h3.2"/>',
+    )
+    inner = paths[index % len(paths)]
+    return (
+        '<svg class="fact-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" '
+        'stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'
+        f"{inner}</svg>"
+    )
 
 
 def facts_html(facts: list[tuple[str, str, str]]) -> str:
     cells = []
-    for k, n, s in facts:
+    for index, (k, n, s) in enumerate(facts):
         cells.append(
-            f'<div class="fact">{FACT_ICON}<div class="k">{e(k)}</div>'
+            f'<div class="fact">{fact_icon(index)}<div class="k">{e(k)}</div>'
             f'<div class="n big">{e(n)}</div><div class="s sm">{e(s)}</div></div>'
         )
     return f'<div class="card facts">{"".join(cells)}</div>'
