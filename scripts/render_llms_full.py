@@ -100,7 +100,7 @@ Señal del 1 nov 2026 (confianza media en uno de los dos dominios): dos copias f
 
 Guía publicada: [depositar para retirar, bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/), revisada el 30 oct 2026.
 
-Guía publicada: [Rainbet: qué se puede verificar y qué no](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/), revisada el 10 nov 2026.
+Guía publicada: [¿Rainbet es confiable? Licencia, dueño y qué pudimos verificar](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/), revisada el 10 nov 2026.
 
 Revisado el 10 dic 2026.
 
@@ -443,7 +443,7 @@ def render() -> str:
         "términos §5.3, 25 nov 2026; ayuda, 30 oct 2026",
         'Señal del 1 nov 2026 (confianza media en uno de los dos dominios): dos copias falsas con el nombre "rainbet".',
         "Por ahora esta página cubre Colombia: lo que dice la ley, lo que dice el casino y lo que todavía no sabemos.",
-        "## Retiros y KYC",
+        "## 1. La licencia de Rainbet",
         "# Retiros en casinos cripto",
         "# Estafas en casinos cripto: clones y bonos falsos",
         "# Calculadoras de rollover y de rakeback",
