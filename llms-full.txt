@@ -120,7 +120,7 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 - **[Cloudbet: registro, países restringidos y KYC](https://www.planetaruleta.com/guias/cloudbet-registro-paises-kyc/)**
 
   Registro, países restringidos, KYC por niveles, licencia y apuesta mínima, según la ayuda y los términos de Cloudbet.
-- **[Rainbet en Colombia](https://www.planetaruleta.com/guias/rainbet-por-pais/)**
+- **[Rainbet en Colombia](https://www.planetaruleta.com/paises/colombia/)**
 
   Qué dice la ley de Colombia, qué dice Rainbet y qué todavía no sabemos. Primero la ley, sin botón para jugar.
 - **[Goated Casino: licencia, países, KYC y retiro](https://www.planetaruleta.com/guias/goated-casino/)**
@@ -2669,7 +2669,7 @@ Parte de un favorito que hayas guardado y comprueba que la dirección figure en 
 
 Esta guía no califica a ninguna sala: junta lo que se puede revisar y lo que no, con fecha. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
 
-Bono, retiros, países y KYC: [ficha de Rainbet](https://www.planetaruleta.com/casinos/rainbet/). Lo que dice la ley en Colombia, sin decir si puedes jugar: [Rainbet en Colombia](https://www.planetaruleta.com/guias/rainbet-por-pais/).
+Bono, retiros, países y KYC: [ficha de Rainbet](https://www.planetaruleta.com/casinos/rainbet/). Lo que dice la ley en Colombia, sin decir si puedes jugar: [Rainbet en Colombia](https://www.planetaruleta.com/paises/colombia/).
 
 URL: https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/
 
@@ -3648,6 +3648,182 @@ Fuentes y fechas
 
 URL: https://www.planetaruleta.com/paises/mexico/
 
+[Inicio](https://www.planetaruleta.com/) / [Casinos](https://www.planetaruleta.com/casinos/) / Colombia
+
+# Casinos cripto en Colombia: qué dice cada casino y qué dice la ley
+
+**En Colombia, solo los operadores autorizados por Coljuegos pueden ofrecer juegos en línea. Ninguno de los siete sitios internacionales que revisamos aparece en su lista.** Stake.com prohíbe Colombia en sus términos; stake.com.co es otro sitio y sí figura en la lista.
+
+Revisado el 24 de diciembre de 2026. Solo para mayores de 18.
+
+## Con pesos colombianos
+
+- Cloudbet
+
+  PSE, con Swapped
+
+  Solo para comprar cripto
+- Rainbet
+
+  AstroPay
+
+  Solo confirmamos el retiro
+
+## Qué dice cada casino sobre Colombia
+
+Casino ¿Qué dice de Colombia? Pagos locales
+
+[Stake.com](https://www.planetaruleta.com/casinos/stake/)
+
+¿Qué dice de Colombia?
+
+No la acepta
+
+Está en su lista de países prohibidos
+
+Pagos locales
+
+No aplica
+
+[Duelbits](https://www.planetaruleta.com/casinos/duelbits/)
+
+¿Qué dice de Colombia?
+
+La acepta según su ayuda
+
+Pagos locales
+
+Retiros solo en cripto
+
+[Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/)
+
+¿Qué dice de Colombia?
+
+No está en su lista de países restringidos
+
+Pagos locales
+
+Compra de cripto por PSE, con Swapped
+
+[Rainbet](https://www.planetaruleta.com/casinos/rainbet/)
+
+¿Qué dice de Colombia?
+
+No la nombra
+
+Excluye los países donde el juego en línea está prohibido
+
+Pagos locales
+
+Retiro con AstroPay
+
+[Roobet](https://www.planetaruleta.com/casinos/roobet/)
+
+¿Qué dice de Colombia?
+
+No está en su lista de países restringidos
+
+Pagos locales
+
+No encontramos un artículo sobre pesos colombianos
+
+[Shuffle](https://www.planetaruleta.com/casinos/shuffle/)
+
+¿Qué dice de Colombia?
+
+No la nombra
+
+Excluye los lugares donde la ley local no lo permite
+
+Pagos locales
+
+Sin método local encontrado
+
+[Goated](https://www.planetaruleta.com/casinos/goated/)
+
+¿Qué dice de Colombia?
+
+No está en sus listas de países
+
+Pagos locales
+
+Sin método local publicado
+
+Que un casino acepte Colombia no significa que Coljuegos lo haya autorizado.
+
+Te avisamos si un casino cambia lo que dice sobre Colombia.
+
+[Avísame en Telegram](https://t.me/planetaruleta)
+
+## Stake.com y stake.com.co no son lo mismo
+
+### Stake.com
+
+Prohíbe a quienes están o residen en Colombia.
+
+### stake.com.co
+
+Aparece en la lista de Coljuegos a nombre de Stake Colombia S.A.S., contrato 2226. Tiene su propia empresa y sus propias reglas.
+
+## PSE y AstroPay: qué hace cada uno
+
+### PSE en Cloudbet
+
+Pagas en pesos a Swapped, otra empresa, y recibes cripto. No es un depósito directo en pesos.
+
+No confirmamos un retiro en pesos.
+
+### AstroPay en Rainbet
+
+Es un método de retiro. El mínimo publicado es "$50", sin aclarar la moneda, y la comisión es de 0,5 %.
+
+Necesitas una cuenta AstroPay activa.
+
+Un método de pago local no es una autorización local.
+
+## Qué dice la ley en Colombia
+
+Coljuegos publica la lista de operadores en línea autorizados. Compara la dirección exacta.
+
+[Abrir la lista de Coljuegos](https://www.coljuegos.gov.co/publicaciones/301841/juegosonline/)
+
+Esto es información general, no asesoría legal.
+
+- Coljuegos ordena bloquear sitios que operan o promocionan apuestas ilegales. En su balance del 6 de agosto de 2026 informó 58.916 órdenes de bloqueo.
+- Si un sitio queda bloqueado, puedes perder el acceso a tu cuenta.
+
+## Si algo sale mal
+
+**Con un operador autorizado:** Reclama primero al operador. Si no responde, escribe a Coljuegos o llama al 01 8000 18 28 88.
+
+**Con un sitio no autorizado:** No cuentes con que Coljuegos pueda hacer que te pague. Guarda capturas de los términos, los pagos y el soporte.
+
+Si el juego dejó de ser diversión
+
+[aquiestoy.chat](https://aquiestoy.chat)
+
+Aquí Estoy ofrece apoyo por chat. Si hay peligro inmediato, llama al 123.
+
+Fuentes y fechas
+
+- [Coljuegos, operadores autorizados](https://www.coljuegos.gov.co/publicaciones/301841/juegosonline/)
+- [Coljuegos, boletín 030 (bloqueos)](https://www.coljuegos.gov.co/publicaciones/307367)
+- [Reclamos en Colombia](https://gamblingmaps.org/map/regulations/colombia)
+- [Ayuda por juego](https://findahelpline.com/es-ES/countries/co/topics/gambling)
+- [Stake, términos](https://stake.com/policies/terms)
+- [Duelbits, países](https://help.duelbits.com/en/articles/16451925-what-countries-does-duelbits-accept)
+- [Cloudbet, países](https://www.cloudbet.com/en/support/articles/101693-in-which-jurisdictions-is-cloudbet-not-available)
+- [Cloudbet, pagos](https://www.cloudbet.com/en/support/articles/103366-which-payment-methods-does-cloudbet-accept)
+- [Rainbet, términos](https://rainbet.com/terms)
+- [Rainbet, retiros](https://help.rainbet.com/en/articles/15254950-how-to-make-a-fiat-withdraw)
+- [Roobet, países](https://help.roobet.com/en/articles/13686927-roobet-restricted-regions)
+- [Shuffle, términos](https://shuffle.com/info/terms)
+- [Goated, países](https://www.goated.com/help/article/19194853-where-can-i-play-on-goated)
+
+## Mira también
+
+URL: https://www.planetaruleta.com/paises/colombia/
+
 [Inicio](https://www.planetaruleta.com/) / [Casinos](https://www.planetaruleta.com/casinos/) / Chile
 
 # Casinos cripto en Chile: qué cambia con la prohibición y qué dice cada casino
@@ -3849,6 +4025,182 @@ Fuentes y fechas
 
 URL: https://www.planetaruleta.com/paises/chile/
 
+[Inicio](https://www.planetaruleta.com/) / [Casinos](https://www.planetaruleta.com/casinos/) / Perú
+
+# Casinos cripto en Perú: qué dice cada casino y cómo ver si está autorizado
+
+**Stake.com no acepta Perú. Duelbits sí lo nombra como país aceptado.** En ninguno de los siete encontramos un método de pago en soles. En Perú, una plataforma necesita autorización del Mincetur, y aceptar jugadores peruanos no es lo mismo que tenerla.
+
+Revisado el 24 de diciembre de 2026. Solo para mayores de 18.
+
+## Pagos desde Perú
+
+- En soles
+
+  Ninguno
+
+  No encontramos un método en los siete
+- AstroPay
+
+  Perú no figura
+
+  En la lista de retiros de Rainbet
+- Swapped
+
+  Perú no figura
+
+  En las compras de cripto de Cloudbet
+
+## Qué dice cada casino sobre Perú
+
+Casino ¿Qué dice de Perú? Dato para Perú
+
+[Stake.com](https://www.planetaruleta.com/casinos/stake/)
+
+¿Qué dice de Perú?
+
+No lo acepta
+
+Está en su lista de países prohibidos
+
+Dato para Perú
+
+No aplica
+
+[Duelbits](https://www.planetaruleta.com/casinos/duelbits/)
+
+¿Qué dice de Perú?
+
+Lo acepta según su ayuda
+
+Dato para Perú
+
+Retiros solo en cripto
+
+[Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/)
+
+¿Qué dice de Perú?
+
+No está en su lista de países restringidos
+
+Dato para Perú
+
+Perú queda fuera de sus giros gratis
+
+[Rainbet](https://www.planetaruleta.com/casinos/rainbet/)
+
+¿Qué dice de Perú?
+
+No lo nombra
+
+Excluye los países donde el juego en línea está prohibido
+
+Dato para Perú
+
+Perú no figura para retirar con AstroPay
+
+[Roobet](https://www.planetaruleta.com/casinos/roobet/)
+
+¿Qué dice de Perú?
+
+No está en su lista de países restringidos
+
+Dato para Perú
+
+No encontramos un artículo sobre soles
+
+[Shuffle](https://www.planetaruleta.com/casinos/shuffle/)
+
+¿Qué dice de Perú?
+
+No lo nombra
+
+Excluye los lugares donde la ley local no lo permite
+
+Dato para Perú
+
+Sin método local encontrado
+
+[Goated](https://www.planetaruleta.com/casinos/goated/)
+
+¿Qué dice de Perú?
+
+No está en sus listas de países
+
+Dato para Perú
+
+Sin método local publicado
+
+Te avisamos si un casino cambia lo que dice sobre Perú.
+
+[Avísame en Telegram](https://t.me/planetaruleta)
+
+## Perú tiene menos opciones de pago que sus vecinos
+
+### Rainbet
+
+Ofrece retiros con AstroPay en Colombia, Chile y Ecuador, pero Perú no está en la lista.
+
+### Cloudbet
+
+Lista formas locales de comprar cripto para México, Colombia y Chile. Perú no aparece.
+
+En la práctica, eso deja la cripto como la vía principal. Pasarla a soles depende de otra empresa, con sus propias comisiones.
+
+## Qué dice la ley en Perú
+
+El Mincetur tiene un registro de plataformas autorizadas.
+
+[Abrir el registro del Mincetur](https://consultasenlinea.mincetur.gob.pe/webCasinos/Index.aspx)
+
+Esto es información general, no asesoría legal.
+
+- La Ley 31557 exige autorización del Mincetur y prohíbe la publicidad de plataformas no autorizadas.
+- El Mincetur informó el 2 de octubre de 2026 que bloqueó 50 plataformas, 86 en lo que iba del año.
+- En el registro, leído el 24 de diciembre de 2026, no encontramos ninguno de los siete sitios de esta página. stake.pe es una dirección distinta de Stake.com.
+
+## Cómo ver si una plataforma está autorizada
+
+1. Abre el registro del Mincetur.
+2. Busca la empresa y también la dirección exacta del sitio.
+3. No te guíes por la terminación. Una dirección ".pe" no prueba que haya permiso, y una ".com" no prueba que falte.
+
+## Si algo sale mal
+
+**Con una plataforma autorizada:** Reclama primero a la empresa y después al Mincetur. Puede sancionarla, pero no ordenar que te devuelva el dinero.
+
+**Con una no autorizada:** No cuentes con esa vía. Guarda capturas de los términos, los pagos y el soporte.
+
+**Para dejar de jugar:** El Mincetur tiene un [registro gratuito de personas prohibidas de jugar](https://www.gob.pe/765). Las plataformas autorizadas deben consultarlo. No cubre los sitios sin autorización.
+
+Para hablar con alguien
+
+[113](tel:113)
+
+La Línea 113 del Ministerio de Salud es gratuita y atiende las 24 horas.
+
+Fuentes y fechas
+
+- [Ley 31557, artículo 30](https://consultasenlinea.mincetur.gob.pe/casinos/archivos/2022LEY31557.pdf)
+- [Mincetur, bloqueos](https://www.elperuano.pe/noticia/305981-mincetur-y-mtc-bloquean-50-plataformas-de-apuestas-no-autorizadas)
+- [Reclamos, dominios y registro](https://gamblingmaps.org/map/regulations/peru)
+- [Mincetur, registro de personas prohibidas de jugar](https://www.gob.pe/765)
+- [Ayuda por juego](https://findahelpline.com/es-ES/countries/pe/topics/gambling)
+- [Cloudbet, giros gratis](https://www.cloudbet.com/en/promotions/casino/freespin-terms)
+- [Stake, términos](https://stake.com/policies/terms)
+- [Duelbits, países](https://help.duelbits.com/en/articles/16451925-what-countries-does-duelbits-accept)
+- [Cloudbet, países](https://www.cloudbet.com/en/support/articles/101693-in-which-jurisdictions-is-cloudbet-not-available)
+- [Cloudbet, pagos](https://www.cloudbet.com/en/support/articles/103366-which-payment-methods-does-cloudbet-accept)
+- [Rainbet, términos](https://rainbet.com/terms)
+- [Rainbet, retiros](https://help.rainbet.com/en/articles/15254950-how-to-make-a-fiat-withdraw)
+- [Roobet, países](https://help.roobet.com/en/articles/13686927-roobet-restricted-regions)
+- [Shuffle, términos](https://shuffle.com/info/terms)
+- [Goated, países](https://www.goated.com/help/article/19194853-where-can-i-play-on-goated)
+
+## Mira también
+
+URL: https://www.planetaruleta.com/paises/peru/
+
 # Retiros en casinos cripto
 
 Ningún plazo es una garantía. Un retiro cripto tiene dos relojes: el de la sala, hasta que existe un TXID, y el de la red, después. Antes de que corra el primero suele haber dos pasos: apostar el depósito una cantidad de veces (rollover) y verificar tu identidad (KYC).
@@ -3887,28 +4239,3 @@ URL: https://www.planetaruleta.com/seguridad/
 - [Calculadora: rakeback vs cashback](https://www.planetaruleta.com/guias/calculadora-rakeback-cashback/). Revisada el 22 nov 2026. +18.
 
 URL: https://www.planetaruleta.com/calculadoras/
-
-# Rainbet en Colombia
-
-No decimos si Rainbet es legal donde vives. Por ahora esta página cubre Colombia: lo que dice la ley, lo que dice el casino y lo que todavía no sabemos. Información para mayores de 18. Una licencia de Anjouan no es una licencia de tu país. Revisar la ley local es responsabilidad tuya. Esta guía no explica cómo evitar un bloqueo. Sin botón para jugar.
-
-Colombia tiene un régimen estatal que administra Coljuegos. En su balance del 6 de agosto de 2026, Coljuegos informó 58.916 órdenes de bloqueo contra sitios que operan o promocionan apuestas ilegales, entre ellas 437 contra perfiles de redes sociales. Rainbet, en su ayuda, lista AstroPay para retirar en Colombia (revisada el 10 de diciembre de 2026). Eso es un método de pago, no una licencia.
-
-Revisamos el 10 de diciembre de 2026 la lista de operadores de juegos online autorizados por Coljuegos. Rainbet no aparece en esa lista. Para nosotros la pregunta legal sigue abierta.
-
-Fuente: [documento de Coljuegos, Boletín No. 030 del 6 de agosto de 2026](https://www.coljuegos.gov.co/publicaciones/307367), revisado el 10 de diciembre de 2026, y la [lista de operadores de juegos online autorizados por Coljuegos](https://www.coljuegos.gov.co/publicaciones/301841), revisada el 10 de diciembre de 2026. No son fuentes del operador.
-
-## Retirar desde Colombia
-
-Según la ayuda de Rainbet, [How to Make a Fiat Withdraw](https://help.rainbet.com/en/articles/15254950-how-to-make-a-fiat-withdraw) (29 MAY 2026), AstroPay figura como método de retiro en Colombia. En Latinoamérica, la lista de la ayuda también incluye a Argentina, Chile, Ecuador, México y Uruguay.
-
-- Mínimo de retiro con AstroPay: $50; la ayuda no aclara la moneda. Comisión: 0,5% de la operación.
-- Necesitas una cuenta activa de AstroPay y estar en una región donde AstroPay opere.
-
-La [ficha de Rainbet](https://www.planetaruleta.com/casinos/rainbet/) tiene estos mismos datos, con su propia fecha de revisión.
-
-Fuente: lo que dice Rainbet en su ayuda, artículo 15254950 ([How to Make a Fiat Withdraw](https://help.rainbet.com/en/articles/15254950-how-to-make-a-fiat-withdraw)), revisado el 10 de diciembre de 2026.
-
-Revisado el 10 dic 2026.
-
-URL: https://www.planetaruleta.com/guias/rainbet-por-pais/
