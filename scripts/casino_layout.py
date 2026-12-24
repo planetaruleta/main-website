@@ -670,7 +670,7 @@ LAYOUTS["goated"] = {
     "more": [
         "Empresa: Mirai Kaze Ltd, registro 16180, Hamchako, Mutsamudu, Anjouan.",
         "El 21 de diciembre de 2026 Dana White anunció la compra. El precio, el vendedor y el porcentaje no se revelaron.",
-        "Bloqueo por IP en Estados Unidos, Reino Unido, Australia, Países Bajos y España. México, Colombia, Perú, Chile, Argentina, Brasil, Uruguay, Ecuador y Venezuela no aparecen en la lista de verificación. Que un país no figure no es una licencia local.",
+        "Bloqueo por IP en Estados Unidos, Reino Unido, Australia, Países Bajos y España. México, Colombia, Perú, Chile, Argentina, Brasil, Uruguay, Ecuador y Venezuela no aparecen en la lista de jurisdicciones restringidas para verificación Nivel 1. Que un país no figure no es una licencia local.",
         "Sportsbook: el sitio lista Sports. Catálogo: originales, slots y casino en vivo.",
         "Idiomas de la ayuda y el sitio: inglés, japonés, portugués y ruso. No hay interfaz en español.",
         "Rakeback: boosts +15 % por 24 h al registrarse, +20 % por 72 h con código referido, +10 % por 1 h tras el bono diario, semanal o mensual. Lossback estándar de 5 % desde Platinum.",
