@@ -238,6 +238,23 @@ html body.p-page .p-btn {
   text-decoration: none !important;
 }
 html body.p-page .p-btn:hover { background: var(--btn-hover); }
+html body.p-page main .p-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  padding-top: 24px;
+}
+html body.p-page main .p-pair h3 {
+  font-size: 28px !important;
+  padding-bottom: 8px;
+}
+html body.p-page main .p-pair .card > p + p { padding-top: 10px; }
+html body.p-page main .p-help a.big {
+  overflow-wrap: anywhere;
+}
+html body.p-page main .p-copy a {
+  text-underline-offset: 3px;
+}
 html body.p-page .p-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
@@ -424,6 +441,7 @@ html body.p-page .p-oth a {
 @media (max-width: 800px) {
   html body.p-page .p-top,
   html body.p-page .p-grid,
+  html body.p-page main .p-pair,
   html body.p-page .p-law-in,
   html body.p-page .p-two,
   html body.p-page .p-oth {
@@ -475,7 +493,8 @@ html body.p-page .p-oth a {
   html body.p-page .p-status.p-yes { font-size: 16px; }
   html body.p-page .p-tg { padding: 20px; }
   html body.p-page .p-tg .big { font-size: 24px; }
-  html body.p-page .p-grid { gap: 10px; padding-top: 16px; }
+  html body.p-page .p-grid,
+  html body.p-page main .p-pair { gap: 10px; padding-top: 16px; }
   html body.p-page .p-grid .p-wide { grid-row: auto; }
   html body.p-page .p-law { margin-top: 48px; padding: 40px 0; }
   html body.p-page .p-law-in { gap: 20px; }

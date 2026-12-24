@@ -56,7 +56,9 @@ PAGES: list[tuple[str, str]] = [
     ("guias/deposito-cripto-o-tarjeta/index.html", f"{ORIGIN}/guias/deposito-cripto-o-tarjeta/"),
     ("guias/goated-casino/index.html", f"{ORIGIN}/guias/goated-casino/"),
     ("paises/mexico/index.html", f"{ORIGIN}/paises/mexico/"),
+    ("paises/colombia/index.html", f"{ORIGIN}/paises/colombia/"),
     ("paises/chile/index.html", f"{ORIGIN}/paises/chile/"),
+    ("paises/peru/index.html", f"{ORIGIN}/paises/peru/"),
 ]
 
 VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
@@ -116,31 +118,6 @@ URL: https://www.planetaruleta.com/seguridad/
 - [Calculadora: rakeback vs cashback](https://www.planetaruleta.com/guias/calculadora-rakeback-cashback/). Revisada el 22 nov 2026. +18.
 
 URL: https://www.planetaruleta.com/calculadoras/
-
-# Rainbet en Colombia
-
-No decimos si Rainbet es legal donde vives. Por ahora esta página cubre Colombia: lo que dice la ley, lo que dice el casino y lo que todavía no sabemos. Información para mayores de 18. Una licencia de Anjouan no es una licencia de tu país. Revisar la ley local es responsabilidad tuya. Esta guía no explica cómo evitar un bloqueo. Sin botón para jugar.
-
-Colombia tiene un régimen estatal que administra Coljuegos. En su balance del 6 de agosto de 2026, Coljuegos informó 58.916 órdenes de bloqueo contra sitios que operan o promocionan apuestas ilegales, entre ellas 437 contra perfiles de redes sociales. Rainbet, en su ayuda, lista AstroPay para retirar en Colombia (revisada el 10 de diciembre de 2026). Eso es un método de pago, no una licencia.
-
-Revisamos el 10 de diciembre de 2026 la lista de operadores de juegos online autorizados por Coljuegos. Rainbet no aparece en esa lista. Para nosotros la pregunta legal sigue abierta.
-
-Fuente: [documento de Coljuegos, Boletín No. 030 del 6 de agosto de 2026](https://www.coljuegos.gov.co/publicaciones/307367), revisado el 10 de diciembre de 2026, y la [lista de operadores de juegos online autorizados por Coljuegos](https://www.coljuegos.gov.co/publicaciones/301841), revisada el 10 de diciembre de 2026. No son fuentes del operador.
-
-## Retirar desde Colombia
-
-Según la ayuda de Rainbet, [How to Make a Fiat Withdraw](https://help.rainbet.com/en/articles/15254950-how-to-make-a-fiat-withdraw) (29 MAY 2026), AstroPay figura como método de retiro en Colombia. En Latinoamérica, la lista de la ayuda también incluye a Argentina, Chile, Ecuador, México y Uruguay.
-
-- Mínimo de retiro con AstroPay: $50; la ayuda no aclara la moneda. Comisión: 0,5% de la operación.
-- Necesitas una cuenta activa de AstroPay y estar en una región donde AstroPay opere.
-
-La [ficha de Rainbet](https://www.planetaruleta.com/casinos/rainbet/) tiene estos mismos datos, con su propia fecha de revisión.
-
-Fuente: lo que dice Rainbet en su ayuda, artículo 15254950 ([How to Make a Fiat Withdraw](https://help.rainbet.com/en/articles/15254950-how-to-make-a-fiat-withdraw)), revisado el 10 de diciembre de 2026.
-
-Revisado el 10 dic 2026.
-
-URL: https://www.planetaruleta.com/guias/rainbet-por-pais/
 """
 
 
@@ -444,16 +421,18 @@ def render() -> str:
         "y Cloudbet puede reducir ese requisito a su criterio",
         "términos §5.3, 25 nov 2026; ayuda, 30 oct 2026",
         'Señal del 1 nov 2026 (confianza media en uno de los dos dominios): dos copias falsas con el nombre "rainbet".',
-        "Por ahora esta página cubre Colombia: lo que dice la ley, lo que dice el casino y lo que todavía no sabemos.",
         "## 1. La licencia de Rainbet",
         "# Retiros en casinos cripto",
         "# Estafas en casinos cripto: clones y bonos falsos",
         "# Calculadoras de rollover y de rakeback",
-        "# Rainbet en Colombia",
         "Casinos cripto en México: cuáles te aceptan y cómo pagan",
         "URL: https://www.planetaruleta.com/paises/mexico/",
+        "Casinos cripto en Colombia: qué dice cada casino y qué dice la ley",
+        "URL: https://www.planetaruleta.com/paises/colombia/",
         "Casinos cripto en Chile: qué cambia con la prohibición y qué dice cada casino",
         "URL: https://www.planetaruleta.com/paises/chile/",
+        "Casinos cripto en Perú: qué dice cada casino y cómo ver si está autorizado",
+        "URL: https://www.planetaruleta.com/paises/peru/",
     ]
     missing_hubs = [snippet for snippet in hub_required if snippet not in text]
     if missing_hubs:

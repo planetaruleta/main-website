@@ -713,7 +713,7 @@ FICHAS = {
           <h2 id="paises">Países</h2>
           <div class="prose">
             <p>Los términos de Rainbet, §4.1.3, leídos el 23 dic 2026, restringen a residentes o acceso desde Estados Unidos y sus territorios, Francia y sus territorios, Países Bajos y sus territorios (incluye Bonaire, Sint Eustatius, Saba, Aruba, Curaçao y Sint Maarten), Australia y sus territorios, Austria, Alemania, Reino Unido y España. Ningún país de Latinoamérica está nombrado en esa lista. Los mismos términos dejan en ti asegurarte de que el juego sea lícito donde estás. Eso es lo que publica el operador, no una licencia local y no dice que el juego online sea legal donde vives.</p>
-            <p>Una licencia offshore no es una licencia local de tu país. País por país, primero la ley: <a href="/guias/rainbet-por-pais/">Rainbet en Colombia</a>.</p>
+            <p>Una licencia offshore no es una licencia local de tu país. País por país, primero la ley: <a href="/paises/colombia/">Rainbet en Colombia</a>.</p>
           </div>
         </section>
         <section class="block" aria-labelledby="kyc">

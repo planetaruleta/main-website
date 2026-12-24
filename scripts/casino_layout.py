@@ -13,10 +13,14 @@ WARN_TEXT = (
 OFFSHORE = "Una licencia offshore no es una licencia local de tu país."
 LAW = "Revisar la ley local es responsabilidad tuya. +18."
 MX_PAGE = "/paises/mexico/"
+CO_PAGE = "/paises/colombia/"
 CL_PAGE = "/paises/chile/"
+PE_PAGE = "/paises/peru/"
 COUNTRY_PAGES = {
     "México": MX_PAGE,
+    "Colombia": CO_PAGE,
     "Chile": CL_PAGE,
+    "Perú": PE_PAGE,
 }
 
 
@@ -420,7 +424,7 @@ LAYOUTS["rainbet"] = {
         "Sportsbook declarado en la página de inicio y en /sportsbook. Lectura del 3 de octubre de 2026.",
         "FAQ del 25 de septiembre de 2026: BTC, ETH, LTC, XRP, SOL, TRX, BNB, USDT, USDC. Redes: dato sin confirmar, 3 de octubre de 2026.",
         "Sin comisión de retiro si el depósito se apostó al menos una vez; el doble si tomaste una promoción, términos §8.2. El retiro en cripto no cobra comisión de transacción, solo la de la red.",
-        'Guías: <a href="/guias/rainbet-por-pais/">Rainbet en Colombia</a>, <a href="/guias/rainbet-que-se-puede-verificar/">licencia y dueño de Rainbet</a>, <a href="/retiros/">retiros</a>.',
+        'Guías: <a href="/paises/colombia/">Rainbet en Colombia</a>, <a href="/guias/rainbet-que-se-puede-verificar/">licencia y dueño de Rainbet</a>, <a href="/retiros/">retiros</a>.',
         LAW,
         WARN_TEXT,
     ],
@@ -838,7 +842,7 @@ def facts_html(rows: list[tuple[str, str, bool]], link_paises: bool = False) -> 
     bits = []
     for label, value, copper in rows:
         cls = "big no" if copper else "big"
-        shown = countries(value, "México", "Chile") if link_paises and label == "Países" else e(value)
+        shown = countries(value, "México", "Colombia", "Chile", "Perú") if link_paises and label == "Países" else e(value)
         bits.append(
             f'<div class="row"><div class="k">{e(label)}</div><div class="{cls}">{shown}</div></div>'
         )
@@ -871,9 +875,9 @@ def render_body(slug: str, name: str, canal_html: str) -> str:
     band_bits = []
     for i, (title, text) in enumerate(data["band"]):
         if slug == "stake" and i == 0:
-            shown = mx(text)
+            shown = countries(text, "México", "Colombia", "Perú")
         elif slug == "roobet" and i == 2:
-            shown = countries(text, "México", "Chile")
+            shown = countries(text, "México", "Colombia", "Chile", "Perú")
         else:
             shown = e(text)
         band_bits.append(
@@ -912,9 +916,10 @@ def render_body(slug: str, name: str, canal_html: str) -> str:
                     item,
                     link_title=(slug == "shuffle" and title == "México"),
                     link_body=(
-                        ("México", "Chile")
-                        if (slug == "cloudbet" and "SPEI en México" in text)
-                        or (slug == "rainbet" and text.startswith("AstroPay:"))
+                        ("México", "Colombia", "Chile")
+                        if slug == "cloudbet" and "SPEI en México" in text
+                        else ("México", "Colombia", "Chile", "Perú")
+                        if slug == "rainbet" and text.startswith("AstroPay:")
                         else ()
                     ),
                 )
@@ -925,7 +930,12 @@ def render_body(slug: str, name: str, canal_html: str) -> str:
         pays = f'<p class="c-note">{shown_none}</p>{extra_pay}'
         extra_pay = ""
     if data["pays"]:
-        shown_none = countries(data["pays_none"], "Chile") if slug == "shuffle" else e(data["pays_none"])
+        if slug == "shuffle":
+            shown_none = countries(data["pays_none"], "Colombia", "Chile", "Perú")
+        elif slug == "cloudbet":
+            shown_none = countries(data["pays_none"], "Perú")
+        else:
+            shown_none = e(data["pays_none"])
         pays_none = f'<p class="c-no">{shown_none}</p>'
     else:
         pays_none = ""
@@ -966,7 +976,7 @@ def render_body(slug: str, name: str, canal_html: str) -> str:
     more_bits = []
     for item in data["more"]:
         if slug == "goated" and item.startswith("Bloqueo por IP"):
-            more_bits.append(f"<p>{countries(item, 'México', 'Chile')}</p>")
+            more_bits.append(f"<p>{countries(item, 'México', 'Colombia', 'Perú', 'Chile')}</p>")
         elif item.startswith("<") or item.startswith("Guía") or item.startswith("Guías") or "href=" in item:
             more_bits.append(f"<p>{item}</p>")
         else:
