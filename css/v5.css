@@ -1238,7 +1238,7 @@ html body .table-wrap {
     align-items: center;
     gap: 1px;
     text-align: center;
-    font-size: 13px;
+    font-size: 15px;
   }
   html body .dateline > :first-child,
   html body .dateline > :last-child { justify-self: auto; }

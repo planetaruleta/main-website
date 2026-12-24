@@ -177,7 +177,7 @@ FOOTER_HTML = """<footer class="pr-footer">
     <div class="pr-footer-top">
       <div class="pr-footer-brand">
         <a class="pr-footer-name" href="/"><img class="pr-footer-logo" src="/img/logo-oscuro.png" alt="" width="50" height="32" aria-hidden="true" />Planeta Ruleta</a>
-        <p>El mundo de los casinos, sin rodeos. Leemos los términos y te mostramos lo que dicen, con fuente y fecha.</p>
+        <p>La letra chica de los casinos, sin rodeos. Leemos los términos y te mostramos lo que dicen, con fuente y fecha.</p>
       </div>
       <nav class="pr-footer-nav" aria-label="Pie de página">
         <div><h2>Explora</h2><ul>

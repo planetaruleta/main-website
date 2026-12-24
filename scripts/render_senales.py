@@ -215,13 +215,27 @@ def link_help_phrase(escaped: str) -> str:
     )
 
 
+def link_reader_phrases(escaped: str) -> str:
+    """Turn the reader-facing Goated phrases into normal links. The feed stays plain text."""
+    escaped = escaped.replace(
+        "Guía de Goated",
+        '<a href="/guias/goated-casino/">Guía de Goated</a>',
+    )
+    escaped = escaped.replace(
+        "Página de Goated",
+        '<a href="/casinos/goated/">Página de Goated</a>',
+    )
+    return escaped
+
+
 def resumen_html(resumen: str, indent: str) -> str:
     """One paragraph per source line. A single-line resumen stays one paragraph."""
     parts = [part for part in resumen.split("\n") if part.strip()]
     if not parts:
         raise SystemExit("resumen is empty")
     return "\n".join(
-        f'{indent}<p class="resumen">{link_help_phrase(esc(part))}</p>' for part in parts
+        f'{indent}<p class="resumen">{link_reader_phrases(link_help_phrase(esc(part)))}</p>'
+        for part in parts
     )
 
 
@@ -485,17 +499,11 @@ def fecha_media(iso: str) -> str:
 
 
 def replace_feed_dates(home_html: str, archive_html: str, sitemap_xml: str, fecha: str) -> tuple[str, str, str]:
-    """Keep the homepage line, /actualidad/ dateline, and sitemap lastmod on the feed date."""
-    home_pat = re.compile(
-        r'Actualización más reciente: <time datetime="[^"]+">[^<]+</time>'
-    )
-    home_new, home_n = home_pat.subn(
-        f'Actualización más reciente: <time datetime="{fecha}">{fecha_media(fecha)}</time>',
-        home_html,
-        count=1,
-    )
-    if home_n != 1:
-        raise SystemExit("homepage is missing the Actualización más reciente line")
+    """Keep the /actualidad/ dateline and sitemap lastmod on the feed date.
+
+    The homepage no longer repeats the señales block, so it has no feed date line.
+    """
+    home_new = home_html
     archive_pat = re.compile(
         r'Actualización más reciente, <time datetime="[^"]+">[^<]+</time>'
     )
@@ -633,7 +641,6 @@ def build() -> tuple[str, str, list[dict], list[dict]]:
     if "Declarado sale del texto del operador. No es un ranking." in archive_html.split("<!-- senales:archive -->", 1)[0]:
         raise SystemExit("senales hub intro still uses the old Declarado line")
     assert_hero_matches_newest(home_html, home_items[0])
-    home_html = replace_marked(home_html, HOME_START, HOME_END, render_home(home_items), "homepage")
     archive_html = replace_marked(
         archive_html, ARCHIVE_START, ARCHIVE_END, render_archive(ordered), "archive"
     )

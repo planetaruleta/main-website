@@ -98,11 +98,10 @@ def render_items(items: list[dict]) -> str:
         '          <ol class="older">',
     ]
     for item in older:
-        iso = item["date"].isoformat()
         lines.append(
             f'            <li><p class="d">{item["date"].day}<small>{format_older_label(item["date"])}</small></p>'
             f'<div><h3><a {attr(item["href"])}>{html.escape(item["title"])}</a></h3>'
-            f'<p><time datetime="{iso}">{format_stamp(item["date"])}</time>. {html.escape(item["line"])}</p></div></li>'
+            f'<p>{html.escape(item["line"])}</p></div></li>'
         )
     lines.extend([
         "          </ol>",
