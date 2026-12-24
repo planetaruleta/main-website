@@ -446,6 +446,35 @@ html body .dateline h1.motto {
   max-width: none !important;
   color: var(--text) !important;
 }
+html body.home .dateline {
+  align-items: center;
+}
+html body.home .dateline .mast-copy {
+  justify-self: center;
+  max-width: min(46em, 100%);
+  text-align: center;
+}
+html body.home .dateline h1 {
+  margin: 0 !important;
+  max-width: none !important;
+  font-family: "Switzer", system-ui, sans-serif !important;
+  font-size: clamp(17px, 1.5vw, 20px) !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.25 !important;
+  text-align: center;
+  color: var(--text) !important;
+}
+html body.home .dateline .motto {
+  margin: 4px 0 0 !important;
+  font-family: "Switzer", system-ui, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.3 !important;
+  text-align: center;
+  color: var(--dim) !important;
+}
 
 /* Newspaper rows, not pills, cards or mono labels. */
 html body .folio,
@@ -1245,6 +1274,9 @@ html body .table-wrap {
   html body .dateline > :last-child { display: none; }
   html body .dateline .motto,
   html body .dateline h1.motto { font-size: 17px !important; }
+  html body.home .dateline .mast-copy { max-width: 100%; }
+  html body.home .dateline h1 { font-size: 17px !important; }
+  html body.home .dateline .motto { font-size: 15px !important; }
   html body .nv-head { margin-bottom: 14px; }
   html body .nv-head h2 { font-size: 28px; }
   html body .nv-head p { font-size: 13px; text-align: right; max-width: 14em; }

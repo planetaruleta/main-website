@@ -189,27 +189,6 @@ html body.flagship .lede {
   max-width: 27em;
 }
 
-/* Homepage headline sits under the dateline. The slogan is its own line. */
-html body.home.flagship .pr-masthead h1 {
-  margin: 18px auto 0;
-  max-width: 18em;
-  font-family: "Gambarino", Georgia, serif;
-  font-weight: 400;
-  font-size: clamp(32px, 5.2vw, 58px);
-  line-height: 1.06;
-  letter-spacing: -0.02em;
-  text-align: center;
-  text-wrap: balance;
-}
-html body.home.flagship .pr-masthead .motto {
-  margin: 8px auto 0;
-  max-width: 28em;
-  font-family: "Gambarino", Georgia, serif;
-  font-size: clamp(18px, 2.3vw, 24px);
-  line-height: 1.25;
-  text-align: center;
-}
-
 /* Homepage split hero: generated Novedades stay inside the markers. */
 html body.home.flagship .nov-front {
   padding-top: 30px;
@@ -855,13 +834,6 @@ html body.flagship .faq-keep {
   html body.flagship .flag-card,
   html body.flagship .need a,
   html body.flagship .pm li { padding: 20px; }
-  html body.home.flagship .pr-masthead h1 {
-    margin-top: 14px;
-    font-size: clamp(28px, 8vw, 34px);
-  }
-  html body.home.flagship .pr-masthead .motto {
-    font-size: 18px;
-  }
   html body.flagship .flag-band { margin-top: 48px; padding: 40px 0; }
   html body.flagship .flag-end { grid-template-columns: minmax(0, 1fr); }
   html body.home.flagship .nv-grid { grid-template-columns: minmax(0, 1fr); margin-top: 18px; }
