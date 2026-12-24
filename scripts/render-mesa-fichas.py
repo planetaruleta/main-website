@@ -658,7 +658,7 @@ FICHAS = {
         "title": "Rainbet: bono de bienvenida, retiros, países y KYC | Planeta Ruleta",
         "description": "Rainbet: bono de bienvenida 40x o sin ese rollover, apuesta máxima 2% o 1% según la página, retiros, países y KYC. Sin puntaje. +18.",
         "modified": "2026-11-04",
-        "dateline": "Datos revisados el 23 de diciembre de 2026",
+        "dateline": '<span>Bono, retiros y KYC revisados el 23 dic 2026 · ficha del <time datetime="2026-11-04">4 nov 2026</time></span>',
         "lede": [
             "Rainbet publica dos caminos de bienvenida: uno con 40x sobre depósito más bono y otro sin ese rollover. Sus páginas no coinciden en la apuesta máxima (2% o 1%) ni en si hay uno o dos caminos; revisa lo que muestra tu cuenta antes de depositar. +18.",
         ],
@@ -679,7 +679,7 @@ FICHAS = {
         "sections_html": """<section class="block" aria-labelledby="bono">
           <h2 id="bono">El bono de bienvenida de Rainbet y la contradicción del 2% y el 1%</h2>
           <div class="prose">
-            <p>Según la página de inicio, los términos de promociones y la ayuda de Rainbet (leído el 23 dic 2026):</p>
+            <p>Según la página de inicio, los términos de promociones y la ayuda de Rainbet (leídos el 23 dic 2026):</p>
             <ul>
               <li>Hay dos caminos en la página de inicio y en los términos de promociones. La ayuda First Deposit Promotion dice que hay uno solo, el 40x. No resolvemos cuál aplica a tu cuenta.</li>
               <li>Camino 40x Wager Locked: primer depósito 100% más 20 giros, segundo 50% más 20, tercero 100% más 20.</li>
@@ -696,7 +696,7 @@ FICHAS = {
           <h2 id="retiros">Retiros en Rainbet</h2>
           <span id="como-retirar"></span>
           <div class="prose">
-            <p>Según los términos de Rainbet y su ayuda de retiros (leído el 23 dic 2026):</p>
+            <p>Según los términos de Rainbet y su ayuda de retiros (leídos el 23 dic 2026):</p>
             <ul>
               <li>Retiro mínimo: 15 USD o el equivalente (§8.1).</li>
               <li>Sin comisión de retiro si el depósito se apostó al menos una vez; el doble si tomaste una promoción (§8.2).</li>
@@ -948,7 +948,7 @@ FICHAS = {
         "title": "Bono Cloudbet 2026: paquete hasta 2.500 USD, giros gratis y bono sin depósito",
         "description": "Bono Cloudbet: paquete de hasta 2.500 USD en 30 días, con 10% de rakeback y cash drops. Giros gratis, bono sin depósito, KYC y retiro, según sus términos. +18.",
         "modified": "2026-11-23",
-        "dateline": "Datos revisados el 23 de diciembre de 2026",
+        "dateline": '<span>Bono, giros y retiros revisados el 23 dic 2026 · ficha del <time datetime="2026-11-23">23 nov 2026</time></span>',
         "lede": [
             "El paquete de bienvenida de Cloudbet llega hasta 2.500 USD en 30 días, con 10% de rakeback en casino y cash drops, y no incluye giros gratis. No es un bono de depósito con match; lo del calendario hay que reclamarlo en 24 horas o se pierde. +18.",
         ],
@@ -971,7 +971,7 @@ FICHAS = {
         "sections_html": """<section class="block" aria-labelledby="giros">
           <h2 id="giros">¿Cloudbet da giros gratis?</h2>
           <div class="prose">
-            <p>No como parte del paquete de bienvenida. Según los términos de free spins de Cloudbet (leído el 23 dic 2026):</p>
+            <p>No como parte del paquete de bienvenida. Según los términos de free spins de Cloudbet (leídos el 23 dic 2026):</p>
             <ul>
               <li>Los giros solo los recibe quien fue avisado por Cloudbet o usó un código válido. Cloudbet decide cuántos da.</li>
               <li>Duran 7 días desde que se acreditan, salvo que el menú Rewards diga otra cosa.</li>
@@ -992,7 +992,7 @@ FICHAS = {
         <section class="block" id="bono" aria-labelledby="paquete">
           <h2 id="paquete">Cómo funciona el paquete de bienvenida de Cloudbet</h2>
           <div class="prose">
-            <p>Según los términos de Cloudbet (§8.4) y la ayuda del paquete (leído el 23 dic 2026):</p>
+            <p>Según los términos de Cloudbet (§8.4) y la ayuda del paquete (leídos el 23 dic 2026):</p>
             <ul>
               <li>Tope de 2.500 USD. Los 30 días empiezan con la primera apuesta después del primer depósito (§8.4.2).</li>
               <li>Se activa con el primer depósito de cualquier monto, sin código. Aplica a quien se registró desde las 08:00 UTC del 2 ene 2025 y no recibió otra oferta de alta.</li>
@@ -1009,7 +1009,7 @@ FICHAS = {
           <h2 id="retiros">Retiros en Cloudbet</h2>
           <span id="como-retirar"></span>
           <div class="prose">
-            <p>Según la ayuda de Cloudbet y sus términos (leído el 23 dic 2026):</p>
+            <p>Según la ayuda de Cloudbet y sus términos (leídos el 23 dic 2026):</p>
             <ul>
               <li>El retiro en cripto se pide desde el perfil, en Withdraw. Antes de confirmar muestra la comisión de la red. El mínimo cambia según la cripto.</li>
               <li>Una vez confirmado, dice que suele ser al instante. La confirmación llega por email o por Telegram, según cómo te registraste.</li>
@@ -2410,7 +2410,8 @@ def render_rewrite_ficha(slug: str) -> str:
 '''
     modified = data["modified"]
     if data.get("dateline"):
-        dateline = f'<span>{e(data["dateline"])}</span>'
+        raw = data["dateline"]
+        dateline = raw if raw.startswith("<span>") else f"<span>{e(raw)}</span>"
     else:
         dateline = f'<span>Fecha de la ficha, <time datetime="{modified}">{fecha_larga(modified)}</time></span>'
     return page(title, description, path, graph, body, with_toc=True, dateline=dateline)
