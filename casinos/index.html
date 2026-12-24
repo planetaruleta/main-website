@@ -216,8 +216,9 @@
 <link rel="stylesheet" href="/css/fonts-v5.css" />
 <link rel="stylesheet" href="/css/v5.css" />
 <link rel="stylesheet" href="/css/casinos.css" />
+<link rel="stylesheet" href="/css/flagship.css" />
 </head>
-<body>
+<body class="flagship casinos-hub">
   <a class="skip" href="#contenido">Saltar al contenido</a>
   <header class="mast pr-mast">
   <div class="pr-top wrap">
@@ -279,162 +280,148 @@
     <div class="dateline"><span>Fecha de la página, <time datetime="2026-11-04">4 de noviembre de 2026</time></span><p class="motto">El mundo de los casinos, sin rodeos</p><span>En español, para Latinoamérica</span></div>
   </div>
 </header>
-  <main id="contenido">
-    <div class="wrap">
-      
+    <main id="contenido">
+    <div class="wrap" id="casinos-compare">
       <nav class="crumbs" aria-label="Migas"><ol><li><a href="/">Inicio</a></li><li><span aria-current="page">Casinos</span></li></ol></nav>
-      <header class="hero hub-split">
+      <div class="cas-hero">
+        <div>
+          <h1>Compara 7 casinos cripto</h1>
+          <p class="lede">Bonos, documentos, pagos y países, según lo que publica cada casino. No hay puntajes ni ganador.</p>
+        </div>
+        <div class="cas-warn">
+          <p class="flag-k">Antes de elegir</p>
+          <p>Ninguna de estas licencias es de tu país. Mira primero si el casino acepta jugadores de donde vives.</p>
+        </div>
+      </div>
+      <div class="cas-pick">
+        <p>¿Qué quieres comparar?</p>
+        <div class="flag-tabs" role="tablist" aria-label="Qué comparar">
+          <button type="button" data-cas-tab="0" aria-pressed="true">Bono</button>
+          <button type="button" data-cas-tab="1" aria-pressed="false">Documentos</button>
+          <button type="button" data-cas-tab="2" aria-pressed="false">Pagos</button>
+          <button type="button" data-cas-tab="3" aria-pressed="false">Países</button>
+          <button type="button" data-cas-tab="4" aria-pressed="false">Licencia</button>
+        </div>
+      </div>
+      <table class="ct" id="casinos-table">
+        <thead>
+          <tr>
+            <th scope="col">Casino</th>
+            <th scope="col">Bono</th>
+            <th scope="col">Documentos</th>
+            <th scope="col">Pagos</th>
+            <th scope="col">Países</th>
+            <th scope="col">Licencia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Rainbet<a href="/casinos/rainbet/">Ver ficha</a></th>
+            <td class="c0"><b>40 veces el depósito más el bono, o el camino sin ese requisito</b>La ayuda muestra un solo camino. Race, torneo y RakeBoosts no son el bono de bienvenida.</td>
+            <td class="c1"><b>Documento, domicilio o selfie</b>Los términos dicen que puede pedirlos antes de un retiro o en cualquier momento. La ayuda de KYC dice que en cripto no los pide para jugar o retirar.</td>
+            <td class="c2"><b>Cripto</b>Retiro por AstroPay en Argentina, Chile, Colombia, Ecuador, México y Uruguay.</td>
+            <td class="c3"><b>No nombra países de Latinoamérica</b>Deja en ti confirmar si es legal donde vives.</td>
+            <td class="c4"><b>Anjouan</b>Registro: vence el 13 jun 2027.</td>
+          </tr>
+          <tr>
+            <th scope="row">Shuffle<a href="/casinos/shuffle/">Ver ficha</a></th>
+            <td class="c0"><b>5 % de rakeback</b>Se calcula sobre la ventaja de la casa, en casino, desde Bronze.</td>
+            <td class="c1"><b>Documento oficial</b>Antes del primer retiro.</td>
+            <td class="c2"><b>Cripto, tarjetas y moneda local</b>Pesos argentinos por CBU o CVU. Pesos mexicanos por SPEI.</td>
+            <td class="c3"><b>Dato sin confirmar</b></td>
+            <td class="c4"><b>Curazao</b>Certificado activo.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stake<a href="/casinos/stake/">Ver ficha</a></th>
+            <td class="c0"><b>3,5 % de rakeback, con código</b>Se calcula sobre la ventaja de la casa.</td>
+            <td class="c1"><b>Pasaporte, DNI o licencia</b>No pudimos confirmar cuándo los pide.</td>
+            <td class="c2"><b>Cripto y algunas monedas locales</b>No encontramos pagos en moneda de Argentina, Colombia, México ni Perú.</td>
+            <td class="c3"><b class="cas-no">Excluye Argentina, Colombia, México y Perú</b>Chile ordenó bloquear su sitio.</td>
+            <td class="c4"><b>Curazao</b>Certificado activo.</td>
+          </tr>
+          <tr>
+            <th scope="row">Cloudbet<a href="/casinos/cloudbet/">Ver ficha</a></th>
+            <td class="c0"><b>Hasta 2.500 USD en 30 días</b>Se gana mientras apuestas. No publica un rollover para el paquete.</td>
+            <td class="c1"><b>Documento, domicilio y rostro</b>Obligatorio al llegar a 2.200 USD depositados.</td>
+            <td class="c2"><b>Cripto</b>Puedes comprarla con SPEI, PSE, Khipu o Webpay a través de otra empresa.</td>
+            <td class="c3"><b class="cas-no">Excluye Cuba</b>No nombra otros países hispanos de la región.</td>
+            <td class="c4"><b>Curazao</b>A nombre de Halcyon Super Holdings.</td>
+          </tr>
+          <tr>
+            <th scope="row">Roobet<a href="/casinos/roobet/">Ver ficha</a></th>
+            <td class="c0"><b>Rakeback al instante</b>Y 10 % extra durante las primeras 24 horas.</td>
+            <td class="c1"><b>Pasaporte, licencia u otro documento oficial</b>No pudimos confirmar cuándo los pide.</td>
+            <td class="c2"><b>Cripto y moneda local en Argentina</b>Transferencia con DNI. Cobra 1 % por depósito en moneda local.</td>
+            <td class="c3"><b>Dato sin confirmar</b></td>
+            <td class="c4"><b>Curazao</b>Según sus términos.</td>
+          </tr>
+          <tr>
+            <th scope="row">Duelbits<a href="/casinos/duelbits/">Ver ficha</a></th>
+            <td class="c0"><b>Rakeback, sin una cifra clara</b>Su ayuda da números que no coinciden.</td>
+            <td class="c1"><b>Control reforzado</b>Cerca de los 2.000 EUR acumulados, o en cualquier momento.</td>
+            <td class="c2"><b>Retiros solo en cripto</b>No tiene método en pesos mexicanos ni argentinos.</td>
+            <td class="c3"><b>Acepta México, Argentina, Colombia, Chile y Perú</b>Brasil figura como aceptado en su ayuda. El Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.</td>
+            <td class="c4"><b>Curazao</b>Certificado activo.</td>
+          </tr>
+          <tr>
+            <th scope="row">Goated<a href="/casinos/goated/">Ver ficha</a></th>
+            <td class="c0"><b>100 % hasta 1.000 USD</b>Apuestas 35 veces el depósito más el bono. Mínimo 20 USD.</td>
+            <td class="c1"><b>Nombre, nacimiento y dirección</b>Antes de depositar. Puede pedir documento y domicilio después.</td>
+            <td class="c2"><b>Cripto</b>Compra con tarjeta por otra empresa. No declara métodos locales.</td>
+            <td class="c3"><b class="cas-no">Cuba y Puerto Rico no pueden completar la verificación</b>México, Colombia, Perú, Chile y Argentina no están en esa lista.</td>
+            <td class="c4"><b>Anjouan</b>Vence el 3 nov 2027.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="flag-src" id="comparacion">Datos leídos entre el 25 sep y el 23 dic 2026. La fecha y la fuente de cada uno están en su ficha. Enlace de afiliado no activo.</p>
+    </div>
+    <section class="flag-band">
+      <div class="wrap">
+        <h2>Dónde se contradicen sus propias páginas</h2>
+        <p class="flag-intro">Pregunta a soporte antes de depositar y guarda la respuesta.</p>
+        <div class="cas-vs">
           <div>
-          <p class="eyebrow">Casinos</p>
-          <h1>Casinos cripto: lo que declara cada ficha</h1>
-          <p class="lede">Siete fichas: Rainbet, Shuffle, Stake, Cloudbet, Roobet, Duelbits y Goated. La comparación repite lo declarado. Sin puntaje.</p>
-          <p class="lede lede-next">El enlace de afiliado no está activo. Una licencia offshore no es una licencia local de tu país. +18.</p>
+            <h3>Rainbet: apuesta máxima con bono</h3>
+            <dl>
+              <div><dt>Términos</dt><dd>2 % del depósito.</dd></div>
+              <div><dt>Ayuda</dt><dd>1 % del depósito.</dd></div>
+            </dl>
           </div>
-          <aside class="hub-side">
-<p class="meta"><b>Siete operadores</b> · <b>Sin puntaje</b> · <b>Afiliado</b> no activo</p>
-          <div class="seals">
-            <div class="seal"><span class="ring" aria-hidden="true"></span><span><b>Sin puntaje</b>no hay puesto<br>no hay ganador</span></div>
-            <div class="seal"><span class="ring" aria-hidden="true"></span><span><b>Afiliado</b>enlace no activo<br>sin puerta de depósito</span></div>
+          <div>
+            <h3>Cloudbet: apostar antes de retirar</h3>
+            <dl>
+              <div><dt>Términos</dt><dd>Al menos el total de tus depósitos.</dd></div>
+              <div><dt>Ayuda</dt><dd>100 % sin verificar, 25 % si ya te verificaste.</dd></div>
+            </dl>
           </div>
-          </aside>
-        </header>
-      <section class="know" aria-labelledby="operadores-title">
-        <h2 id="operadores-title">Lo que importa de cada casino</h2>
-        <div class="op-index">
-          <a class="op-line" href="/casinos/rainbet/"><span class="who"><span class="lab">En Casinos</span><span class="name">Rainbet</span></span><span class="n">x40</span><span class="s"><span class="chip-s">o un camino sin ese rollover</span>Welcome con dos caminos. Licencia de Anjouan, según la casa. Retiro sin plazo publicado.</span></a>
-<a class="op-line" href="/casinos/shuffle/"><span class="who"><span class="lab">En Casinos</span><span class="name">Shuffle</span></span><span class="n">5%</span><span class="s"><span class="chip-s">rakeback en casino, Bronze</span>Rakeback de casino, 5% sobre la ventaja de la casa (Bronze). Level Up es aparte, con números aproximados.</span></a>
-<a class="op-line" href="/casinos/stake/"><span class="who"><span class="lab">En Casinos</span><span class="name">Stake</span></span><span class="n">3.5%</span><span class="s"><span class="chip-s">rakeback con código</span>Welcome publicado como rakeback 3,5% sobre la ventaja de la casa. La licencia citada es el certificado CGA: el pie del sitio no muestra el número de licencia (verificado el 31 oct 2026).</span></a>
-<a class="op-line" href="/casinos/cloudbet/"><span class="who"><span class="lab">En Casinos</span><span class="name">Cloudbet</span></span><span class="n">$2.5k</span><span class="s"><span class="chip-s">30 días, 10% rakeback</span>Paquete de hasta 2.500 USD en 30 días y rakeback 10% sobre la ventaja de la casa en casino. Licencia CGA en su ayuda.</span></a>
-<a class="op-line" href="/casinos/roobet/"><span class="who"><span class="lab">En Casinos</span><span class="name">Roobet</span></span><span class="n">+10%</span><span class="s"><span class="chip-s">instant RB · 24 h</span>Instant rakeback y un boost de +10% por 24 h al registrarse. Licencia de Curaçao y sportsbook según su home (verificada el 31 oct 2026).</span></a>
-<a class="op-line" href="/casinos/duelbits/"><span class="who"><span class="lab">En Casinos</span><span class="name">Duelbits</span></span><span class="n">CGA</span><span class="s"><span class="chip-s">retiros solo en cripto</span>Certificado OGL/2024/1507/0838, activa. Sin método fiat de México ni Argentina. Las cifras de rakeback de la ayuda no cuadran entre sí.</span></a>
-<a class="op-line" href="/casinos/goated/"><span class="who"><span class="lab">En Casinos</span><span class="name">Goated</span></span><span class="n">x35</span><span class="s"><span class="chip-s">D+B · primer depósito</span>Bono de primer depósito 100% hasta $1.000, rollover x35. Licencia de Anjouan ALSI-202411063-FI2. KYC Nivel 1 antes del primer depósito.</span></a>
+          <div>
+            <h3>Rainbet: documentos en cripto</h3>
+            <dl>
+              <div><dt>Ayuda</dt><dd>No los pide para jugar ni retirar.</dd></div>
+              <div><dt>Términos</dt><dd>Puede pedirlos en cualquier momento.</dd></div>
+            </dl>
+          </div>
         </div>
-        <p class="sub">La tira corta sigue en <a href="/#mesa">la home</a>. Los siete nombres abren su ficha. Antes de retirar, <a href="/retiros/">retiros</a>. Para clones y bonos falsos, <a href="/seguridad/">seguridad</a>. Las cuentas están en <a href="/calculadoras/">calculadoras</a>.</p>
-      </section>
-      <aside class="aff" aria-label="Enlace de afiliado"><span class="k">Afiliado</span>Enlace de afiliado no activo.</aside>
-      <section class="cmp-sec" id="comparacion" aria-labelledby="comparacion-title">
-        <h2 id="comparacion-title">Comparación declarada</h2>
-        <p class="cmp-note">Las siete fichas. Hechos de las fichas y de Actualidad. Dato sin confirmar = no verificado, con fecha. La fecha de esta página es el 4 nov 2026. Cada dato trae la suya en Última revisión.</p>
-        
-        <p class="scroll-hint">Desliza para comparar</p>
-        <div class="cmp-scroll">
-          <table class="cmp">
-            <caption>Misma tabla en Casinos y al pie de cada ficha. Sin insignia de ganador. Si el dato no está en la ficha ni en Actualidad, la celda dice no verificado.</caption>
-            <thead>
-              <tr>
-                <th scope="col">Dato</th>
-                <th scope="col"><a href="/casinos/rainbet/">Rainbet</a><span>En Casinos</span></th>
-                <th scope="col"><a href="/casinos/shuffle/">Shuffle</a><span>En Casinos</span></th>
-                <th scope="col"><a href="/casinos/stake/">Stake</a><span>En Casinos</span></th>
-                <th scope="col"><a href="/casinos/cloudbet/">Cloudbet</a><span>En Casinos</span></th>
-                <th scope="col"><a href="/casinos/roobet/">Roobet</a><span>En Casinos</span></th>
-                <th scope="col"><a href="/casinos/duelbits/">Duelbits</a><span>En Casinos</span></th>
-                <th scope="col"><a href="/casinos/goated/">Goated</a><span>En Casinos</span></th>
-
-              </tr>
-            </thead>
-            <tbody>
-                            <tr>
-                <th scope="row">Tipo de bono real</th>
-                <td data-op="Rainbet" data-label="Tipo de bono real"><span class="op-name">Rainbet</span>Welcome: x40 sobre depósito+bono, o camino sin ese rollover. Race, torneo y RakeBoosts no son el welcome. La ayuda muestra un solo camino.</td>
-                <td data-op="Shuffle" data-label="Tipo de bono real"><span class="op-name">Shuffle</span>Rakeback 5% del house edge (Bronze), cash, casino. Level Up es señal aparte (aprox). Bono de primer depósito: las bases no están publicadas.</td>
-                <td data-op="Stake" data-label="Tipo de bono real"><span class="op-name">Stake</span>Rakeback 3.5% del house edge (welcome), vía código. No es un match con WR fijo.</td>
-                <td data-op="Cloudbet" data-label="Tipo de bono real"><span class="op-name">Cloudbet</span>Hasta 2.500 USD en 30 días y 10% de rakeback. Sin requisito de apuesta publicado para el paquete.<span class="cell-date">23 dic 2026</span></td>
-                <td data-op="Roobet" data-label="Tipo de bono real"><span class="op-name">Roobet</span>Instant RB · +10% welcome 24h. Tal cual la celda (30 SEP 2026). Sin WR en la celda.</td>
-                <td data-op="Duelbits" data-label="Tipo de bono real"><span class="op-name">Duelbits</span>Rakeback: las cifras de la ayuda no cuadran (5% por ventana / máximo recurrente 25%). Bono de bienvenida en giros: fuente de terceros, no de primera mano · 24 OCT 2026. Sin requisito de apuesta en la celda.</td>
-                <td data-op="Goated" data-label="Tipo de bono real"><span class="op-name">Goated</span>Bono de primer depósito: 100% hasta $1.000 USD, mínimo $20, rollover x35 sobre depósito + bono. Rakeback desde Bronze 1: la tasa base no está declarada en la ayuda de Goated (leída el 23 dic 2026).</td>
-              </tr>
-              <tr>
-                <th scope="row">Criptos / redes</th>
-                <td data-op="Rainbet" data-label="Criptos / redes"><span class="op-name">Rainbet</span>FAQ 25 SEP 2026: BTC, ETH, LTC, XRP, SOL, TRX, BNB, USDT, USDC. Retiro AstroPay: AR, CL, CO, EC, MX, UY (ayuda de retiro fiat, leída el 23 dic 2026). Redes: no verificado · 03 OCT 2026.</td>
-                <td data-op="Shuffle" data-label="Criptos / redes"><span class="op-name">Shuffle</span>Clase: crypto · fiat/cards · ARS (Mercado Pago, NaranjaX, transferencia; ayuda 14 OCT 2026). Lista y redes: no verificado · 03 OCT 2026. USDT solo en el ejemplo de rakeback.</td>
-                <td data-op="Stake" data-label="Criptos / redes"><span class="op-name">Stake</span>Clase: crypto · fiat · Chile: Subtel ordenó bloquear stake.com (01 SEP 2026). Lista y redes: no verificado · 03 OCT 2026. BTC solo en el ejemplo de rakeback.</td>
-                <td data-op="Cloudbet" data-label="Criptos / redes"><span class="op-name">Cloudbet</span>Depósitos en cripto. La ayuda lista métodos locales solo para comprar cripto vía Swapped, un tercero: SPEI MX, PSE CO, Khipu/Webpay CL; AR y PE no figuran en la tabla del artículo 103366 (ayuda de métodos de pago, leída el 23 dic 2026). Lista y redes: en la ayuda de Cloudbet (23 nov 2026).<span class="cell-date">23 dic 2026</span></td>
-                <td data-op="Roobet" data-label="Criptos / redes"><span class="op-name">Roobet</span>Clase: crypto · fiat+Swapped · AR: transferencia con DNI (ayuda 18 JUN 2025) · fiat: 1% por depósito (T&amp;C 9.7). Lista y redes: no verificado · 03 OCT 2026.</td>
-                <td data-op="Duelbits" data-label="Criptos / redes"><span class="op-name">Duelbits</span>Clase: crypto · compra fiat vía tercero (PIX BR, tarjetas). Sin método fiat MX/AR; MXN/ARS/CLP solo como moneda de referencia. Retiros solo crypto. Redes: no verificado · 24 OCT 2026.<p><a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude" target="_blank" rel="noopener">Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.</a></p></td>
-                <td data-op="Goated" data-label="Criptos / redes"><span class="op-name">Goated</span>USDC en ETH/SOL/BSC, USDT en ETH/SOL/Tron/BSC, BTC, ETH, SOL, XRP con tag, TRX, LTC, BNB. Compra con tarjeta vía Onramper. Métodos de pago locales de LatAm: no declarado en la ayuda de Goated (leída el 23 dic 2026).<p><a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude" target="_blank" rel="noopener">Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.</a></p></td>
-              </tr>
-              <tr>
-                <th scope="row">KYC</th>
-                <td data-op="Rainbet" data-label="KYC"><span class="op-name">Rainbet</span>La ayuda de KYC, leída el 23 dic 2026, dice que en cripto no pide KYC para jugar o retirar, y que puede pedir verificación extra si hay actividad sospechosa. Terms §8.3 y §20.1, leídos el 23 dic 2026: pueden pedir documento, domicilio o selfie antes de un retiro o en cualquier momento; si el ID no se completa en 72 h pueden restringir la cuenta; la verificación puede tardar hasta 7 días hábiles. Sumsub está nombrado en el AML (lectura anterior, no repetida el 23 dic 2026).</td>
-                <td data-op="Shuffle" data-label="KYC"><span class="op-name">Shuffle</span>ID de gobierno antes del primer retiro (Terms). Help: email → datos → ID → prueba de domicilio.</td>
-                <td data-op="Stake" data-label="KYC"><span class="op-name">Stake</span>Help 24 ago 2026: pasaporte, DNI ambos lados o licencia ambos lados. Cuándo lo exigen: no verificado · 25 SEP 2026.</td>
-                <td data-op="Cloudbet" data-label="KYC"><span class="op-name">Cloudbet</span>Nivel 2: documento con foto, prueba de domicilio y verificación de rostro. Terms §21.1.5, leídos el 23 dic 2026: verificación al llegar a 2.200 USD depositados en total o superarlos. Sumsub sigue nombrado en una lectura anterior de los términos.<span class="cell-date">23 dic 2026</span></td>
-                <td data-op="Roobet" data-label="KYC"><span class="op-name">Roobet</span>L2 ID (pasaporte, licencia o documento de gobierno). Más detalle del disparador: no verificado · 03 OCT 2026.</td>
-                <td data-op="Duelbits" data-label="KYC"><span class="op-name">Duelbits</span>Controles reforzados alrededor de 2.000 EUR acumulados; pueden pedirlos en cualquier momento. Ayuda, artículo 16335255 · 24 OCT 2026.</td>
-                <td data-op="Goated" data-label="KYC"><span class="op-name">Goated</span>Nivel 1 (nombre legal, fecha de nacimiento y dirección) obligatorio antes de depositar, retirar o usar vault. Nivel 2 (documento) y Nivel 3 (domicilio) solo si el equipo lo pide; los retiros se pausan hasta aprobar. Ayuda, 21 dic 2026.</td>
-              </tr>
-              <tr>
-                <th scope="row">Sportsbook</th>
-                <td data-op="Rainbet" data-label="Sportsbook"><span class="op-name">Rainbet</span>Sportsbook declarado en la homepage y en /sportsbook (título &quot;Online Sportsbook&quot;). 03 OCT 2026.</td>
-                <td data-op="Shuffle" data-label="Sportsbook"><span class="op-name">Shuffle</span>Sportsbook declarado: título de la homepage y /sports. El help de coin-mixing nombra &quot;the sportsbook&quot;. El rakeback no corre en sports. 03 OCT 2026.</td>
-                <td data-op="Stake" data-label="Sportsbook"><span class="op-name">Stake</span>Sportsbook declarado en el help (sección Sports; las apuestas sports cuentan al wager). No pudimos leer stake.com/sports (03 OCT 2026).</td>
-                <td data-op="Cloudbet" data-label="Sportsbook"><span class="op-name">Cloudbet</span>Sportsbook declarado: /en/sports, título &quot;Crypto Sports Betting&quot;. 03 OCT 2026.</td>
-                <td data-op="Roobet" data-label="Sportsbook"><span class="op-name">Roobet</span>Sportsbook listado en su home (31 OCT 2026).</td>
-                <td data-op="Duelbits" data-label="Sportsbook"><span class="op-name">Duelbits</span>Sportsbook declarado en la ayuda (Fast Facts, 16780663). 24 OCT 2026.</td>
-                <td data-op="Goated" data-label="Sportsbook"><span class="op-name">Goated</span>Sportsbook declarado: el sitio lista Sports y los términos remiten a Sportsbook Rules. 23 dic 2026.</td>
-              </tr>
-              <tr>
-                <th scope="row">Licencia</th>
-                <td data-op="Rainbet" data-label="Licencia"><span class="op-name">Rainbet</span>Registro de anjouangaming.com: Rain Group Ltd, ALSI-152406029-FI2, estado &quot;valid&quot;, vencimiento 13 jun 2027; leído el 23 dic 2026. Observación del registro, no confirmación de validez jurídica.</td>
-                <td data-op="Shuffle" data-label="Licencia"><span class="op-name">Shuffle</span>Curaçao Gaming Authority, OGL/2024/1337/0628, Natural Nine B.V. (160998). /info/license dice &quot;Gaming Control Board&quot;; Terms y el certificado CGA dicen &quot;Gaming Authority&quot;. Certificado Active.</td>
-                <td data-op="Stake" data-label="Licencia"><span class="op-name">Stake</span>Curaçao-class por certificado CGA: OGL/2024/1451/0918, Active, otorgado 09/06/2025. Pie del sitio: Medium Rare N.V., sin número de licencia (31 OCT 2026).</td>
-                <td data-op="Cloudbet" data-label="Licencia"><span class="op-name">Cloudbet</span>Curaçao Gaming Authority, OGL/2024/328/0599, Halcyon Super Holdings B.V. (148526). Ayuda de licencias, leída el 23 dic 2026. Una licencia offshore no es una licencia local de tu país.</td>
-                <td data-op="Roobet" data-label="Licencia"><span class="op-name">Roobet</span>Curaçao, OGL/2024/687/0427, Raw Entertainment B.V. (157205), según sus términos y el pie de su home (31 OCT 2026). Sin captura del registro del regulador. Una licencia offshore no es una licencia local de tu país.</td>
-                <td data-op="Duelbits" data-label="Licencia"><span class="op-name">Duelbits</span>Curaçao Gaming Authority, OGL/2024/1507/0838, Liquid Entertainment N.V. (153298). Certificado CGA: activa, otorgada el 01/11/2024. Una licencia offshore no es una licencia local de tu país.</td>
-                <td data-op="Goated" data-label="Licencia"><span class="op-name">Goated</span>Registro de anjouangaming.com: Mirai Kaze Ltd, ALSI-202411063-FI2, del 4 nov 2024 al 3 nov 2027; verificado el 23 dic 2026. Observación del registro, no confirmación de validez jurídica. Una licencia de Anjouan no es una licencia local de tu país.</td>
-              </tr>
-              <tr>
-                <th scope="row">En Casinos</th>
-                <td data-op="Rainbet" data-label="En Casinos"><span class="op-name">Rainbet</span>sí</td>
-                <td data-op="Shuffle" data-label="En Casinos"><span class="op-name">Shuffle</span>sí</td>
-                <td data-op="Stake" data-label="En Casinos"><span class="op-name">Stake</span>sí</td>
-                <td data-op="Cloudbet" data-label="En Casinos"><span class="op-name">Cloudbet</span>sí</td>
-                <td data-op="Roobet" data-label="En Casinos"><span class="op-name">Roobet</span>sí</td>
-                <td data-op="Duelbits" data-label="En Casinos"><span class="op-name">Duelbits</span>sí</td>
-                <td data-op="Goated" data-label="En Casinos"><span class="op-name">Goated</span>sí</td>
-              </tr>
-              <tr>
-                <th scope="row">Última revisión</th>
-                <td data-op="Rainbet" data-label="Última revisión"><span class="op-name">Rainbet</span>Bono de bienvenida y apuesta máxima 2% o 1%: 23 dic 2026. RakeBoosts: 05 OCT 2026. Daily Race 03 OCT y 26 SEP, torneo Gates 30 SEP 2026.</td>
-                <td data-op="Shuffle" data-label="Última revisión"><span class="op-name">Shuffle</span>28 SEP 2026 (rakeback). Level Up: 02 OCT 2026.</td>
-                <td data-op="Stake" data-label="Última revisión"><span class="op-name">Stake</span>25 SEP 2026</td>
-                <td data-op="Cloudbet" data-label="Última revisión"><span class="op-name">Cloudbet</span>Bono, giros, licencia, KYC, métodos de pago, países y retiros: 23 dic 2026. Criptos, depósito y apuesta mínimos: 23 NOV 2026. Sportsbook: 03 OCT 2026.</td>
-                <td data-op="Roobet" data-label="Última revisión"><span class="op-name">Roobet</span>30 SEP 2026 (bono, KYC, métodos). Sportsbook y licencia: verificados el 31 OCT 2026.</td>
-                <td data-op="Duelbits" data-label="Última revisión"><span class="op-name">Duelbits</span>24 OCT 2026 (licencia, métodos, países, retiros). Bono de bienvenida y licencia de Anjouan en .io: fuente de terceros. · Plazo y mínimos de retiro: ayuda 16780663 y 16798784, 30 OCT 2026. · Rollover del depósito (§5.3) y plazos indicativos (§7.3): términos, 25 NOV 2026.</td>
-                <td data-op="Goated" data-label="Última revisión"><span class="op-name">Goated</span>23 dic 2026 (términos, ayuda, registro de Anjouan).</td>
-              </tr>
-
-            </tbody>
-          </table>
-        </div>
-        <div class="cmp-cards"><article class="cmp-card"><h3><a href="/casinos/rainbet/">Rainbet</a></h3><dl><div class="cmp-card-row"><dt>Tipo de bono real</dt><dd>Welcome: x40 sobre depósito+bono, o camino sin ese rollover. Race, torneo y RakeBoosts no son el welcome. La ayuda muestra un solo camino.</dd></div><div class="cmp-card-row"><dt>Criptos / redes</dt><dd>FAQ 25 SEP 2026: BTC, ETH, LTC, XRP, SOL, TRX, BNB, USDT, USDC. Retiro AstroPay: AR, CL, CO, EC, MX, UY (ayuda de retiro fiat, leída el 23 dic 2026). Redes: no verificado · 03 OCT 2026.</dd></div><div class="cmp-card-row"><dt>KYC</dt><dd>La ayuda de KYC, leída el 23 dic 2026, dice que en cripto no pide KYC para jugar o retirar, y que puede pedir verificación extra si hay actividad sospechosa. Terms §8.3 y §20.1, leídos el 23 dic 2026: pueden pedir documento, domicilio o selfie antes de un retiro o en cualquier momento; si el ID no se completa en 72 h pueden restringir la cuenta; la verificación puede tardar hasta 7 días hábiles. Sumsub está nombrado en el AML (lectura anterior, no repetida el 23 dic 2026).</dd></div><div class="cmp-card-row"><dt>Licencia</dt><dd>Registro de anjouangaming.com: Rain Group Ltd, ALSI-152406029-FI2, estado &quot;valid&quot;, vencimiento 13 jun 2027; leído el 23 dic 2026. Observación del registro, no confirmación de validez jurídica.</dd></div></dl></article><article class="cmp-card"><h3><a href="/casinos/shuffle/">Shuffle</a></h3><dl><div class="cmp-card-row"><dt>Tipo de bono real</dt><dd>Rakeback 5% del house edge (Bronze), cash, casino. Level Up es señal aparte (aprox). Bono de primer depósito: las bases no están publicadas.</dd></div><div class="cmp-card-row"><dt>Criptos / redes</dt><dd>Clase: crypto · fiat/cards · ARS (Mercado Pago, NaranjaX, transferencia; ayuda 14 OCT 2026). Lista y redes: no verificado · 03 OCT 2026. USDT solo en el ejemplo de rakeback.</dd></div><div class="cmp-card-row"><dt>KYC</dt><dd>ID de gobierno antes del primer retiro (Terms). Help: email → datos → ID → prueba de domicilio.</dd></div><div class="cmp-card-row"><dt>Licencia</dt><dd>Curaçao Gaming Authority, OGL/2024/1337/0628, Natural Nine B.V. (160998). /info/license dice &quot;Gaming Control Board&quot;; Terms y el certificado CGA dicen &quot;Gaming Authority&quot;. Certificado Active.</dd></div></dl></article><article class="cmp-card"><h3><a href="/casinos/stake/">Stake</a></h3><dl><div class="cmp-card-row"><dt>Tipo de bono real</dt><dd>Rakeback 3.5% del house edge (welcome), vía código. No es un match con WR fijo.</dd></div><div class="cmp-card-row"><dt>Criptos / redes</dt><dd>Clase: crypto · fiat · Chile: Subtel ordenó bloquear stake.com (01 SEP 2026). Lista y redes: no verificado · 03 OCT 2026. BTC solo en el ejemplo de rakeback.</dd></div><div class="cmp-card-row"><dt>KYC</dt><dd>Help 24 ago 2026: pasaporte, DNI ambos lados o licencia ambos lados. Cuándo lo exigen: no verificado · 25 SEP 2026.</dd></div><div class="cmp-card-row"><dt>Licencia</dt><dd>Curaçao-class por certificado CGA: OGL/2024/1451/0918, Active, otorgado 09/06/2025. Pie del sitio: Medium Rare N.V., sin número de licencia (31 OCT 2026).</dd></div></dl></article><article class="cmp-card"><h3><a href="/casinos/cloudbet/">Cloudbet</a></h3><dl><div class="cmp-card-row"><dt>Tipo de bono real</dt><dd>Hasta 2.500 USD en 30 días y 10% de rakeback. Sin requisito de apuesta publicado para el paquete.</dd></div><div class="cmp-card-row"><dt>Criptos / redes</dt><dd>Depósitos en cripto. La ayuda lista métodos locales solo para comprar cripto vía Swapped, un tercero: SPEI MX, PSE CO, Khipu/Webpay CL; AR y PE no figuran en la tabla del artículo 103366 (ayuda de métodos de pago, leída el 23 dic 2026). Lista y redes: en la ayuda de Cloudbet (23 nov 2026).</dd></div><div class="cmp-card-row"><dt>KYC</dt><dd>Nivel 2: documento con foto, prueba de domicilio y verificación de rostro. Terms §21.1.5, leídos el 23 dic 2026: verificación al llegar a 2.200 USD depositados en total o superarlos. Sumsub sigue nombrado en una lectura anterior de los términos.</dd></div><div class="cmp-card-row"><dt>Licencia</dt><dd>Curaçao Gaming Authority, OGL/2024/328/0599, Halcyon Super Holdings B.V. (148526). Ayuda de licencias, leída el 23 dic 2026. Una licencia offshore no es una licencia local de tu país.</dd></div></dl></article><article class="cmp-card"><h3><a href="/casinos/roobet/">Roobet</a></h3><dl><div class="cmp-card-row"><dt>Tipo de bono real</dt><dd>Instant RB · +10% welcome 24h. Tal cual la celda (30 SEP 2026). Sin WR en la celda.</dd></div><div class="cmp-card-row"><dt>Criptos / redes</dt><dd>Clase: crypto · fiat+Swapped · AR: transferencia con DNI (ayuda 18 JUN 2025) · fiat: 1% por depósito (T&amp;C 9.7). Lista y redes: no verificado · 03 OCT 2026.</dd></div><div class="cmp-card-row"><dt>KYC</dt><dd>L2 ID (pasaporte, licencia o documento de gobierno). Más detalle del disparador: no verificado · 03 OCT 2026.</dd></div><div class="cmp-card-row"><dt>Licencia</dt><dd>Curaçao, OGL/2024/687/0427, Raw Entertainment B.V. (157205), según sus términos y el pie de su home (31 OCT 2026). Sin captura del registro del regulador. Una licencia offshore no es una licencia local de tu país.</dd></div></dl></article><article class="cmp-card"><h3><a href="/casinos/duelbits/">Duelbits</a></h3><dl><div class="cmp-card-row"><dt>Tipo de bono real</dt><dd>Rakeback: las cifras de la ayuda no cuadran (5% por ventana / máximo recurrente 25%). Bono de bienvenida en giros: fuente de terceros, no de primera mano · 24 OCT 2026. Sin requisito de apuesta en la celda.</dd></div><div class="cmp-card-row"><dt>Criptos / redes</dt><dd>Clase: crypto · compra fiat vía tercero (PIX BR, tarjetas). Sin método fiat MX/AR; MXN/ARS/CLP solo como moneda de referencia. Retiros solo crypto. Redes: no verificado · 24 OCT 2026.</dd></div><div class="cmp-card-row"><dt>KYC</dt><dd>Controles reforzados alrededor de 2.000 EUR acumulados; pueden pedirlos en cualquier momento. Ayuda, artículo 16335255 · 24 OCT 2026.</dd></div><div class="cmp-card-row"><dt>Licencia</dt><dd>Curaçao Gaming Authority, OGL/2024/1507/0838, Liquid Entertainment N.V. (153298). Certificado CGA: activa, otorgada el 01/11/2024. Una licencia offshore no es una licencia local de tu país.</dd></div></dl></article><article class="cmp-card"><h3><a href="/casinos/goated/">Goated</a></h3><dl><div class="cmp-card-row"><dt>Tipo de bono real</dt><dd>Bono de primer depósito: 100% hasta $1.000 USD, mínimo $20, rollover x35 sobre depósito + bono. Rakeback desde Bronze 1: la tasa base no está declarada en la ayuda de Goated (leída el 23 dic 2026).</dd></div><div class="cmp-card-row"><dt>Criptos / redes</dt><dd>USDC en ETH/SOL/BSC, USDT en ETH/SOL/Tron/BSC, BTC, ETH, SOL, XRP con tag, TRX, LTC, BNB. Compra con tarjeta vía Onramper. Métodos de pago locales de LatAm: no declarado en la ayuda de Goated (leída el 23 dic 2026).</dd></div><div class="cmp-card-row"><dt>KYC</dt><dd>Nivel 1 (nombre legal, fecha de nacimiento y dirección) obligatorio antes de depositar, retirar o usar vault. Nivel 2 (documento) y Nivel 3 (domicilio) solo si el equipo lo pide; los retiros se pausan hasta aprobar. Ayuda, 21 dic 2026.</dd></div><div class="cmp-card-row"><dt>Licencia</dt><dd>Registro de anjouangaming.com: Mirai Kaze Ltd, ALSI-202411063-FI2, del 4 nov 2024 al 3 nov 2027; verificado el 23 dic 2026. Observación del registro, no confirmación de validez jurídica. Una licencia de Anjouan no es una licencia local de tu país.</dd></div></dl></article></div>
-
-      </section>
-      <section class="block" id="faq" aria-labelledby="faq-title">
-        <h2 id="faq-title">Preguntas</h2>
-        <div class="faq-list"><details class="faq">
-          <summary><h3>¿Estas fichas son un ranking?</h3></summary>
-          <div class="answer"><p>No. No hay puntaje ni puesto. La comparación repite hechos declarados en las fichas o en Actualidad. Si el dato no está, la celda dice no verificado.</p></div>
-        </details><details class="faq">
-          <summary><h3>¿Qué fichas están en Casinos?</h3></summary>
-          <div class="answer"><p>Siete: Rainbet, Shuffle, Stake, Cloudbet, Roobet, Duelbits y Goated. No hay puntaje ni enlace de afiliado.</p></div>
-        </details><details class="faq">
-          <summary><h3>¿El enlace de afiliado está activo?</h3></summary>
-          <div class="answer"><p>No. En cada ficha el espacio está y dice enlace de afiliado no activo. No hay botón de juego ni código para cargar. Si algún día hay enlaces de afiliado, se indicarán con claridad y no cambiarán cómo verificamos los datos.</p></div>
-        </details><details class="faq">
-          <summary><h3>¿Una licencia offshore es una licencia local?</h3></summary>
-          <div class="answer"><p>No. Una licencia offshore no es una licencia local de tu país. Casinos no ordena filas por licencia local. +18.</p></div>
-        </details></div>
-      </section>
-      <aside class="canal-cta" aria-labelledby="canal-cta-title">
-        <p class="canal-kicker">Canal · +18</p>
-        <p class="canal-title" id="canal-cta-title">El dato queda en la página. El aviso, en el canal.</p>
-        <p>Cuando hay una alerta con fuente, sale en Telegram. Esta invitación no es un enlace de afiliado y no abre un depósito.</p>
-        <p class="canal-cta-action"><a href="https://t.me/planetaruleta" data-site-cta-tg target="_blank" rel="noopener" data-cta="telegram" data-cta-location="mesa-canal">Súmate al canal</a></p>
+      </div>
+    </section>
+    <section class="wrap flag-sec flag-end" id="faq">
+      <div>
+        <h2 style="padding-bottom: 10px">Preguntas</h2>
+        <details class="flag-faq faq"><summary><h3>¿Estas fichas son un ranking?</h3></summary><p>No. No hay puntaje ni puesto. La comparación repite hechos declarados en las fichas o en Actualidad. Si el dato no está, la celda dice no verificado.</p></details>
+        <details class="flag-faq faq"><summary><h3>¿Qué fichas están en Casinos?</h3></summary><p>Siete: Rainbet, Shuffle, Stake, Cloudbet, Roobet, Duelbits y Goated. No hay puntaje ni enlace de afiliado.</p></details>
+        <details class="flag-faq faq"><summary><h3>¿El enlace de afiliado está activo?</h3></summary><p>No. En cada ficha el espacio está y dice enlace de afiliado no activo. No hay botón de juego ni código para cargar. Si algún día hay enlaces de afiliado, se indicarán con claridad y no cambiarán cómo verificamos los datos.</p></details>
+        <details class="flag-faq faq"><summary><h3>¿Una licencia offshore es una licencia local?</h3></summary><p>No. Una licencia offshore no es una licencia local de tu país. Casinos no ordena filas por licencia local. +18.</p></details>
+      </div>
+      <aside class="flag-card flag-tg">
+        <p class="flag-big">Te avisamos si algo cambia</p>
+        <p>Publicamos las alertas con fuente en nuestro canal de Telegram.</p>
+        <a class="flag-pill" href="https://t.me/planetaruleta" data-site-cta-tg target="_blank" rel="noopener" data-cta="telegram" data-cta-location="mesa-canal">Súmate al canal</a>
       </aside>
+    </section>
+    <p class="wrap flag-src">La tira corta sigue en <a href="/#mesa">la home</a>.</p>
+  </main>
 
-      <footer class="site-foot">
+  <footer class="site-foot">
     <a class="brand" href="/"><img class="logo-claro" src="/img/logo-claro.png" alt="" width="34" height="22" /><img class="logo-oscuro" src="/img/logo-oscuro.png" alt="" width="34" height="22" /><span>Planeta Ruleta</span></a>
     <span>+18 · sin puntaje · Una licencia offshore no es una licencia local de tu país.</span>
     <!-- pr-chrome:footer -->
@@ -464,16 +451,14 @@
       Planeta Ruleta © <span data-year></span>
     </p>
   </footer>
-  <script src="/js/folds.js"></script>
   <script>
     (() => {
       const year = new Date().getFullYear();
       document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = String(year); });
     })();
   </script>
+<script src="/js/flagship.js" defer></script>
 <script src="/js/nav.js" defer></script>
 <script src="/js/tone.js" defer></script>
-    </div>
-  </main>
 </body>
 </html>
