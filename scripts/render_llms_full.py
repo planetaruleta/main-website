@@ -56,6 +56,7 @@ PAGES: list[tuple[str, str]] = [
     ("guias/deposito-cripto-o-tarjeta/index.html", f"{ORIGIN}/guias/deposito-cripto-o-tarjeta/"),
     ("guias/goated-casino/index.html", f"{ORIGIN}/guias/goated-casino/"),
     ("paises/mexico/index.html", f"{ORIGIN}/paises/mexico/"),
+    ("paises/chile/index.html", f"{ORIGIN}/paises/chile/"),
 ]
 
 VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
@@ -451,6 +452,8 @@ def render() -> str:
         "# Rainbet en Colombia",
         "Casinos cripto en México: cuáles te aceptan y cómo pagan",
         "URL: https://www.planetaruleta.com/paises/mexico/",
+        "Casinos cripto en Chile: qué cambia con la prohibición y qué dice cada casino",
+        "URL: https://www.planetaruleta.com/paises/chile/",
     ]
     missing_hubs = [snippet for snippet in hub_required if snippet not in text]
     if missing_hubs:

@@ -371,6 +371,41 @@ html body.p-page details.p-src li {
   padding: 5px 0;
   break-inside: avoid;
 }
+html body.p-page main .p-chg {
+  margin-top: 22px;
+  padding: 6px 28px;
+}
+html body.p-page main .p-chg-row {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.8fr) minmax(0, 1fr);
+  gap: 28px;
+  padding: 17px 0;
+  border-top: 1px solid var(--line);
+  align-items: baseline;
+}
+html body.p-page main .p-chg-head {
+  border-top: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--cop);
+  padding: 14px 0;
+}
+html body.p-page main .p-chg-name {
+  font: 400 26px/1.1 "Gambarino", Georgia, serif;
+}
+html body.p-page main .p-warn {
+  background: var(--tint);
+  border-radius: 10px;
+  padding: 22px 28px;
+  margin-top: 20px;
+}
+html body.p-page main .p-warn .big {
+  font-family: "Gambarino", Georgia, serif !important;
+  font-weight: 400;
+  font-size: 27px;
+  line-height: 1.15;
+  padding-bottom: 6px;
+}
 html body.p-page .p-also { padding-top: 48px; }
 html body.p-page .p-oth {
   display: grid;
@@ -399,7 +434,8 @@ html body.p-page .p-oth a {
   html body.p-page .p-pay .big { font-size: 23px; }
   html body.p-page .p-pay li { padding: 11px 0; }
   html body.p-page .p-sec { padding-top: 44px; }
-  html body.p-page .p-table {
+  html body.p-page .p-table,
+  html body.p-page main .p-chg {
     background: none !important;
     border: 0 !important;
     padding: 0;
@@ -407,6 +443,17 @@ html body.p-page .p-oth a {
     display: grid;
     gap: 10px;
   }
+  html body.p-page main .p-chg-head { display: none; }
+  html body.p-page main .p-chg-row:not(.p-chg-head) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    background: var(--card);
+    border-radius: 10px;
+    border: 0;
+    padding: 17px 20px;
+  }
+  html body.p-page main .p-warn { padding: 20px; }
+  html body.p-page main .p-warn .big { font-size: 24px; }
   html body.p-page .p-head { display: none; }
   html body.p-page .p-row:not(.p-head) {
     grid-template-columns: minmax(0, 1fr);

@@ -13,18 +13,31 @@ WARN_TEXT = (
 OFFSHORE = "Una licencia offshore no es una licencia local de tu país."
 LAW = "Revisar la ley local es responsabilidad tuya. +18."
 MX_PAGE = "/paises/mexico/"
+CL_PAGE = "/paises/chile/"
+COUNTRY_PAGES = {
+    "México": MX_PAGE,
+    "Chile": CL_PAGE,
+}
 
 
 def e(text: str) -> str:
     return html.escape(text, quote=True)
 
 
+def countries(text: str, *names: str) -> str:
+    """Keep the published wording and link the first mention of each country."""
+    escaped = e(text)
+    for name in names:
+        href = COUNTRY_PAGES[name]
+        if name not in escaped:
+            raise ValueError(f"expected {name} in {text!r}")
+        escaped = escaped.replace(name, f'<a href="{href}">{name}</a>', 1)
+    return escaped
+
+
 def mx(text: str) -> str:
     """Keep the published wording and link the first México to the country page."""
-    escaped = e(text)
-    if "México" not in escaped:
-        raise ValueError(f"expected México in {text!r}")
-    return escaped.replace("México", f'<a href="{MX_PAGE}">México</a>', 1)
+    return countries(text, "México")
 
 
 def a(href: str, label: str) -> str:
@@ -825,14 +838,14 @@ def facts_html(rows: list[tuple[str, str, bool]], link_paises: bool = False) -> 
     bits = []
     for label, value, copper in rows:
         cls = "big no" if copper else "big"
-        shown = mx(value) if link_paises and label == "Países" else e(value)
+        shown = countries(value, "México", "Chile") if link_paises and label == "Países" else e(value)
         bits.append(
             f'<div class="row"><div class="k">{e(label)}</div><div class="{cls}">{shown}</div></div>'
         )
     return f'<aside class="card c-facts">{"".join(bits)}</aside>'
 
 
-def pay_card(item, link_title: bool = False, link_body: bool = False) -> str:
+def pay_card(item, link_title: bool = False, link_body: tuple[str, ...] = ()) -> str:
     if isinstance(item, dict):
         rows = "".join(
             f'<div class="c-pay-row"><dt>{e(label)}</dt><dd>{e(value)}</dd></div>'
@@ -846,7 +859,7 @@ def pay_card(item, link_title: bool = False, link_body: bool = False) -> str:
         )
     title, text = item
     heading = mx(title) if link_title else e(title)
-    body = mx(text) if link_body else e(text)
+    body = countries(text, *link_body) if link_body else e(text)
     return f'<article class="card c-pay"><h3>{heading}</h3><p>{body}</p></article>'
 
 
@@ -857,9 +870,14 @@ def render_body(slug: str, name: str, canal_html: str) -> str:
         first = f'<p class="c-first no">{e(data["first"])}</p>'
     band_bits = []
     for i, (title, text) in enumerate(data["band"]):
-        linked = (slug == "stake" and i == 0) or (slug == "roobet" and i == 2)
+        if slug == "stake" and i == 0:
+            shown = mx(text)
+        elif slug == "roobet" and i == 2:
+            shown = countries(text, "México", "Chile")
+        else:
+            shown = e(text)
         band_bits.append(
-            f"<div><h3>{e(title)}</h3><p>{mx(text) if linked else e(text)}</p></div>"
+            f"<div><h3>{e(title)}</h3><p>{shown}</p></div>"
         )
     band = "".join(band_bits)
     after = ""
@@ -894,17 +912,21 @@ def render_body(slug: str, name: str, canal_html: str) -> str:
                     item,
                     link_title=(slug == "shuffle" and title == "México"),
                     link_body=(
-                        (slug == "cloudbet" and "SPEI en México" in text)
+                        ("México", "Chile")
+                        if (slug == "cloudbet" and "SPEI en México" in text)
                         or (slug == "rainbet" and text.startswith("AstroPay:"))
+                        else ()
                     ),
                 )
             )
         pays = '<div class="c-pays">' + "".join(cards) + "</div>"
     else:
-        pays = f'<p class="c-note">{e(data["pays_none"])}</p>{extra_pay}'
+        shown_none = countries(data["pays_none"], "Chile") if slug == "stake" else e(data["pays_none"])
+        pays = f'<p class="c-note">{shown_none}</p>{extra_pay}'
         extra_pay = ""
     if data["pays"]:
-        pays_none = f'<p class="c-no">{e(data["pays_none"])}</p>'
+        shown_none = countries(data["pays_none"], "Chile") if slug == "shuffle" else e(data["pays_none"])
+        pays_none = f'<p class="c-no">{shown_none}</p>'
     else:
         pays_none = ""
     pays_warn = warn() if data.get("pays_warn") else ""
@@ -944,7 +966,7 @@ def render_body(slug: str, name: str, canal_html: str) -> str:
     more_bits = []
     for item in data["more"]:
         if slug == "goated" and item.startswith("Bloqueo por IP"):
-            more_bits.append(f"<p>{mx(item)}</p>")
+            more_bits.append(f"<p>{countries(item, 'México', 'Chile')}</p>")
         elif item.startswith("<") or item.startswith("Guía") or item.startswith("Guías") or "href=" in item:
             more_bits.append(f"<p>{item}</p>")
         else:
