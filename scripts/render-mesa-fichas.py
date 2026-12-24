@@ -430,7 +430,7 @@ def mast(path: str, dateline: str) -> str:
     </div>
   </div>
   <div class="pr-masthead wrap casino-dateline">
-    <div class="dateline">{dateline}<p class="motto">La letra chica de los casinos, sin rodeos.</p><span>En español, para Latinoamérica</span></div>
+    <div class="dateline">{dateline}<p class="motto">La letra chica de los casinos, sin rodeos.</p><span>Juega informado</span></div>
   </div>
 </header>"""
 
