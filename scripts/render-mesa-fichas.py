@@ -382,10 +382,6 @@ def brand_imgs(width: str, height: str) -> str:
     )
 
 
-def brand() -> str:
-    return f'<a class="brand" href="/">{brand_imgs("34", "22")}<span>Planeta Ruleta</span></a>'
-
-
 TONE_INIT = """<script>
 (function () {
   var t = null;
@@ -443,15 +439,7 @@ def mast(path: str, dateline: str) -> str:
 def footer(path: str) -> str:
     nav = render_chrome.load_nav()
     chrome = render_chrome.render_footer(path, nav)
-    return f"""<footer class="site-foot">
-    {brand()}
-    <span>+18 · sin puntaje · Una licencia offshore no es una licencia local de tu país.</span>
-    {chrome}
-    <p class="foot-legal">
-      +18 · no somos un casino · Una licencia offshore no es una licencia local de tu país. · <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a> · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
-      Planeta Ruleta © <span data-year></span>
-    </p>
-  </footer>
+    return f"""{chrome}
   <script src="/js/folds.js"></script>
   <script>
     (() => {{
@@ -522,9 +510,9 @@ def page(title: str, description: str, path: str, graph: list, body: str, og_typ
   <main id="contenido">
     <div class="{wrap}">
       {body}
-      {footer(path)}
     </div>
   </main>
+  {footer(path)}
 </body>
 </html>
 """
@@ -2576,8 +2564,7 @@ def assert_open_compliance(text: str, slug: str, data: dict) -> None:
         "Una licencia offshore no es una licencia local de tu país.",
         "+18",
         "Enlace de afiliado no activo.",
-        "no somos un casino",
-        "sin puntaje",
+        "No somos un casino",
         "no es un enlace de afiliado y no abre un depósito.",
         data["offshore"],
     ]

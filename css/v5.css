@@ -98,9 +98,7 @@ html body::before {
 }
 html body .mast,
 html body main,
-html body footer,
-html body .site-foot,
-html body .site-footer,
+html body footer:not(.pr-footer),
 html body .tg,
 html body .canal-cta,
 html body .pull-sec,
@@ -161,8 +159,7 @@ html body .wrap,
 html body .pr-top.wrap,
 html body .pr-masthead.wrap,
 html body main .article,
-html body main.article,
-html body .site-footer {
+html body main.article {
   width: min(1240px, calc(100% - 2 * clamp(20px, 4vw, 56px))) !important;
   max-width: none !important;
   margin-inline: auto !important;
@@ -634,41 +631,10 @@ html body .tg .folio {
   color: var(--copper) !important;
   font-size: 14px !important;
 }
-html body .site-foot,
-html body .site-footer {
-  border-top: 2px solid var(--rule) !important;
-  padding: 40px 0 36px !important;
-  text-align: left !important;
-  letter-spacing: 0 !important;
-  font-size: 15px !important;
-  line-height: 1.55 !important;
-  color: var(--text) !important;
-}
-html body .site-foot .wrap {
-  width: min(1240px, calc(100% - 2 * clamp(20px, 4vw, 56px)));
-}
-html body .site-footer {
-  width: min(1240px, calc(100% - 2 * clamp(20px, 4vw, 56px)));
-  margin: 0 auto;
-}
-html body .site-foot a,
-html body .site-footer a {
-  color: var(--text) !important;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-html body .foot-legal {
-  margin: 12px 0 0;
-}
 html body .legal {
   font-size: 30px !important;
   line-height: 1.1;
   margin: 0 0 16px !important;
-}
-html body .foot-links,
-html body .foot-meta,
-html body .site-footer {
-  font-family: "Switzer", system-ui, sans-serif !important;
 }
 html body .skip {
   position: absolute;
@@ -1338,10 +1304,6 @@ html body .mesa-notes summary {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
-html body .site-foot .foot-trust {
-  margin: 14px 0 0;
-  color: var(--muted);
-}
 @media (max-width: 640px) {
   html body .canal-row { flex-direction: column; align-items: stretch; gap: 14px; }
   html body .canal-row a.cta { width: 100% !important; }
@@ -1467,7 +1429,6 @@ html body .cmp caption,
 html body .cmp thead th span,
 html body .cmp tbody th,
 html body .otros .tag,
-html body .site-foot,
 html body .cell-date,
 html body .note,
 html body .sub {
@@ -1549,3 +1510,32 @@ html body .cmp-cards { display: none; }
   html body .cmp-cards { display: none !important; }
   html body .cmp-scroll { display: block; }
 }
+
+/* Planeta Ruleta: one footer for every page. Load after v5.css. */
+html body footer.pr-footer{position:relative;overflow:hidden;width:auto!important;max-width:none!important;margin:72px 0 0!important;padding:0!important;border:0!important;background:#1F4A43!important;color:#F1EBDD!important;font:450 16px/1.5 "Switzer",system-ui,sans-serif;text-align:left}
+html[data-tone="oscuro"] body footer.pr-footer,
+html[data-theme="dark"] body footer.pr-footer{background:#14342F!important}
+footer.pr-footer *{box-sizing:border-box;min-width:0}
+footer.pr-footer::before{content:"";position:absolute;left:-90px;bottom:-70px;width:520px;height:370px;background:#B7E8D4;opacity:.07;-webkit-mask:url("/assets/saturn-brand.svg") center/contain no-repeat;mask:url("/assets/saturn-brand.svg") center/contain no-repeat;pointer-events:none}
+footer.pr-footer .pr-footer-in{position:relative;width:min(1240px,calc(100% - 2*clamp(20px,4vw,56px)));margin-inline:auto;padding:60px 0 32px}
+footer.pr-footer .pr-footer-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:40px 72px}
+footer.pr-footer a{color:#F1EBDD!important;text-decoration:none!important;border:0!important;background:none!important}
+footer.pr-footer a:hover{color:#F0B48F!important;text-decoration:underline!important;text-underline-offset:4px}
+footer.pr-footer a:focus-visible{outline:2px solid #F0B48F!important;outline-offset:3px}
+footer.pr-footer .pr-footer-name{display:inline-flex;align-items:center;gap:14px;font:400 36px/1 "Gambarino",Georgia,serif;letter-spacing:-.02em;white-space:nowrap}
+footer.pr-footer a.pr-footer-name:hover{text-decoration:none!important}
+footer.pr-footer .pr-footer-mark{flex:none;width:50px;height:36px;background:#F0B48F;-webkit-mask:url("/assets/saturn-brand.svg") center/contain no-repeat;mask:url("/assets/saturn-brand.svg") center/contain no-repeat}
+footer.pr-footer p{margin:0;font:inherit;color:inherit;max-width:none}
+footer.pr-footer .pr-footer-brand p{padding-top:16px;max-width:21em;color:#D3E2DB}
+footer.pr-footer .pr-footer-nav{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:32px 28px}
+footer.pr-footer h2{margin:0 0 8px!important;padding:0;border:0;font:600 15px/1.4 "Switzer",system-ui,sans-serif!important;letter-spacing:0!important;color:#F0B48F!important}
+footer.pr-footer ul{list-style:none;margin:0;padding:0}
+footer.pr-footer li{margin:0;padding:0}
+footer.pr-footer li a{display:inline-flex;align-items:center;min-height:36px;font-size:16px;font-weight:500}
+footer.pr-footer .pr-footer-legal{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px;align-items:center;margin-top:48px;padding-top:24px;border-top:1px solid rgba(241,235,221,.28);font-size:15px;color:#D3E2DB}
+footer.pr-footer strong{font-weight:600;color:#F1EBDD}
+footer.pr-footer .pr-footer-age{display:grid;place-items:center;width:48px;height:48px;border:1.5px solid #F0B48F;border-radius:50%;font-weight:600;color:#F0B48F}
+footer.pr-footer .pr-footer-legal p{text-wrap:balance}
+footer.pr-footer .pr-footer-copy{white-space:nowrap}
+@media(max-width:1000px){footer.pr-footer .pr-footer-top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){html body footer.pr-footer{margin-top:48px!important}footer.pr-footer .pr-footer-in{padding:40px 0 28px}footer.pr-footer .pr-footer-name{font-size:32px}footer.pr-footer .pr-footer-nav{grid-template-columns:repeat(2,minmax(0,1fr));justify-content:stretch;gap:26px 20px}footer.pr-footer li a{min-height:44px}footer.pr-footer .pr-footer-legal{grid-template-columns:auto minmax(0,1fr);align-items:start;gap:14px 16px;margin-top:30px;padding-top:22px}footer.pr-footer .pr-footer-copy{grid-column:2}footer.pr-footer::before{left:auto;right:-150px;bottom:-40px;width:420px;height:300px}}
