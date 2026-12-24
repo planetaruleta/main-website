@@ -1,0 +1,349 @@
+/* Inner pages and homepage below-the-hero surfaces.
+   Loaded after v5.css. Casino fichas keep casinos.css. */
+
+html body {
+  background: var(--bg) !important;
+  color: var(--ink) !important;
+  font-family: "Switzer", system-ui, sans-serif !important;
+  font-size: 17px !important;
+  line-height: 1.55 !important;
+}
+
+html body:not(.home) .pr-masthead .wordmark {
+  display: none !important;
+}
+html body:not(.home) .pr-masthead {
+  padding-top: 0;
+}
+html body:not(.home) .pr-masthead .dateline {
+  border-top: 0;
+}
+
+html body h1,
+html body h2,
+html body h3,
+html body .lede,
+html body .lead {
+  font-family: "Gambarino", Georgia, serif !important;
+}
+
+html body .k,
+html body .kicker,
+html body .eyebrow,
+html body .hub-kicker,
+html body .folio,
+html body .kick,
+html body .canal-kicker,
+html body .box-label,
+html body .dato-ver,
+html body .dato-lab,
+html body .hub-ver,
+html body .hub-lab,
+html body .hub-prov,
+html body .datos-fuente,
+html body .fact .k {
+  color: var(--cop) !important;
+  font-family: "Switzer", system-ui, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+html body .sm,
+html body .fecha,
+html body .byline,
+html body .hub-standing,
+html body .hub-src,
+html body .hub-falta,
+html body .datos-nota,
+html body .dato-mas,
+html body .mesa-note,
+html body .mesa-fresh,
+html body .cell-date,
+html body .row-date,
+html body .note,
+html body .sub {
+  color: var(--dim) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  line-height: 1.45 !important;
+}
+
+html body .pr-join,
+html body .mast-tg {
+  background: var(--btn) !important;
+  color: var(--btnf) !important;
+}
+
+html body .card,
+html body p.lead.card,
+html body .corto,
+html body .answer-box,
+html body .datos-franja,
+html body .hub-side,
+html body .hub-fila,
+html body .hub-calcs article,
+html body .guide-card,
+html body .calc,
+html body .calc-tile,
+html body .guia-quick a,
+html body .legal-note,
+html body .lead-story,
+html body .older,
+html body .mesa-scroll,
+html body article.lead {
+  background: var(--card) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+}
+
+html body p.lead.card,
+html body .corto,
+html body .answer-box,
+html body .datos-franja,
+html body .hub-side,
+html body .calc,
+html body .legal-note,
+html body article.lead {
+  padding: 16px 18px !important;
+  margin: 16px 0 !important;
+}
+html body p.lead.card {
+  max-width: none !important;
+}
+
+html body .corto h2,
+html body .hub-side h2 {
+  margin-top: 0 !important;
+}
+html body .corto h2:not([id]),
+html body .hub-side h2 {
+  color: var(--cop) !important;
+  font-family: "Switzer", system-ui, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+
+html body .answer-box {
+  max-width: none !important;
+  color: var(--ink) !important;
+  font-family: "Switzer", system-ui, sans-serif !important;
+  font-size: 17px !important;
+  line-height: 1.55 !important;
+}
+
+html body .datos-franja {
+  border-top: 1px solid var(--line) !important;
+  border-bottom: 1px solid var(--line) !important;
+}
+html body .datos-franja .dato-rtp,
+html body .hub-cifra {
+  color: var(--ink) !important;
+  font-family: "Gambarino", Georgia, serif !important;
+}
+
+html body .hub-fila {
+  padding: 16px 18px !important;
+  margin: 0 0 12px !important;
+  border-bottom: 1px solid var(--line) !important;
+}
+
+html body .guide-card {
+  padding: 16px 18px !important;
+  margin: 0 0 12px !important;
+  border-bottom: 1px solid var(--line) !important;
+}
+html body .guide-list {
+  gap: 0 !important;
+}
+
+html body .guia-quick,
+html body .calc-quick {
+  gap: 12px !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+html body .guia-quick > li,
+html body .calc-quick > li,
+html body .calc-quick > li + li,
+html body .guia-quick > li:nth-child(3n+2),
+html body .guia-quick > li:nth-child(3n+3) {
+  border: 0 !important;
+}
+html body .guia-quick a,
+html body .calc-tile {
+  min-height: 0;
+  padding: 18px 18px !important;
+}
+
+html body .band,
+html body .datos-nota,
+html body .hub-standing,
+html body .legal-note,
+html body .warn-note {
+  background: var(--deep) !important;
+  color: #F1EBDD !important;
+  border: 0 !important;
+  border-radius: 10px !important;
+  padding: 16px 18px !important;
+  margin: 16px 0 !important;
+}
+html body .band p,
+html body p.band,
+html body .datos-nota,
+html body .hub-standing,
+html body .legal-note,
+html body .legal-note p,
+html body .warn-note {
+  color: #F1EBDD !important;
+  max-width: none !important;
+}
+html body p.band a,
+html body .band a,
+html body .legal-note a {
+  color: #F0B48F !important;
+}
+html body .band .k,
+html body .legal-note .kicker {
+  color: #F0B48F !important;
+}
+
+html body .table-wrap,
+html body .mesa-scroll {
+  background: var(--card) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 10px !important;
+  padding: 8px 12px 12px !important;
+  overflow-x: auto !important;
+}
+html body th,
+html body td,
+html body th:first-child,
+html body td:first-child {
+  background: transparent !important;
+  color: var(--ink) !important;
+}
+html body th {
+  color: var(--cop) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+
+html body .calc {
+  border-top: 1px solid var(--line) !important;
+}
+html body .calc label,
+html body .calc legend,
+html body .calc-out dd {
+  color: var(--ink) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+html body .calc .calc-hint,
+html body .calc-out dt {
+  color: var(--dim) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+html body .calc input[type="text"],
+html body .calc select {
+  background: var(--bg) !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 8px !important;
+  padding: 8px 10px !important;
+}
+
+html body details summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+}
+html body details summary::-webkit-details-marker { display: none; }
+html body details summary::before,
+html body details.faq summary::before {
+  content: none !important;
+}
+html body details summary::after {
+  content: "+";
+  color: var(--cop);
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 1;
+  flex: none;
+}
+html body details[open] summary::after { content: "–"; }
+
+html body.home .nov-front,
+html body.home .mesa,
+html body.home .senales {
+  background: var(--bg) !important;
+}
+html body.home .nv-head h2,
+html body.home .mesa h2,
+html body.home .senales h2 {
+  color: var(--ink);
+}
+html body.home .folio,
+html body.home .lead-story .kick,
+html body.home .older .d small {
+  color: var(--cop) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+html body.home .lead-story,
+html body.home .older {
+  padding: 18px 20px !important;
+}
+html body.home .lead-story {
+  border-right: 0 !important;
+  margin-right: 16px;
+}
+html body.home .older li {
+  border-bottom-color: var(--line);
+}
+html body.home .canal-row {
+  background: var(--deep) !important;
+  color: #F1EBDD !important;
+  border: 0 !important;
+  border-radius: 10px !important;
+  padding: 20px 22px !important;
+  margin-top: 20px;
+}
+html body.home .canal-row .canal-copy,
+html body.home .canal-row .canal-copy strong {
+  color: #F1EBDD !important;
+}
+html body.home .mesa-scroll {
+  margin-top: 12px;
+}
+html body.home .senales .lead,
+html body.home .timeline > li {
+  background: var(--card) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 10px !important;
+  padding: 16px 18px !important;
+  margin: 0 0 12px !important;
+}
+
+@media (max-width: 900px) {
+  html body.home .lead-story {
+    margin-right: 0;
+    margin-bottom: 12px;
+  }
+}
+
+@media (max-width: 720px) {
+  html body { font-size: 16px !important; }
+  html body .datos-franja dl {
+    grid-template-columns: 1fr !important;
+  }
+  html body .hub-fila,
+  html body .table-wrap,
+  html body .mesa-scroll {
+    max-width: 100%;
+  }
+}
