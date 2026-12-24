@@ -1180,6 +1180,7 @@ html body .timeline .fuentes {
   font-family: "Switzer", system-ui, sans-serif !important;
   letter-spacing: 0 !important;
   text-transform: none !important;
+  font-size: 14px !important;
 }
 html body .mesa-scroll,
 html body .cmp-scroll,
@@ -1579,31 +1580,31 @@ html body.c-page .c-b1 .wrap {
   width: min(1240px, calc(100% - 2 * clamp(20px, 4vw, 56px))) !important;
   margin-inline: auto;
 }
-html body.c-page h1,
-html body.c-page h2,
-html body.c-page h3,
-html body.c-page p,
-html body.c-page ul,
-html body.c-page ol,
-html body.c-page dl,
+html body.c-page main h1,
+html body.c-page main h2,
+html body.c-page main h3,
+html body.c-page main p,
+html body.c-page main ul,
+html body.c-page main ol,
+html body.c-page main dl,
 html body.c-page .c-lede,
 html body.c-page .c-rev,
 html body.c-page .c-no {
   margin: 0;
 }
-html body.c-page h1 {
+html body.c-page main h1 {
   font-family: "Gambarino", Georgia, serif !important;
   font-size: clamp(32px, 4.4vw, 56px) !important;
   line-height: 1.08 !important;
   font-weight: 400 !important;
 }
-html body.c-page h2 {
+html body.c-page main h2 {
   font-family: "Gambarino", Georgia, serif !important;
   font-size: clamp(26px, 3vw, 36px) !important;
   line-height: 1.15 !important;
   font-weight: 400 !important;
 }
-html body.c-page h3 {
+html body.c-page main h3 {
   font-family: "Gambarino", Georgia, serif !important;
   font-size: 22px !important;
   line-height: 1.2 !important;
@@ -1709,23 +1710,45 @@ html body.c-page .c-rake {
 }
 html body.c-page .c-flow {
   display: grid;
-  gap: 10px;
-}
-html body.c-page .c-flow .bar {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 12px;
-  align-items: center;
-  padding: 12px 14px;
-  border-radius: 10px;
+  gap: 0;
   background: var(--card);
   border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+html body.c-page .c-flow .bar {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  gap: 12px 16px;
+  align-items: center;
+  margin: 0;
+  padding: 14px 16px;
+  border-radius: 0;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line);
   font-size: 16px;
+}
+html body.c-page .c-flow .bar:last-child { border-bottom: 0; }
+html body.c-page .c-flow .bar span {
+  display: block;
+  padding: 0;
+  margin: 0;
+  font-family: "Switzer", system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+  color: var(--ink);
 }
 html body.c-page .c-flow .bar b {
   font-family: "Gambarino", Georgia, serif;
-  font-size: 22px;
+  font-size: 32px;
   font-weight: 400;
+  line-height: 1.05;
+  text-align: right;
+  color: var(--ink);
+  white-space: nowrap;
 }
 html body.c-page .c-note {
   margin-top: 12px;
@@ -1769,6 +1792,32 @@ html body.c-page .c-pay h3,
 html body.c-page .c-2 h3 { margin-bottom: 8px; }
 html body.c-page .c-pay p,
 html body.c-page .c-2 p { font-size: 16px; line-height: 1.45; }
+html body.c-page .c-pay-rows { display: grid; }
+html body.c-page .c-pay-row {
+  display: grid;
+  grid-template-columns: minmax(7.2rem, 9.5rem) minmax(0, 1fr);
+  gap: 4px 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+html body.c-page .c-pay-row:last-child { border-bottom: 0; }
+html body.c-page .c-pay-row dt {
+  margin: 0;
+  color: var(--cop);
+  font-size: 15px;
+  font-weight: 600;
+}
+html body.c-page .c-pay-row dd {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.4;
+}
+html body.c-page .c-pay-src {
+  margin-top: 10px;
+  color: var(--dim);
+  font-size: 14px;
+  line-height: 1.4;
+}
 html body.c-page .c-pay p + p,
 html body.c-page .c-2 p + p { margin-top: 8px; }
 html body.c-page .c-pay a,
@@ -1841,11 +1890,25 @@ html body.c-page details.f summary {
   min-height: 44px;
   display: flex;
   align-items: center;
+  justify-content: space-between;
+  gap: 12px;
   font-size: 17px;
   font-weight: 600;
   list-style: none;
 }
-html body.c-page details.f summary::-webkit-details-marker { display: none; }
+html body.c-page details.f summary::-webkit-details-marker,
+html body.c-page details.more summary::-webkit-details-marker { display: none; }
+html body.c-page details.f summary::after,
+html body.c-page details.more summary::after {
+  content: "+";
+  color: var(--cop);
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 1;
+  flex: none;
+}
+html body.c-page details.f[open] summary::after,
+html body.c-page details.more[open] summary::after { content: "–"; }
 html body.c-page details.f .answer {
   padding: 0 0 14px;
   font-size: 16px;
@@ -1861,8 +1924,15 @@ html body.c-page details.more summary {
   min-height: 44px;
   display: flex;
   align-items: center;
+  justify-content: space-between;
+  gap: 12px;
   font-size: 17px;
   font-weight: 600;
+  list-style: none;
+}
+html body.c-page details.more .fold-body p {
+  font-size: 16px;
+  line-height: 1.45;
 }
 html body.c-page details.more .fold-body {
   padding: 8px 0 16px;
@@ -1943,4 +2013,6 @@ html body.c-page .flag-pill {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   html body.c-page .c-dl > div { grid-template-columns: 1fr; }
+  html body.c-page .c-pay-row { grid-template-columns: 1fr; }
+  html body.c-page .c-flow .bar b { font-size: 28px; white-space: normal; }
 }

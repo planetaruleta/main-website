@@ -2462,8 +2462,10 @@ def render_layout_page(slug: str) -> str:
         faq_ld(url, faqs),
     ]
     body = casino_layout.render_body(slug, data["name"], canal_cta_html("mesa-canal"))
-    dateline = data.get("dateline") or (
-        f'<span>Fecha de la ficha, <time datetime="{data["modified"]}">{fecha_larga(data["modified"])}</time></span>'
+    updated = casino_layout.UPDATED[slug]
+    reviewed_attr = ' class="fecha" data-reviewed' if slug == "goated" else ""
+    dateline = (
+        f'<span{reviewed_attr}>Actualizado el <time datetime="{updated}">{fecha_larga(updated)}</time></span>'
     )
     return page(
         title,
