@@ -1,5 +1,5 @@
-/* Mint newspaper. One ground on every public page.
-   Mint #D5E9DE is the default. Eucalyptus #1F4A43 is the optional switch.
+/* Approved Planeta Ruleta visual system.
+   Light mint is the default. Eucalyptus is the optional Oscuro switch.
    Loaded after each page's own CSS so these tokens and rules win. */
 
 :root,
@@ -7,8 +7,9 @@ html[data-tone="claro"] {
   color-scheme: light;
   --bg: #D5E9DE;
   --bg2: #D5E9DE;
-  --surface: #D5E9DE;
-  --card: #D5E9DE;
+  --surface: #F6FBF8;
+  --card: #F6FBF8;
+  --tint: #C2DDCF;
   --hero: #D5E9DE;
   --text: #10241F;
   --cream: #10241F;
@@ -19,11 +20,15 @@ html[data-tone="claro"] {
   --mute: #3D574F;
   --muted: #3D574F;
   --accent: #175C54;
+  --cop: #8A4A24;
   --copper: #8A4A24;
   --copper-2: #8A4A24;
   --copper-label: #8A4A24;
   --rule: #10241F;
-  --line: rgba(16, 36, 31, .30);
+  --line: rgba(16, 36, 31, .24);
+  --deep: #1F4A43;
+  --btn: #10241F;
+  --btnf: #EAF4EE;
   --btn-bg: #10241F;
   --btn-fg: #EAF4EE;
   --btn-hover: #175C54;
@@ -32,38 +37,45 @@ html[data-tone="claro"] {
   --pr-bg: #D5E9DE;
   --pr-ink: #10241F;
   --pr-link: #8A4A24;
-  --pr-line: rgba(16, 36, 31, .30);
+  --pr-line: rgba(16, 36, 31, .24);
   --pr-mark-ink: #10241F;
 }
 
-html[data-tone="oscuro"] {
+html[data-tone="oscuro"],
+html.oscuro,
+html[data-tone="oscuro"].oscuro {
   color-scheme: dark;
   --bg: #1F4A43;
   --bg2: #1F4A43;
-  --surface: #1F4A43;
-  --card: #1F4A43;
+  --surface: #2A5A52;
+  --card: #2A5A52;
+  --tint: #336960;
   --hero: #1F4A43;
   --text: #F1EBDD;
   --cream: #F1EBDD;
-  --cream-dim: #BFD3CA;
+  --cream-dim: #C9DAD2;
   --ink: #F1EBDD;
   --word: #F1EBDD;
-  --dim: #BFD3CA;
-  --mute: #BFD3CA;
-  --muted: #BFD3CA;
+  --dim: #C9DAD2;
+  --mute: #C9DAD2;
+  --muted: #C9DAD2;
   --accent: #B7E8D4;
-  --copper: #E6A57D;
-  --copper-2: #E6A57D;
-  --copper-label: #E6A57D;
+  --cop: #F4BE9D;
+  --copper: #F4BE9D;
+  --copper-2: #F4BE9D;
+  --copper-label: #F4BE9D;
   --rule: #F1EBDD;
-  --line: rgba(241, 235, 221, .30);
+  --line: rgba(241, 235, 221, .28);
+  --deep: #14342F;
+  --btn: #B7E8D4;
+  --btnf: #10241F;
   --btn-bg: #B7E8D4;
   --btn-fg: #10241F;
   --btn-hover: #F1EBDD;
   --pr-bg: #1F4A43;
   --pr-ink: #F1EBDD;
-  --pr-link: #E6A57D;
-  --pr-line: rgba(241, 235, 221, .30);
+  --pr-link: #F4BE9D;
+  --pr-line: rgba(241, 235, 221, .28);
   --pr-mark-ink: #F1EBDD;
 }
 
@@ -1241,7 +1253,7 @@ html body .table-wrap {
 }
 
 @media (max-width: 640px) {
-  html body { font-size: 16.5px; }
+  html body { font-size: 16px; }
   html body .pr-top .pr-join,
   html body .pr-top .mast-tg { display: none !important; }
   html body .wordmark.home { font-size: clamp(34px, 10.4vw, 41px); }
@@ -1263,7 +1275,7 @@ html body .table-wrap {
   html body .nv-head p { font-size: 13px; text-align: right; max-width: 14em; }
   html body .lead-story .hl { font-size: 34px; }
   html body .lead-story .deck { font-size: 20px; }
-  html body .older li { grid-template-columns: 50px minmax(0, 1fr); padding: 12px 0; }
+  html body .older li { grid-template-columns: 5.6rem minmax(0, 1fr); gap: 0 12px; padding: 12px 0; }
   html body .older .d { font-size: 34px; }
   html body .older h3 { font-size: 20px; }
   html body .pr-join,
@@ -1438,7 +1450,6 @@ html body .eyebrow,
 html body .kicker,
 html body .canal-kicker,
 html body .fact .k,
-html body .fact .s,
 html body .path .lab,
 html body .op-line .lab,
 html body .scroll-hint,
@@ -1451,9 +1462,27 @@ html body .site-foot,
 html body .cell-date,
 html body .note,
 html body .sub {
-  font-size: 14px !important;
+  font-size: 15px !important;
   line-height: 1.4 !important;
-  color: var(--text) !important;
+  font-weight: 600 !important;
+}
+html body .eyebrow,
+html body .kicker,
+html body .canal-kicker,
+html body .fact .k,
+html body .path .lab,
+html body .op-line .lab {
+  color: var(--cop) !important;
+}
+html body .fact .s,
+html body .scroll-hint,
+html body .cmp-note,
+html body .cmp caption,
+html body .cell-date,
+html body .note,
+html body .sub {
+  color: var(--dim) !important;
+  font-weight: 600 !important;
 }
 html body .fact .n {
   font-size: clamp(1.35rem, 3vw, 1.8rem) !important;

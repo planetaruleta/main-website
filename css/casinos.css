@@ -27,7 +27,7 @@ html[data-tone="oscuro"].oscuro {
   --tint: #336960;
   --ink: #F1EBDD;
   --dim: #C9DAD2;
-  --cop: #F0B48F;
+  --cop: #F4BE9D;
   --line: rgba(241, 235, 221, .28);
   --deep: #14342F;
   --btn: #B7E8D4;
@@ -35,7 +35,7 @@ html[data-tone="oscuro"].oscuro {
   --text: #F1EBDD;
   --mute: #C9DAD2;
   --muted: #C9DAD2;
-  --copper: #F0B48F;
+  --copper: #F4BE9D;
 }
 
 html body {
