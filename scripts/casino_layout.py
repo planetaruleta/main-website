@@ -12,10 +12,19 @@ WARN_TEXT = (
 )
 OFFSHORE = "Una licencia offshore no es una licencia local de tu país."
 LAW = "Revisar la ley local es responsabilidad tuya. +18."
+MX_PAGE = "/paises/mexico/"
 
 
 def e(text: str) -> str:
     return html.escape(text, quote=True)
+
+
+def mx(text: str) -> str:
+    """Keep the published wording and link the first México to the country page."""
+    escaped = e(text)
+    if "México" not in escaped:
+        raise ValueError(f"expected México in {text!r}")
+    return escaped.replace("México", f'<a href="{MX_PAGE}">México</a>', 1)
 
 
 def a(href: str, label: str) -> str:
@@ -812,29 +821,33 @@ OTHERS = [
 ]
 
 
-def facts_html(rows: list[tuple[str, str, bool]]) -> str:
+def facts_html(rows: list[tuple[str, str, bool]], link_paises: bool = False) -> str:
     bits = []
     for label, value, copper in rows:
         cls = "big no" if copper else "big"
+        shown = mx(value) if link_paises and label == "Países" else e(value)
         bits.append(
-            f'<div class="row"><div class="k">{e(label)}</div><div class="{cls}">{e(value)}</div></div>'
+            f'<div class="row"><div class="k">{e(label)}</div><div class="{cls}">{shown}</div></div>'
         )
     return f'<aside class="card c-facts">{"".join(bits)}</aside>'
 
 
-def pay_card(item) -> str:
+def pay_card(item, link_title: bool = False, link_body: bool = False) -> str:
     if isinstance(item, dict):
         rows = "".join(
             f'<div class="c-pay-row"><dt>{e(label)}</dt><dd>{e(value)}</dd></div>'
             for label, value in item["rows"]
         )
         source = f'<p class="c-pay-src">{e(item["source"])}</p>' if item.get("source") else ""
+        title = mx(item["title"]) if link_title else e(item["title"])
         return (
-            f'<article class="card c-pay"><h3>{e(item["title"])}</h3>'
+            f'<article class="card c-pay"><h3>{title}</h3>'
             f'<dl class="c-pay-rows">{rows}</dl>{source}</article>'
         )
     title, text = item
-    return f'<article class="card c-pay"><h3>{e(title)}</h3><p>{e(text)}</p></article>'
+    heading = mx(title) if link_title else e(title)
+    body = mx(text) if link_body else e(text)
+    return f'<article class="card c-pay"><h3>{heading}</h3><p>{body}</p></article>'
 
 
 def render_body(slug: str, name: str, canal_html: str) -> str:
@@ -842,9 +855,13 @@ def render_body(slug: str, name: str, canal_html: str) -> str:
     first = ""
     if data.get("first"):
         first = f'<p class="c-first no">{e(data["first"])}</p>'
-    band = "".join(
-        f"<div><h3>{e(title)}</h3><p>{e(text)}</p></div>" for title, text in data["band"]
-    )
+    band_bits = []
+    for i, (title, text) in enumerate(data["band"]):
+        linked = (slug == "stake" and i == 0) or (slug == "roobet" and i == 2)
+        band_bits.append(
+            f"<div><h3>{e(title)}</h3><p>{mx(text) if linked else e(text)}</p></div>"
+        )
+    band = "".join(band_bits)
     after = ""
     for title, text in data.get("after_band") or []:
         after += f'<section class="c-ask wrap"><h2>{e(title)}</h2><p>{e(text)}</p></section>'
@@ -868,7 +885,21 @@ def render_body(slug: str, name: str, canal_html: str) -> str:
     if data.get("pays_extra"):
         extra_pay = f'<p class="c-note">{e(data["pays_extra"])}</p>'
     if data["pays"]:
-        pays = '<div class="c-pays">' + "".join(pay_card(item) for item in data["pays"]) + "</div>"
+        cards = []
+        for item in data["pays"]:
+            title = item["title"] if isinstance(item, dict) else item[0]
+            text = "" if isinstance(item, dict) else item[1]
+            cards.append(
+                pay_card(
+                    item,
+                    link_title=(slug == "shuffle" and title == "México"),
+                    link_body=(
+                        (slug == "cloudbet" and "SPEI en México" in text)
+                        or (slug == "rainbet" and text.startswith("AstroPay:"))
+                    ),
+                )
+            )
+        pays = '<div class="c-pays">' + "".join(cards) + "</div>"
     else:
         pays = f'<p class="c-note">{e(data["pays_none"])}</p>{extra_pay}'
         extra_pay = ""
@@ -910,11 +941,15 @@ def render_body(slug: str, name: str, canal_html: str) -> str:
         f'<details class="f"><summary>{e(q)}</summary><div class="answer"><p>{e(ans)}</p></div></details>'
         for q, ans in data["faqs"]
     )
-    more = "".join(
-        f"<p>{item}</p>" if item.startswith("<") or item.startswith("Guía") or item.startswith("Guías") or "href=" in item
-        else f"<p>{e(item)}</p>"
-        for item in data["more"]
-    )
+    more_bits = []
+    for item in data["more"]:
+        if slug == "goated" and item.startswith("Bloqueo por IP"):
+            more_bits.append(f"<p>{mx(item)}</p>")
+        elif item.startswith("<") or item.startswith("Guía") or item.startswith("Guías") or "href=" in item:
+            more_bits.append(f"<p>{item}</p>")
+        else:
+            more_bits.append(f"<p>{e(item)}</p>")
+    more = "".join(more_bits)
     sources = "<ul>" + "".join(
         f"<li>{a(href, label)}, {e(note)}.</li>" for href, label, note in data["sources"]
     ) + "</ul>"
@@ -931,7 +966,7 @@ def render_body(slug: str, name: str, canal_html: str) -> str:
           <p class="c-lede">{e(data["lede"])}</p>
           <p class="c-rev">{e(data["rev"])}</p>
         </div>
-        {facts_html(data["facts"])}
+        {facts_html(data["facts"], link_paises=(slug == "duelbits"))}
       </div>
     </div>
     <section class="band c-b1">

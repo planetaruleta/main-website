@@ -104,7 +104,7 @@ def public_pages() -> list[tuple[str, Path]]:
 
 
 def section_for(path: str) -> str | None:
-    if path.startswith("/casinos/"):
+    if path.startswith("/casinos/") or path.startswith("/paises/"):
         return "casinos"
     if path.startswith("/slots/"):
         return "slots"
