@@ -674,7 +674,11 @@
       "legacy_date_modified": "2026-11-23",
       "legacy_lastmod": "2026-11-23",
       "legacy_visible_header": null,
-      "reread": null,
+      "reread": {
+        "date": "2026-12-24",
+        "log": "content/reread/casinos-cloudbet-2026-12-24.md",
+        "log_sha256": "a377438c8a1a2e0559a1c937f13930516b4519402c720f60ac4361c37a0abe37"
+      },
       "jsonld_types": [
         "Answer",
         "Article",
@@ -693,7 +697,11 @@
       "legacy_date_modified": "2026-11-04",
       "legacy_lastmod": "2026-11-04",
       "legacy_visible_header": null,
-      "reread": null,
+      "reread": {
+        "date": "2026-12-24",
+        "log": "content/reread/casinos-duelbits-2026-12-24.md",
+        "log_sha256": "e49acc0e86556fbc368a84613c3a1c8ecc785835e0172cdec9f52c4b917646df"
+      },
       "jsonld_types": [
         "Answer",
         "Article",
@@ -731,7 +739,11 @@
       "legacy_date_modified": "2026-11-04",
       "legacy_lastmod": "2026-11-04",
       "legacy_visible_header": null,
-      "reread": null,
+      "reread": {
+        "date": "2026-12-24",
+        "log": "content/reread/casinos-roobet-2026-12-24.md",
+        "log_sha256": "3f4b6dad33d9886e31bb8b77481e8a640f50627c675eb170d357ddb3369a5821"
+      },
       "jsonld_types": [
         "Answer",
         "Article",
@@ -750,7 +762,11 @@
       "legacy_date_modified": "2026-11-04",
       "legacy_lastmod": "2026-11-04",
       "legacy_visible_header": null,
-      "reread": null,
+      "reread": {
+        "date": "2026-12-24",
+        "log": "content/reread/casinos-shuffle-2026-12-24.md",
+        "log_sha256": "9749b5e887e505a2e70382570d564d4a03baac9291fdd3f6465770173860b3c5"
+      },
       "jsonld_types": [
         "Answer",
         "Article",
@@ -769,7 +785,11 @@
       "legacy_date_modified": "2026-11-04",
       "legacy_lastmod": "2026-11-04",
       "legacy_visible_header": null,
-      "reread": null,
+      "reread": {
+        "date": "2026-12-24",
+        "log": "content/reread/casinos-stake-2026-12-24.md",
+        "log_sha256": "428e3dd1dba9d87788f5be4e8a5a4d0875aa439b5a9df01230081fd3460e9241"
+      },
       "jsonld_types": [
         "Answer",
         "Article",

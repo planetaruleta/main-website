@@ -41,11 +41,11 @@ ROWS = [
         "Tipo de bono real",
         [
             "Welcome: x40 sobre depósito+bono, o camino sin ese rollover. Race, torneo y RakeBoosts no son el welcome. La ayuda muestra un solo camino.",
-            "Rakeback 5% del house edge (Bronze), cash, casino. Level Up es señal aparte (aprox). Bono de primer depósito: las bases no están publicadas.",
+            "5 % de rakeback. También publica un bono de 100 % hasta 1.000 USD, con 35 veces el depósito más el bono.",
             "Rakeback 3.5% del house edge (welcome), vía código. No es un match con WR fijo.",
             "Hasta 2.500 USD en 30 días y 10% de rakeback. Sin requisito de apuesta publicado para el paquete.",
             "Instant RB · +10% welcome 24h. Tal cual la celda (30 SEP 2026). Sin WR en la celda.",
-            "Rakeback: las cifras de la ayuda no cuadran (5% por ventana / máximo recurrente 25%). Bono de bienvenida en giros: fuente de terceros, no de primera mano · 24 OCT 2026. Sin requisito de apuesta en la celda.",
+            "Hasta 25 % de rakeback. Sus páginas no coinciden en cómo se reparte.",
             "Bono de primer depósito: 100% hasta $1.000 USD, mínimo $20, rollover x35 sobre depósito + bono. Rakeback desde Bronze 1: la tasa base no está declarada en la ayuda de Goated (leída el 23 dic 2026).",
         ],
     ),
@@ -56,7 +56,7 @@ ROWS = [
             "Clase: crypto · fiat/cards · ARS (Mercado Pago, NaranjaX, transferencia; ayuda 14 OCT 2026). Lista y redes: no verificado · 03 OCT 2026. USDT solo en el ejemplo de rakeback.",
             "Clase: crypto · fiat · Chile: Subtel ordenó bloquear stake.com (01 SEP 2026). Lista y redes: no verificado · 03 OCT 2026. BTC solo en el ejemplo de rakeback.",
             "Depósitos en cripto. La ayuda lista métodos locales solo para comprar cripto vía Swapped, un tercero: SPEI MX, PSE CO, Khipu/Webpay CL; AR y PE no figuran en la tabla del artículo 103366 (ayuda de métodos de pago, leída el 23 dic 2026). Lista y redes: en la ayuda de Cloudbet (23 nov 2026).",
-            "Clase: crypto · fiat+Swapped · AR: transferencia con DNI (ayuda 18 JUN 2025) · fiat: 1% por depósito (T&C 9.7). Lista y redes: no verificado · 03 OCT 2026.",
+            "Clase: crypto · fiat+Swapped · AR: transferencia con DNI (ayuda 18 JUN 2025) · fiat: comisión en moneda local, sin porcentaje publicado. Lista y redes: no verificado · 03 OCT 2026.",
             "Clase: crypto · compra fiat vía tercero (PIX BR, tarjetas). Sin método fiat MX/AR; MXN/ARS/CLP solo como moneda de referencia. Retiros solo crypto. Redes: no verificado · 24 OCT 2026. Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.",
             "USDC en ETH/SOL/BSC, USDT en ETH/SOL/Tron/BSC, BTC, ETH, SOL, XRP con tag, TRX, LTC, BNB. Compra con tarjeta vía Onramper. Métodos de pago locales de LatAm: no declarado en la ayuda de Goated (leída el 23 dic 2026). Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.",
         ],
@@ -66,9 +66,9 @@ ROWS = [
         [
             "La ayuda de KYC, leída el 23 dic 2026, dice que en cripto no pide KYC para jugar o retirar, y que puede pedir verificación extra si hay actividad sospechosa. Terms §8.3 y §20.1, leídos el 23 dic 2026: pueden pedir documento, domicilio o selfie antes de un retiro o en cualquier momento; si el ID no se completa en 72 h pueden restringir la cuenta; la verificación puede tardar hasta 7 días hábiles. Sumsub está nombrado en el AML (lectura anterior, no repetida el 23 dic 2026).",
             "ID de gobierno antes del primer retiro (Terms). Help: email → datos → ID → prueba de domicilio.",
-            "Help 24 ago 2026: pasaporte, DNI ambos lados o licencia ambos lados. Cuándo lo exigen: no verificado · 25 SEP 2026.",
+            "Pasaporte, DNI o licencia. Puede pedirlos en cualquier momento.",
             "Nivel 2: documento con foto, prueba de domicilio y verificación de rostro. Terms §21.1.5, leídos el 23 dic 2026: verificación al llegar a 2.200 USD depositados en total o superarlos. Sumsub sigue nombrado en una lectura anterior de los términos.",
-            "L2 ID (pasaporte, licencia o documento de gobierno). Más detalle del disparador: no verificado · 03 OCT 2026.",
+            "Pasaporte, licencia u otro documento. Puede pedirlos en cualquier momento.",
             "Controles reforzados alrededor de 2.000 EUR acumulados; pueden pedirlos en cualquier momento. Ayuda, artículo 16335255 · 24 OCT 2026.",
             "Nivel 1 (nombre legal, fecha de nacimiento y dirección) obligatorio antes de depositar, retirar o usar vault. Nivel 2 (documento) y Nivel 3 (domicilio) solo si el equipo lo pide; los retiros se pausan hasta aprobar. Ayuda, 21 dic 2026.",
         ],
@@ -88,13 +88,13 @@ ROWS = [
     (
         "Licencia",
         [
-            "Registro de anjouangaming.com: Rain Group Ltd, ALSI-152406029-FI2, estado \"valid\", vencimiento 13 jun 2027; leído el 23 dic 2026. Observación del registro, no confirmación de validez jurídica.",
-            "Curaçao Gaming Authority, OGL/2024/1337/0628, Natural Nine B.V. (160998). /info/license dice \"Gaming Control Board\"; Terms y el certificado CGA dicen \"Gaming Authority\". Certificado Active.",
-            "Curaçao-class por certificado CGA: OGL/2024/1451/0918, Active, otorgado 09/06/2025. Pie del sitio: Medium Rare N.V., sin número de licencia (31 OCT 2026).",
-            "Curaçao Gaming Authority, OGL/2024/328/0599, Halcyon Super Holdings B.V. (148526). Ayuda de licencias, leída el 23 dic 2026. Una licencia offshore no es una licencia local de tu país.",
-            "Curaçao, OGL/2024/687/0427, Raw Entertainment B.V. (157205), según sus términos y el pie de su home (31 OCT 2026). Sin captura del registro del regulador. Una licencia offshore no es una licencia local de tu país.",
-            "Curaçao Gaming Authority, OGL/2024/1507/0838, Liquid Entertainment N.V. (153298). Certificado CGA: activa, otorgada el 01/11/2024. Una licencia offshore no es una licencia local de tu país.",
-            "Registro de anjouangaming.com: Mirai Kaze Ltd, ALSI-202411063-FI2, del 4 nov 2024 al 3 nov 2027; verificado el 23 dic 2026. Observación del registro, no confirmación de validez jurídica. Una licencia de Anjouan no es una licencia local de tu país.",
+            "Anjouan. Estado y fecha en su ficha.",
+            "Curazao. Estado y fecha en su ficha.",
+            "Curazao. Estado y fecha en su ficha.",
+            "Curazao. Estado y fecha en su ficha.",
+            "Curazao. Estado y fecha en su ficha.",
+            "Curazao. Estado y fecha en su ficha.",
+            "Anjouan. Estado y fecha en su ficha.",
         ],
     ),
     (
@@ -642,7 +642,7 @@ def render_index() -> str:
 
 def newest_casinos_date() -> str:
     """Newest reading date already published on the seven fichas."""
-    dates = ["2026-12-23"]
+    dates = ["2026-12-24"]
     for data in FICHAS.values():
         for key in ("modified", "reviewed", "published"):
             value = data.get(key)
@@ -773,7 +773,7 @@ FICHAS = {
         "h1": "Shuffle: ficha de casino",
         "title": "Shuffle: licencia, KYC y rakeback (ficha) | Planeta Ruleta",
         "description": "Rakeback 5% del house edge (Bronze) y licencia Curaçao OGL/2024/1337/0628. Sin puntaje. Una licencia offshore no es una licencia local de tu país. +18.",
-        "modified": "2026-11-04",
+        "modified": "2026-12-24",
         "lede": [
             "Shuffle está en Casinos como operador crypto/offshore, con licencia de Curaçao publicada a nombre de Natural Nine B.V.",
             "El dato de bono que la fila defiende es rakeback de casino. El Level Up es otra señal, con números aproximados. Revisar la ley local es responsabilidad tuya. +18.",
@@ -870,8 +870,8 @@ FICHAS = {
         "name": "Stake",
         "h1": "Stake: ficha de casino",
         "title": "Stake: licencia, KYC y rakeback (ficha) | Planeta Ruleta",
-        "description": "Según sus Terms (§14.3, verificados el 30 oct 2026), Stake.com no se puede usar desde Argentina, Colombia, México ni Perú. Licencia de Curazao. +18.",
-        "modified": "2026-11-04",
+        "description": "Según sus términos (§14.3, leídos el 24 dic 2026), Stake.com no se puede usar desde Argentina, Brasil, Colombia, Cuba, México, Paraguay ni Perú. Licencia de Curazao. +18.",
+        "modified": "2026-12-24",
         "lede": [
             "Stake está en Casinos como operador crypto/offshore. Los Terms de Stake.com (§14.3, verificados el 30 oct 2026) listan a Argentina, Colombia, México y Perú, junto con otros países, como \"Prohibited Jurisdictions\": desde ahí no se puede usar Stake.com.",
             "La licencia que citamos sale de un certificado de la Curaçao Gaming Authority (CGA): el número de licencia no aparece en los Terms de Stake.com (verificados el 30 oct 2026) ni en el texto del pie del sitio (verificado el 31 oct 2026). Revisar la ley local es responsabilidad tuya. +18.",
@@ -949,7 +949,7 @@ FICHAS = {
         "h1_visible": "Bono Cloudbet: qué incluye y qué no",
         "title": "Bono Cloudbet 2026: paquete hasta 2.500 USD, giros gratis y bono sin depósito",
         "description": "Bono Cloudbet: paquete de hasta 2.500 USD en 30 días, con 10% de rakeback y cash drops. Giros gratis, bono sin depósito, KYC y retiro, según sus términos. +18.",
-        "modified": "2026-11-23",
+        "modified": "2026-12-24",
         "dateline": '<span>Bono, giros y retiros revisados el 23 dic 2026 · ficha del <time datetime="2026-11-23">23 nov 2026</time></span>',
         "lede": [
             "El paquete de bienvenida de Cloudbet llega hasta 2.500 USD en 30 días, con 10% de rakeback en casino y cash drops, y no incluye giros gratis. No es un bono de depósito con match; lo del calendario hay que reclamarlo en 24 horas o se pierde. +18.",
@@ -1087,7 +1087,7 @@ FICHAS = {
         "h1": "Roobet: ficha de casino",
         "title": "Roobet: licencia, KYC y rakeback (ficha) | Planeta Ruleta",
         "description": "Instant rakeback y +10% por 24 h al registrarse. Licencia de Curaçao según sus términos. Una licencia offshore no es una licencia local de tu país. +18.",
-        "modified": "2026-11-04",
+        "modified": "2026-12-24",
         "lede": [
             "Roobet está en Casinos como operador crypto/offshore. El help declara instant rakeback y, al registrarse, un boost de +10% durante 24 horas.",
             "Esta ficha no pone nota ni abre un depósito. La licencia sale de sus términos (§1) y del pie de su home; el sportsbook, de su home (verificados el 31 oct 2026). No tenemos captura del registro del regulador de Curaçao para ese número. Revisar la ley local es responsabilidad tuya. +18.",
@@ -1156,7 +1156,7 @@ FICHAS = {
         "h1": "Duelbits: ficha de casino",
         "title": "Duelbits: licencia, KYC y métodos (ficha) | Planeta Ruleta",
         "description": "Duelbits: licencia CGA OGL/2024/1507/0838. Sin puntaje. Una licencia offshore no es una licencia local de tu país. +18.",
-        "modified": "2026-11-04",
+        "modified": "2026-12-24",
         "published": "2026-10-24",
         "lede": [
             "Duelbits es un casino cripto con licencia de Curaçao. El certificado de la Curaçao Gaming Authority muestra la licencia OGL/2024/1507/0838 como activa, a nombre de Liquid Entertainment N.V. No es una licencia de México ni de Argentina.",
@@ -2463,7 +2463,11 @@ def render_layout_page(slug: str) -> str:
     ]
     body = casino_layout.render_body(slug, data["name"], canal_cta_html("mesa-canal"))
     updated = casino_layout.UPDATED[slug]
-    reviewed_attr = ' class="fecha" data-reviewed' if slug == "goated" else ""
+    reviewed_attr = (
+        ' class="fecha" data-reviewed'
+        if slug in {"goated", "stake", "shuffle", "cloudbet", "roobet", "duelbits"}
+        else ""
+    )
     dateline = (
         f'<span{reviewed_attr}>Actualizado el <time datetime="{updated}">{fecha_larga(updated)}</time></span>'
     )
