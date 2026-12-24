@@ -1524,7 +1524,7 @@ footer.pr-footer a:hover{color:#F0B48F!important;text-decoration:underline!impor
 footer.pr-footer a:focus-visible{outline:2px solid #F0B48F!important;outline-offset:3px}
 footer.pr-footer .pr-footer-name{display:inline-flex;align-items:center;gap:14px;font:400 36px/1 "Gambarino",Georgia,serif;letter-spacing:-.02em;white-space:nowrap}
 footer.pr-footer a.pr-footer-name:hover{text-decoration:none!important}
-footer.pr-footer .pr-footer-mark{flex:none;width:50px;height:36px;background:#F0B48F;-webkit-mask:url("/assets/saturn-brand.svg") center/contain no-repeat;mask:url("/assets/saturn-brand.svg") center/contain no-repeat}
+footer.pr-footer .pr-footer-logo{flex:none;width:50px;height:32px;object-fit:contain;display:block;background:transparent;border:0}
 footer.pr-footer p{margin:0;font:inherit;color:inherit;max-width:none}
 footer.pr-footer .pr-footer-brand p{padding-top:16px;max-width:21em;color:#D3E2DB}
 footer.pr-footer .pr-footer-nav{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:32px 28px}
