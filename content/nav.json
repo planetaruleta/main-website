@@ -22,10 +22,10 @@
       "href": "/guias/",
       "children": [
         {"label": "Bonos y rollover", "href": "/guias/#bonos-y-rollover"},
-        {"label": "Retiros y KYC", "href": "/guias/#retiros-y-kyc"},
-        {"label": "Retiros", "href": "/retiros/"},
-        {"label": "Cripto y pagos", "href": "/guias/#cripto-y-pagos"},
-        {"label": "RTP y volatilidad", "href": "/guias/#juegos-y-rtp"}
+        {"label": "Retiros y documentos", "href": "/guias/#retiros-y-kyc"},
+        {"label": "Juegos y RTP", "href": "/guias/#juegos-y-rtp"},
+        {"label": "Casinos por país", "href": "/guias/#por-pais"},
+        {"label": "Cripto y pagos", "href": "/guias/#cripto-y-pagos"}
       ]
     },
     {
