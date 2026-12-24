@@ -794,7 +794,12 @@ details.faq .answer p { margin: 0; }
   font-size: .68rem;
   color: var(--mute);
 }
-.site-foot .brand img { width: 1.25rem; height: auto; }
+.site-foot .brand img { width: 28px; height: 18px; object-fit: contain; }
+.site-foot .brand img.logo-oscuro { display: none; }
+html[data-tone="oscuro"] .site-foot .brand img.logo-claro,
+html.oscuro .site-foot .brand img.logo-claro { display: none; }
+html[data-tone="oscuro"] .site-foot .brand img.logo-oscuro,
+html.oscuro .site-foot .brand img.logo-oscuro { display: block; }
 .site-foot .brand span { font-size: .72rem; letter-spacing: .14em; }
 .site-foot a.brand { color: var(--ink); }
 .foot-links { flex-basis: 100%; margin: .2rem 0 0; line-height: 1.7; }

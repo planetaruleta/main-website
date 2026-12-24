@@ -220,7 +220,7 @@ def org() -> dict:
         "@id": ORG_ID,
         "name": "Planeta Ruleta",
         "url": f"{HOST}/",
-        "logo": f"{HOST}/logo-saturn.png",
+        "logo": f"{HOST}/img/logo-claro.png",
         "email": "planetaruleta@protonmail.com",
         "description": "Comunidad e inteligencia de casinos, en español. El día a día está en Telegram. No somos un casino.",
         "sameAs": ["https://t.me/planetaruleta"],
@@ -370,11 +370,20 @@ def canal_cta_html(location: str) -> str:
       </aside>"""
 
 
-SATURN = "/assets/saturn-exact.png"
+LOGO_CLARO = "/img/logo-claro.png"
+LOGO_OSCURO = "/img/logo-oscuro.png"
+OG_IMAGE = f"{HOST}/img/og-planeta-ruleta.png"
+
+
+def brand_imgs(width: str, height: str) -> str:
+    return (
+        f'<img class="logo-claro" src="{LOGO_CLARO}" alt="" width="{width}" height="{height}" />'
+        f'<img class="logo-oscuro" src="{LOGO_OSCURO}" alt="" width="{width}" height="{height}" />'
+    )
 
 
 def brand() -> str:
-    return f'<a class="brand" href="/"><img src="{SATURN}" alt="" width="34" height="26" /><span>Planeta Ruleta</span></a>'
+    return f'<a class="brand" href="/">{brand_imgs("34", "22")}<span>Planeta Ruleta</span></a>'
 
 
 TONE_INIT = """<script>
@@ -418,7 +427,7 @@ def mast(path: str, dateline: str) -> str:
     return f"""<a class="skip" href="#contenido">Saltar al contenido</a>
   <header class="mast pr-mast">
   <div class="pr-top wrap">
-    <a class="brand" href="/"><img src="{SATURN}" alt="" width="36" height="26" /><span class="brand-name">Planeta Ruleta</span></a>
+    <a class="brand" href="/">{brand_imgs("36", "24")}<span class="brand-name">Planeta Ruleta</span></a>
     {chrome}
     <div class="pr-right">
       <button class="tone" type="button" aria-label="Cambiar tono: oscuro o claro"><span class="lbl o" data-t="oscuro">Oscuro</span><span class="sw" aria-hidden="true"></span><span class="lbl o" data-t="claro">Claro</span></button>
@@ -468,22 +477,23 @@ def head(title: str, description: str, path: str, graph: list, og_type: str = "a
   <title>{e(title)}</title>
   <meta name="description" content="{e(description)}" />
   <link rel="canonical" href="{e(url)}" />
-  <link rel="icon" href="/favicon.svg?v=saturn" type="image/svg+xml" />
-  <link rel="icon" href="/favicon.ico?v=saturn" sizes="any" />
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=saturn" />
-  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=saturn" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=saturn" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta property="og:title" content="{e(title)}" />
   <meta property="og:type" content="{e(og_type)}" />
   <meta property="og:url" content="{e(url)}" />
   <meta property="og:description" content="{e(description)}" />
-  <meta property="og:image" content="{HOST}/assets/og-planeta-ruleta.jpg" />
+  <meta property="og:image" content="{OG_IMAGE}" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Planeta Ruleta" />
   <meta property="og:locale" content="es_LA" />
   <meta property="og:site_name" content="Planeta Ruleta" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{e(title)}" />
   <meta name="twitter:description" content="{e(description)}" />
-  <meta name="twitter:image" content="{HOST}/assets/og-planeta-ruleta.jpg" />
+  <meta name="twitter:image" content="{OG_IMAGE}" />
   <script type="application/ld+json">
 {ld}
   </script>
@@ -648,8 +658,9 @@ FICHAS = {
         "title": "Rainbet: bono de bienvenida, retiros, países y KYC | Planeta Ruleta",
         "description": "Rainbet: bono de bienvenida 40x o sin ese rollover, apuesta máxima 2% o 1% según la página, retiros, países y KYC. Sin puntaje. +18.",
         "modified": "2026-11-04",
+        "dateline": '<span>Bono, retiros y KYC revisados el 23 dic 2026 · ficha del <time datetime="2026-11-04">4 nov 2026</time></span>',
         "lede": [
-            "Rainbet publica dos caminos de bienvenida: uno con 40x sobre depósito más bono y otro sin ese rollover. Sus páginas no coinciden en la apuesta máxima con el bono activo: los términos de promociones y la página de inicio dicen 2% del depósito, y su ayuda dice 1% (leídos el 23 dic 2026). Su ayuda también dice que hay un solo camino, el 40x. Revisa lo que muestra tu cuenta antes de depositar. +18.",
+            "Rainbet publica dos caminos de bienvenida: uno con 40x sobre depósito más bono y otro sin ese rollover. Sus páginas no coinciden en la apuesta máxima (2% o 1%) ni en si hay uno o dos caminos; revisa lo que muestra tu cuenta antes de depositar. +18.",
         ],
         "open_html": """<p>Una licencia offshore no es una licencia local de tu país.</p>
             <p>Revisar la ley local es responsabilidad tuya. +18.</p>""",
@@ -668,10 +679,16 @@ FICHAS = {
         "sections_html": """<section class="block" aria-labelledby="bono">
           <h2 id="bono">El bono de bienvenida de Rainbet y la contradicción del 2% y el 1%</h2>
           <div class="prose">
-            <p>Según la página de inicio y los términos de promociones de Rainbet, leídos el 23 dic 2026, hay dos caminos. El primero, 40x Wager Locked: primer depósito 100% más 20 giros, segundo 50% más 20, tercero 100% más 20; mínimo 30 USD y máximo 700 USD por tramo; 40x sobre depósito más bono; giros en Sweet Bonanza; slots con RTP mayor a 97,4% fuera, y los términos de promociones también dejan fuera Hacksaw y Nolimit. El segundo, No Wager Lock: hasta 100% que se reclama al jugar; el desbloqueo es la apuesta por 1% por 20%; mínimo 30 USD y máximo 700 USD; lo desbloqueado se puede retirar, sin ese 40x.</p>
-            <p>Apuesta máxima con el bono activo: la página de inicio y los términos de promociones dicen 2% del depósito. La ayuda "Deposit Bonus Terms and Conditions", leída el 23 dic 2026, dice 1% del depósito por apuesta, salvo que se indique otra cosa. Esa contradicción sigue publicada el 23 dic 2026.</p>
-            <aside class="band"><p class="k">Lo que no coincide</p><p>Apuesta máxima con el bono activo: 2% del depósito según la página de inicio y los términos de promociones; 1% según la ayuda. Leído el 23 dic 2026. Revisa lo que muestra tu cuenta.</p></aside>
-            <p>La ayuda "First Deposit Promotion", leída el 23 dic 2026, dice que Rainbet tiene una sola promoción de primer depósito: el bono con 40x. La página de inicio y los términos de promociones muestran los dos caminos. No resolvemos cuál aplica a tu cuenta.</p>
+            <p>Según la página de inicio, los términos de promociones y la ayuda de Rainbet (leídos el 23 dic 2026):</p>
+            <ul>
+              <li>Hay dos caminos en la página de inicio y en los términos de promociones. La ayuda First Deposit Promotion dice que hay uno solo, el 40x. No resolvemos cuál aplica a tu cuenta.</li>
+              <li>Camino 40x Wager Locked: primer depósito 100% más 20 giros, segundo 50% más 20, tercero 100% más 20.</li>
+              <li>Mínimo 30 USD y máximo 700 USD por tramo. 40x sobre depósito más bono. Giros en Sweet Bonanza.</li>
+              <li>Slots con RTP mayor a 97,4% fuera. Los términos de promociones también dejan fuera Hacksaw y Nolimit.</li>
+              <li>Camino No Wager Lock: hasta 100% que se reclama al jugar. El desbloqueo es la apuesta por 1% por 20%. Mínimo 30 USD y máximo 700 USD. Lo desbloqueado se puede retirar, sin ese 40x.</li>
+              <li>Apuesta máxima con el bono activo: 2% del depósito según la página de inicio y los términos de promociones; 1% del depósito por apuesta según la ayuda Deposit Bonus Terms and Conditions, salvo que se indique otra cosa. Esa contradicción sigue publicada.</li>
+            </ul>
+            <aside class="band"><p class="k">Lo que no coincide</p><p>Apuesta máxima con el bono activo: 2% del depósito según la página de inicio y los términos de promociones; 1% según la ayuda. Revisa lo que muestra tu cuenta.</p></aside>
             <p>Hay que optar en la página de promociones. Los giros solo valen desde un país que admita Pragmatic Play, según esos términos. Eso es lo que publica el operador, no una licencia local.</p>
           </div>
         </section>
@@ -679,9 +696,14 @@ FICHAS = {
           <h2 id="retiros">Retiros en Rainbet</h2>
           <span id="como-retirar"></span>
           <div class="prose">
-            <p>Según los términos de Rainbet, §8.1, leídos el 23 dic 2026, el retiro mínimo es de 15 USD o el equivalente. El §8.2 dice que no hay comisión de retiro si el depósito se apostó al menos una vez, y el doble si tomaste una promoción. El §8.7 deja los depósitos en cripto sujetos a apostar 1x. La ayuda "Wager requirement for deposits", leída el 23 dic 2026, dice que el depósito debe apostarse 1x antes de retirar o hacer tip.</p>
-            <p>Retiro en cripto, ayuda leída el 23 dic 2026: Rainbet lista monedas y redes; dice que el equipo suele revisar y procesar en 5 a 15 minutos; no cobra comisión de transacción, solo la de la red. "Suele" no es un plazo garantizado.</p>
-            <p>Retiro fiat con AstroPay, ayuda leída el 23 dic 2026: en Latinoamérica la lista incluye Argentina, Chile, Colombia, Ecuador, México y Uruguay. Perú no figura. Mínimo 50, sin moneda aclarada. Comisión 0,5%. Hace falta una cuenta activa de AstroPay. Pagar o cobrar por un método local no es una licencia local.</p>
+            <p>Según los términos de Rainbet y su ayuda de retiros (leídos el 23 dic 2026):</p>
+            <ul>
+              <li>Retiro mínimo: 15 USD o el equivalente (§8.1).</li>
+              <li>Sin comisión de retiro si el depósito se apostó al menos una vez; el doble si tomaste una promoción (§8.2).</li>
+              <li>Depósitos en cripto sujetos a apostar 1x (§8.7). La ayuda Wager requirement for deposits pide apostar el depósito 1x antes de retirar o hacer tip.</li>
+              <li>Retiro en cripto: Rainbet lista monedas y redes. El equipo suele revisar y procesar en 5 a 15 minutos. No cobra comisión de transacción, solo la de la red. "Suele" no es un plazo garantizado.</li>
+              <li>Retiro fiat con AstroPay: en Latinoamérica la lista incluye Argentina, Chile, Colombia, Ecuador, México y Uruguay. Perú no figura. Mínimo 50, sin moneda aclarada. Comisión 0,5%. Hace falta una cuenta activa de AstroPay. Pagar o cobrar por un método local no es una licencia local.</li>
+            </ul>
             <p>Guías: <a href="/retiros/">retiros</a>, <a href="/guias/cuanto-tarda-un-retiro-cripto/">cuánto tarda un retiro cripto</a> y <a href="/guias/retiro-pendiente-en-revision/">retiro pendiente o en revisión</a>.</p>
           </div>
         </section>
@@ -921,13 +943,14 @@ FICHAS = {
     "cloudbet": {
         "name": "Cloudbet",
         "rewrite": True,
-        "h1": "Bono Cloudbet: paquete de bienvenida, giros gratis y bono sin depósito",
-        "h1_visible": "Bono Cloudbet: paquete de bienvenida, giros gratis y bono sin depósito",
-        "title": "Bono Cloudbet: paquete de bienvenida, giros gratis y retiro",
+        "h1": "Bono Cloudbet: qué incluye y qué no",
+        "h1_visible": "Bono Cloudbet: qué incluye y qué no",
+        "title": "Bono Cloudbet 2026: paquete hasta 2.500 USD, giros gratis y bono sin depósito",
         "description": "Bono Cloudbet: paquete de hasta 2.500 USD en 30 días, con 10% de rakeback y cash drops. Giros gratis, bono sin depósito, KYC y retiro, según sus términos. +18.",
         "modified": "2026-11-23",
+        "dateline": '<span>Bono, giros y retiros revisados el 23 dic 2026 · ficha del <time datetime="2026-11-23">23 nov 2026</time></span>',
         "lede": [
-            "Según los términos de Cloudbet (§8.4, leídos el 23 dic 2026), su bono de bienvenida es un paquete de hasta 2.500 USD que se gana durante 30 días, contados desde tu primera apuesta después del primer depósito: 10% de rakeback sobre la ventaja de la casa en apuestas de casino elegibles y cash drops. No es un bono de depósito con match y no incluye giros gratis. Lo que pasa al calendario de recompensas hay que reclamarlo dentro de las 24 horas o se pierde. +18.",
+            "El paquete de bienvenida de Cloudbet llega hasta 2.500 USD en 30 días, con 10% de rakeback en casino y cash drops, y no incluye giros gratis. No es un bono de depósito con match; lo del calendario hay que reclamarlo en 24 horas o se pierde. +18.",
         ],
         "open_html": """<p>Una licencia offshore no es una licencia local de tu país.</p>
             <p>Revisar la ley local es responsabilidad tuya. +18.</p>""",
@@ -948,7 +971,16 @@ FICHAS = {
         "sections_html": """<section class="block" aria-labelledby="giros">
           <h2 id="giros">¿Cloudbet da giros gratis?</h2>
           <div class="prose">
-            <p>No como parte del paquete de bienvenida. Según los términos de free spins de Cloudbet, leídos el 23 dic 2026, los giros solo los recibe quien fue avisado por Cloudbet o usó un código válido, y Cloudbet decide cuántos da. Duran 7 días desde que se acreditan, salvo que el menú Rewards diga otra cosa. Lo que ganas entra como fondos de bono, y una vez activado ese bono tienes 24 horas para cumplir su requisito de apuesta. Las apuestas en slots cuentan 100%, otros juegos de casino 10% y los juegos provably fair no cuentan. Piden verificar el teléfono. Perú, Nicaragua, Panamá y Cuba están en su lista de países excluidos de las ofertas de giros. El 23 dic 2026 su página de promociones no mostraba una oferta pública de giros gratis, así que no hay un dato público de cuántos da ni con qué requisito.</p>
+            <p>No como parte del paquete de bienvenida. Según los términos de free spins de Cloudbet (leídos el 23 dic 2026):</p>
+            <ul>
+              <li>Los giros solo los recibe quien fue avisado por Cloudbet o usó un código válido. Cloudbet decide cuántos da.</li>
+              <li>Duran 7 días desde que se acreditan, salvo que el menú Rewards diga otra cosa.</li>
+              <li>Lo que ganas entra como fondos de bono. Una vez activado ese bono tienes 24 horas para cumplir su requisito de apuesta.</li>
+              <li>Las apuestas en slots cuentan 100%, otros juegos de casino 10% y los juegos provably fair no cuentan.</li>
+              <li>Piden verificar el teléfono.</li>
+              <li>Perú, Nicaragua, Panamá y Cuba están en su lista de países excluidos de las ofertas de giros.</li>
+              <li>El 23 dic 2026 su página de promociones no mostraba una oferta pública de giros gratis, así que no hay un dato público de cuántos da ni con qué requisito.</li>
+            </ul>
           </div>
         </section>
         <section class="block" aria-labelledby="sin-deposito">
@@ -960,8 +992,9 @@ FICHAS = {
         <section class="block" id="bono" aria-labelledby="paquete">
           <h2 id="paquete">Cómo funciona el paquete de bienvenida de Cloudbet</h2>
           <div class="prose">
+            <p>Según los términos de Cloudbet (§8.4) y la ayuda del paquete (leídos el 23 dic 2026):</p>
             <ul>
-              <li>Tope de 2.500 USD. Los 30 días empiezan con la primera apuesta después del primer depósito (§8.4.2, leídos el 23 dic 2026).</li>
+              <li>Tope de 2.500 USD. Los 30 días empiezan con la primera apuesta después del primer depósito (§8.4.2).</li>
               <li>Se activa con el primer depósito de cualquier monto, sin código. Aplica a quien se registró desde las 08:00 UTC del 2 ene 2025 y no recibió otra oferta de alta.</li>
               <li>Casino: 10% de la ventaja de la casa en cada apuesta de casino elegible, y cash drops diarios. Deportes: un cash drop por semana, que se desbloquea el viernes. Las apuestas de deportes no suman rakeback.</li>
               <li>Una parte del rakeback se acredita directo y el resto pasa al Rewards Calendar. Lo del calendario se desbloquea a las 00:00 UTC y hay que reclamarlo en 24 horas o se pierde.</li>
@@ -976,9 +1009,14 @@ FICHAS = {
           <h2 id="retiros">Retiros en Cloudbet</h2>
           <span id="como-retirar"></span>
           <div class="prose">
-            <p>Según la ayuda de Cloudbet, leída el 23 dic 2026, el retiro en cripto se pide desde el perfil, en Withdraw. Antes de confirmar muestra la comisión de la red. El mínimo cambia según la cripto. Una vez confirmado, dice que suele ser al instante. La confirmación llega por email o por Telegram, según cómo te registraste.</p>
-            <p>Tope diario, ayuda leída el 23 dic 2026: sin nivel 2, 2.200 USD por día. Con nivel 2, sin tope diario; los retiros grandes pasan por una revisión extra. El tope de 2.200 USD sigue mientras los documentos están en revisión.</p>
-            <p>Antes de retirar, los términos (§8.8, leídos el 23 dic 2026) piden apostar al menos el total de los depósitos, y Cloudbet puede reducir ese requisito. La ayuda de playthrough, leída el mismo día, pide 100% de depósitos y tips cobrados si no estás verificado, y 25% si lo estás. Solo cuentan apuestas ya liquidadas. Las dos páginas siguen publicadas; no las conciliamos.</p>
+            <p>Según la ayuda de Cloudbet y sus términos (leídos el 23 dic 2026):</p>
+            <ul>
+              <li>El retiro en cripto se pide desde el perfil, en Withdraw. Antes de confirmar muestra la comisión de la red. El mínimo cambia según la cripto.</li>
+              <li>Una vez confirmado, dice que suele ser al instante. La confirmación llega por email o por Telegram, según cómo te registraste.</li>
+              <li>Tope diario: sin nivel 2, 2.200 USD por día. Con nivel 2, sin tope diario; los retiros grandes pasan por una revisión extra. El tope de 2.200 USD sigue mientras los documentos están en revisión.</li>
+              <li>Los términos (§8.8) piden apostar al menos el total de los depósitos, y Cloudbet puede reducir ese requisito.</li>
+              <li>La ayuda de playthrough pide 100% de depósitos y tips cobrados si no estás verificado, y 25% si lo estás. Solo cuentan apuestas ya liquidadas. Las dos páginas siguen publicadas; no las conciliamos.</li>
+            </ul>
             <aside class="band"><p class="k">Lo que conviene saber</p><p>Los términos piden apostar al menos el total de los depósitos. La ayuda pide 100% sin verificar y 25% verificado. Las dos páginas siguen publicadas.</p></aside>
             <p>Guías: <a href="/retiros/">retiros</a>, <a href="/guias/cuanto-tarda-un-retiro-cripto/">cuánto tarda un retiro cripto</a> y <a href="/guias/retiro-pendiente-en-revision/">retiro pendiente o en revisión</a>.</p>
           </div>
@@ -2319,7 +2357,7 @@ def render_rewrite_ficha(slug: str) -> str:
             "inLanguage": "es",
             "datePublished": data.get("published", "2026-10-03"),
             "dateModified": data["modified"],
-            "image": f"{HOST}/logo-saturn.png",
+            "image": OG_IMAGE,
             "author": {"@id": ORG_ID},
             "publisher": {"@id": ORG_ID},
             "mainEntityOfPage": {"@id": f"{url}#webpage"},
@@ -2342,10 +2380,11 @@ def render_rewrite_ficha(slug: str) -> str:
             <p class="eyebrow">Ficha de casino · +18</p>
             <h1>{e(data.get("h1_visible") or data["h1"])}</h1>
             {lede_html(data["lede"])}
-            {data.get("open_html") or ""}
-            {affiliate_html()}
           </div>
           {facts_html(VISUAL[slug]["facts"])}
+          <div class="hero-notes">
+            {data.get("open_html") or ""}
+          </div>
         </header>
         {chips}
         {data["sections_html"]}
@@ -2365,11 +2404,16 @@ def render_rewrite_ficha(slug: str) -> str:
         {fold_html("", '<h2 id="otros">Otros casinos</h2>', otros_html(slug) + '''
         <p class="after"><a href="/casinos/">Todas las fichas</a> · <a href="/#mesa">Tira corta en la home</a></p>''')}
       </section>
+      <div class="aff-foot">{affiliate_html()}</div>
       </div>
       </div>
 '''
     modified = data["modified"]
-    dateline = f'<span>Fecha de la ficha, <time datetime="{modified}">{fecha_larga(modified)}</time></span>'
+    if data.get("dateline"):
+        raw = data["dateline"]
+        dateline = raw if raw.startswith("<span>") else f"<span>{e(raw)}</span>"
+    else:
+        dateline = f'<span>Fecha de la ficha, <time datetime="{modified}">{fecha_larga(modified)}</time></span>'
     return page(title, description, path, graph, body, with_toc=True, dateline=dateline)
 
 
@@ -2406,7 +2450,7 @@ def render_ficha(slug: str) -> str:
             "inLanguage": "es",
             "datePublished": data.get("published", "2026-10-03"),
             "dateModified": data["modified"],
-            "image": f"{HOST}/logo-saturn.png",
+            "image": OG_IMAGE,
             "author": {"@id": ORG_ID},
             "publisher": {"@id": ORG_ID},
             "mainEntityOfPage": {"@id": f"{url}#webpage"},

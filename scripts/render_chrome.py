@@ -48,6 +48,41 @@ LEGACY_NAV_RE = re.compile(
 FOOTER_RE = re.compile(r"<footer\b[^>]*>.*?</footer>", re.S)
 NAV_JS_RE = re.compile(r'<script src="/js/nav\.js"[^>]*></script>')
 
+BRAND_HEADER = (
+    '<a class="brand" href="/">'
+    '<img class="logo-claro" src="/img/logo-claro.png" alt="" width="36" height="24" />'
+    '<img class="logo-oscuro" src="/img/logo-oscuro.png" alt="" width="36" height="24" />'
+    '<span class="brand-name">Planeta Ruleta</span></a>'
+)
+BRAND_FOOT = (
+    '<a class="brand" href="/">'
+    '<img class="logo-claro" src="/img/logo-claro.png" alt="" width="34" height="22" />'
+    '<img class="logo-oscuro" src="/img/logo-oscuro.png" alt="" width="34" height="22" />'
+    "<span>Planeta Ruleta</span></a>"
+)
+FAVICON_BLOCK = """  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />"""
+OG_IMAGE = "https://www.planetaruleta.com/img/og-planeta-ruleta.png"
+LOGO_URL = "https://www.planetaruleta.com/img/logo-claro.png"
+OLD_BRAND_RE = re.compile(
+    r'<a class="brand" href="/"><img src="/assets/saturn-exact\.png" alt="" width="\d+" height="\d+" />'
+    r'(?:<span class="brand-name">Planeta Ruleta</span>|<span>Planeta Ruleta</span>)</a>'
+)
+FAVICON_RE = re.compile(
+    r'(?:  )?<link rel="icon" href="/favicon\.svg\?v=saturn" type="image/svg\+xml" />\n'
+    r'(?:  )?<link rel="icon" href="/favicon\.ico\?v=saturn" sizes="any" />\n'
+    r'(?:  )?<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32\.png\?v=saturn" />\n'
+    r'(?:(?:  )?<link rel="icon" type="image/png" sizes="192x192" href="/icon-192\.png\?v=saturn" />\n)?'
+    r'(?:  )?<link rel="apple-touch-icon" href="/apple-touch-icon\.png\?v=saturn" />'
+)
+OG_IMAGE_RE = re.compile(
+    r'<meta property="og:image" content="https://www\.planetaruleta\.com/assets/og-(?:planeta-ruleta|saturn)\.jpg" />'
+)
+TWITTER_IMAGE_RE = re.compile(
+    r'<meta name="twitter:image" content="https://www\.planetaruleta\.com/assets/og-(?:planeta-ruleta|saturn)\.jpg" />'
+)
+
 
 def esc_text(value: str) -> str:
     return html.escape(value, quote=False)
@@ -243,9 +278,57 @@ def apply_footer(text: str, path: str, nav: dict) -> str:
     return text[: match.start()] + new_footer + text[match.end() :]
 
 
+def apply_brand(text: str) -> str:
+    def repl(match: re.Match[str]) -> str:
+        return BRAND_HEADER if 'class="brand-name"' in match.group(0) else BRAND_FOOT
+
+    text = OLD_BRAND_RE.sub(repl, text)
+    text = text.replace(
+        '<a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="36" height="26" /><span class="brand-name">Planeta Ruleta</span></a>',
+        BRAND_HEADER,
+    )
+    text = text.replace(
+        '<a class="brand" href="/"><img src="/assets/saturn-exact.png" alt="" width="34" height="26" /><span>Planeta Ruleta</span></a>',
+        BRAND_FOOT,
+    )
+    return text
+
+
+def apply_icons(text: str) -> str:
+    if FAVICON_RE.search(text):
+        text = FAVICON_RE.sub(FAVICON_BLOCK, text, count=1)
+    elif 'href="/favicon.ico"' not in text and "<head>" in text:
+        text = text.replace("<head>", "<head>\n" + FAVICON_BLOCK, 1)
+    text = OG_IMAGE_RE.sub(f'<meta property="og:image" content="{OG_IMAGE}" />', text)
+    text = TWITTER_IMAGE_RE.sub(f'<meta name="twitter:image" content="{OG_IMAGE}" />', text)
+    if f'content="{OG_IMAGE}"' in text and 'og:image:width' not in text:
+        text = text.replace(
+            f'<meta property="og:image" content="{OG_IMAGE}" />',
+            (
+                f'<meta property="og:image" content="{OG_IMAGE}" />\n'
+                '  <meta property="og:image:width" content="1200" />\n'
+                '  <meta property="og:image:height" content="630" />\n'
+                '  <meta property="og:image:alt" content="Planeta Ruleta" />'
+            ),
+            1,
+        )
+    text = text.replace(
+        "https://www.planetaruleta.com/logo-saturn.png",
+        LOGO_URL,
+    )
+    # Article images that used the old mark now use the Open Graph card.
+    text = text.replace(
+        f'"image": "{LOGO_URL}"',
+        f'"image": "{OG_IMAGE}"',
+    )
+    return text
+
+
 def render_page(text: str, path: str, nav: dict) -> str:
     text = apply_nav(text, path, nav)
     text = apply_footer(text, path, nav)
+    text = apply_brand(text)
+    text = apply_icons(text)
     return ensure_nav_js(text)
 
 
@@ -265,6 +348,19 @@ def chrome_ok(text: str, path: str, nav: dict) -> list[str]:
         problems.append("footer chrome drift")
     if not NAV_JS_RE.search(text):
         problems.append("missing /js/nav.js")
+    if BRAND_HEADER not in text:
+        problems.append("missing light/dark header logo")
+    if 'href="/favicon.ico"' not in text or 'href="/favicon-32x32.png"' not in text:
+        problems.append("missing new favicon links")
+    if "favicon.svg" in text or "favicon-32.png" in text:
+        problems.append("old favicon links remain")
+    if path != "/404.html":
+        if f'content="{OG_IMAGE}"' not in text:
+            problems.append("missing new og/twitter image")
+        if "og-planeta-ruleta.jpg" in text or "og-saturn.jpg" in text:
+            problems.append("old og image remains")
+    if "logo-saturn.png" in text or "saturn-exact.png" in text:
+        problems.append("old logo asset remains")
     return problems
 
 

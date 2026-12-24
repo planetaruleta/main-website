@@ -1,12 +1,24 @@
-/* Shared mast mark. Every header uses assets/saturn-exact.png as-is. */
+/* Shared mast mark. Light pages show img/logo-claro.png; dark pages show img/logo-oscuro.png. */
 .brand {
   gap: .55rem;
 }
 .brand img {
-  width: 1.65rem;
-  height: auto;
+  width: 36px;
+  height: 24px;
+  object-fit: contain;
   display: block;
   flex: none;
+}
+.brand img.logo-oscuro {
+  display: none;
+}
+html[data-tone="oscuro"] .brand img.logo-claro,
+html.oscuro .brand img.logo-claro {
+  display: none;
+}
+html[data-tone="oscuro"] .brand img.logo-oscuro,
+html.oscuro .brand img.logo-oscuro {
+  display: block;
 }
 
 /* Soft canal CTA. Colors are local so guias (--ink is the page) and mesa
