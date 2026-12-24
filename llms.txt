@@ -72,7 +72,7 @@ El texto de las guías, sin el menú del sitio, está en [llms-full.txt](https:/
 
 - [México](https://www.planetaruleta.com/paises/mexico/): Qué dicen 7 casinos cripto sobre México, cuáles aceptan SPEI y qué dice la ley mexicana. No confirma que sea legal jugar. +18.
 - [Colombia](https://www.planetaruleta.com/paises/colombia/): Qué dicen 7 casinos cripto sobre Colombia, quién está autorizado por Coljuegos y cómo se paga. No dice si una sala es legal donde vives. +18.
-- [Chile](https://www.planetaruleta.com/paises/chile/): El Congreso aprobó prohibir plataformas de apuestas en línea sin autorización (al 24 dic 2026 no encontramos publicación en el Diario Oficial), qué significa para tu saldo y qué dicen 7 casinos cripto. +18.
+- [Chile](https://www.planetaruleta.com/paises/chile/): El Congreso aprobó prohibir plataformas de apuestas en línea sin autorización (sin publicación confirmada en el Diario Oficial en nuestra última revisión), qué significa para tu saldo y qué dicen 7 casinos cripto. +18.
 - [Perú](https://www.planetaruleta.com/paises/peru/): Qué dicen 7 casinos cripto sobre Perú (en ninguno de los siete encontramos un método de pago en soles) y cómo revisar el registro del Mincetur. +18.
 
 ## Actualidad
