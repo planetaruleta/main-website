@@ -70,6 +70,8 @@ ROOT = Path(__file__).resolve().parents[1]
 PAGES_JSON = ROOT / "content" / "pages.json"
 ORIGIN = "https://www.planetaruleta.com"
 MONTHS_ES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+LONG_MONTHS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+               "septiembre", "octubre", "noviembre", "diciembre"]
 MONTH_LOOKUP = {}
 for _i, _m in enumerate(MONTHS_ES, 1):
     MONTH_LOOKUP[_m] = _i
@@ -528,8 +530,10 @@ def check_dates(page: Page, rec: dict, lastmod: str, today: date, report: Report
     else:
         text = norm(marked[0]["text"])
         times = marked[0]["time"]
-        if text != visible_line(d):
-            report.fail("dates", f"{path}: visible line {text!r} != {visible_line(d)!r}")
+        want = visible_line(d)
+        alt = f"Actualizado el {d.day} de {LONG_MONTHS[d.month - 1]} de {d.year}"
+        if text != want and not (path.startswith("/casinos/") and text == alt):
+            report.fail("dates", f"{path}: visible line {text!r} != {want!r}")
         if times != [iso]:
             report.fail("dates", f"{path}: <time datetime> {times} != [{iso!r}]")
     logp = reread.get("log")

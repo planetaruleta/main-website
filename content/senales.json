@@ -228,7 +228,7 @@
       "categoria": "Bono",
       "kicker": "Shuffle · Bono",
       "titulo": "Shuffle Level Up ≠ solo rakeback: paquete aprox Silver~$25 · Gold~$210",
-      "resumen": "Subir de rango en Shuffle abre Rank Up, Level Up Reload y Recent Play. No es el rakeback del 5% del house edge. El paquete combinado del escalón 1 está publicado como aproximado: Silver 1 cerca de $25, Gold 1 cerca de $210, Platinum 1 cerca de $720, Jade 1 cerca de $1.500. Sapphire 1 es VIP personalizado, sin monto público en dólares.\nEl panel VIP tiene otra tabla, de Rank-Up automático, y no es ese paquete: Bronze 1 al apostar $1.000 rinde cerca de $0,9; Silver 1 a $10.000, cerca de $9; Gold 1 a $100.000, cerca de $80; Platinum 1 a $450.000, cerca de $260; Jade 1 a $1.200.000, cerca de $260; Sapphire 1 a $2.300.000, cerca de $900. La promo figura desde el 1 nov 2024 hasta el 2 nov 2026.",
+      "resumen": "Subir de rango en Shuffle abre Rank Up, Level Up Reload y Recent Play. No es el rakeback del 5% de la ventaja de la casa. El paquete combinado del escalón 1 está publicado como aproximado: Silver 1 cerca de $25, Gold 1 cerca de $210, Platinum 1 cerca de $720, Jade 1 cerca de $1.500. Sapphire 1 es VIP personalizado, sin monto público en dólares.\nEl panel VIP tiene otra tabla, de Rank-Up automático, y no es ese paquete: Bronze 1 al apostar $1.000 rinde cerca de $0,9; Silver 1 a $10.000, cerca de $9; Gold 1 a $100.000, cerca de $80; Platinum 1 a $450.000, cerca de $260; Jade 1 a $1.200.000, cerca de $260; Sapphire 1 a $2.300.000, cerca de $900. La promo figura desde el 1 nov 2024 hasta el 2 nov 2026.",
       "numero": "aprox",
       "ends_at": "2026-11-02T23:59:59Z",
       "fuentes_html": "Fuentes · <a href=\"https://help.shuffle.com/en/articles/8528228-shuffle-level-up-bonus\" target=\"_blank\" rel=\"noopener\">Shuffle Level Up bonus</a> · <a href=\"https://shuffle.com/promotions/level-up\" target=\"_blank\" rel=\"noopener\">shuffle.com/promotions/level-up</a> · 02 OCT 2026"
@@ -250,8 +250,8 @@
       "operador": "Shuffle",
       "categoria": "Bono",
       "kicker": "Shuffle · Bono",
-      "titulo": "Shuffle rakeback ≠ match: 5% del house edge (Bronze)",
-      "resumen": "El rakeback de casino de Shuffle, en el nivel Bronze, es el 5% del house edge, en efectivo. No aplica a sports y no es un bono de depósito con requisito de apuesta. Ejemplo de su ayuda: apostar 1000 USDT en un juego con 2% de house edge devuelve 1 USDT, ganes o pierdas. Se desbloquea al apostar $1.000 en total y se reclama en la página VIP. La ayuda del cálculo es del 21 oct 2024, releída el 28 sep 2026; la del desbloqueo, del 13 abr 2026. Las bases de un bono por primer depósito no están publicadas en esa lectura.",
+      "titulo": "Shuffle rakeback ≠ match: 5% de la ventaja de la casa (Bronze)",
+      "resumen": "El rakeback de casino de Shuffle, en el nivel Bronze, es el 5% de la ventaja de la casa, en efectivo. No aplica a sports y no es un bono de depósito con requisito de apuesta. Ejemplo de su ayuda: apostar 1000 USDT en un juego con 2% de ventaja de la casa devuelve 1 USDT, ganes o pierdas. Se desbloquea al apostar $1.000 en total y se reclama en la página VIP. La ayuda del cálculo es del 21 oct 2024, releída el 28 sep 2026; la del desbloqueo, del 13 abr 2026. Las bases de un bono por primer depósito no están publicadas en esa lectura.",
       "fuentes_html": "Fuentes · <a href=\"https://help.shuffle.com/en/articles/10020509-how-does-rakeback-work\" target=\"_blank\" rel=\"noopener\">How does rakeback work</a> · <a href=\"https://help.shuffle.com/en/articles/10020510-how-do-i-earn-rakeback\" target=\"_blank\" rel=\"noopener\">How do I earn rakeback</a> · 28 SEP 2026"
     },
     {
@@ -281,8 +281,8 @@
       "operador": "Stake",
       "categoria": "Bono",
       "kicker": "Stake · Bono",
-      "titulo": "Stake welcome ≠ match: rakeback 3.5% del house edge vía código affiliate",
-      "resumen": "El welcome de Stake desbloquea el rakeback de nivel Bronze: 3.5% del house edge de cada juego. No es un bono de depósito con un requisito fijo. Ejemplo de su ayuda: apostar 1 BTC en un juego con 2% de house edge devuelve 0.0007 BTC de rakeback. El mismo help dice que el requisito de un bono de depósito varía y da un ejemplo de 30x. En esta lectura no hay un bono de bienvenida tipo match publicado. El help figura actualizado el 24 ago 2026 y se leyó el 25 sep 2026.",
+      "titulo": "Stake welcome ≠ match: rakeback 3.5% de la ventaja de la casa vía código affiliate",
+      "resumen": "El welcome de Stake desbloquea el rakeback de nivel Bronze: 3.5% de la ventaja de la casa de cada juego. No es un bono de depósito con un requisito fijo. Ejemplo de su ayuda: apostar 1 BTC en un juego con 2% de ventaja de la casa devuelve 0.0007 BTC de rakeback. El mismo help dice que el requisito de un bono de depósito varía y da un ejemplo de 30x. En esta lectura no hay un bono de bienvenida tipo match publicado. El help figura actualizado el 24 ago 2026 y se leyó el 25 sep 2026.",
       "fuentes_html": "Fuentes · <a href=\"https://help.stake.com/en/articles/5091363-how-to-get-my-welcome-offer\" target=\"_blank\" rel=\"noopener\">Welcome offer</a> · <a href=\"https://help.stake.com/en/articles/9609744-what-is-a-deposit-bonus-requirement\" target=\"_blank\" rel=\"noopener\">Deposit bonus</a> · 25 SEP 2026"
     },
     {

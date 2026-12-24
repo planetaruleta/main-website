@@ -26,6 +26,17 @@ def warn() -> str:
     return f'<p><a href="{WARN_URL}" target="_blank" rel="noopener">{e(WARN_TEXT)}</a></p>'
 
 
+# Newest reading or promo date already published on each ficha.
+UPDATED = {
+    "rainbet": "2026-12-23",
+    "shuffle": "2026-12-22",
+    "stake": "2026-10-31",
+    "cloudbet": "2026-12-23",
+    "roobet": "2026-10-31",
+    "duelbits": "2026-11-25",
+    "goated": "2026-12-23",
+}
+
 # Visible h1. Rainbet and Cloudbet keep the current published h1.
 H1 = {
     "rainbet": "Rainbet: bono de bienvenida, retiros y KYC",
@@ -41,7 +52,7 @@ LAYOUTS: dict[str, dict] = {}
 
 
 LAYOUTS["shuffle"] = {
-    "lede": "El bono que publica Shuffle es un rakeback de casino: 5 % de la ventaja de la casa, en cash, desde Bronze. Antes del primer retiro piden documento.",
+    "lede": "El bono que publica Shuffle es un rakeback de casino: 5 % de la ventaja de la casa, en efectivo, desde Bronze. Antes del primer retiro piden documento.",
     "rev": "Rakeback leído el 28 de septiembre de 2026. Documentos, el 25 de septiembre de 2026. SPEI, el 22 de octubre de 2026. Solo para mayores de 18.",
     "facts": [
         ("Bono", "5 % de rakeback, de la ventaja de la casa", False),
@@ -57,28 +68,43 @@ LAYOUTS["shuffle"] = {
     ],
     "bonus_title": "El rakeback de Shuffle",
     "flow": [
-        ("Apuestas 1.000 USDT", "en un juego con 2 % de ventaja de la casa"),
-        ("Shuffle devuelve 1 USDT", "se gane o se pierda, según su ayuda"),
+        ("Apuestas, en un juego con 2 % de ventaja", "1.000 USDT"),
+        ("La casa espera ganar", "20 USDT"),
+        ("Shuffle te devuelve", "1 USDT"),
     ],
-    "bonus_note": "El 5 % es de la ventaja de la casa, no del depósito. Es cash, en casino, no en deportes. No es un match de depósito. Las bases de un bono de primer depósito no están publicadas.",
+    "bonus_note": "El 5 % es de la ventaja de la casa, no del depósito. Es efectivo, en casino, no en deportes. No es un bono que iguala tu depósito. Las bases de un bono de primer depósito no están publicadas.",
     "dl": [
         ("Cuándo empieza", "Al apostar 1.000 USD en total, rango Bronze."),
         ("Dónde se reclama", "En la página VIP."),
-        ("Qué no cuenta", "Las apuestas de deportes. Tampoco es un match de depósito."),
+        ("Qué no cuenta", "Las apuestas de deportes. Tampoco es un bono que iguala tu depósito."),
     ],
     "pays_title": "Depositar y retirar en tu moneda",
     "pays": [
-        (
-            "Argentina",
-            "Depositas en ARS por transferencia inmediata, Mercado Pago o NaranjaX al CBU, CVU o alias que te muestran. Retiras solo por transferencia a un CBU o CVU de 22 dígitos a tu nombre, con el mismo CUIT o CUIL. Mínimo 7.500 ARS y máximo 7.500.000 ARS. Shuffle no cobra comisión. Antes de cobrar piden documento con foto. Ayuda actualizada el 14 de octubre de 2026, leída el 15 de octubre de 2026.",
-        ),
-        (
-            "México",
-            "Depositas por SPEI y retiras por transferencia a una CLABE. Mínimo 90 MXN y máximo 20 mil MXN. Sin comisión de Shuffle. Hace falta verificación de nivel 2 y la CLABE a nombre del titular. Ayuda, artículo 17684669, leída el 22 de octubre de 2026.",
-        ),
+        {
+            "title": "Argentina",
+            "rows": [
+                ("Depositas con", "Transferencia inmediata, Mercado Pago o NaranjaX, al CBU, CVU o alias que te muestran."),
+                ("Retiras a", "Un CBU o CVU de 22 dígitos a tu nombre, con el mismo CUIT o CUIL."),
+                ("Por operación", "Mínimo 7.500 ARS y máximo 7.500.000 ARS."),
+                ("Comisión de Shuffle", "Shuffle no cobra comisión."),
+                ("Te piden", "Documento con foto, antes de cobrar."),
+            ],
+            "source": "Ayuda actualizada el 14 de octubre de 2026, leída el 15 de octubre de 2026.",
+        },
+        {
+            "title": "México",
+            "rows": [
+                ("Depositas con", "SPEI."),
+                ("Retiras a", "Una CLABE, por transferencia."),
+                ("Por operación", "Mínimo 90 MXN y máximo 20 mil MXN."),
+                ("Comisión de Shuffle", "Sin comisión de Shuffle."),
+                ("Te piden", "Verificación de nivel 2 y la CLABE a nombre del titular."),
+            ],
+            "source": "Ayuda, artículo 17684669, leída el 22 de octubre de 2026.",
+        },
     ],
     "pays_none": "Chile, Colombia y Perú: no encontramos un artículo de moneda local en la ayuda de Shuffle, búsqueda del 15 de octubre de 2026. Brasil tiene PIX. Pagar en moneda local no es una licencia local.",
-    "pays_warn": True,
+    "pays_warn": False,
     "steps_title": "Qué te piden para verificar la cuenta",
     "steps": [
         ("1", "Email"),
@@ -93,11 +119,11 @@ LAYOUTS["shuffle"] = {
         "body": "Pozo de 20.000 USD para los 1.000 mejores multiplicadores. Termina el 27 de diciembre. 18:00 de México, 19:00 de Colombia y Perú, 21:00 de Argentina. Cierre publicado: 28 dic 00:00 UTC. Exige rango Wood o superior. No aclara si el premio es efectivo o bono.",
         "href": "/actualidad/#lobby-shuffle-gates-of-waifu-2500-2026-12-22",
     },
-    "license": "Curaçao Gaming Authority, OGL/2024/1337/0628, Natural Nine B.V. (160998). /info/license dice Gaming Control Board; los términos y el certificado CGA dicen Gaming Authority. Certificado Active. No es una licencia de tu país.",
+    "license": "Curaçao Gaming Authority, OGL/2024/1337/0628, Natural Nine B.V. (160998). /info/license dice Gaming Control Board; los términos y el certificado CGA dicen Gaming Authority. Certificado Active.",
     "faqs": [
         (
             "¿El rakeback de Shuffle es un bono de bienvenida con rollover?",
-            "No. La ayuda, leída el 28 de septiembre de 2026, dice 5 % de la ventaja de la casa en cash, en juegos de casino, no en deportes, y no es un match de depósito. Las bases de un bono de primer depósito con rollover no están publicadas.",
+            "No. La ayuda, leída el 28 de septiembre de 2026, dice 5 % de la ventaja de la casa en efectivo, en juegos de casino, no en deportes, y no es un bono que iguala tu depósito. Las bases de un bono de primer depósito con rollover no están publicadas.",
         ),
         (
             "¿Cuándo piden documento?",
@@ -142,8 +168,8 @@ LAYOUTS["shuffle"] = {
 
 LAYOUTS["stake"] = {
     "first": "No acepta Argentina, Colombia, México ni Perú.",
-    "lede": "El welcome publicado es rakeback de 3,5 % de la ventaja de la casa, con código. Los términos listan esos cuatro países como jurisdicciones prohibidas.",
-    "rev": "Términos leídos el 30 de octubre de 2026. Ayuda de welcome, el 24 de agosto de 2026. Certificado, el 31 de octubre de 2026. Solo para mayores de 18.",
+    "lede": "El bono de bienvenida publicado es rakeback de 3,5 % de la ventaja de la casa, con código. Los términos listan esos cuatro países como jurisdicciones prohibidas.",
+    "rev": "Términos leídos el 30 de octubre de 2026. Ayuda del bono de bienvenida, el 24 de agosto de 2026. Certificado, el 31 de octubre de 2026. Solo para mayores de 18.",
     "facts": [
         ("Bono", "3,5 % de rakeback, con código", False),
         ("Antes de retirar", "Apostar 1 vez el depósito", False),
@@ -158,19 +184,19 @@ LAYOUTS["stake"] = {
     ],
     "bonus_title": "El rakeback de Stake",
     "flow": [
-        ("Apuestas 1 BTC", "en un juego con 2 % de ventaja de la casa"),
-        ("Stake devuelve 0,0007 BTC", "3,5 % de esa ventaja, según su ayuda"),
+        ("Apuestas, en un juego con 2 % de ventaja", "1 BTC"),
+        ("La casa espera ganar", "0,02 BTC"),
+        ("Stake te devuelve", "0,0007 BTC"),
     ],
-    "bonus_note": "El welcome desbloquea rakeback Bronze, 3,5 % de la ventaja de la casa, con un código. No es un match de depósito. La ayuda da un ejemplo de 30 veces para un bono de depósito y no fija ese producto como welcome.",
+    "bonus_note": "El bono de bienvenida desbloquea rakeback Bronze, 3,5 % de la ventaja de la casa, con un código. No es un bono que iguala tu depósito. La ayuda da un ejemplo de 30 veces para un bono de depósito y no fija ese producto como bono de bienvenida.",
     "dl": [
-        ("Cuándo empieza", "Con el código del welcome, según la ayuda del 24 de agosto de 2026."),
-        ("Dónde se reclama", "Dato sin confirmar en esta ficha."),
-        ("Qué no cuenta", "No es un match de depósito con rollover fijo."),
+        ("Cuándo empieza", "Con el código del bono de bienvenida, según la ayuda del 24 de agosto de 2026."),
+        ("Qué no cuenta", "No es un bono que iguala tu depósito con rollover fijo."),
     ],
     "pays_title": "Depositar y retirar en tu moneda",
     "pays": [],
     "pays_none": "México, Colombia, Perú y Argentina: no encontramos un método de pago en moneda local, y los cuatro están prohibidos en Stake.com. Chile: stake.com está bloqueado por orden de Subtel. La ayuda de tarjetas lista otras monedas de la región: Costa Rica, Guatemala, Honduras, Jamaica, Nicaragua, Trinidad y Tobago, y dólares en Ecuador, Panamá, Paraguay, República Dominicana, El Salvador y Uruguay. Lectura del 15 de octubre de 2026. Pagar en moneda local no es una licencia local.",
-    "pays_warn": True,
+    "pays_warn": False,
     "steps_title": "Qué te piden para verificar la cuenta",
     "steps": None,
     "steps_list": [
@@ -181,11 +207,11 @@ LAYOUTS["stake"] = {
     ],
     "steps_note": "",
     "promo": None,
-    "license": "Certificado CGA: Medium Rare N.V. (145353), OGL/2024/1451/0918, Active, otorgado el 09/06/2025. El pie del sitio nombra a Medium Rare N.V. y no muestra número de licencia, leído el 31 de octubre de 2026. No es una licencia de tu país.",
+    "license": "Certificado CGA: Medium Rare N.V. (145353), OGL/2024/1451/0918, Active, otorgado el 09/06/2025. El pie del sitio nombra a Medium Rare N.V. y no muestra número de licencia, leído el 31 de octubre de 2026.",
     "faqs": [
         (
-            "¿El welcome de Stake es un match de depósito?",
-            "No, en lo publicado en la ayuda del 24 de agosto de 2026. El welcome desbloquea rakeback Bronze: 3,5 % de la ventaja de la casa, con un código. El rollover de un bono de depósito varía; la ayuda da un ejemplo de 30 veces y no fija un match.",
+            "¿El bono de bienvenida de Stake es un bono que iguala tu depósito?",
+            "No, en lo publicado en la ayuda del 24 de agosto de 2026. El bono de bienvenida desbloquea rakeback Bronze: 3,5 % de la ventaja de la casa, con un código. El rollover de un bono de depósito varía; la ayuda da un ejemplo de 30 veces y no fija un bono que iguala tu depósito.",
         ),
         (
             "¿De dónde sale la licencia si el pie del sitio no la muestra?",
@@ -243,9 +269,9 @@ LAYOUTS["rainbet"] = {
     ],
     "bonus_title": "El bono de bienvenida de Rainbet",
     "flow": [
-        ("Depositas 100 USD", "mínimo 30 USD y máximo 700 USD por tramo"),
-        ("Camino de 40 veces", "apuestas 40 veces el depósito más el bono"),
-        ("Camino sin ese requisito", "hasta 100 % que se reclama al jugar; lo desbloqueado se puede retirar"),
+        ("Depositas, mínimo 30 USD y máximo 700 USD por tramo", "100 USD"),
+        ("Camino de 40 veces: apuestas 40 veces el depósito más el bono", "40 veces"),
+        ("Camino sin ese requisito: hasta 100 % que se reclama al jugar; lo desbloqueado se puede retirar", "100 %"),
     ],
     "bonus_note": "Camino de 40 veces: 100 % más 20 giros, luego 50 % más 20, luego 100 % más 20. Giros en Sweet Bonanza. RTP mayor a 97,4 %, Hacksaw y Nolimit quedan fuera.",
     "bonus_warn": "Apuesta máxima con el bono activo: 2 % del depósito según la página de inicio y los términos de promociones; 1 % del depósito por apuesta según la ayuda Deposit Bonus Terms and Conditions. Sus páginas no coinciden. Revisa lo que muestra tu cuenta.",
@@ -266,7 +292,7 @@ LAYOUTS["rainbet"] = {
         ),
     ],
         "pays_none": "Perú no figura en AstroPay. Antes de retirar, apostar 1 vez el depósito.",
-    "pays_warn": True,
+    "pays_warn": False,
     "steps_title": "Qué te piden para verificar la cuenta",
     "steps": None,
     "steps_list": [
@@ -282,7 +308,7 @@ LAYOUTS["rainbet"] = {
         "body": "Torneo de 100.000 USD para 100 ganadores. Termina el 31 de diciembre. 22:59 de México, 23:59 de Colombia y Perú. En Argentina, 01:59 del 1 de enero. Inscríbete dentro del juego. Premios en efectivo.",
         "href": "/actualidad/#lobby-rainbet-christmas-cash-bonanza-2026-12-19",
     },
-    "license": "Registro de anjouangaming.com: Rain Group Ltd, ALSI-152406029-FI2, estado valid, vencimiento 13 jun 2027, leído el 23 de diciembre de 2026. Observación del registro, no confirmación de validez jurídica. No es una licencia de tu país.",
+    "license": "Registro de anjouangaming.com: Rain Group Ltd, ALSI-152406029-FI2, estado valid, vencimiento 13 jun 2027, leído el 23 de diciembre de 2026. Observación del registro, no confirmación de validez jurídica.",
     "faqs": [
         (
             "¿Rainbet tiene un solo camino de bienvenida o dos?",
@@ -351,9 +377,9 @@ LAYOUTS["cloudbet"] = {
     ],
     "bonus_title": "El paquete de bienvenida de Cloudbet",
     "flow": [
-        ("Tope 2.500 USD", "en 30 días desde la primera apuesta"),
-        ("Casino: 10 % de rakeback", "de la ventaja de la casa, más cash drops diarios"),
-        ("Una parte al saldo", "el resto al calendario, reclamar en 24 horas"),
+        ("Tope en 30 días desde la primera apuesta", "2.500 USD"),
+        ("Casino: rakeback de la ventaja de la casa, más cash drops diarios", "10 %"),
+        ("El resto al calendario, reclamar en 24 horas", "Una parte al saldo"),
     ],
     "bonus_note": "Se activa con el primer depósito, sin código. Deportes: un cash drop por semana, sin rakeback. Acaba a los 30 días o a 2.500 USD. Sin requisito de apuesta publicado para el paquete.",
     "dl": [
@@ -373,7 +399,7 @@ LAYOUTS["cloudbet"] = {
         ),
     ],
     "pays_none": "Argentina y Perú no figuran en la tabla de Swapped. Brasil figura con Pix. El depósito mínimo depende de la cripto: la ayuda en español dice primero mínimo 1 USD y más abajo que la mayoría está por debajo de 1 USD. Sus páginas no coinciden. Lectura del 23 de noviembre de 2026.",
-    "pays_warn": True,
+    "pays_warn": False,
     "steps_title": "Qué te piden para verificar la cuenta",
     "steps": None,
     "steps_list": [
@@ -384,7 +410,7 @@ LAYOUTS["cloudbet"] = {
     ],
     "steps_note": "",
     "promo": None,
-    "license": "Curaçao Gaming Authority, OGL/2024/328/0599, Halcyon Super Holdings B.V. (148526). Ayuda de licencias, leída el 23 de diciembre de 2026. No es una licencia de tu país.",
+    "license": "Curaçao Gaming Authority, OGL/2024/328/0599, Halcyon Super Holdings B.V. (148526). Ayuda de licencias, leída el 23 de diciembre de 2026.",
     "faqs": [
         (
             "¿Puedo depositar en Cloudbet en moneda local?",
@@ -452,29 +478,34 @@ LAYOUTS["roobet"] = {
     ],
     "bonus_title": "El rakeback de Roobet",
     "flow": [
-        ("Rakeback al instante", "un porcentaje de lo apostado"),
-        ("Se reclama cada 30 minutos", "sin vencimiento"),
-        ("Al registrarte, +10 %", "durante 24 horas sobre ese rakeback"),
+        ("Rakeback al instante: un porcentaje de lo apostado", "Al instante"),
+        ("Se reclama cada 30 minutos, sin vencimiento", "30 minutos"),
+        ("Al registrarte, durante 24 horas sobre ese rakeback", "+10 %"),
     ],
-    "bonus_note": "No es un match de depósito. La ayuda no publica un número de veces de rollover. Ayuda de rewards, rechequeo del 3 de octubre de 2026.",
+    "bonus_note": "No es un bono que iguala tu depósito. La ayuda no publica un número de veces de rollover. Ayuda de rewards, rechequeo del 3 de octubre de 2026.",
     "dl": [
         ("Cuándo empieza", "El rakeback corre al apostar. El 10 % extra dura 24 horas desde el registro."),
         ("Dónde se reclama", "Cada 30 minutos, según la ayuda de rewards."),
-        ("Qué no cuenta", "No es un match de depósito."),
+        ("Qué no cuenta", "No es un bono que iguala tu depósito."),
     ],
     "pays_title": "Depositar y retirar en tu moneda",
     "pays": [
-        (
-            "Argentina",
-            "Depósito por Bank Transfer desde Cash, con tu número de DNI. Transfieres el monto exacto. La acreditación puede tardar hasta 1 hora. Ese artículo no dice moneda ni límites. Ayuda del 18 de junio de 2025, leída el 15 de octubre de 2026. Retiro con AstroPay: se pide desde Cash con el teléfono de tu cuenta AstroPay. Ayuda del 24 de julio de 2026. Ese artículo no lista países.",
-        ),
+        {
+            "title": "Argentina",
+            "rows": [
+                ("Depositas con", "Bank Transfer desde Cash, con tu número de DNI. Transfieres el monto exacto. La acreditación puede tardar hasta 1 hora. Ese artículo no dice moneda ni límites."),
+                ("Retiras a", "AstroPay: se pide desde Cash con el teléfono de tu cuenta AstroPay. Ese artículo no lista países."),
+                ("Te piden", "Tu número de DNI para el depósito."),
+            ],
+            "source": "Ayuda de depósito del 18 de junio de 2025, leída el 15 de octubre de 2026. Ayuda de retiro con AstroPay del 24 de julio de 2026.",
+        },
         (
             "Comisiones fiat",
             "1 % en todos los depósitos FIAT exitosos, términos 9.7. Si llegas a 10 o más retiros fiat en 30 días, 2 % por cada retiro adicional, incluido el décimo, términos 10.8. El proveedor puede cobrar lo suyo, 9.3. Lectura del 15 de octubre de 2026.",
         ),
     ],
     "pays_none": "México, Chile, Colombia y Perú: no encontramos un artículo de moneda local, búsqueda del 15 de octubre de 2026. También hay compra de cripto vía Swapped. Pagar en moneda local no es una licencia local.",
-    "pays_warn": True,
+    "pays_warn": False,
     "steps_title": "Qué te piden para verificar la cuenta",
     "steps": None,
     "steps_list": [
@@ -485,10 +516,10 @@ LAYOUTS["roobet"] = {
     ],
     "steps_note": "",
     "promo": None,
-    "license": "Curaçao, OGL/2024/687/0427, Raw Entertainment B.V. (157205), según sus términos y el pie de su home, leídos el 31 de octubre de 2026. Sin captura del registro del regulador. No es una licencia de tu país.",
+    "license": "Curaçao, OGL/2024/687/0427, Raw Entertainment B.V. (157205), según sus términos y el pie de su home, leídos el 31 de octubre de 2026. Sin captura del registro del regulador.",
     "faqs": [
         (
-            "¿El +10 % de Roobet es un match de depósito?",
+            "¿El +10 % de Roobet es un bono que iguala tu depósito?",
             "No. La ayuda de rewards lo publica como un boost de bienvenida de +10 % durante 24 horas sobre el rakeback al instante. El rakeback al instante es un porcentaje de lo apostado, se reclama cada 30 minutos y no vence. Ese artículo no publica un número de veces de rollover.",
         ),
         (
@@ -542,20 +573,18 @@ LAYOUTS["duelbits"] = {
     ],
     "bonus_title": "El rakeback de Duelbits",
     "flow": [
-        ("Ayuda Fast Facts: 5 %", "en cada ventana: instantáneo, diario, semanal y mensual"),
-        ("La misma ayuda: 25 %", "máximo recurrente"),
-        ("Otro artículo reparte distinto", "las ventanas no cuadran"),
+        ("Ayuda Fast Facts, en cada ventana: instantáneo, diario, semanal y mensual", "5 %"),
+        ("La misma ayuda: máximo recurrente", "25 %"),
+        ("Otro artículo reparte distinto", "Las ventanas no cuadran"),
     ],
     "bonus_note": "Sus páginas no coinciden. No publicamos un multiplicador de bono. Un bono de bienvenida en giros viene de una fuente de terceros y no lo leímos en Duelbits. El programa VIP se llama Ace's Lounge. Lectura del 24 de octubre de 2026.",
     "dl": [
-        ("Cuándo empieza", "Dato sin confirmar: las cifras de la ayuda no coinciden."),
-        ("Dónde se reclama", "Dato sin confirmar en esta ficha."),
         ("Qué no cuenta", "No adoptamos una cifra de rakeback mientras las páginas no coincidan."),
     ],
     "pays_title": "Depositar y retirar en tu moneda",
     "pays": [],
     "pays_none": "Duelbits no publica un método local de México ni de Argentina. El depósito fiat, cuando existe, es una compra de cripto con un tercero, por ejemplo PIX en Brasil o tarjetas. Los retiros son solo en cripto. Lista de cripto de esta revisión: BTC, ETH, LTC, SOL, XRP, DOGE, TRX, BNB, USDT, USDC, DAI, SHIB, APE y TRUMP.",
-    "pays_warn": True,
+    "pays_warn": False,
     "steps_title": "Qué te piden para verificar la cuenta",
     "steps": None,
     "steps_list": [
@@ -565,7 +594,7 @@ LAYOUTS["duelbits"] = {
     ],
     "steps_note": "",
     "promo": None,
-    "license": "Curaçao Gaming Authority, OGL/2024/1507/0838, Liquid Entertainment N.V. (153298). Certificado: activa, otorgada el 01/11/2024, leído el 24 de octubre de 2026. No es una licencia de tu país.",
+    "license": "Curaçao Gaming Authority, OGL/2024/1507/0838, Liquid Entertainment N.V. (153298). Certificado: activa, otorgada el 01/11/2024, leído el 24 de octubre de 2026.",
     "faqs": [
         (
             "¿Qué licencia publica Duelbits?",
@@ -605,7 +634,6 @@ LAYOUTS["duelbits"] = {
 LAYOUTS["goated"] = {
     "lede": "Goated pide nombre, nacimiento y dirección antes de depositar. El bono de primer depósito es 100 % hasta 1.000 USD. Revisar la ley local es responsabilidad tuya. +18.",
     "rev": "Términos, ayuda y registro leídos el 23 de diciembre de 2026. Solo para mayores de 18.",
-    "reviewed": True,
     "facts": [
         ("Bono", "100 % hasta 1.000 USD. Apuestas 35 veces el depósito más el bono", False),
         ("Antes de retirar", "Apostar 1 vez cada depósito", False),
@@ -616,13 +644,13 @@ LAYOUTS["goated"] = {
     "band": [
         ("Nivel 1 antes del depósito", "Sin nombre, nacimiento y dirección no puedes depositar, retirar ni usar vault."),
         ("35 veces el depósito más el bono", "El bono de primer depósito pide ese rollover. Apuesta máxima 10 USD durante el rollover."),
-        ("Cuba y Puerto Rico", "Esos dos países de la región no pueden completar la verificación Nivel 1."),
+        ("Cuba y Puerto Rico", "Quienes viven allí no pueden completar la verificación Nivel 1."),
     ],
     "bonus_title": "El bono de primer depósito de Goated",
     "flow": [
-        ("Depositas 100 USD", "mínimo 20 USD; el bono es 100 % hasta 1.000 USD"),
-        ("Recibes 100 USD de bono", "hay que pedirlo a soporte antes de apostar"),
-        ("Apuestas 7.000 USD", "35 veces el depósito más el bono"),
+        ("Depositas", "100 USD"),
+        ("Recibes de bono", "100 USD"),
+        ("Tienes que apostar", "7.000 USD"),
     ],
     "bonus_note": "La contribución es apuesta por (ventaja de la casa / 0,04). Las apuestas deportivas no cuentan. Ayuda del bono, leída el 23 de diciembre de 2026. El rakeback empieza en Bronze 1; la tasa base no está declarada.",
     "dl": [
@@ -633,7 +661,7 @@ LAYOUTS["goated"] = {
     "pays_title": "Depositar y retirar en tu moneda",
     "pays": [],
     "pays_none": "Goated no declara métodos de pago locales de LatAm. Lista cripto: USDC en Ethereum, Solana y BNB Smart Chain; USDT en Ethereum, Solana, Tron y BNB Smart Chain; BTC, ETH, SOL, XRP con tag, TRX, LTC y BNB. Si no tienes cripto, Onramper permite pagar con tarjeta o transferencia. Cada retiro pide el código de dos factores. La comisión de red se cobra aparte. Ayuda leída el 23 de diciembre de 2026.",
-    "pays_warn": True,
+    "pays_warn": False,
     "steps_title": "Qué te piden para verificar la cuenta",
     "steps": [
         ("1", "Nombre legal, fecha de nacimiento y dirección, antes de depositar"),
@@ -648,7 +676,7 @@ LAYOUTS["goated"] = {
         "body": "Pozo de 1.000.000 USD en USDC entre los 1.000 primeros. Termina el 4 de febrero. 10:00 de México, 11:00 de Colombia y Perú, 13:00 de Argentina. Cierre publicado: 4 feb 2027 16:00 UTC. No cuentan las apuestas deportivas ni el saldo de promociones.",
         "href": "/actualidad/#lobby-goated-dana-race-2026-12-23",
     },
-    "license": "Anjouan, ALSI-202411063-FI2, Mirai Kaze Ltd. Registro: del 4 nov 2024 al 3 nov 2027, verificado el 23 de diciembre de 2026. Observación del registro, no confirmación de validez jurídica. No es una licencia de tu país.",
+    "license": "Anjouan, ALSI-202411063-FI2, Mirai Kaze Ltd. Registro: del 4 nov 2024 al 3 nov 2027, verificado el 23 de diciembre de 2026. Observación del registro, no confirmación de validez jurídica.",
     "faqs": [
         (
             "¿Qué licencia publica Goated?",
@@ -660,7 +688,7 @@ LAYOUTS["goated"] = {
         ),
         (
             "¿Hay métodos de pago locales de LatAm?",
-            "No declarado en la ayuda de Goated, leída el 23 de diciembre de 2026. La ayuda lista cripto y compra con tarjeta vía Onramper. Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.",
+            "No declarado en la ayuda de Goated, leída el 23 de diciembre de 2026. La ayuda lista cripto y compra con tarjeta vía Onramper.",
         ),
         (
             "¿Cuánto hay que apostar antes de retirar?",
@@ -710,17 +738,26 @@ def facts_html(rows: list[tuple[str, str, bool]]) -> str:
     return f'<aside class="card c-facts">{"".join(bits)}</aside>'
 
 
+def pay_card(item) -> str:
+    if isinstance(item, dict):
+        rows = "".join(
+            f'<div class="c-pay-row"><dt>{e(label)}</dt><dd>{e(value)}</dd></div>'
+            for label, value in item["rows"]
+        )
+        source = f'<p class="c-pay-src">{e(item["source"])}</p>' if item.get("source") else ""
+        return (
+            f'<article class="card c-pay"><h3>{e(item["title"])}</h3>'
+            f'<dl class="c-pay-rows">{rows}</dl>{source}</article>'
+        )
+    title, text = item
+    return f'<article class="card c-pay"><h3>{e(title)}</h3><p>{e(text)}</p></article>'
+
+
 def render_body(slug: str, name: str, canal_html: str) -> str:
     data = LAYOUTS[slug]
     first = ""
     if data.get("first"):
         first = f'<p class="c-first no">{e(data["first"])}</p>'
-    reviewed = ""
-    if data.get("reviewed"):
-        reviewed = (
-            '<p class="fecha" data-reviewed><time datetime="2026-12-23">'
-            "Revisado el 23 dic 2026</time></p>"
-        )
     band = "".join(
         f"<div><h3>{e(title)}</h3><p>{e(text)}</p></div>" for title, text in data["band"]
     )
@@ -738,10 +775,7 @@ def render_body(slug: str, name: str, canal_html: str) -> str:
         f"<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>" for k, v in data["dl"]
     )
     if data["pays"]:
-        pays = '<div class="c-pays">' + "".join(
-            f'<article class="card c-pay"><h3>{e(title)}</h3><p>{e(text)}</p></article>'
-            for title, text in data["pays"]
-        ) + "</div>"
+        pays = '<div class="c-pays">' + "".join(pay_card(item) for item in data["pays"]) + "</div>"
     else:
         pays = f'<p class="c-note">{e(data["pays_none"])}</p>'
     if data["pays"]:
@@ -796,7 +830,6 @@ def render_body(slug: str, name: str, canal_html: str) -> str:
           <h1>{e(H1[slug])}</h1>
           <p class="c-lede">{e(data["lede"])}</p>
           <p class="c-rev">{e(data["rev"])}</p>
-          {reviewed}
         </div>
         {facts_html(data["facts"])}
       </div>
