@@ -55,7 +55,6 @@ El texto de las guías, sin el menú del sitio, está en [llms-full.txt](https:/
 - [Retiros en casinos cripto](https://www.planetaruleta.com/retiros/): Ningún plazo es una garantía. Junta las guías de cuánto tarda un retiro, por qué lo rechazan o lo demoran, TXID y red equivocada, mínimo de retiro, y también retiro pendiente, rollover y KYC, métodos locales y bono falso, más lo que cada ficha dice antes de retirar. No procesamos retiros.
 - [Estafas en casinos cripto](https://www.planetaruleta.com/seguridad/): Si un mensaje te pide pagar para liberar un retiro, no es un bono. Incluye la alerta del canal (confianza media en uno de los dos dominios) sobre copias falsas con el nombre "rainbet", la guía del bono falso y la guía de qué se puede verificar de Rainbet. No publica direcciones.
 - [Calculadoras de rollover y rakeback](https://www.planetaruleta.com/calculadoras/): Dos calculadoras en el navegador: rollover de un bono, y rakeback contra cashback. No guardan datos y no recomiendan una sala. +18.
-- [Rainbet en Colombia](https://www.planetaruleta.com/paises/colombia/): Primero la ley. No dice si Rainbet es legal donde vives. Por ahora cubre Colombia, con la cifra de Coljuegos y AstroPay como método de pago, no como licencia. Sin botón para jugar. +18.
 - [Goated Casino: licencia, países, KYC y retiro](https://www.planetaruleta.com/guias/goated-casino/): Qué publica Goated sobre operador, licencia de Anjouan, lista propia de países, KYC, retiro 1x y la Dana Race. Una licencia de Anjouan no es una licencia local. +18.
 
 ## Casinos
@@ -68,6 +67,13 @@ El texto de las guías, sin el menú del sitio, está en [llms-full.txt](https:/
 - [Ficha de Roobet](https://www.planetaruleta.com/casinos/roobet/): Rakeback instantáneo y un boost de 24 horas al registrarse, según el help. Sus términos y su home declaran una licencia de Curaçao (OGL/2024/687/0427) y su home lista un sportsbook; no tenemos captura del registro del regulador para ese número. Sin puntaje.
 - [Ficha de Duelbits](https://www.planetaruleta.com/casinos/duelbits/): Licencia CGA OGL/2024/1507/0838, Liquid Entertainment N.V. Sin método fiat de México ni Argentina; retiros solo en cripto. Sin puntaje. El enlace de afiliado no está activo.
 - [Ficha de Goated](https://www.planetaruleta.com/casinos/goated/): Licencia de Anjouan ALSI-202411063-FI2, Mirai Kaze Ltd. KYC Nivel 1 antes del depósito. Sin puntaje. Una licencia de Anjouan no es una licencia local de tu país. El enlace de afiliado no está activo.
+
+## Países
+
+- [México](https://www.planetaruleta.com/paises/mexico/): Qué dicen 7 casinos cripto sobre México, cuáles aceptan SPEI y qué dice la ley mexicana. No confirma que sea legal jugar. +18.
+- [Colombia](https://www.planetaruleta.com/paises/colombia/): Qué dicen 7 casinos cripto sobre Colombia, quién está autorizado por Coljuegos y cómo se paga. No dice si una sala es legal donde vives. +18.
+- [Chile](https://www.planetaruleta.com/paises/chile/): El Congreso aprobó prohibir plataformas de apuestas en línea sin autorización (sin publicación confirmada en el Diario Oficial en nuestra última revisión), qué significa para tu saldo y qué dicen 7 casinos cripto. +18.
+- [Perú](https://www.planetaruleta.com/paises/peru/): Qué dicen 7 casinos cripto sobre Perú (en ninguno de los siete encontramos un método de pago en soles) y cómo revisar el registro del Mincetur. +18.
 
 ## Actualidad
 
