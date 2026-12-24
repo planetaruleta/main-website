@@ -177,7 +177,7 @@ def compare_table(current: str | None = None) -> str:
         <p class="scroll-hint">Desliza para comparar</p>
         <div class="cmp-scroll">
           <table class="cmp">
-            <caption>Misma tabla en Casinos y al pie de cada ficha. Sin insignia de ganador. Si el dato no está en la ficha ni en Actualidad, la celda dice no verificado.</caption>
+            <caption>Misma tabla en Casinos y al pie de cada ficha. Sin insignia de ganador. Si no encontramos el dato, lo decimos.</caption>
             <thead>
               <tr>
                 <th scope="col">Dato</th>
@@ -362,11 +362,10 @@ SITE_CTA_TG_URL = "https://t.me/planetaruleta"
 
 
 def canal_cta_html(location: str) -> str:
-    return f"""<aside class="canal-cta" aria-labelledby="canal-cta-title">
-        <p class="canal-kicker">Canal · +18</p>
-        <p class="canal-title" id="canal-cta-title">El dato queda en la página. El aviso, en el canal.</p>
-        <p>Cuando hay una alerta con fuente, sale en Telegram. Esta invitación no es un enlace de afiliado y no abre un depósito.</p>
-        <p class="canal-cta-action"><a href="{SITE_CTA_TG_URL}" data-site-cta-tg target="_blank" rel="noopener" data-cta="telegram" data-cta-location="{e(location)}">Súmate al canal</a></p>
+    return f"""<aside class="flag-card flag-tg" aria-labelledby="canal-cta-title">
+        <p class="flag-big" id="canal-cta-title">Te avisamos si algo cambia</p>
+        <p>Publicamos las alertas con fuente en nuestro canal de Telegram. Esta invitación no es un enlace de afiliado y no abre un depósito.</p>
+        <a class="flag-pill" href="{SITE_CTA_TG_URL}" data-site-cta-tg target="_blank" rel="noopener" data-cta="telegram" data-cta-location="{e(location)}">Súmate al canal</a>
       </aside>"""
 
 
@@ -431,7 +430,7 @@ def mast(path: str, dateline: str) -> str:
     </div>
   </div>
   <div class="pr-masthead wrap casino-dateline">
-    <div class="dateline">{dateline}<p class="motto">El mundo de los casinos, sin rodeos</p><span>En español, para Latinoamérica</span></div>
+    <div class="dateline">{dateline}<p class="motto">La letra chica de los casinos, sin rodeos.</p><span>Juega informado</span></div>
   </div>
 </header>"""
 
@@ -532,7 +531,7 @@ def otros_html(current: str | None) -> str:
 INDEX_FAQS = [
     (
         "¿Estas fichas son un ranking?",
-        "No. No hay puntaje ni puesto. La comparación repite hechos declarados en las fichas o en Actualidad. Si el dato no está, la celda dice no verificado.",
+        "No. No hay puntaje ni puesto. La comparación repite hechos declarados en las fichas o en Actualidad. Si no encontramos el dato, lo decimos.",
     ),
     (
         "¿Qué fichas están en Casinos?",
@@ -619,7 +618,7 @@ def render_index() -> str:
         <div class="op-index">
           {index_ops_html()}
         </div>
-        <p class="sub">La tira corta sigue en <a href="/#mesa">la home</a>. Los siete nombres abren su ficha. Antes de retirar, <a href="/retiros/">retiros</a>. Para clones y bonos falsos, <a href="/seguridad/">seguridad</a>. Las cuentas están en <a href="/calculadoras/">calculadoras</a>.</p>
+        <p class="sub">Los siete nombres abren su ficha. Antes de retirar, <a href="/retiros/">retiros</a>. Para clones y bonos falsos, <a href="/seguridad/">seguridad</a>. Las cuentas están en <a href="/calculadoras/">calculadoras</a>.</p>
       </section>
       {affiliate_html()}
       <section class="cmp-sec" id="comparacion" aria-labelledby="comparacion-title">
@@ -633,7 +632,7 @@ def render_index() -> str:
       </section>
       {canal_cta_html("mesa-canal")}
 """
-    dateline = '<span>Fecha de la página, <time datetime="2026-11-04">4 de noviembre de 2026</time></span>'
+    dateline = '<span>Actualizado el <time datetime="2026-12-23">23 de diciembre de 2026</time></span>'
     return page(title, description, path, graph, body, og_type="website", dateline=dateline)
 
 
@@ -1240,7 +1239,7 @@ FICHAS = {
                 "date": "2026-12-23",
                 "when": "23 DIC 2026",
                 "title": "Goated: Dana White anuncia la compra y abre la Dana Race de $1.000.000",
-                "line": "Ventana publicada por Goated del 21 dic 2026 16:00 UTC al 4 feb 2027 16:00 UTC. Precio, vendedor y porcentaje de participación no se revelaron.",
+                "line": "Termina el 4 de febrero. 10:00 de México, 11:00 de Colombia y Perú, 13:00 de Argentina. Cierre publicado: 4 feb 2027 16:00 UTC. Precio, vendedor y porcentaje de participación no se revelaron.",
             }
         ],
         "faqs": [
@@ -2381,7 +2380,7 @@ def render_rewrite_ficha(slug: str) -> str:
             <h2 id="faq-title">Preguntas</h2>
             {faq_html(faqs)}
           </div>
-          <div class="card tg">{canal_cta_html("mesa-canal")}</div>
+          <div class="ficha-tg">{canal_cta_html("mesa-canal")}</div>
         </section>
       </article>
       <section class="cmp-sec" aria-labelledby="comparacion-title">
@@ -2516,7 +2515,7 @@ def render_ficha(slug: str) -> str:
             <h2 id="faq-title">Preguntas</h2>
             {faq_html(faqs)}
           </div>
-          <div class="card tg">{canal_cta_html("mesa-canal")}</div>
+          <div class="ficha-tg">{canal_cta_html("mesa-canal")}</div>
         </section>
       </article>
       <section class="cmp-sec" aria-labelledby="comparacion-title">

@@ -2315,7 +2315,7 @@ Es alfabetización para mayores de 18, no consejo de apuesta ni recomendación d
 
 ## 3. Tabla: qué cambia para el jugador
 
-Las celdas resumen publicaciones de fuentes concretas, no recomendaciones de sitio. Sin dato significa que **nuestra tabla** no contiene esa información, no que el operador no la publique. Cada celda lleva su fuente y fecha; no se extiende a las demás columnas.
+Los datos resumen publicaciones de fuentes concretas, no recomendaciones de sitio. Sin dato significa que **nuestra tabla** no contiene esa información, no que el operador no la publique. Cada dato lleva su fuente y fecha; no se extiende a las demás columnas.
 
 | Sitio | Alcance que publica la fuente | Publicación regulatoria |
 | --- | --- | --- |
@@ -3294,7 +3294,7 @@ Fuentes del anuncio: [post de Dana White, 21 dic 2026](https://x.com/danawhite/s
 
 ## 3. Dana Race de $1.000.000
 
-Según la ayuda de Goated, leída el 23 dic 2026: ventana publicada por Goated del 21 dic 2026 16:00 UTC al 4 feb 2027 16:00 UTC. Pozo de $1.000.000 en USDC entre el top 1.000. El ranking es por monto apostado.
+Según la ayuda de Goated, leída el 23 dic 2026: termina el 4 de febrero. 10:00 de México, 11:00 de Colombia y Perú, 13:00 de Argentina. Pozo de $1.000.000 en USDC entre el top 1.000. El ranking es por monto apostado.
 
 - 1.º: $120.000
 - 2.º: $60.000
@@ -3312,7 +3312,7 @@ Abierta a cuentas nuevas y existentes. El post de Goated del 22 dic 2026 lo dijo
 
 El código DANA no se puede cambiar una vez fijado en la cuenta. Si una cuenta nueva no tiene código de referido, se puede agregar por soporte en vivo si tiene hasta 7 días de antigüedad y menos de $10.000 apostados; no es requisito para entrar en la carrera. Esta guía no empuja a usar el código.
 
-Fuente: [ayuda de la Dana Race, 22 dic 2026](https://www.goated.com/help/article/19194810-1-000-000-dana-white-race) y [post de Goated, 22 dic 2026](https://x.com/goatedcom/status/2135421385665323284).
+Fuente: [ayuda de la Dana Race, 22 dic 2026](https://www.goated.com/help/article/19194810-1-000-000-dana-white-race) y [post de Goated, 22 dic 2026](https://x.com/goatedcom/status/2135421385665323284). Cierre publicado: 4 feb 2027 16:00 UTC.
 
 ## 4. Licencia y operador
 
@@ -3395,7 +3395,7 @@ El 21 dic 2026 Dana White publicó que había comprado Goated. Goated lo confirm
 
 ### ¿Qué es la Dana Race de Goated?
 
-Según la ayuda de Goated, leída el 23 dic 2026, es una carrera de 45 días con pozo de $1.000.000 en USDC para el top 1.000. Ventana publicada por Goated del 21 dic 2026 16:00 UTC al 4 feb 2027 16:00 UTC. Cuentan apuestas de casino en dinero real y packs. Sportsbook, saldos promo y bonos sticky no cuentan.
+Según la ayuda de Goated, leída el 23 dic 2026, es una carrera de 45 días con pozo de $1.000.000 en USDC para el top 1.000. Termina el 4 de febrero. 10:00 de México, 11:00 de Colombia y Perú, 13:00 de Argentina. Cuentan apuestas de casino en dinero real y packs. Sportsbook, saldos promo y bonos sticky no cuentan.
 
 ### ¿En qué países de Latinoamérica se puede usar Goated?
 

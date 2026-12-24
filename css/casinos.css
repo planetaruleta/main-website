@@ -225,10 +225,37 @@ html body .faq-canal {
   gap: 24px;
   align-items: start;
 }
-html body .card.tg .canal-cta {
-  margin: 0 !important;
-  padding: 8px 0 !important;
+html body .ficha-tg .flag-card,
+html body .flag-card.flag-tg {
+  background: var(--card) !important;
   border: 0 !important;
+  border-radius: 10px;
+  padding: 26px 28px;
+}
+html body .flag-tg .flag-big {
+  margin: 0;
+  font-family: "Gambarino", Georgia, serif;
+  font-size: 30px;
+  line-height: 1.1;
+}
+html body .flag-tg p + p {
+  margin: 0;
+  padding: 10px 0 20px;
+}
+html body .flag-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 20px;
+  border-radius: 99px;
+  background: var(--btn);
+  color: var(--btnf) !important;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+@media (max-width: 800px) {
+  html body .ficha-tg .flag-card,
+  html body .flag-card.flag-tg { padding: 20px; }
 }
 
 html body .cmp-cards { display: none; }

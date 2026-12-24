@@ -7,10 +7,59 @@ html body.flagship {
 html body.flagship main {
   padding-bottom: 8px;
 }
+html body.flagship main.article {
+  width: 100% !important;
+  max-width: none !important;
+}
 html body.flagship .flag-wrap,
-html body.flagship main .wrap {
-  width: min(1180px, calc(100% - 2 * clamp(20px, 4vw, 56px)));
+html body.flagship main .wrap,
+html body.flagship .flag-band .wrap {
+  width: min(1240px, calc(100% - 2 * clamp(20px, 4vw, 56px))) !important;
   margin-inline: auto;
+}
+html body.flagship .flag-sec h1,
+html body.flagship .flag-sec h2,
+html body.flagship .flag-sec h3,
+html body.flagship .flag-card h2,
+html body.flagship .flag-card h3,
+html body.flagship .need h3,
+html body.flagship .flag-band h2,
+html body.flagship .cas-hero h1 {
+  margin: 0;
+}
+html body.flagship .flag-sec p,
+html body.flagship .flag-card p,
+html body.flagship .need p,
+html body.flagship .pm p,
+html body.flagship .flag-res p,
+html body.flagship .flag-band p,
+html body.flagship .cas-warn p,
+html body.flagship .cas-hero p {
+  margin: 0;
+}
+html body.flagship .flag-sec ul,
+html body.flagship .flag-sec ol,
+html body.flagship .flag-card ul,
+html body.flagship .flag-card ol,
+html body.flagship .flag-band ul,
+html body.flagship .need,
+html body.flagship .pm {
+  margin-bottom: 0;
+}
+html body.flagship .need h3 + p,
+html body.flagship .flag-card h2 + p,
+html body.flagship .flag-card h2 + ul,
+html body.flagship .pm .flag-k,
+html body.flagship .flag-res .flag-k {
+  margin-bottom: 6px;
+}
+html body.flagship .need a,
+html body.flagship .pm li,
+html body.flagship .flag-card {
+  padding: 24px;
+}
+html body.flagship table.ct tbody th {
+  font-family: "Gambarino", Georgia, serif !important;
 }
 html body.flagship .flag-sec {
   padding-top: 72px;
@@ -85,6 +134,7 @@ html body.flagship .flag-tabs button[aria-pressed="true"] {
 html body.flagship .flag-band {
   background: var(--deep) !important;
   color: #F1EBDD !important;
+  width: 100%;
   margin-top: 72px;
   padding: 56px 0 60px;
 }
@@ -459,6 +509,8 @@ html body.flagship .cas-vs dt {
   color: #F0B48F;
 }
 html body.flagship .cas-vs dd {
+  margin: 0;
+  margin-left: 0;
   font-size: 16px;
   line-height: 1.45;
   color: #F1EBDD;
@@ -730,7 +782,14 @@ html body.flagship .red {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
   gap: 24px 72px;
 }
+html body.flagship .red ul,
+html body.flagship .sv ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
 html body.flagship .red li {
+  list-style: none;
   padding: 14px 0;
   border-bottom: 1px solid rgba(241, 235, 221, .3);
   color: #F1EBDD;
@@ -741,6 +800,7 @@ html body.flagship .sv {
   gap: 16px;
 }
 html body.flagship .sv li {
+  list-style: none;
   padding: 9px 0 9px 32px;
   position: relative;
 }
@@ -771,7 +831,9 @@ html body.flagship .faq-keep {
   html body.flagship { font-size: 16px; line-height: 1.48; }
   html body.flagship .flag-sec { padding-top: 44px; }
   html body.flagship .flag-sm { font-size: 15px; }
-  html body.flagship .flag-card { padding: 20px; }
+  html body.flagship .flag-card,
+  html body.flagship .need a,
+  html body.flagship .pm li { padding: 20px; }
   html body.flagship .flag-band { margin-top: 48px; padding: 40px 0; }
   html body.flagship .flag-end { grid-template-columns: minmax(0, 1fr); }
   html body.home.flagship .nv-grid { grid-template-columns: minmax(0, 1fr); margin-top: 18px; }
