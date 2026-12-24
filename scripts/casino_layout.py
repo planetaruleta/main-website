@@ -211,7 +211,7 @@ LAYOUTS["stake"] = {
     "faqs": [
         (
             "¿El bono de bienvenida de Stake es un bono que iguala tu depósito?",
-            "No, en lo publicado en la ayuda del 24 de agosto de 2026. El bono de bienvenida desbloquea rakeback Bronze: 3,5 % de la ventaja de la casa, con un código. El rollover de un bono de depósito varía; la ayuda da un ejemplo de 30 veces y no fija un match.",
+            "No, en lo publicado en la ayuda del 24 de agosto de 2026. El bono de bienvenida desbloquea rakeback Bronze: 3,5 % de la ventaja de la casa, con un código. El rollover de un bono de depósito varía; la ayuda da un ejemplo de 30 veces y no fija un bono que iguala tu depósito.",
         ),
         (
             "¿De dónde sale la licencia si el pie del sitio no la muestra?",
