@@ -1513,175 +1513,164 @@ Los términos y los juegos cambian: revisa la versión vigente en la web de Clou
 
 URL: https://www.planetaruleta.com/guias/plinko-cloudbet/
 
-Guía · +18 · alfabetización
+[Inicio](https://www.planetaruleta.com/) / [Guías](https://www.planetaruleta.com/guias/) / Retiro pendiente
 
-# Qué significa un retiro pendiente o en revisión
+# Retiro pendiente o en revisión: qué significa y qué hacer
 
 Revisado el 31 oct 2026 · cada sala con su fecha de revisión en cada línea. Editor senior · Planeta Ruleta
 
-Es alfabetización para mayores de 18, no asesoría legal ni consejo de apuesta, y no podemos decirte cómo va a terminar un caso concreto.
+Casi siempre significa que el casino todavía no envió tu dinero. Está en cola, en una revisión o esperando algo de ti.
 
-Un retiro pendiente o en revisión suele significar que la sala todavía no lo envió a la blockchain: está en cola, en una revisión de seguridad o esperando un paso tuyo, como confirmar por email o mandar documentos (KYC). Si ya tienes TXID, depende de la red. Si tu sala publica un plazo y ya pasó, escribe a soporte con tu ID de retiro. +18.
+Según la ayuda y los términos de seis casinos, revisados el 31 oct y el 25 nov 2026. No podemos saber cómo terminará tu caso.
 
-1. ¿Confirmaste el retiro (por ejemplo, con el link del email)?
-2. ¿Hay TXID?
-3. ¿Pasó el plazo que publica tu sala, si publica uno?
-4. Escribe a soporte con tu ID de retiro.
+## ¿Dónde está tu retiro?
 
-Depositar suele tardar segundos. Retirar tiene más pasos, y en cada uno el retiro puede quedar quieto: confirmación por email, cola de pagos, revisión de seguridad, verificación de identidad (KYC) y, al final, la red de la cripto. Esta guía explica qué suele significar cada estado, qué plazos publican las propias salas y qué revisar antes de preocuparte. Lo que sigue sale de las páginas de ayuda y los términos de cada sala, con la fecha en que lo revisamos; lo demás es nuestra explicación. Los nombres de los estados cambian de una sala a otra: guíate por lo que diga la tuya. Es alfabetización para mayores de 18, no asesoría legal ni consejo de apuesta, y no podemos decirte cómo va a terminar un caso concreto. Si todavía no pediste el retiro, empieza por [antes de retirar: rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
+¿Ya tienes un TXID?
 
-Esta página es qué significa pendiente, en proceso o en revisión, y qué revisar mientras esperas. Por qué una sala rechaza o demora está en [por qué rechazan o demoran un retiro](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/). El mapa de las guías está en [retiros](https://www.planetaruleta.com/retiros/). Si estás en Latinoamérica, sigue en [métodos de retiro locales en Latinoamérica](https://www.planetaruleta.com/guias/retiros-metodos-locales/). La ayuda de retiros de [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/) (artículo 103213, revisada el 25 nov 2026) describe retiros en cripto.
+Es el código de la transacción. En Cloudbet, por ejemplo, llega en el email de confirmación.
 
-## 1. Primero: en qué punto está tu retiro
+No lo tengo
 
-Un retiro cripto pasa, en general, por estas etapas (armado con la ayuda de Cloudbet como ejemplo, revisada 25 nov 2026):
+Sí, y no llega
 
-1. **Lo pides** desde tu cuenta. Si no puedes ni enviarlo y ves un error, el dinero no salió de tu saldo (ayuda de Cloudbet).
-2. **Lo confirmas.** En Cloudbet cada retiro se confirma con un link que llega por email, dentro de la hora; si te registraste con Telegram, se confirma ahí. Si el link vence, el retiro se rechaza.
-3. **La sala lo procesa:** cola, revisiones y, si hace falta, verificación de identidad. Aquí aparecen pendiente, en proceso o en revisión.
-4. **La sala lo envía a la blockchain.** Desde ese momento hay un ID de transacción (TXID o hash). En Cloudbet llega en el email de confirmación del retiro.
-5. **La red lo confirma** y llega a tu wallet. Cada red pide un número de confirmaciones: Roobet, por ejemplo, publica 1 para BTC, LTC, DOGE, XRP y TRX, y 3 para ETH, USDT y USDC, y aclara que algunas wallets pueden pedir otra cantidad (ayuda de Roobet, artículo 7046316, revisada 25 nov 2026).
+Fue rechazado
 
-Cómo leerlo: si todavía no hay TXID, el retiro está del lado de la sala. Si ya hay TXID, está del lado de la red o de tu wallet. Saber eso te ahorra la mitad de las dudas.
+Está del lado del casino
 
-## 2. Qué suele significar cada estado
+Confirma el email y revisa si te pidieron documentos. Si ya pasó el plazo que publica tu casino, escribe a soporte con tu ID de retiro.
 
-### 2.1 Pendiente / en proceso
+Está en la red o en tu billetera
 
-- **Cloudbet (ayuda, revisada 25 nov 2026):** su tabla de estados dice que, cuando el estado indica que se completa típicamente en 30 minutos o 1 hora, el retiro va según lo previsto y no tienes que hacer nada; cuando indica hasta 24 horas, sigue en proceso, solo que tarda más de lo normal, y tampoco tienes que hacer nada. Si el estado pide contactar a soporte, ahí sí toca escribir.
-- **Por qué tarda (Cloudbet):** congestión de la red, una revisión de seguridad ("some withdrawals are held briefly for verification, especially if they're larger than usual") o mantenimiento de wallets. Según Cloudbet, la mayoría de las demoras se resuelven solas y te avisan si hace falta algo de tu parte.
-- **Stake (ayuda "Crypto: Help with Withdrawals", revisada 25 nov 2026):** bajo el título "Manual Processing / Pending" dice que los retiros grandes pueden requerir procesamiento manual por sus administradores, "which can result in a temporary hold". No da horas.
+Busca el TXID en el explorador de la red que usaste. Si dice pending, falta que la red lo confirme. Si dice confirmed, el dinero ya salió: revisa la dirección.
 
-### 2.2 En revisión (o retenido)
+Rechazado no es perdido
 
-Es el estado que más preocupa. En las páginas que revisamos, estas son las causas que dan las salas para un retiro retenido, cancelado o que no se puede enviar:
+Mira primero si el saldo volvió a tu cuenta. En Cloudbet pasa cuando venció el enlace o faltó una verificación. Si no volvió, escribe a soporte.
 
-- **Monto grande:** Cloudbet (nivel 2) no tiene tope diario de retiro, pero dice que los retiros grandes pasan por "additional review". Stake habla de proceso manual para montos grandes.
-- **Verificación de identidad pendiente:** ver punto 4.
-- **Un depósito anterior todavía pendiente:** Cloudbet lo nombra como una de las razones más comunes por las que la sala cancela un retiro.
-- **Rollover del depósito sin completar:** Los términos de Cloudbet (§8.8) piden apostar al menos el total de tus depósitos antes de retirar y dicen que Cloudbet puede reducir ese requisito; su ayuda (actualizada el 7 oct 2026) habla del 100 % (y de los "tips" reclamados) si no estás verificado y del 25 % si lo estás, sin aclarar qué nivel cuenta como verificado; las apuestas pendientes no cuentan hasta que se liquidan (ayuda, revisada 25 nov 2026). En Cloudbet, si no lo completaste, el retiro ni siquiera se puede enviar: ves un aviso al intentarlo. Otras salas, en [antes de retirar](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
-- **Depositar y retirar sin jugar:** Stake dice que si depositas e intentas retirar sin haber apostado, el retiro es inválido (lo llama "coin mixing").
+## El camino de un retiro
 
-### 2.3 Rechazado o cancelado
+1. **Lo pides**
 
-- **Rechazado (Cloudbet):** las causas que publica son que venció el link de confirmación o que te pidieron verificar la cuenta y no lo completaste. Dice que un retiro rechazado es definitivo y que los fondos retenidos vuelven a tu saldo de Cloudbet. Si lo rechazaron **después** de que lo confirmaste por email, pide que escribas a soporte.
-- **Cancelado por la sala (Cloudbet):** las razones más comunes que da son un depósito anterior todavía pendiente o la verificación sin completar.
+  Desde tu cuenta.
+2. **Lo confirmas**
 
-Cómo leerlo: rechazado o cancelado no es lo mismo que perdido. Lo primero es revisar si el saldo volvió a tu cuenta.
+  Por email o Telegram, según el casino.
+3. **El casino lo revisa**
 
-### 2.4 Enviado, pero no llega a tu wallet
+  Aquí aparece pendiente o en revisión.
+4. **Sale a la red**
 
-Con el TXID, búscalo en el explorador de la red correcta (Cloudbet publica la lista; por ejemplo, tronscan.org para TRON y etherscan.io para Ethereum). Lo que puedes ver, según la ayuda de Cloudbet:
+  Desde aquí existe un TXID.
+5. **Llega**
 
-- **Confirmed:** la transacción ya está en la blockchain; los fondos salieron de la sala. Revisa la dirección a la que retiraste o espera un poco a que tu wallet lo muestre.
-- **Pending:** se envió y falta que la red la confirme. Cloudbet dice que es normal y que suele resolverse en minutos.
-- **Not found / error:** puede que todavía no se haya enviado, que hayas copiado mal el ID o que estés mirando el explorador de otra red.
+  Cuando la red lo confirma.
 
-Si elegiste una red distinta de la que acepta tu wallet o exchange, el problema no es el estado del retiro. Para elegir moneda, mira [USDT vs BTC en un depósito cripto](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/). Para la red, [TRC-20 y ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/). Para la dirección, [cómo verificarla](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/).
+Sin TXID: pregunta al casinoCon TXID: mira la red
 
-## 3. Cuánto es normal: lo que publica cada sala
+## Cuánto tarda en cada casino
 
-La home de una sala es marketing; los términos son lo que aceptaste al abrir la cuenta. Esto es lo que publica cada una de las seis fichas (fecha de revisión en cada fila):
+La portada es publicidad. Lo que aceptaste al abrir la cuenta son los términos.
 
-| Sala | Qué dicen los términos o la ayuda | Qué dice la home (marketing) |
+| Casino | Términos y ayuda | Su portada |
 | --- | --- | --- |
-| [Rainbet](https://www.planetaruleta.com/casinos/rainbet/) | Sus términos no dan plazo de procesamiento de retiros. Según la ayuda, el equipo suele procesar los retiros en 5 a 15 minutos; algunos pueden pasar por una revisión de seguridad, y en cripto la confirmación de la red depende de la comisión elegida (artículo 8403745; términos y ayuda revisados 25 nov 2026). | 5 a 15 minutos "in normal conditions" (revisado 25 nov 2026). |
-| [Shuffle](https://www.planetaruleta.com/casinos/shuffle/) | Términos §7.2: no garantiza que un retiro se procese "within any particular time" (revisado 25 nov 2026). | "90% of all crypto withdrawals… in under one minute" (revisado 25 nov 2026). |
-| [Stake](https://www.planetaruleta.com/casinos/stake/) | Ayuda de retiros cripto: los retiros grandes pueden requerir proceso manual y retención temporal, sin horas (ayuda revisada 25 nov 2026). Sus términos no dan plazo de retiro (revisados 31 oct 2026). | No menciona plazos de retiro (revisada 31 oct 2026). |
-| [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/) | Términos §7.5.11: los retiros cripto "typically" se procesan dentro de las 24 horas **desde la aprobación**, sujeto al KYC; son "estimated timeframes only". Ayuda: la mayoría de los retiros cripto, al instante; si uno tarda más de 24 horas desde que lo pediste, pide escribir a soporte (revisado 25 nov 2026). Los pasos para pedir un retiro en Cloudbet: [cómo retirar de Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/#como-retirar). | "90% of our withdrawals take less than 2 minutes" (revisado 25 nov 2026). |
-| [Roobet](https://www.planetaruleta.com/casinos/roobet/) | Según la ayuda, envía los retiros al instante, apenas los pides, pero no da un plazo para que lleguen a tu wallet, porque dependen de las confirmaciones de la blockchain (artículo 4733940, revisado 25 nov 2026). Sus términos no dan un plazo de retiro (revisados 31 oct 2026). | Su home habla de "instant or near-instant payouts", sin dar un plazo en la propia home (revisada 25 nov 2026). |
-| [Duelbits](https://www.planetaruleta.com/casinos/duelbits/) | Ayuda: los retiros son solo en cripto y, según la ayuda, suelen procesarse al instante o en pocos minutos, sujetos a revisiones de seguridad o congestión de la red (artículos 16780663 y 16798784, revisados 25 nov 2026). | Sin dato |
+| [Rainbet](https://www.planetaruleta.com/casinos/rainbet/) | Sin plazo en los términos. La ayuda dice que suele tardar de 5 a 15 minutos. | 5 a 15 minutos en condiciones normales. |
+| [Shuffle](https://www.planetaruleta.com/casinos/shuffle/) | No garantiza ningún plazo. | 90 % de los retiros cripto en menos de 1 minuto. |
+| [Stake](https://www.planetaruleta.com/casinos/stake/) | Sin plazo. Los retiros grandes pueden pasar por revisión manual. | No menciona plazos. |
+| [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/) | Suele procesarlos dentro de las 24 horas desde que los aprueba. | 90 % de los retiros en menos de 2 minutos. |
+| [Roobet](https://www.planetaruleta.com/casinos/roobet/) | Dice que los envía al instante. No da un plazo de llegada. | Al instante o casi, sin una cifra. |
+| [Duelbits](https://www.planetaruleta.com/casinos/duelbits/) | Suelen procesarse al instante o en pocos minutos, sujetos a revisión. | Sin dato. |
 
-Cómo leerlo: normal es lo que tu sala escribe, contado desde donde ella lo cuenta. En Cloudbet, por ejemplo, las 24 horas corren **desde la aprobación**, no desde que tocaste retirar, y la verificación puede ir antes. Si tu retiro ya pasó lo que la sala publica, es momento de escribir a soporte con los datos del punto 8; no de volver a pedirlo.
+## Por qué se frena
 
-## 4. KYC: la causa que más se repite en lo que revisamos
+- **Falta confirmar**
 
-En las páginas que revisamos, la verificación de identidad aparece una y otra vez como el motivo de un retiro detenido, limitado o rechazado:
+  En Cloudbet, el enlace que llega por email vence en una hora. Si vence, tienes que pedir el retiro de nuevo.
+- **Falta un documento**
 
-- **Cloudbet (revisado 25 nov 2026):** sin verificar o en nivel 1, el límite es de 2.200 USD de retiro por día; si lo alcanzas a las 10:00, se renueva a las 10:00 del día siguiente. Si mandaste tus documentos y están en revisión, el límite sigue hasta que te aprueben; mandar documentos no lo quita. Los términos (§21.1.5) dicen que la verificación se exige cuando tus depósitos acumulados llegan a 2.200 USD o los superan, y que mientras tanto depósitos y retiros pueden quedar restringidos y los fondos, bloqueados. El §11.1 suma que pueden suspender la cuenta y retener montos si no completas un KYC pedido dentro del plazo que fijen.
-- **Rainbet (términos §20.1, revisado 25 nov 2026):** puede restringir pagos y retiros si la verificación no se completa en 72 horas; la verificación puede tardar hasta 7 días hábiles en analizarse, y la misma cláusula da 24 horas a su equipo de KYC para revisar los documentos. Con el estado "Temporarily Approved" no se puede completar ningún retiro. Y dice que no pasar el control de identidad "will result in confiscation of funds". Palabras de Rainbet.
-- **Shuffle (términos §5.2 y §5.5, revisado 25 nov 2026):** puede pedir un documento oficial al llegar a un umbral que fija la sala "and in any event before your first withdrawal", y que el medio de pago esté a tu nombre.
-- **Duelbits (centro de ayuda, artículo 16335255, revisado 25 nov 2026):** verificación reforzada en general al llegar a unos 2.000 EUR acumulados en depósitos o retiros, y pueden pedirla en cualquier momento.
+  Revisa tu email y los avisos de tu cuenta. Si te pidieron algo, ese es el paso que lo destraba.
+- **El monto es grande**
 
-Cómo leerlo: en revisión después de una ganancia grande puede ser un KYC que solo ahora te piden. Revisa tu email y tu cuenta: si hay un pedido de documentos, ese es el paso que destraba el retiro. Los detalles de qué documentos acepta cada sala están en [antes de retirar](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/) y, para Cloudbet, en [su guía](https://www.planetaruleta.com/guias/cloudbet-registro-paises-kyc/). Esta guía no explica cómo evitar una verificación: si no puedes o no quieres pasarla, no deposites más.
+  Cloudbet y Stake dicen que los retiros grandes pueden pasar por una revisión adicional.
+- **Falta apostar el depósito**
 
-## 5. Qué revisar, en orden
+  Algunos casinos lo exigen antes de retirar. En Cloudbet ni siquiera puedes enviar el pedido.
+- **Un depósito sigue pendiente**
 
-- **¿Confirmaste el retiro?** Busca el email de confirmación (y en spam). Si el link venció, el retiro se rechaza y hay que pedirlo de nuevo.
-- **¿Qué estado muestra el historial?** Anota el texto exacto y la hora.
-- **¿Te pidieron documentos?** Revisa el email y los avisos de tu cuenta.
-- **¿Llegaste a un límite?** Por día, por nivel de verificación o por un mínimo de retiro.
-- **¿Completaste el rollover del depósito?** Algunas salas lo exigen antes de retirar.
-- **¿Hay un depósito anterior todavía pendiente?**
-- **¿Hay TXID?** Si lo hay, búscalo en el explorador de la red correcta (punto 2.4).
-- **¿Red y dirección correctas?** La misma red de un lado y del otro.
-- **¿Ya pasó el plazo que publica tu sala?** Solo entonces, soporte, con tu ID de retiro.
-- **¿Soporte no lo resolvió?** Lo siguiente, si tu sala lo prevé, es el proceso de reclamos formal de tu sala y, después, la autoridad que le dio la licencia o el servicio de resolución de disputas que esa autoridad aprobó. El cómo, y el plazo si lo dan, están en sus términos o en su ayuda; ten a mano todo lo del punto 8. Stake (términos §23.1 y §23.3, revisados 31 oct 2026) pide reclamar primero a su soporte, dentro de los seis meses del incidente, y dice que, si no quedas conforme con su decisión final, puedes llevar la disputa a CADRE B.V., una entidad de resolución de disputas certificada por la Curaçao Gaming Authority (CGA). Según la ayuda de Duelbits (artículo 16335255, revisado 25 nov 2026), después de soporte viene un reclamo formal según su política de reclamos de jugadores y, si no quedas conforme, el caso puede escalarse a la CGA. La propia CGA, en su página de contacto y en su nota sobre reclamos (las dos revisadas 25 nov 2026), dice que no atiende disputas individuales entre jugadores y salas, y que no tiene facultades para mediar ni arbitrar en ellas.
+  Cloudbet lo nombra entre las razones más comunes para cancelar un retiro.
+- **Llegaste a un tope**
 
-## 6. No canceles para acelerar
+  Sin verificación completa, Cloudbet permite retirar hasta 2.200 USD por día.
 
-Cloudbet lo dice directo: cancelar y pedir de nuevo no acelera nada, porque la nueva solicitud va al final de la cola; si el retiro sigue pendiente, déjalo (ayuda, revisada 25 nov 2026). Solo se puede cancelar antes de que salga a la blockchain, y en ese caso el dinero vuelve a tu saldo sin cargo.
+## Si te piden pagar para liberarlo, no pagues
 
-Y una advertencia que no es técnica: un retiro cancelado vuelve al saldo, y el saldo está a un clic de volver a jugarse. Si cancelas un retiro para seguir jugando, o estás persiguiendo pérdidas, detente y busca ayuda. +18.
+Un pago pedido por mensaje privado no aparece en ninguno de los términos que revisamos.
 
-## 7. Señales de alerta
+[Cómo funciona esta estafa](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/)
 
-Lo que sigue no prueba nada por sí solo, pero en las páginas que revisamos no aparece como parte del proceso normal de retiro:
+- Alguien de soporte te escribe primero, por chat, WhatsApp o Telegram.
+- Te piden la contraseña o un código.
+- Te piden retirar a la cuenta de otra persona.
+- El retiro fue rechazado, pero el saldo no volvió.
 
-- **Que te pidan pagar o depositar para liberar un retiro** por chat, WhatsApp, Telegram o email. Los términos de Cloudbet (§7.5.5) dicen que solo aceptan retiros pedidos desde las páginas de tu cuenta y que sus empleados y agentes no están autorizados a mover cripto de ninguna otra forma. Las condiciones de retiro (rollover, KYC, límites, comisiones) están escritas en los términos o en la oferta que aceptaste, y se cumplen desde tu cuenta. Algunos bonos sin depósito, por ejemplo, piden un depósito mínimo antes de retirar lo ganado, pero eso está escrito en la oferta (Cloudbet, términos §8.7). Un pago aparte pedido por mensaje privado no figura en ninguno de los términos que revisamos. No pagues y entra a la sala desde el sitio que tienes guardado, no desde el link que te mandaron.
-- **Que alguien que dice ser soporte te escriba primero** para ayudarte con el retiro, o te pida la contraseña o un código.
-- **Que el retiro se rechace y el saldo no vuelva**, cuando la sala dice que en ese caso los fondos regresan a tu cuenta.
-- **Que el plazo ya superó con creces lo que la sala publica** y soporte no te da un ID, un ticket ni un motivo.
-- **Que te pidan retirar a otro medio o a otra persona.** Rainbet (§8.4) dice que los retiros van al medio original y que otro medio queda a su criterio, con controles de seguridad adicionales; Shuffle (§5.5) puede exigir que el medio esté a tu nombre.
+## Guarda esto antes de escribir
 
-Una cosa más: las comisiones existen y están escritas. Cloudbet, por ejemplo, se reserva cobrar hasta 5 % sobre depósitos y retiros para cubrir costos (términos §7.1.10). Si te piden un cargo que no está en los términos, no lo pagues y consulta a soporte entrando a la sala desde el sitio que tienes guardado.
+- ID del retiro y TXID, si ya existe
+- Capturas del estado, con fecha y hora
+- Emails de confirmación y de documentos
+- Chat y número de ticket de soporte
+- Moneda, red y dirección que usaste
 
-## 8. Qué guardar desde el primer día
+## No lo canceles para apurarlo
 
-Para que un reclamo se pueda leer:
+En Cloudbet, el pedido nuevo va al final de la cola. Cancelar no acelera nada.
 
-- **ID de retiro** (en Cloudbet: al pie del email de confirmación, o en Transacciones) y **TXID** si ya lo hay.
-- **Capturas** del historial con fecha y hora visibles, de cada cambio de estado.
-- **Emails** de confirmación, de pedido de documentos y de soporte.
-- **El chat de soporte** (copia o captura) y el número de ticket.
-- **Qué versión de los términos** regía ese día: Cloudbet, por ejemplo, encabeza los suyos con "Last updated 30 September 2026".
-- **Moneda, red y dirección** a la que pediste el retiro.
+Además, el dinero vuelve a tu saldo, a un clic de volver a jugarse. Si te cuesta parar, [busca ayuda](https://www.planetaruleta.com/juego-responsable/).
 
-No podemos decirte cómo va a terminar un reclamo. Lo que sí sabemos es que, sin estos datos, soporte no tiene por dónde empezar.
+## Preguntas
 
-## Pendiente en la sala y pendiente en la red
-
-Si no hay TXID, el retiro sigue en la sala: confirmación, cola, revisión o verificación de identidad. Esa espera es el resto de esta guía, y el plazo que publica cada sala está en [cuánto tarda](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/). Si ya hay TXID y el explorador dice pending, la sala ya lo envió y la red todavía no lo escribió en un bloque.
-
-En Ethereum, la documentación de gas (ethereum.org, leída el 17 dic 2026) dice que si ofreces muy poco, los validadores tienen menos razón para incluir la transacción, y puede ejecutarse tarde o no ejecutarse. En Tron la cuenta es otra: energía, ancho de banda y el tope de energía. Cómo se lee esa comisión está en [el costo de enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/). Cloudbet, en la ayuda ya citada en esta página, dice que un pending en el explorador es normal y suele resolverse en minutos. Si no se resuelve, no reenvíes para empujar. Anota el TXID y escribe a soporte desde el sitio.
-
-## 9. Preguntas frecuentes
-
-### ¿Qué significa que un retiro esté pendiente?
+¿Qué significa que un retiro esté pendiente?
 
 En general, que la sala todavía no lo envió a la blockchain: está en cola, en una revisión o esperando un paso tuyo (confirmación por email, documentos). En Cloudbet, la ayuda dice que la mayoría de los retiros cripto se procesa al instante y que, si uno tarda más de 24 horas desde que lo pediste, hay que escribir a soporte (revisado el 25 nov 2026).
 
-### ¿Por qué mi retiro está en revisión?
+¿Por qué mi retiro está en revisión?
 
 En las páginas que revisamos, las causas más citadas son un monto más alto de lo habitual o una verificación de identidad (KYC) pendiente. Un depósito anterior todavía pendiente puede hacer que la sala cancele el retiro, y en Cloudbet un rollover del depósito sin completar ni siquiera deja enviarlo. Revisa tu email y los avisos de tu cuenta: si te piden documentos, ese es el paso que lo destraba.
 
-### ¿Cuánto tarda un retiro cripto?
+¿Cuánto tarda un retiro cripto?
 
 Depende de la sala y de la red. Cloudbet escribe en sus términos que "typically" se procesa dentro de las 24 horas desde la aprobación, como estimación; Shuffle dice que no garantiza ningún plazo; Rainbet no da plazo en sus términos, aunque, según su ayuda, suele procesar los retiros en 5 a 15 minutos, con posibles revisiones de seguridad. Lo que diga la home es marketing.
 
-### ¿Cancelo el retiro y lo pido de nuevo?
+¿Cancelo el retiro y lo pido de nuevo?
 
 En Cloudbet no sirve para acelerarlo: la nueva solicitud va al final de la cola. Solo se puede cancelar antes de que salga a la blockchain.
 
-### ¿Es normal que me pidan pagar para liberar mi retiro?
+¿Es normal que me pidan pagar para liberar mi retiro?
 
 Por mensaje privado, no: no figura en ninguna de las páginas de ayuda ni en los términos que revisamos. Las condiciones que sí existen están escritas y se cumplen desde tu cuenta: Cloudbet, por ejemplo, se reserva un cargo de hasta 5 % (§7.1.10), y algunas ofertas de bono sin depósito piden un depósito mínimo antes de retirar (§8.7). Cloudbet también dice que solo acepta retiros pedidos desde tu cuenta y que sus empleados y agentes no mueven cripto por otra vía. No pagues por mensaje privado: entra a la sala desde el sitio que tienes guardado.
 
-### ¿Qué hago si mi retiro sigue pendiente?
+¿Qué hago si mi retiro sigue pendiente?
 
 Confirma el paso que te pidieron, como el email o los documentos, y revisa si ya hay un TXID. Si todavía no hay TXID, el retiro está del lado de la sala; si ya hay TXID, está del lado de la red o de tu wallet. No lo canceles para acelerarlo: en Cloudbet, la nueva solicitud va al final de la cola. Si tu sala publica un plazo y ya pasó, escribe a soporte con tu ID de retiro.
 
-Los términos cambian: revisa la versión vigente en la web oficial de tu sala antes de decidir. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
+¿Y si soporte no lo resuelve?
+
+Usa el proceso de reclamos de los términos de tu casino. Después puedes ir a la autoridad que le dio la licencia. Stake pide reclamar primero a su soporte, dentro de los seis meses.
+
+¿Pueden pedirme documentos recién al retirar?
+
+Sí. Shuffle puede pedirlos antes del primer retiro, y Cloudbet, Rainbet y Duelbits en cualquier momento.
+
+¿Qué pasa si elegí otra red?
+
+El problema ya no es el estado del retiro. Lee [TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/).
+
+Te avisamos si algo cambia
+
+Publicamos las alertas con fuente en nuestro canal de Telegram.
+
+[Súmate al canal](https://t.me/planetaruleta)
+
+Enlace de afiliado no activo.
 
 URL: https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/
 

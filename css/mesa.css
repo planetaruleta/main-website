@@ -34,7 +34,7 @@ body::before {
   z-index: 0;
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
 }
-.mast, main, .site-foot { position: relative; z-index: 1; }
+.mast, main, footer.pr-footer { position: relative; z-index: 1; }
 ::selection { background: var(--copper); color: var(--bg); }
 a { color: var(--copper); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
 a:hover { color: var(--ink); }
@@ -781,30 +781,6 @@ details.faq .answer p { margin: 0; }
   text-transform: uppercase;
   color: var(--mute);
 }
-
-.site-foot {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: .8rem;
-  padding: 1.15rem 0 2rem;
-  border-top: 1px solid var(--line);
-  font-family: var(--mono);
-  font-size: .68rem;
-  color: var(--mute);
-}
-.site-foot .brand img { width: 28px; height: 18px; object-fit: contain; }
-.site-foot .brand img.logo-oscuro { display: none; }
-html[data-tone="oscuro"] .site-foot .brand img.logo-claro,
-html.oscuro .site-foot .brand img.logo-claro { display: none; }
-html[data-tone="oscuro"] .site-foot .brand img.logo-oscuro,
-html.oscuro .site-foot .brand img.logo-oscuro { display: block; }
-.site-foot .brand span { font-size: .72rem; letter-spacing: .14em; }
-.site-foot a.brand { color: var(--ink); }
-.foot-links { flex-basis: 100%; margin: .2rem 0 0; line-height: 1.7; }
-.foot-links a { color: var(--mute); text-decoration: none; }
-.foot-links a:hover { color: var(--ink); }
 
 @media (max-width: 720px) {
   .mast-inner { flex-wrap: wrap; row-gap: .4rem; }

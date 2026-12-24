@@ -172,36 +172,55 @@ def render_nav(path: str, nav: dict) -> str:
     return f"{NAV_START}\n{inner}\n    {NAV_END}"
 
 
-def footer_link(item: dict) -> str:
-    href = esc_attr(item["href"])
-    label = esc_text(item["label"])
-    attrs = [f'href="{href}"']
-    if item.get("external"):
-        attrs.append('target="_blank"')
-        attrs.append('rel="noopener"')
-    if item.get("cta") == "telegram":
-        attrs.append('data-cta="telegram"')
-        attrs.append('data-cta-location="footer"')
-    return f'<a {" ".join(attrs)}>{label}</a>'
-
-
-def footer_links_html(nav: dict, sep: str = " ·\n        ") -> str:
-    return sep.join(footer_link(item) for item in nav["footer"])
+FOOTER_HTML = """<footer class="pr-footer">
+  <div class="pr-footer-in">
+    <div class="pr-footer-top">
+      <div class="pr-footer-brand">
+        <a class="pr-footer-name" href="/"><img class="pr-footer-logo" src="/img/logo-oscuro.png" alt="" width="50" height="32" aria-hidden="true" />Planeta Ruleta</a>
+        <p>El mundo de los casinos, sin rodeos. Leemos los términos y te mostramos lo que dicen, con fuente y fecha.</p>
+      </div>
+      <nav class="pr-footer-nav" aria-label="Pie de página">
+        <div><h2>Explora</h2><ul>
+          <li><a href="/casinos/">Casinos</a></li>
+          <li><a href="/slots/">Slots y juegos</a></li>
+          <li><a href="/guias/">Guías</a></li>
+          <li><a href="/calculadoras/">Calculadoras</a></li>
+          <li><a href="/actualidad/">Actualidad</a></li>
+        </ul></div>
+        <div><h2>Ayuda</h2><ul>
+          <li><a href="/retiros/">Retiros</a></li>
+          <li><a href="/seguridad/">Seguridad y estafas</a></li>
+          <li><a href="/faq/">Preguntas frecuentes</a></li>
+          <li><a href="/juego-responsable/">Juego responsable</a></li>
+        </ul></div>
+        <div><h2>El sitio</h2><ul>
+          <li><a href="/sobre/">Quiénes somos</a></li>
+          <li><a href="/como-funciona/">Cómo funciona</a></li>
+          <li><a href="/privacidad/">Privacidad</a></li>
+        </ul></div>
+        <div><h2>Síguenos</h2><ul>
+          <li><a href="https://t.me/planetaruleta">Canal de Telegram</a></li>
+          <li><a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1">Podcast en Spotify</a></li>
+          <li><a href="mailto:planetaruleta@protonmail.com">Escríbenos</a></li>
+        </ul></div>
+      </nav>
+    </div>
+    <div class="pr-footer-legal">
+      <span class="pr-footer-age" aria-hidden="true">+18</span>
+      <p><strong>No somos un casino. Solo para mayores de 18.</strong> Una licencia offshore no es una licencia local de tu país.</p>
+      <p class="pr-footer-copy">© 2026 Planeta Ruleta</p>
+    </div>
+  </div>
+</footer>"""
 
 
 def render_footer(path: str, nav: dict) -> str:
-    links = footer_links_html(nav)
-    if path == "/":
-        body = f"""    <p class="foot-links">
-        {links}
-      </p>"""
-    elif path.startswith("/casinos/"):
-        body = f"""    <p class="foot-links">
-      {footer_links_html(nav, " ·\n      ")}
-    </p>"""
-    else:
-        body = f"""    {footer_links_html(nav, " ·\n    ")}"""
-    return f"{FOOT_START}\n{body}\n    {FOOT_END}"
+    del path, nav
+    return f"{FOOT_START}\n{FOOTER_HTML}\n{FOOT_END}"
+
+
+def footer_markup() -> str:
+    return render_footer("", {})
 
 
 def ensure_nav_js(text: str) -> str:
@@ -227,55 +246,31 @@ def apply_nav(text: str, path: str, nav: dict) -> str:
 
 def apply_footer(text: str, path: str, nav: dict) -> str:
     block = render_footer(path, nav)
-    if FOOT_BLOCK_RE.search(text):
-        return FOOT_BLOCK_RE.sub(block, text, count=1)
-    match = FOOTER_RE.search(text)
-    if not match:
-        raise SystemExit(f"{path}: no footer to update")
-    footer = match.group(0)
-    if path == "/":
-        new_footer, n = re.subn(
-            r'<p class="foot-links">.*?</p>',
-            block,
-            footer,
-            count=1,
-            flags=re.S,
-        )
-        if n != 1:
-            raise SystemExit(f"{path}: homepage footer has no foot-links")
-    elif path.startswith("/casinos/"):
-        new_footer, n = re.subn(
-            r'<p class="foot-links">.*?</p>',
-            block
-            + """
-    <p class="foot-legal">
-      +18 · no somos un casino · Una licencia offshore no es una licencia local de tu país. · <a href="mailto:planetaruleta@protonmail.com">planetaruleta@protonmail.com</a> · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
-      Planeta Ruleta © <span data-year></span>
-    </p>""",
-            footer,
-            count=1,
-            flags=re.S,
-        )
-        if n != 1:
-            raise SystemExit(f"{path}: casino footer has no foot-links")
+    marked = FOOT_BLOCK_RE.search(text)
+    if marked:
+        text = text[: marked.start()] + block + text[marked.end() :]
     else:
-        open_tag = re.match(r"<footer\b[^>]*>", footer)
-        if not open_tag:
-            raise SystemExit(f"{path}: could not rewrite footer")
-        new_footer = (
-            open_tag.group(0)
-            + "\n    "
-            + block
-            + """
-    <br />
-    +18 · no somos un casino · <a href="https://www.planetaruleta.com/">planetaruleta.com</a><br />
-    Planeta Ruleta © <span data-year></span>
-  </footer>"""
-        )
-        n = 1
-        if n != 1:
-            raise SystemExit(f"{path}: could not rewrite footer")
-    return text[: match.start()] + new_footer + text[match.end() :]
+        match = FOOTER_RE.search(text)
+        if not match:
+            raise SystemExit(f"{path}: no footer to update")
+        text = text[: match.start()] + block + text[match.end() :]
+    # Drop a bare footer left beside the marked block.
+    blocks = list(FOOT_BLOCK_RE.finditer(text))
+    if len(blocks) != 1:
+        raise SystemExit(f"{path}: want one footer chrome block")
+    marked = blocks[0]
+    for match in FOOTER_RE.finditer(text):
+        if not (marked.start() <= match.start() and match.end() <= marked.end()):
+            text = text[: match.start()] + text[match.end() :]
+            break
+    marked = FOOT_BLOCK_RE.search(text)
+    main_end = text.rfind("</main>")
+    if marked and main_end != -1 and marked.start() < main_end:
+        footer = marked.group(0)
+        text = text[: marked.start()] + text[marked.end() :]
+        main_end = text.rfind("</main>")
+        text = text[: main_end + len("</main>")] + "\n" + footer + text[main_end + len("</main>") :]
+    return text
 
 
 def apply_brand(text: str) -> str:
@@ -346,6 +341,12 @@ def chrome_ok(text: str, path: str, nav: dict) -> list[str]:
         problems.append("missing footer chrome markers")
     elif got_foot.group(0) != want_foot:
         problems.append("footer chrome drift")
+    if text.count("<footer") != 1 or 'class="pr-footer"' not in text:
+        problems.append("missing unified pr-footer")
+    main_end = text.rfind("</main>")
+    foot_at = text.find("<footer")
+    if main_end != -1 and foot_at != -1 and foot_at < main_end:
+        problems.append("footer is not after main")
     if not NAV_JS_RE.search(text):
         problems.append("missing /js/nav.js")
     if BRAND_HEADER not in text:
