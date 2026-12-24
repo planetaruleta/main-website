@@ -1516,7 +1516,7 @@ html body footer.pr-footer{position:relative;overflow:hidden;width:auto!importan
 html[data-tone="oscuro"] body footer.pr-footer,
 html[data-theme="dark"] body footer.pr-footer{background:#14342F!important}
 footer.pr-footer *{box-sizing:border-box;min-width:0}
-footer.pr-footer::before{content:"";position:absolute;left:-90px;bottom:-70px;width:520px;height:370px;background:#B7E8D4;opacity:.07;-webkit-mask:url("/assets/saturn-brand.svg") center/contain no-repeat;mask:url("/assets/saturn-brand.svg") center/contain no-repeat;pointer-events:none}
+footer.pr-footer::before{content:"";position:absolute;left:-90px;bottom:-70px;width:520px;height:370px;background:#B7E8D4;opacity:.09;-webkit-mask:url("/img/logo-oscuro.png") center/contain no-repeat;mask:url("/img/logo-oscuro.png") center/contain no-repeat;pointer-events:none}
 footer.pr-footer .pr-footer-in{position:relative;width:min(1240px,calc(100% - 2*clamp(20px,4vw,56px)));margin-inline:auto;padding:60px 0 32px}
 footer.pr-footer .pr-footer-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:40px 72px}
 footer.pr-footer a{color:#F1EBDD!important;text-decoration:none!important;border:0!important;background:none!important}
