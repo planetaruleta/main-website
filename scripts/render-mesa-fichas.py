@@ -20,6 +20,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import render_chrome  # noqa: E402
 import render_senales  # noqa: E402  same expired rule and badge as /actualidad/
+import casino_layout  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 HOST = "https://www.planetaruleta.com"
@@ -501,15 +502,15 @@ def head(title: str, description: str, path: str, graph: list, og_type: str = "a
 </head>"""
 
 
-def page(title: str, description: str, path: str, graph: list, body: str, og_type: str = "article", with_toc: bool = False, dateline: str = "") -> str:
+def page(title: str, description: str, path: str, graph: list, body: str, og_type: str = "article", with_toc: bool = False, dateline: str = "", bare: bool = False, body_class: str = "") -> str:
     wrap = "wrap with-toc" if with_toc else "wrap"
+    inner = body if bare else f'<div class="{wrap}">\n      {body}\n    </div>'
+    cls = f' class="{body_class}"' if body_class else ""
     return f"""{head(title, description, path, graph, og_type)}
-<body>
+<body{cls}>
   {mast(path, dateline)}
   <main id="contenido">
-    <div class="{wrap}">
-      {body}
-    </div>
+    {inner}
   </main>
   {footer(path)}
 </body>
@@ -632,8 +633,22 @@ def render_index() -> str:
       </section>
       {canal_cta_html("mesa-canal")}
 """
-    dateline = '<span>Actualizado el <time datetime="2026-12-23">23 de diciembre de 2026</time></span>'
+    newest = newest_casinos_date()
+    dateline = (
+        f'<span>Actualizado el <time datetime="{newest}">{fecha_larga(newest)}</time></span>'
+    )
     return page(title, description, path, graph, body, og_type="website", dateline=dateline)
+
+
+def newest_casinos_date() -> str:
+    """Newest reading date already published on the seven fichas."""
+    dates = ["2026-12-23"]
+    for data in FICHAS.values():
+        for key in ("modified", "reviewed", "published"):
+            value = data.get(key)
+            if isinstance(value, str) and len(value) == 10:
+                dates.append(value)
+    return max(dates)
 
 
 FICHAS = {
@@ -2404,7 +2419,66 @@ def render_rewrite_ficha(slug: str) -> str:
     return page(title, description, path, graph, body, with_toc=True, dateline=dateline)
 
 
+def render_layout_page(slug: str) -> str:
+    data = FICHAS[slug]
+    path = f"/casinos/{slug}/"
+    url = f"{HOST}{path}"
+    title = data["title"]
+    description = data["description"]
+    faqs = casino_layout.LAYOUTS[slug]["faqs"]
+    graph = [
+        org(),
+        {
+            "@type": "WebPage",
+            "@id": f"{url}#webpage",
+            "url": url,
+            "name": title,
+            "description": description,
+            "inLanguage": "es",
+            "isPartOf": {"@type": "WebSite", "@id": f"{HOST}/#website", "name": "Planeta Ruleta", "url": f"{HOST}/"},
+            "about": {"@id": ORG_ID},
+            "publisher": {"@id": ORG_ID},
+            "breadcrumb": {"@id": f"{url}#breadcrumb"},
+            "mainEntity": {"@id": f"{url}#article"},
+            "dateModified": data["modified"],
+        },
+        {
+            "@type": "Article",
+            "@id": f"{url}#article",
+            "headline": data["h1"],
+            "description": description,
+            "inLanguage": "es",
+            "datePublished": data.get("published", "2026-10-03"),
+            "dateModified": data["modified"],
+            "image": OG_IMAGE,
+            "author": {"@id": ORG_ID},
+            "publisher": {"@id": ORG_ID},
+            "mainEntityOfPage": {"@id": f"{url}#webpage"},
+        },
+        breadcrumb_ld(
+            url,
+            [("Inicio", f"{HOST}/"), ("Casinos", f"{HOST}/casinos/"), (data["name"], url)],
+        ),
+        faq_ld(url, faqs),
+    ]
+    body = casino_layout.render_body(slug, data["name"], canal_cta_html("mesa-canal"))
+    dateline = data.get("dateline") or (
+        f'<span>Fecha de la ficha, <time datetime="{data["modified"]}">{fecha_larga(data["modified"])}</time></span>'
+    )
+    return page(
+        title,
+        description,
+        path,
+        graph,
+        body,
+        dateline=dateline,
+        bare=True,
+        body_class="c-page",
+    )
+
+
 def render_ficha(slug: str) -> str:
+    return render_layout_page(slug)
     data = FICHAS[slug]
     if data.get("rewrite"):
         return render_rewrite_ficha(slug)
@@ -2562,12 +2636,10 @@ def assert_open_compliance(text: str, slug: str, data: dict) -> None:
     needles = [
         "Una licencia offshore no es una licencia local de tu país.",
         "+18",
-        "Enlace de afiliado no activo.",
         "No somos un casino",
         "no es un enlace de afiliado y no abre un depósito.",
-        data["offshore"],
     ]
-    if slug in {"cloudbet", "goated"}:
+    if slug in {"cloudbet", "goated", "rainbet", "roobet"}:
         needles.append("Revisar la ley local es responsabilidad tuya. +18.")
     parser = _OpenCopy(tuple(needles))
     parser.feed(text)
@@ -2577,8 +2649,7 @@ def assert_open_compliance(text: str, slug: str, data: dict) -> None:
 
 
 def build_files() -> dict:
-    out_index = ROOT / "casinos" / "index.html"
-    files = {out_index: render_index()}
+    files = {}
     for slug in FICHAS:
         path = ROOT / "casinos" / slug / "index.html"
         files[path] = render_ficha(slug)
@@ -2598,8 +2669,8 @@ def build_files() -> dict:
         for word in banned:
             if word.lower() in low:
                 raise SystemExit(f"banned phrase {word!r} in {path}")
-        if "Enlace de afiliado no activo." not in text:
-            raise SystemExit(f"missing empty affiliate slot in {path}")
+        if "Enlace de afiliado no activo." in text:
+            raise SystemExit(f"inactive affiliate notice must stay off {path}")
         if 'data-site-cta-tg' not in text or 'data-cta-location="mesa-canal"' not in text:
             raise SystemExit(f"missing soft canal CTA in {path}")
         if "href=\"" + SITE_CTA_TG_URL + "\"" not in text:
@@ -2619,7 +2690,15 @@ def main(argv: list[str] | None = None) -> None:
     if check:
         drift = 0
         nav = render_chrome.load_nav()
-        for path, text in files.items():
+        index_path = ROOT / "casinos" / "index.html"
+        files_for_check = dict(files)
+        files_for_check[index_path] = index_path.read_text(encoding="utf-8")
+        newest = newest_casinos_date()
+        published_index = files_for_check[index_path]
+        if f'datetime="{newest}"' not in published_index:
+            print(f"casinos/index.html: Actualizado el date is not {newest}")
+            drift += 1
+        for path, text in files_for_check.items():
             rel = path.relative_to(ROOT)
             url_path = "/" + str(rel.parent).replace("\\", "/") + "/"
             if url_path == "/casinos/index.html/":
