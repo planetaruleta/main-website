@@ -189,16 +189,25 @@ html body .pr-top .brand {
 }
 html body .pr-top .brand img {
   display: none !important;
+  width: 36px;
+  height: 24px;
+  object-fit: contain;
+  flex: none;
+}
+html body .pr-top .brand img.logo-claro {
+  display: block !important;
+}
+html[data-tone="oscuro"] body .pr-top .brand img.logo-claro,
+html.oscuro body .pr-top .brand img.logo-claro {
+  display: none !important;
+}
+html[data-tone="oscuro"] body .pr-top .brand img.logo-oscuro,
+html.oscuro body .pr-top .brand img.logo-oscuro {
+  display: block !important;
 }
 html body .pr-top .brand::before {
-  content: "";
-  display: block;
-  flex: none;
-  width: 36px;
-  height: 26px;
-  background: currentColor;
-  -webkit-mask: url("/assets/saturn-brand.svg") center / contain no-repeat;
-  mask: url("/assets/saturn-brand.svg") center / contain no-repeat;
+  content: none;
+  display: none;
 }
 html body .brand-name,
 html body .pr-top .brand span {

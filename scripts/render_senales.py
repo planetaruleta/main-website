@@ -346,7 +346,7 @@ def render_jsonld(items: list[dict]) -> str:
                 "@id": "https://www.planetaruleta.com/#organization",
                 "name": "Planeta Ruleta",
                 "url": "https://www.planetaruleta.com/",
-                "logo": "https://www.planetaruleta.com/logo-saturn.png",
+                "logo": "https://www.planetaruleta.com/img/logo-claro.png",
                 "email": "planetaruleta@protonmail.com",
                 "description": "Comunidad e inteligencia de casinos, en español. El día a día está en Telegram. No somos un casino.",
                 "sameAs": ["https://t.me/planetaruleta"],
