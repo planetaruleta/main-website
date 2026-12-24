@@ -60,10 +60,10 @@ html[data-tone="oscuro"].oscuro {
   --mute: #C9DAD2;
   --muted: #C9DAD2;
   --accent: #B7E8D4;
-  --cop: #F0B48F;
-  --copper: #F0B48F;
-  --copper-2: #F0B48F;
-  --copper-label: #F0B48F;
+  --cop: #F4BE9D;
+  --copper: #F4BE9D;
+  --copper-2: #F4BE9D;
+  --copper-label: #F4BE9D;
   --rule: #F1EBDD;
   --line: rgba(241, 235, 221, .28);
   --deep: #14342F;
@@ -74,7 +74,7 @@ html[data-tone="oscuro"].oscuro {
   --btn-hover: #F1EBDD;
   --pr-bg: #1F4A43;
   --pr-ink: #F1EBDD;
-  --pr-link: #F0B48F;
+  --pr-link: #F4BE9D;
   --pr-line: rgba(241, 235, 221, .28);
   --pr-mark-ink: #F1EBDD;
 }
@@ -1275,7 +1275,7 @@ html body .table-wrap {
   html body .nv-head p { font-size: 13px; text-align: right; max-width: 14em; }
   html body .lead-story .hl { font-size: 34px; }
   html body .lead-story .deck { font-size: 20px; }
-  html body .older li { grid-template-columns: 50px minmax(0, 1fr); padding: 12px 0; }
+  html body .older li { grid-template-columns: 5.6rem minmax(0, 1fr); gap: 0 12px; padding: 12px 0; }
   html body .older .d { font-size: 34px; }
   html body .older h3 { font-size: 20px; }
   html body .pr-join,

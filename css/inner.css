@@ -347,3 +347,17 @@ html body.home .timeline > li {
     max-width: 100%;
   }
 }
+
+@media (max-width: 560px) {
+  html body.home .older li {
+    grid-template-columns: minmax(5.8rem, 6.1rem) minmax(0, 1fr) !important;
+    gap: 0 14px !important;
+  }
+  html body.home .older .d {
+    min-width: 5.8rem;
+  }
+  html body.home .older .d small {
+    font-size: 13.5px !important;
+    line-height: 1.25 !important;
+  }
+}
