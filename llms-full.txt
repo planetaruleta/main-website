@@ -2435,7 +2435,7 @@ Fuente de cita y traducción: términos de Stake.com, https://stake.com/policies
 
 **Operador / fuente (ayuda de Stake Perú, artículo del 28 sep 2026; revisado 8 nov 2026):** el artículo dice que desde el **1 oct 2026** Stake Perú funciona en la plataforma global de Stake. Lo atribuimos a Stake Perú; compartir plataforma no acredita compartir el contrato de Stake.com.
 
-**Regulador, afirmación del operador:** la misma ayuda afirma que Stake Perú sigue autorizado y supervisado por **MINCETUR**. Es afirmación del operador, no una comprobación independiente nuestra de una autorización de operador.
+**Regulador, afirmación del operador:** la misma ayuda afirma que Stake Perú sigue autorizado y supervisado por **MINCETUR**. Es afirmación del operador; el registro de Titulares se cita abajo.
 
 **Registro de plataformas tecnológicas (MINCETUR; leído 9 nov 2026):** la búsqueda "Stake" en https://apuestasdeportivas.mincetur.gob.pe/Registro_plataformas_tecnologicas.html muestra dos filas: **PT0000009** (fabricante TG Lab, UAB; plataforma "TGL Lab Plataforma de Juego Remoto usada por Stake Peru S.A.C"; RD 5775-2026; fecha RD 10/08/2026) y **PT0000188** (fabricante Easygo Information Services Pty Ltd; plataforma "Plataforma Base de Stake Perú, Apuestas Deportivas y de Eventos"; RD 7392-2026; fecha RD 25/09/2026). Son certificaciones de plataforma tecnológica. No las presentamos como autorización de operador de stake.pe.
 
@@ -2445,7 +2445,7 @@ Fuente de cita y traducción: términos de Stake.com, https://stake.com/policies
 
 **Cambio de plataforma (misma ayuda del 28 sep 2026; revisado 8 nov 2026):** describe una nueva verificación de identidad con DNI o Carné de Extranjería; dice que el saldo anterior no se mueve automáticamente y que los bonos con requisitos de apuesta pendientes no se transfieren. Es una descripción atribuida de ese cambio, no una regla general sobre todas las cuentas de Stake.
 
-**Qué no sabemos:** El registro de Titulares de Autorización de Explotación del Mincetur (leído el 25 de diciembre de 2026) lista a Stake Perú S.A.C., www.stake.pe, con dos autorizaciones en estado "VIGENTE": juegos y apuestas deportivas, ambas con resolución del 14 de agosto de 2024. Es una autorización de stake.pe, no de Stake.com. No tenemos los términos completos de stake.pe para afirmar sus condiciones actuales de pagos o retiro. No trasladamos límites publicados antes del cambio de plataforma a la nueva operación.
+**Qué no sabemos:** No tenemos los términos completos de stake.pe para afirmar sus condiciones actuales de pagos o retiro. No trasladamos límites publicados antes del cambio de plataforma a la nueva operación.
 
 ### Chile: una ausencia no es permiso
 
