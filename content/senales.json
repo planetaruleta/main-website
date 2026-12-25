@@ -1,6 +1,16 @@
 {
   "senales": [
     {
+      "id": "regulacion-chile-ley-21866-publicada-2026-12-25",
+      "fecha": "2026-12-25",
+      "operador": "Chile",
+      "categoria": "Regulación",
+      "kicker": "Chile · Regulación",
+      "titulo": "Chile: la ley que prohíbe las plataformas de apuestas en línea sin autorización ya está publicada",
+      "resumen": "La Ley 21.866, publicada en el Diario Oficial el 24 de diciembre de 2026, prohíbe explotar en Chile plataformas de apuestas en línea sin autorización de una ley chilena, sin importar desde dónde operen. Además, stake.com está en una orden de bloqueo desde septiembre.",
+      "fuentes_html": "Fuente · <a href=\"https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf\" target=\"_blank\" rel=\"noopener\">Diario Oficial, Ley 21.866</a> · <a href=\"/paises/chile/\">Chile</a> · 25 DIC 2026"
+    },
+    {
       "id": "lobby-goated-dana-race-2026-12-23",
       "fecha": "2026-12-23",
       "operador": "Goated",
@@ -110,8 +120,8 @@
       "operador": "Perú",
       "categoria": "Regulación",
       "kicker": "Perú · Regulación",
-      "titulo": "Perú: el reglamento de apuestas a distancia está en consulta pública hasta el 5 NOV",
-      "resumen": "El MINCETUR publicó un proyecto que modifica el reglamento de la Ley 31557 (juegos y apuestas deportivas a distancia). Aún no está vigente. Es una consulta pública: pueden opinar entidades y personas interesadas, por el portal del MINCETUR, su mesa de partes o el correo que indica la resolución. El plazo vence el 5 de noviembre de 2026. Después, el MINCETUR sistematiza y analiza los comentarios.",
+      "titulo": "Perú: la consulta del reglamento de apuestas a distancia cerró el 5 de noviembre de 2026",
+      "resumen": "La consulta cerró el 5 de noviembre de 2026.",
       "numero": "5 NOV",
       "ends_at": "2026-11-06T04:59:00Z",
       "fuentes_html": "Fuente · <a href=\"https://www.gob.pe/institucion/mincetur/normas-legales/8744194-382-2026-mincetur\" target=\"_blank\" rel=\"noopener\">gob.pe · RM 382-2026-MINCETUR</a> · El Peruano, 21 OCT 2026"

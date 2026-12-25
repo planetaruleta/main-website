@@ -2138,8 +2138,8 @@ Efecty, Nequi, Bre-B, Yape, Plin: cada método tiene un mínimo, un tope por ret
 Antes de mirar métodos, mira el dominio. Stake no es un solo sitio:
 
 - **Stake.com (términos §14.3, revisado 30 oct 2026):** sus términos listan a Argentina, Colombia, México y Perú, entre otros países, como "Prohibited Jurisdictions".
-- **stake.com.co:** es el sitio de Stake para Colombia. La lista de operadores autorizados de Coljuegos (última modificación 30 oct 2026) incluye a Stake Colombia S.A.S., stake.com.co, contrato 2226.
-- **stake.pe (según su ayuda del 28 sep 2026):** Stake Perú dice estar "autorizado y supervisado por MINCETUR" y funcionar desde el 1 oct 2026 en la plataforma global de Stake. No tenemos captura del registro de MINCETUR.
+- **stake.com.co:** es el sitio de Stake para Colombia. La lista de operadores autorizados de Coljuegos (última modificación 18 de diciembre de 2026) incluye a Stake Colombia S.A.S., stake.com.co, contrato 2226.
+- **stake.pe (según su ayuda del 28 sep 2026):** Stake Perú dice estar "autorizado y supervisado por MINCETUR" y funcionar desde el 1 oct 2026 en la plataforma global de Stake. El registro del Mincetur, leído el 25 de diciembre de 2026, lista www.stake.pe con autorización vigente.
 - **Chile:** Chile no aparece en la lista del §14.3 de Stake.com. El 1 sep 2026, Subtel ordenó bloquear 42 sitios de apuestas, entre ellos stake.com (más en la sección 4).
 
 Son sitios distintos, con sus propios términos. Lo que dice la ayuda de uno no vale para otro. Si estás en uno de los países de esa lista, esta guía no te explica cómo usar Stake.com: la respuesta es no usarlo. Esta guía no explica cómo entrar a un sitio que no está disponible donde estás ni cómo evitar un bloqueo.
@@ -2200,7 +2200,7 @@ Ese artículo de mínimos y topes es anterior al 1 oct 2026. Hasta que lo actual
 
 ## 4. Chile: el bloqueo de Subtel
 
-**El bloqueo ([comunicado de Subtel del 1 sep 2026](https://www.subtel.gob.cl/subtel-ordena-bloqueo-de-42-sitios-de-apuestas-online/)):** Subtel ordenó a Entel, Movistar, Claro, GTD, WOM y VTR bloquear, en 48 horas, una lista de 42 sitios de apuestas revisada por la Superintendencia de Casinos de Juego. stake.com está en esa lista. Esta guía no explica cómo evitar ese bloqueo.
+**El bloqueo ([comunicado de Subtel del 1 sep 2026](https://www.subtel.gob.cl/subtel-ordena-bloqueo-de-42-sitios-de-apuestas-online/)):** Subtel ordenó a Entel, Movistar, Claro, GTD, WOM y VTR bloquear, en 48 horas, una lista de 42 sitios de apuestas revisada por la Superintendencia de Casinos de Juego. stake.com está en esa lista. Esta guía no explica cómo evitar ese bloqueo. Desde el 24 de diciembre de 2026, la Ley 21.866 prohíbe explotar en Chile plataformas de apuestas en línea sin autorización de una ley chilena.
 
 ## 5. Argentina y México: lo que esta guía no cubre
 
@@ -2308,9 +2308,9 @@ Es alfabetización para mayores de 18, no consejo de apuesta ni recomendación d
 ## Lo esencial
 
 - **Marca compartida no significa contrato compartido.** Stake.com, el sitio de PBA, stake.com.co, stake.mx y stake.pe no se deben tratar como un único sitio. Las fuentes de cada uno están separadas abajo.
-- **Según los términos de Stake.com (§14.3, 24 DIC 2026), su servicio no se puede usar por personas ubicadas en Argentina, Brasil, Colombia, Cuba, México, Paraguay o Perú, o que residan allí, entre otras jurisdicciones.** No es una lista completa. [Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude)
+- **Según los términos de Stake.com (§14.3, 24 DIC 2026), su servicio no se puede usar por personas ubicadas en Argentina, Brasil, Colombia, Cuba, México, Paraguay o Perú, o que residan allí, entre otras jurisdicciones.** No es una lista completa. [Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país. Si el Congreso no la aprueba, pierde efecto el 4 de marzo de 2027, según BNLData.](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude)
 - **Colombia y Provincia de Buenos Aires tienen documentación propia:** Coljuegos lista a Stake Colombia S.A.S. y el IPLyC publica documentación sobre la marca en PBA; revisado 8 nov 2026. La provincia no equivale a toda Argentina.
-- **México y Perú no se acreditan con el certificado de Stake.com.** Los términos de stake.mx nombran el permiso DGAJS/SCEVF/P-06/2005-Ter; revisado 8 nov 2026. El listado SEGOB de páginas web autorizadas (documento ago 2026; leído 9 nov 2026) muestra www.stake.mx con Status Operacional "Páginas web Baja Temporal". La ayuda de Stake Perú del 28 sep 2026 afirma supervisión de MINCETUR; el Registro de plataformas tecnológicas de MINCETUR (leído 9 nov 2026) lista certificaciones de plataforma PT0000009 y PT0000188 asociadas a Stake Perú, no una fila de autorización de operador. Más abajo distinguimos fuente y alcance.
+- **México y Perú no se acreditan con el certificado de Stake.com.** Los términos de stake.mx nombran el permiso DGAJS/SCEVF/P-06/2005-Ter; revisado 8 nov 2026. El listado SEGOB de páginas web autorizadas (documento ago 2026; leído 9 nov 2026) muestra www.stake.mx con Status Operacional "Páginas web Baja Temporal". La ayuda de Stake Perú del 28 sep 2026 afirma supervisión de MINCETUR; el Registro de plataformas tecnológicas de MINCETUR (leído 9 nov 2026) lista certificaciones de plataforma PT0000009 y PT0000188 asociadas a Stake Perú. El registro de Titulares de Autorización de Explotación del Mincetur (leído el 25 de diciembre de 2026) lista a Stake Perú S.A.C., www.stake.pe, con dos autorizaciones en estado "VIGENTE": juegos y apuestas deportivas, ambas con resolución del 14 de agosto de 2024. Es una autorización de stake.pe, no de Stake.com. Más abajo distinguimos fuente y alcance.
 - **Esta guía no explica cómo evitar un bloqueo. Si la lista te incluye, la respuesta es no usar la sala.**
 
 ## 3. Tabla: qué cambia para el jugador
@@ -2319,25 +2319,25 @@ Los datos resumen publicaciones de fuentes concretas, no recomendaciones de siti
 
 | Sitio | Alcance que publica la fuente | Publicación regulatoria |
 | --- | --- | --- |
-| [Stake.com](https://www.planetaruleta.com/guias/stake-por-pais/#stake-com) | Prohíbe el servicio a personas ubicadas en Argentina, Brasil, Colombia, Cuba, México, Paraguay o Perú, o que residan allí, entre otras jurisdicciones (§14.3, 24 DIC 2026) [Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude) | CGA: OGL/2024/1451/0918, Medium Rare N.V., "Active" (certificado, 08 NOV 2026). En el registro del regulador, la licencia figura en evaluación (consultado el 24 dic 2026). |
+| [Stake.com](https://www.planetaruleta.com/guias/stake-por-pais/#stake-com) | Prohíbe el servicio a personas ubicadas en Argentina, Brasil, Colombia, Cuba, México, Paraguay o Perú, o que residan allí, entre otras jurisdicciones (§14.3, 24 DIC 2026) [Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país. Si el Congreso no la aprueba, pierde efecto el 4 de marzo de 2027, según BNLData.](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude) | CGA: OGL/2024/1451/0918, Medium Rare N.V., "Active" (certificado, 08 NOV 2026). En el registro del regulador, la licencia figura en evaluación (consultado el 24 dic 2026). |
 | [PBA (.bet.ar)](https://www.planetaruleta.com/guias/stake-por-pais/#argentina) | Dinero real limitado a presencia física en PBA (§3.3, 08 NOV 2026) | Marca y cambio de dominio autorizados a DYNAMO TYCHE – HOTEL CASINO TANDIL SA – UT (RESO-2026-668, 12 MAY 2026; leída 08 NOV 2026) |
 | [stake.com.co](https://www.planetaruleta.com/guias/stake-por-pais/#colombia) | Domicilio registrado en Colombia (Coljuegos 301841, 08 NOV 2026) | "Contrato 2226 - Stake Colombia S.A.S" (Coljuegos 301841, 08 NOV 2026) |
 | [stake.mx](https://www.planetaruleta.com/guias/stake-por-pais/#mexico) | Dinero real limitado a presencia física en México (§3.3, 08 NOV 2026) | Fila 92 www.stake.mx Status Operacional "Páginas web Baja Temporal"; Producciones Móviles / Unocapalli (SEGOB), según el listado SEGOB de páginas web autorizadas (ago 2026), leído 09 NOV 2026; permiso DGAJS/SCEVF/P-06/2005-Ter sigue en Relación de Permisos Autorizados, leído 09 NOV 2026 |
-| [stake.pe](https://www.planetaruleta.com/guias/stake-por-pais/#peru) | Ayuda afirma supervisión de MINCETUR; no es confirmación del registro (ayuda 28 SEP 2026, leída 08 NOV 2026) | Registro de plataformas tecnológicas: PT0000009 (TG Lab) y PT0000188 (Easygo). Son certificaciones de plataforma, no autorización de operador; leído 09 NOV 2026. Sin fila de autorización de operador en esta revisión |
+| [stake.pe](https://www.planetaruleta.com/guias/stake-por-pais/#peru) | Ayuda afirma supervisión de MINCETUR; no es confirmación del registro (ayuda 28 SEP 2026, leída 08 NOV 2026) | Registro de plataformas tecnológicas: PT0000009 (TG Lab) y PT0000188 (Easygo). Son certificaciones de plataforma, no autorización de operador; leído 09 NOV 2026. El registro de Titulares de Autorización de Explotación del Mincetur (leído el 25 de diciembre de 2026) lista a Stake Perú S.A.C., www.stake.pe, con dos autorizaciones en estado "VIGENTE": juegos y apuestas deportivas, ambas con resolución del 14 de agosto de 2024. Es una autorización de stake.pe, no de Stake.com. |
 
 ### Tabla completa por sitio
 
 | Aspecto | Stake.com | PBA (.bet.ar) | stake.com.co | stake.mx | stake.pe |
 | --- | --- | --- | --- | --- | --- |
 | Operador nombrado | Medium Rare N.V. (términos §2.1, 08 NOV 2026) | Dynamo Tyche S.A. – Casino de Tandil S.A. Unión Transitoria (términos §1.1, 08 NOV 2026) | Stake Colombia S.A.S. (términos, 08 NOV 2026) | Unocapali La Paz Operadora, S.A. de C.V. (términos §1.1, 08 NOV 2026) | Sin dato de entidad contratante en nuestra tabla (ayuda del 28 SEP 2026, leída 08 NOV 2026) |
-| Publicación regulatoria | CGA: OGL/2024/1451/0918, Medium Rare N.V., "Active" (certificado, 08 NOV 2026). En el registro del regulador, la licencia figura en evaluación (consultado el 24 dic 2026). | Marca y cambio de dominio autorizados a DYNAMO TYCHE – HOTEL CASINO TANDIL SA – UT (RESO-2026-668, 12 MAY 2026; leída 08 NOV 2026) | "Contrato 2226 - Stake Colombia S.A.S" (Coljuegos 301841, 08 NOV 2026) | Fila 92 www.stake.mx Status Operacional "Páginas web Baja Temporal"; Producciones Móviles / Unocapalli (SEGOB), según el listado SEGOB de páginas web autorizadas (ago 2026), leído 09 NOV 2026; permiso DGAJS/SCEVF/P-06/2005-Ter sigue en Relación de Permisos Autorizados, leído 09 NOV 2026 | Registro de plataformas tecnológicas: PT0000009 (TG Lab) y PT0000188 (Easygo). Son certificaciones de plataforma, no autorización de operador; leído 09 NOV 2026. Sin fila de autorización de operador en esta revisión |
-| Alcance que publica la fuente | Prohíbe el servicio a personas ubicadas en Argentina, Brasil, Colombia, Cuba, México, Paraguay o Perú, o que residan allí, entre otras jurisdicciones (§14.3, 24 DIC 2026) [Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude) | Dinero real limitado a presencia física en PBA (§3.3, 08 NOV 2026) | Domicilio registrado en Colombia (Coljuegos 301841, 08 NOV 2026) | Dinero real limitado a presencia física en México (§3.3, 08 NOV 2026) | Ayuda afirma supervisión de MINCETUR; no es confirmación del registro (ayuda 28 SEP 2026, leída 08 NOV 2026) |
+| Publicación regulatoria | CGA: OGL/2024/1451/0918, Medium Rare N.V., "Active" (certificado, 08 NOV 2026). En el registro del regulador, la licencia figura en evaluación (consultado el 24 dic 2026). | Marca y cambio de dominio autorizados a DYNAMO TYCHE – HOTEL CASINO TANDIL SA – UT (RESO-2026-668, 12 MAY 2026; leída 08 NOV 2026) | "Contrato 2226 - Stake Colombia S.A.S" (Coljuegos 301841, 08 NOV 2026) | Fila 92 www.stake.mx Status Operacional "Páginas web Baja Temporal"; Producciones Móviles / Unocapalli (SEGOB), según el listado SEGOB de páginas web autorizadas (ago 2026), leído 09 NOV 2026; permiso DGAJS/SCEVF/P-06/2005-Ter sigue en Relación de Permisos Autorizados, leído 09 NOV 2026 | Registro de plataformas tecnológicas: PT0000009 (TG Lab) y PT0000188 (Easygo). Son certificaciones de plataforma, no autorización de operador; leído 09 NOV 2026. El registro de Titulares de Autorización de Explotación del Mincetur (leído el 25 de diciembre de 2026) lista a Stake Perú S.A.C., www.stake.pe, con dos autorizaciones en estado "VIGENTE": juegos y apuestas deportivas, ambas con resolución del 14 de agosto de 2024. Es una autorización de stake.pe, no de Stake.com. |
+| Alcance que publica la fuente | Prohíbe el servicio a personas ubicadas en Argentina, Brasil, Colombia, Cuba, México, Paraguay o Perú, o que residan allí, entre otras jurisdicciones (§14.3, 24 DIC 2026) [Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país. Si el Congreso no la aprueba, pierde efecto el 4 de marzo de 2027, según BNLData.](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude) | Dinero real limitado a presencia física en PBA (§3.3, 08 NOV 2026) | Domicilio registrado en Colombia (Coljuegos 301841, 08 NOV 2026) | Dinero real limitado a presencia física en México (§3.3, 08 NOV 2026) | Ayuda afirma supervisión de MINCETUR; no es confirmación del registro (ayuda 28 SEP 2026, leída 08 NOV 2026) |
 | Verificación | KYC, incluida identidad y ubicación, a su criterio (§4.8, 08 NOV 2026) | Identidad y titularidad del medio de pago para retirar (§7.1, 08 NOV 2026) | Cédula; original físico en 30 días, sin retiro hasta verificar (§3, 08 NOV 2026) | Identidad y titularidad del método para retirar (§7.1, 08 NOV 2026) | Nueva verificación con DNI o Carné de Extranjería (ayuda 28 SEP 2026, leída 08 NOV 2026) |
 | Moneda / pagos | Fondos propios, cripto u otros métodos del sitio; algunos no están en todos los países (§7.4/§7.9, 08 NOV 2026) | Sin dato de moneda o lista de métodos en nuestra tabla (alcance de extractos PBA, 08 NOV 2026) | COP, sin cripto (§22, 08 NOV 2026) | Sin dato de moneda o lista de métodos en nuestra tabla (alcance de extractos MX, 08 NOV 2026) | Sin dato de moneda o métodos actuales en nuestra tabla (alcance de ayuda 28 SEP 2026, leída 08 NOV 2026) |
 | Antes de retirar | Apostar 100 % del depósito para solicitar FIAT o cripto (§8.5/§8.10, 08 NOV 2026) | Apostar los fondos depositados en su totalidad (§6.3, 08 NOV 2026) | Apuestas iguales al 100 % de los depósitos; máximo 3 retiros diarios (§4.2, 08 NOV 2026) | Apostar lo depositado por completo al menos una vez (§7.3, 08 NOV 2026) | Sin dato de requisito vigente en nuestra tabla (alcance de ayuda 28 SEP 2026, leída 08 NOV 2026) |
 | Reclamos / jurisdicción contractual | Atención al cliente → CADRE tras decisión final; ley de Curazao (§23/§25, 08 NOV 2026) | Tribunales de PBA, sin perjuicio del IPLyC (§17, 08 NOV 2026) | Reclamo al operador (§13, 08 NOV 2026) | Sin dato de vía de reclamo en nuestra tabla (alcance de extractos MX, 08 NOV 2026) | Sin dato de vía contractual de reclamo en nuestra tabla (alcance de ayuda 28 SEP 2026, leída 08 NOV 2026) |
 
-**Nota Chile (no es una columna de sitio):** El 1 sep 2026, Subtel ordenó a Entel, Movistar, Claro, GTD, WOM y VTR bloquear, en un plazo máximo de 48 horas desde la respectiva notificación, una lista de 42 URLs de sitios de apuestas revisada por la Superintendencia de Casinos de Juego. stake.com está en esa lista. Fuente: Subtel, 1 sep 2026; revisado 8 nov 2026. [Publicación de Subtel](https://www.subtel.gob.cl/subtel-ordena-bloqueo-de-42-sitios-de-apuestas-online/).
+**Nota Chile (no es una columna de sitio):** El 1 sep 2026, Subtel ordenó a Entel, Movistar, Claro, GTD, WOM y VTR bloquear, en un plazo máximo de 48 horas desde la respectiva notificación, una lista de 42 URLs de sitios de apuestas revisada por la Superintendencia de Casinos de Juego. stake.com está en esa lista. Desde el 24 de diciembre de 2026, la Ley 21.866 prohíbe explotar en Chile plataformas de apuestas en línea sin autorización de una ley chilena. Fuente: Subtel, 1 sep 2026; revisado 8 nov 2026. [Publicación de Subtel](https://www.subtel.gob.cl/subtel-ordena-bloqueo-de-42-sitios-de-apuestas-online/).
 
 Para los métodos locales, consulta [retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/): cada dato de esa guía conserva su propia fuente, fecha y alcance de plataforma.
 
@@ -2357,19 +2357,19 @@ Esta guía no dice si apostar online es legal donde vives. Una licencia de Curaz
 
 **Alcance (términos de Stake.com, §14.3; revisado 8 nov 2026):** la restricción de uso alcanza a quienes se encuentran en las jurisdicciones enumeradas o residen en ellas. Argentina, Brasil, Colombia, Cuba, México, Paraguay y Perú figuran en esa lista, entre otras jurisdicciones (24 DIC 2026). El texto también aclara que las restricciones de juego con dinero real se aplican a residentes y ciudadanos de otras naciones mientras estén en una jurisdicción prohibida.
 
-[Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude)
+[Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país. Si el Congreso no la aprueba, pierde efecto el 4 de marzo de 2027, según BNLData.](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude)
 
 **Extracto en inglés del §14.3; omisiones marcadas con […]. No es la lista completa de jurisdicciones excluidas.**
 
 > Persons located in or reside in […] Argentina, […] Brazil, […] Colombia, […] Cuba, […] Mexico, […] Paraguay, […] Peru, […] (the "Prohibited Jurisdictions") are not permitted make use of the Service.
 
-[Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude)
+[Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país. Si el Congreso no la aprueba, pierde efecto el 4 de marzo de 2027, según BNLData.](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude)
 
 **Nuestra traducción del extracto anterior:**
 
 Las personas que se encuentren en […] Argentina, […] Brasil, […] Colombia, […] Cuba, […] México, […] Paraguay, […] Perú, […] o residan en esas jurisdicciones (las Jurisdicciones Prohibidas) no tienen permitido utilizar el Servicio.
 
-[Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude)
+[Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país. Si el Congreso no la aprueba, pierde efecto el 4 de marzo de 2027, según BNLData.](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude)
 
 Fuente de cita y traducción: términos de Stake.com, https://stake.com/policies/terms, §14.3; revisado 8 nov 2026. La dirección es una referencia documental, no un enlace de acceso ni una invitación a usar el servicio.
 
@@ -2404,7 +2404,7 @@ Fuente de cita y traducción: términos de Stake.com, https://stake.com/policies
 **Regulador (dos fuentes distintas):**
 
 - **Operador:** el preámbulo de sus términos y el pie de stake.com.co citan el **Contrato de Concesión C2226 de 2025**, con vencimiento el **29 dic 2030**. Los términos están fechados el 29 oct 2026; ambos textos, revisado 8 nov 2026.
-- **Coljuegos:** su lista "Operadores de Juegos Online Autorizados por Coljuegos", publicación **301841**, muestra **"Contrato 2226 - Stake Colombia S.A.S"** y stake.com.co. La página indica última modificación **30 oct 2026**; revisado 8 nov 2026. Esta fila confirma el número publicado por Coljuegos; no usamos la fila como fuente del vencimiento que afirma el operador.
+- **Coljuegos:** su lista "Operadores de Juegos Online Autorizados por Coljuegos", publicación **301841**, muestra **"Contrato 2226 - Stake Colombia S.A.S"** y stake.com.co. La página indica última modificación **18 dic 2026**; revisado 8 nov 2026. Esta fila confirma el número publicado por Coljuegos; no usamos la fila como fuente del vencimiento que afirma el operador.
 
 **Alcance (Coljuegos, publicación 301841; revisado 8 nov 2026):** el domicilio del jugador registrado en la cuenta debe encontrarse en territorio colombiano. Eso no elimina la exclusión de Colombia en los términos de Stake.com: hablamos de contratos distintos.
 
@@ -2439,17 +2439,19 @@ Fuente de cita y traducción: términos de Stake.com, https://stake.com/policies
 
 **Registro de plataformas tecnológicas (MINCETUR; leído 9 nov 2026):** la búsqueda "Stake" en https://apuestasdeportivas.mincetur.gob.pe/Registro_plataformas_tecnologicas.html muestra dos filas: **PT0000009** (fabricante TG Lab, UAB; plataforma "TGL Lab Plataforma de Juego Remoto usada por Stake Peru S.A.C"; RD 5775-2026; fecha RD 10/08/2026) y **PT0000188** (fabricante Easygo Information Services Pty Ltd; plataforma "Plataforma Base de Stake Perú, Apuestas Deportivas y de Eventos"; RD 7392-2026; fecha RD 25/09/2026). Son certificaciones de plataforma tecnológica. No las presentamos como autorización de operador de stake.pe.
 
+**Registro de Titulares de Autorización de Explotación (MINCETUR; leído el 25 de diciembre de 2026):** El registro de Titulares de Autorización de Explotación del Mincetur (leído el 25 de diciembre de 2026) lista a Stake Perú S.A.C., www.stake.pe, con dos autorizaciones en estado "VIGENTE": juegos y apuestas deportivas, ambas con resolución del 14 de agosto de 2024. Es una autorización de stake.pe, no de Stake.com.
+
 **Alcance:** los términos de Stake.com (§14.3; revisado 8 nov 2026) incluyen a Perú en su prohibición de uso para personas ubicadas allí o que residan allí. La ayuda peruana no se usa para anular esa cláusula ni para invitar a usar Stake.com.
 
 **Cambio de plataforma (misma ayuda del 28 sep 2026; revisado 8 nov 2026):** describe una nueva verificación de identidad con DNI o Carné de Extranjería; dice que el saldo anterior no se mueve automáticamente y que los bonos con requisitos de apuesta pendientes no se transfieren. Es una descripción atribuida de ese cambio, no una regla general sobre todas las cuentas de Stake.
 
-**Qué no sabemos:** no tenemos en esta revisión una fila del registro de autorización de operador de MINCETUR para stake.pe; esa ausencia no es una conclusión de legalidad. Tampoco tenemos los términos completos de stake.pe para afirmar sus condiciones actuales de pagos o retiro. No trasladamos límites publicados antes del cambio de plataforma a la nueva operación.
+**Qué no sabemos:** El registro de Titulares de Autorización de Explotación del Mincetur (leído el 25 de diciembre de 2026) lista a Stake Perú S.A.C., www.stake.pe, con dos autorizaciones en estado "VIGENTE": juegos y apuestas deportivas, ambas con resolución del 14 de agosto de 2024. Es una autorización de stake.pe, no de Stake.com. No tenemos los términos completos de stake.pe para afirmar sus condiciones actuales de pagos o retiro. No trasladamos límites publicados antes del cambio de plataforma a la nueva operación.
 
 ### Chile: una ausencia no es permiso
 
 Chile no aparece en la lista del §14.3 de Stake.com. Eso no significa que Stake.com esté permitido ni disponible en Chile, y esta guía no dice que lo esté.
 
-El 1 sep 2026, Subtel ordenó a Entel, Movistar, Claro, GTD, WOM y VTR bloquear, en un plazo máximo de 48 horas desde la respectiva notificación, una lista de 42 URLs de sitios de apuestas revisada por la Superintendencia de Casinos de Juego. stake.com está en esa lista.
+El 1 sep 2026, Subtel ordenó a Entel, Movistar, Claro, GTD, WOM y VTR bloquear, en un plazo máximo de 48 horas desde la respectiva notificación, una lista de 42 URLs de sitios de apuestas revisada por la Superintendencia de Casinos de Juego. stake.com está en esa lista. Desde el 24 de diciembre de 2026, la Ley 21.866 prohíbe explotar en Chile plataformas de apuestas en línea sin autorización de una ley chilena.
 
 Esta guía no explica cómo evitar ese bloqueo.
 
@@ -2477,7 +2479,7 @@ En la revisión del **30 oct 2026**, no encontramos una explicación general sob
 2. **Colombia:** contrasta empresa, dominio y contrato en la lista de operadores de coljuegos.gov.co. La referencia usada aquí es la publicación 301841, revisado 8 nov 2026.
 3. **PBA:** consulta la página de juego online del IPLyC y la resolución provincial. La página sitúa sus reglas en la Provincia de Buenos Aires y dice que los sitios legales de apuestas terminan en .bet.ar; revisado 8 nov 2026. Esa frase no transforma cualquier dominio en una autorización ni amplía el alcance provincial.
 4. **México:** compara la permisionaria y el permiso que declaran los términos con el listado de páginas web autorizadas de SEGOB y su columna de Status Operacional. En la lectura del 9 nov 2026, la fila 92 de www.stake.mx muestra "Páginas web Baja Temporal"; esa etiqueta se cita literalmente y no se interpreta aquí.
-5. **Perú:** distingue el Registro de plataformas tecnológicas de cualquier registro de autorización de operador. En la lectura del 9 nov 2026, PT0000009 (TG Lab) y PT0000188 (Easygo) aparecen como certificaciones de plataforma asociadas a Stake Perú; no son por sí solas una autorización de operador de stake.pe. La ausencia de una fila de operador en esta revisión no es una conclusión de legalidad.
+5. **Perú:** distingue el Registro de plataformas tecnológicas de cualquier registro de autorización de operador. En la lectura del 9 nov 2026, PT0000009 (TG Lab) y PT0000188 (Easygo) aparecen como certificaciones de plataforma asociadas a Stake Perú; no son por sí solas una autorización de operador de stake.pe. El registro de Titulares de Autorización de Explotación del Mincetur (leído el 25 de diciembre de 2026) lista a Stake Perú S.A.C., www.stake.pe, con dos autorizaciones en estado "VIGENTE": juegos y apuestas deportivas, ambas con resolución del 14 de agosto de 2024. Es una autorización de stake.pe, no de Stake.com.
 6. Entra solo desde un favorito que guardaste tú, no desde un enlace que te mandaron. Ante una exigencia de pagar para liberar un saldo, consulta [depositar para retirar](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/).
 7. Revisa el contrato y las condiciones de verificación y retiro: [antes de retirar: rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/). Una condición contractual no es una recomendación de seguir apostando para recuperar dinero.
 
@@ -2513,11 +2515,11 @@ En la revisión del 30 oct 2026, no encontramos una explicación general sobre e
 
 ### ¿Stake.com se puede usar desde Chile?
 
-Chile no aparece en la lista del §14.3 de Stake.com. Eso no significa que Stake.com esté permitido ni disponible en Chile, y esta guía no dice que lo esté. El 1 sep 2026, Subtel ordenó a Entel, Movistar, Claro, GTD, WOM y VTR bloquear, en un plazo máximo de 48 horas desde la respectiva notificación, una lista de 42 URLs de sitios de apuestas revisada por la Superintendencia de Casinos de Juego. stake.com está en esa lista. Esta guía no explica cómo evitar ese bloqueo. Fuente: Subtel, 1 sep 2026; revisado 8 nov 2026. Términos de Stake.com, §14.3; revisado 8 nov 2026.
+Chile no aparece en la lista del §14.3 de Stake.com. Eso no significa que Stake.com esté permitido ni disponible en Chile, y esta guía no dice que lo esté. El 1 sep 2026, Subtel ordenó a Entel, Movistar, Claro, GTD, WOM y VTR bloquear, en un plazo máximo de 48 horas desde la respectiva notificación, una lista de 42 URLs de sitios de apuestas revisada por la Superintendencia de Casinos de Juego. stake.com está en esa lista. Desde el 24 de diciembre de 2026, la Ley 21.866 prohíbe explotar en Chile plataformas de apuestas en línea sin autorización de una ley chilena. Esta guía no explica cómo evitar ese bloqueo. Fuente: Subtel, 1 sep 2026; revisado 8 nov 2026. Términos de Stake.com, §14.3; revisado 8 nov 2026.
 
 ### ¿Stake Perú es lo mismo que Stake.com?
 
-La ayuda de Stake Perú del 28 sep 2026 dice que desde el 1 oct 2026 funciona en la plataforma global de Stake y que sigue autorizado y supervisado por MINCETUR; revisado 8 nov 2026. Es una afirmación del operador. El Registro de plataformas tecnológicas de MINCETUR (leído 9 nov 2026) muestra PT0000009 (TG Lab, UAB) y PT0000188 (Easygo Information Services Pty Ltd) como certificaciones de plataforma asociadas a Stake Perú; no son una fila de autorización de operador. La ausencia de esa fila de operador en esta revisión no es una conclusión de legalidad. Compartir plataforma no acredita que el contrato o la autorización sean los mismos. Los términos de Stake.com (§14.3, revisado 8 nov 2026) siguen incluyendo a Perú entre las jurisdicciones desde donde no se permite usar su servicio.
+La ayuda de Stake Perú del 28 sep 2026 dice que desde el 1 oct 2026 funciona en la plataforma global de Stake y que sigue autorizado y supervisado por MINCETUR; revisado 8 nov 2026. Es una afirmación del operador. El Registro de plataformas tecnológicas de MINCETUR (leído 9 nov 2026) muestra PT0000009 (TG Lab, UAB) y PT0000188 (Easygo Information Services Pty Ltd) como certificaciones de plataforma asociadas a Stake Perú; no son una fila de autorización de operador. El registro de Titulares de Autorización de Explotación del Mincetur (leído el 25 de diciembre de 2026) lista a Stake Perú S.A.C., www.stake.pe, con dos autorizaciones en estado "VIGENTE": juegos y apuestas deportivas, ambas con resolución del 14 de agosto de 2024. Es una autorización de stake.pe, no de Stake.com. Compartir plataforma no acredita que el contrato o la autorización sean los mismos. Los términos de Stake.com (§14.3, revisado 8 nov 2026) siguen incluyendo a Perú entre las jurisdicciones desde donde no se permite usar su servicio.
 
 ## Fuentes y fechas
 
@@ -2558,12 +2560,18 @@ La ayuda de Stake Perú del 28 sep 2026 dice que desde el 1 oct 2026 funciona en
 ### Perú
 
 - Operador / fuente (ayuda de Stake Perú, artículo del 28 sep 2026; revisado 8 nov 2026)
+- Registro de Titulares de Autorización de Explotación (MINCETUR; leído el 25 de diciembre de 2026)
 - Registro de plataformas tecnológicas (MINCETUR; leído 9 nov 2026)
 - Cambio de plataforma (misma ayuda del 28 sep 2026; revisado 8 nov 2026)
 
 ### Chile
 
 - Fuente: Subtel, 1 sep 2026; revisado 8 nov 2026.
+- Ley 21.866, Diario Oficial, 24 de diciembre de 2026.
+
+### Brasil
+
+- [BNLData, MP 1.394/2026, 24 dic 2026](https://bnldata.com.br/e-oficial-mp-das-bets-fica-para-2027-e-cai-no-colo-do-novo-congresso/)
 
 ### Tabla, bloqueo y comprobación
 
@@ -3269,7 +3277,7 @@ Guía · +18 · alfabetización
 
 Goated es un casino cripto operado por Mirai Kaze Ltd, con licencia de Anjouan ALSI-202411063-FI2. El 21 de diciembre de 2026 Dana White anunció que lo había comprado. El precio, el vendedor y el porcentaje de participación no se revelaron. Esa compra no es una señal de confianza ni de seguridad. Una licencia de Anjouan no es una licencia local en ningún país de Latinoamérica. Esta guía no dice que Goated sea legal, esté disponible ni autorizado en un país concreto. +18.
 
-Revisado el 23 dic 2026
+Revisado el 25 dic 2026
 
 ## 1. Lo esencial
 
@@ -3335,7 +3343,7 @@ Según la ayuda "Where can I play on Goated?", del 21 dic 2026, leída el 23 dic
 - De la región LatAm y Caribe hispanohablante, en esa lista de verificación figuran Cuba y Puerto Rico (además de Curaçao y las Islas Vírgenes de EE. UU. en el Caribe).
 - México, Colombia, Perú, Chile, Argentina, Brasil, Uruguay, Ecuador y Venezuela no aparecen en esa lista propia.
 
-Atención (25 nov 2026): el [Ministerio de Salud de Brasil](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude) indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.
+Atención (25 nov 2026): el [Ministerio de Salud de Brasil](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude) indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país. Si el Congreso no la aprueba, pierde efecto el 4 de marzo de 2027, según [BNLData](https://bnldata.com.br/e-oficial-mp-das-bets-fica-para-2027-e-cai-no-colo-do-novo-congresso/).
 
 ### b) Situación regulatoria local
 
@@ -3828,9 +3836,9 @@ URL: https://www.planetaruleta.com/paises/colombia/
 
 # Casinos cripto en Chile: qué cambia con la prohibición y qué dice cada casino
 
-**El 22 de diciembre de 2026, el Congreso aprobó prohibir las plataformas de apuestas en línea que no tengan autorización de una ley chilena, sin importar desde dónde operen.** Al 24 de diciembre no encontramos su publicación en el Diario Oficial. Además, stake.com está en una orden de bloqueo desde septiembre.
+**La Ley 21.866, publicada en el Diario Oficial el 24 de diciembre de 2026, prohíbe explotar en Chile plataformas de apuestas en línea sin autorización de una ley chilena, sin importar desde dónde operen.** Además, stake.com está en una orden de bloqueo desde septiembre.
 
-Revisado el 24 de diciembre de 2026. Solo para mayores de 18.
+Revisado el 25 de diciembre de 2026. Solo para mayores de 18.
 
 ## Dónde está la ley
 
@@ -3841,9 +3849,9 @@ Revisado el 24 de diciembre de 2026. Solo para mayores de 18.
   22 de diciembre de 2026
 - Diario Oficial
 
-  Sin publicar
+  Publicada
 
-  No la encontramos al 24 de diciembre
+  24 de diciembre de 2026, Ley 21.866
 - Stake.com
 
   Orden de bloqueo
@@ -3852,41 +3860,41 @@ Revisado el 24 de diciembre de 2026. Solo para mayores de 18.
 
 ## Qué cambia con la nueva ley
 
-Tema Qué aprobó el Congreso Desde cuándo
+Tema Qué dice la ley Desde cuándo
 
 Plataformas
 
-Qué aprobó el Congreso
+Qué dice la ley
 
-No pueden operar comercialmente en Chile sin autorización legal. Una licencia extranjera no basta
+No pueden operar comercialmente en Chile sin autorización legal. Una licencia extranjera no basta. Artículo 101
 
 Desde cuándo
 
-Al publicarse la ley
+Desde el 24 de diciembre de 2026
 
 Bancos y tarjetas
 
-Qué aprobó el Congreso
+Qué dice la ley
 
-No pueden procesar pagos para apostar en plataformas prohibidas
+No pueden procesar pagos para apostar en plataformas prohibidas. Artículo 101
 
 Desde cuándo
 
-Al publicarse la ley
+Desde el 24 de diciembre de 2026
 
 Publicidad
 
-Qué aprobó el Congreso
+Qué dice la ley
 
-Prohibida en recintos deportivos públicos y en la ropa de deportistas
+Prohibida en recintos deportivos públicos y en la ropa de deportistas. Artículo 100
 
 Desde cuándo
 
-Tres meses después
+Tres meses después de la publicación, hacia el 24 de marzo de 2027
 
 Si tienes saldo en un sitio extranjero
 
-Revisa ahora cómo retirarlo. Las vías que pasan por bancos o tarjetas podrían dejar de funcionar.
+Revisa ahora cómo retirarlo. Los bancos y medios de pago que operan en Chile ya no pueden procesar pagos para financiar apuestas en plataformas prohibidas. Según BioBioChile, la ley no dice qué pasa con los saldos de los usuarios.
 
 ## Qué dice cada casino sobre Chile
 
@@ -3922,7 +3930,7 @@ No está en su lista de países restringidos
 
 Pagos locales
 
-Compra de cripto por Khipu o Webpay, con Swapped
+Su ayuda lista Khipu y Webpay para comprar cripto, con Swapped. Es anterior a la ley y puede no funcionar
 
 [Rainbet](https://www.planetaruleta.com/casinos/rainbet/)
 
@@ -3934,7 +3942,7 @@ Excluye los países donde el juego en línea está prohibido
 
 Pagos locales
 
-Retiro con AstroPay
+Su ayuda lista retiro con AstroPay. Es anterior a la ley y puede no funcionar
 
 [Roobet](https://www.planetaruleta.com/casinos/roobet/)
 
@@ -3968,9 +3976,9 @@ Pagos locales
 
 Sin método local publicado
 
-Estas respuestas son anteriores a la nueva ley y pueden cambiar.
+Leímos estas páginas el 25 de diciembre de 2026 y ninguna menciona la nueva ley. Rainbet excluye los países donde el juego en línea está prohibido, y Shuffle los lugares donde la ley no lo permite. No confirmamos si ya aplican esas cláusulas a Chile. Pregunta a soporte antes de depositar.
 
-Te avisamos cuando la ley se publique y qué cambia.
+Te avisamos si un casino deja de aceptar Chile o si la ley cambia.
 
 [Avísame en Telegram](https://t.me/planetaruleta)
 
@@ -3983,7 +3991,7 @@ Subtel publicó la lista de los 42 sitios que ordenó bloquear el 1 de septiembr
 Esto es información general, no asesoría legal.
 
 - De los siete casinos de esta página, solo encontramos stake.com en esa lista.
-- El 21 de septiembre se sumaron 37 dominios. No encontramos esa lista completa.
+- El 21 de septiembre se sumaron 37 dominios. No encontramos esa lista completa. La prensa nombró 15 marcas, y ninguna es uno de los siete casinos de esta página.
 - La Corte Suprema ya había ordenado bloquear sitios de apuestas deportivas sin autorización en 2023 y en 2025.
 
 ## Qué opciones son legales en línea
@@ -4004,6 +4012,9 @@ Salud Responde, del Ministerio de Salud.
 
 Fuentes y fechas
 
+- [Diario Oficial, Ley 21.866](https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf)
+- [BioBioChile, artículos 100 y 101](https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/tras-su-publicacion-en-el-diario-oficial-ya-es-ilegal-procesar-pagos-de-apuestas-en-casinos-online.shtml)
+- [T13, los 37 dominios](https://www.t13.cl/noticia/nacional/subtel-ordena-bloquear-37-sitios-apuestas-linea-nuevos-dominios-mira-autoridad-21-9-2026)
 - [Qué cambia con la ley](https://www.malaespinacheck.cl/pais/2026/12/23/del-bloqueo-de-sitios-a-la-prohibicion-de-pagos-bancarios-que-cambia-con-la-normativa-sobre-apuestas-online-aprobada-por-el-congreso/)
 - [Estado de la ley](https://www.theclinic.cl/2026/12/23/quiroz-confirmo-que-gobierno-no-ira-al-tc-plataformas-de-apuestas-en-linea-y-publicidad-en-recintos-y-vestimentas-deportivas-quedan-prohibidas-en-chile)
 - [Subtel, los 42 sitios](https://www.subtel.gob.cl/subtel-ordena-bloqueo-de-42-sitios-de-apuestas-online/)
@@ -4031,7 +4042,7 @@ URL: https://www.planetaruleta.com/paises/chile/
 
 **Stake.com no acepta Perú. Duelbits sí lo nombra como país aceptado.** En ninguno de los siete encontramos un método de pago en soles. En Perú, una plataforma necesita autorización del Mincetur, y aceptar jugadores peruanos no es lo mismo que tenerla.
 
-Revisado el 24 de diciembre de 2026. Solo para mayores de 18.
+Revisado el 25 de diciembre de 2026. Solo para mayores de 18.
 
 ## Pagos desde Perú
 
@@ -4151,19 +4162,20 @@ En la práctica, eso deja la cripto como la vía principal. Pasarla a soles depe
 
 El Mincetur tiene un registro de plataformas autorizadas.
 
-[Abrir el registro del Mincetur](https://consultasenlinea.mincetur.gob.pe/webCasinos/Index.aspx)
+[Abrir el registro del Mincetur](https://apuestasdeportivas.mincetur.gob.pe/Titulares_autorizacion.html)
 
 Esto es información general, no asesoría legal.
 
 - La Ley 31557 exige autorización del Mincetur y prohíbe la publicidad de plataformas no autorizadas.
 - El Mincetur informó el 2 de octubre de 2026 que bloqueó 50 plataformas, 86 en lo que iba del año.
-- En el registro, leído el 24 de diciembre de 2026, no encontramos ninguno de los siete sitios de esta página. stake.pe es una dirección distinta de Stake.com.
+- En el registro, leído el 25 de diciembre de 2026, no encontramos ninguno de los siete sitios de esta página. Sí aparece www.stake.pe, a nombre de Stake Perú S.A.C., con autorización vigente para juegos y para apuestas deportivas. Es una dirección distinta de Stake.com, que no acepta Perú.
 
 ## Cómo ver si una plataforma está autorizada
 
 1. Abre el registro del Mincetur.
 2. Busca la empresa y también la dirección exacta del sitio.
 3. No te guíes por la terminación. Una dirección ".pe" no prueba que haya permiso, y una ".com" no prueba que falte.
+4. Mira también la columna Estado: algunas autorizaciones figuran con suspensión temporal.
 
 ## Si algo sale mal
 
@@ -4181,6 +4193,7 @@ La Línea 113 del Ministerio de Salud es gratuita y atiende las 24 horas.
 
 Fuentes y fechas
 
+- [Mincetur, titulares de autorización](https://apuestasdeportivas.mincetur.gob.pe/Titulares_autorizacion.html)
 - [Ley 31557, artículo 30](https://consultasenlinea.mincetur.gob.pe/casinos/archivos/2022LEY31557.pdf)
 - [Mincetur, bloqueos](https://www.elperuano.pe/noticia/305981-mincetur-y-mtc-bloquean-50-plataformas-de-apuestas-no-autorizadas)
 - [Reclamos, dominios y registro](https://gamblingmaps.org/map/regulations/peru)
