@@ -131,7 +131,7 @@ def e(text: str) -> str:
 # Dated warning. The sentence is a paraphrase, so it is not quoted.
 # Same Ministério da Saúde URL as /juego-responsable/ (no params).
 WARN_URL = "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude"
-WARN_TEXT = "Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país."
+WARN_TEXT = "Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país. Si el Congreso no la aprueba, pierde efecto el 4 de marzo de 2027, según BNLData."
 
 
 def peel_warn(text: str) -> tuple[str, bool]:
@@ -642,7 +642,7 @@ def render_index() -> str:
 
 def newest_casinos_date() -> str:
     """Newest reading date already published on the seven fichas."""
-    dates = ["2026-12-24"]
+    dates = ["2026-12-25"]
     for data in FICHAS.values():
         for key in ("modified", "reviewed", "published"):
             value = data.get(key)
@@ -773,7 +773,7 @@ FICHAS = {
         "h1": "Shuffle: ficha de casino",
         "title": "Shuffle: licencia, KYC y rakeback (ficha) | Planeta Ruleta",
         "description": "Rakeback 5% del house edge (Bronze) y licencia Curaçao OGL/2024/1337/0628. Sin puntaje. Una licencia offshore no es una licencia local de tu país. +18.",
-        "modified": "2026-12-24",
+        "modified": "2026-12-25",
         "lede": [
             "Shuffle está en Casinos como operador crypto/offshore, con licencia de Curaçao publicada a nombre de Natural Nine B.V.",
             "El dato de bono que la fila defiende es rakeback de casino. El Level Up es otra señal, con números aproximados. Revisar la ley local es responsabilidad tuya. +18.",
@@ -871,7 +871,7 @@ FICHAS = {
         "h1": "Stake: ficha de casino",
         "title": "Stake: licencia, KYC y rakeback (ficha) | Planeta Ruleta",
         "description": "Según sus términos (§14.3, leídos el 24 dic 2026), Stake.com no se puede usar desde Argentina, Brasil, Colombia, Cuba, México, Paraguay ni Perú. Licencia de Curazao. +18.",
-        "modified": "2026-12-24",
+        "modified": "2026-12-25",
         "lede": [
             "Stake está en Casinos como operador crypto/offshore. Los Terms de Stake.com (§14.3, verificados el 30 oct 2026) listan a Argentina, Colombia, México y Perú, junto con otros países, como \"Prohibited Jurisdictions\": desde ahí no se puede usar Stake.com.",
             "La licencia que citamos sale de un certificado de la Curaçao Gaming Authority (CGA): el número de licencia no aparece en los Terms de Stake.com (verificados el 30 oct 2026) ni en el texto del pie del sitio (verificado el 31 oct 2026). Revisar la ley local es responsabilidad tuya. +18.",
@@ -949,7 +949,7 @@ FICHAS = {
         "h1_visible": "Bono Cloudbet: qué incluye y qué no",
         "title": "Bono Cloudbet 2026: paquete hasta 2.500 USD, giros gratis y bono sin depósito",
         "description": "Bono Cloudbet: paquete de hasta 2.500 USD en 30 días, con 10% de rakeback y cash drops. Giros gratis, bono sin depósito, KYC y retiro, según sus términos. +18.",
-        "modified": "2026-12-24",
+        "modified": "2026-12-25",
         "dateline": '<span>Bono, giros y retiros revisados el 23 dic 2026 · ficha del <time datetime="2026-11-23">23 nov 2026</time></span>',
         "lede": [
             "El paquete de bienvenida de Cloudbet llega hasta 2.500 USD en 30 días, con 10% de rakeback en casino y cash drops, y no incluye giros gratis. No es un bono de depósito con match; lo del calendario hay que reclamarlo en 24 horas o se pierde. +18.",
@@ -1087,7 +1087,7 @@ FICHAS = {
         "h1": "Roobet: ficha de casino",
         "title": "Roobet: licencia, KYC y rakeback (ficha) | Planeta Ruleta",
         "description": "Instant rakeback y +10% por 24 h al registrarse. Licencia de Curaçao según sus términos. Una licencia offshore no es una licencia local de tu país. +18.",
-        "modified": "2026-12-24",
+        "modified": "2026-12-25",
         "lede": [
             "Roobet está en Casinos como operador crypto/offshore. El help declara instant rakeback y, al registrarse, un boost de +10% durante 24 horas.",
             "Esta ficha no pone nota ni abre un depósito. La licencia sale de sus términos (§1) y del pie de su home; el sportsbook, de su home (verificados el 31 oct 2026). No tenemos captura del registro del regulador de Curaçao para ese número. Revisar la ley local es responsabilidad tuya. +18.",
@@ -1156,7 +1156,7 @@ FICHAS = {
         "h1": "Duelbits: ficha de casino",
         "title": "Duelbits: licencia, KYC y métodos (ficha) | Planeta Ruleta",
         "description": "Duelbits: licencia CGA OGL/2024/1507/0838. Sin puntaje. Una licencia offshore no es una licencia local de tu país. +18.",
-        "modified": "2026-12-24",
+        "modified": "2026-12-25",
         "published": "2026-10-24",
         "lede": [
             "Duelbits es un casino cripto con licencia de Curaçao. El certificado de la Curaçao Gaming Authority muestra la licencia OGL/2024/1507/0838 como activa, a nombre de Liquid Entertainment N.V. No es una licencia de México ni de Argentina.",
@@ -1214,7 +1214,7 @@ FICHAS = {
         "h1": "Goated: ficha de casino",
         "title": "Goated: licencia, KYC y retiro (ficha) | Planeta Ruleta",
         "description": "Goated: licencia de Anjouan ALSI-202411063-FI2, KYC Nivel 1 antes del depósito y retiro 1x. Sin puntaje. Una licencia offshore no es una licencia local de tu país. +18.",
-        "modified": "2026-12-23",
+        "modified": "2026-12-25",
         "published": "2026-12-23",
         "reviewed": "2026-12-23",
         "lede": [

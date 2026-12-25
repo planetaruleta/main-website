@@ -220,6 +220,12 @@
   ],
   "senales_timeline": [
     {
+      "id": "regulacion-chile-ley-21866-publicada-2026-12-25",
+      "tipo": "regulacion",
+      "fecha": "2026-12-25",
+      "status": "ready"
+    },
+    {
       "id": "lobby-goated-dana-race-2026-12-23",
       "tipo": "lobby",
       "fecha": "2026-12-23",
@@ -316,8 +322,8 @@
       "jurisdiccion": "PE",
       "operador_slug": null,
       "operador_nombre": null,
-      "titulo": "Perú: el reglamento de apuestas a distancia está en consulta pública hasta el 5 NOV",
-      "resumen": "El MINCETUR publicó un proyecto que modifica el reglamento de la Ley 31557 (juegos y apuestas deportivas a distancia). Aún no está vigente. Es una consulta pública: pueden opinar entidades y personas interesadas, por el portal del MINCETUR, su mesa de partes o el correo que indica la resolución. El plazo vence el 5 de noviembre de 2026. Después, el MINCETUR sistematiza y analiza los comentarios.",
+      "titulo": "Perú: la consulta del reglamento de apuestas a distancia cerró el 5 de noviembre de 2026",
+      "resumen": "La consulta cerró el 5 de noviembre de 2026.",
       "numero_objeto": "5 NOV",
       "claim_layer": "editorial",
       "fuentes": [

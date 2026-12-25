@@ -8,7 +8,13 @@ import html
 WARN_URL = "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-mental/nao-aposte-sua-saude"
 WARN_TEXT = (
     "Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la "
-    "MP 1.394/2026 prohíbe casinos y apuestas online en todo el país."
+    "MP 1.394/2026 prohíbe casinos y apuestas online en todo el país. "
+    "Si el Congreso no la aprueba, pierde efecto el 4 de marzo de 2027, según BNLData."
+)
+BNLDATA = "https://bnldata.com.br/e-oficial-mp-das-bets-fica-para-2027-e-cai-no-colo-do-novo-congresso/"
+CHILE_LEY = (
+    "Desde el 24 de diciembre de 2026, la Ley 21.866 prohíbe explotar en Chile "
+    "plataformas de apuestas en línea sin autorización de una ley chilena."
 )
 OFFSHORE = "Una licencia offshore no es una licencia local de tu país."
 LAW = "Revisar la ley local es responsabilidad tuya. +18."
@@ -55,12 +61,12 @@ def warn() -> str:
 # Newest reading or promo date already published on each ficha.
 UPDATED = {
     "rainbet": "2026-12-23",
-    "shuffle": "2026-12-24",
-    "stake": "2026-12-24",
-    "cloudbet": "2026-12-24",
-    "roobet": "2026-12-24",
-    "duelbits": "2026-12-24",
-    "goated": "2026-12-23",
+    "shuffle": "2026-12-25",
+    "stake": "2026-12-25",
+    "cloudbet": "2026-12-25",
+    "roobet": "2026-12-25",
+    "duelbits": "2026-12-25",
+    "goated": "2026-12-25",
 }
 
 CGA_PDF = "https://gamingcontrol.spin-cdn.com/media/license_registry/20261223_20261223_ogl_registry.pdf"
@@ -249,6 +255,7 @@ LAYOUTS["shuffle"] = {
         ("https://cga.cw/register/verify/OGL/2024/1337/0628", "Registro CGA", "consultado el 24 de diciembre de 2026"),
         (CGA_PDF, "Lista de licencias CGA", "23 de diciembre de 2026"),
         (WARN_URL, "Aviso de Brasil", "25 de noviembre de 2026"),
+        (BNLDATA, "BNLData, MP 1.394/2026", "24 de diciembre de 2026"),
     ],
 }
 
@@ -265,7 +272,7 @@ LAYOUTS["stake"] = {
     "band_title": "Antes de depositar en Stake",
     "band": [
         ("Siete países de la región no pueden usarlo", "Los términos §14.3 listan Argentina, Brasil, Colombia, Cuba, México, Paraguay y Perú como jurisdicciones prohibidas."),
-        ("Chile bloqueó stake.com", "El 1 de septiembre de 2026 Subtel ordenó bloquear stake.com junto con otros 41 sitios."),
+        ("Chile bloqueó stake.com", "El 1 de septiembre de 2026 Subtel ordenó bloquear stake.com junto con otros 41 sitios. " + CHILE_LEY),
         ("Puede pedirte documentos en cualquier momento", "Los términos §4.8 y §8.12 le permiten pedirlos cuando quiera y antes de cualquier retiro. No publican un monto."),
     ],
     "bonus_title": "El rakeback de Stake",
@@ -281,7 +288,7 @@ LAYOUTS["stake"] = {
     ],
     "pays_title": "Depositar y retirar en tu moneda",
     "pays": [],
-    "pays_none": "Argentina, Brasil, Colombia, Cuba, México, Paraguay y Perú están prohibidos en Stake.com. En Chile, stake.com está bloqueado por orden de Subtel. La ayuda de tarjetas lista moneda local en Costa Rica, Guatemala, Honduras, Jamaica, Nicaragua y Trinidad y Tobago, y dólares en Ecuador, El Salvador, Haití, Panamá, República Dominicana y Uruguay. En Bolivia, una guía de Stake del 13 de mayo de 2026 describe depósitos y retiros de 40 a 6.000 bolivianos por operación, con documento de identidad. Lectura del 24 de diciembre de 2026. Pagar en moneda local no es una licencia local.",
+    "pays_none": "Argentina, Brasil, Colombia, Cuba, México, Paraguay y Perú están prohibidos en Stake.com. En Chile, stake.com está bloqueado por orden de Subtel. " + CHILE_LEY + " La ayuda de tarjetas lista moneda local en Costa Rica, Guatemala, Honduras, Jamaica, Nicaragua y Trinidad y Tobago, y dólares en Ecuador, El Salvador, Haití, Panamá, República Dominicana y Uruguay. En Bolivia, una guía de Stake del 13 de mayo de 2026 describe depósitos y retiros de 40 a 6.000 bolivianos por operación, con documento de identidad. Lectura del 24 de diciembre de 2026. Pagar en moneda local no es una licencia local.",
     "pays_extra": "Ojo con Paraguay: la ayuda de tarjetas todavía lo lista con dólares, pero los términos lo prohíben.",
     "pays_warn": False,
     "steps_title": "Qué te piden para verificar la cuenta",
@@ -341,6 +348,7 @@ LAYOUTS["stake"] = {
             "leído el 31 de octubre de 2026",
         ),
         (WARN_URL, "Aviso de Brasil", "25 de noviembre de 2026"),
+        (BNLDATA, "BNLData, MP 1.394/2026", "24 de diciembre de 2026"),
     ],
 }
 
@@ -376,7 +384,7 @@ LAYOUTS["rainbet"] = {
     "pays": [
         (
             "Retiro fiat con AstroPay",
-            "AstroPay: Argentina, Chile, Colombia, Ecuador, México y Uruguay. Perú no figura. Mínimo 50, sin moneda aclarada. Comisión 0,5 %. Cuenta AstroPay activa. Leído el 23 de diciembre de 2026.",
+            "AstroPay: Argentina, Chile, Colombia, Ecuador, México y Uruguay. " + CHILE_LEY + " Perú no figura. Mínimo 50, sin moneda aclarada. Comisión 0,5 %. Cuenta AstroPay activa. Leído el 23 de diciembre de 2026.",
         ),
         (
             "Retiro en cripto",
@@ -440,6 +448,7 @@ LAYOUTS["rainbet"] = {
         ("https://help.rainbet.com/en/articles/16312455-wager-requirement-for-deposits", "Ayuda: requisito de apuesta del depósito", "leída el 23 de diciembre de 2026"),
         (ANJOUAN, "Registro de Anjouan", "consultado el 24 de diciembre de 2026"),
         (WARN_URL, "Aviso de Brasil", "25 de noviembre de 2026"),
+        (BNLDATA, "BNLData, MP 1.394/2026", "24 de diciembre de 2026"),
     ],
 }
 
@@ -484,7 +493,7 @@ LAYOUTS["cloudbet"] = {
     "pays": [
         (
             "México, Colombia y Chile",
-            "Depósitos en cripto. Sin cripto, Swapped: SPEI en México, PSE en Colombia, Khipu o Webpay en Chile. Leído el 23 de diciembre de 2026.",
+            "Depósitos en cripto. Sin cripto, Swapped: SPEI en México, PSE en Colombia, Khipu o Webpay en Chile. " + CHILE_LEY + " Leído el 23 de diciembre de 2026.",
         ),
         (
             "Retiro en cripto",
@@ -506,7 +515,7 @@ LAYOUTS["cloudbet"] = {
     "faqs": [
         (
             "¿Puedo depositar en Cloudbet en moneda local?",
-            "Según su ayuda de métodos de pago, leída el 23 de diciembre de 2026, Cloudbet acepta depósitos en cripto. Si no tienes cripto, la compra pasa por Swapped. SPEI en México, PSE en Colombia, Khipu o Webpay en Chile. Argentina y Perú no figuran. +18.",
+            "Según su ayuda de métodos de pago, leída el 23 de diciembre de 2026, Cloudbet acepta depósitos en cripto. Si no tienes cripto, la compra pasa por Swapped. SPEI en México, PSE en Colombia, Khipu o Webpay en Chile. " + CHILE_LEY + " Argentina y Perú no figuran. +18.",
         ),
         (
             "¿Qué licencia publica Cloudbet?",
@@ -553,6 +562,7 @@ LAYOUTS["cloudbet"] = {
         ("https://www.cloudbet.com/es/support/articles/103215-se-requiere-un-minimo-de-deposito", "Depósito mínimo", "ayuda en español, 23 de noviembre de 2026"),
         ("https://www.cloudbet.com/es/support/articles/103336-cual-es-la-apuesta-minima", "Apuesta mínima", "ayuda en español, 23 de noviembre de 2026"),
         (WARN_URL, "Aviso de Brasil", "25 de noviembre de 2026"),
+        (BNLDATA, "BNLData, MP 1.394/2026", "24 de diciembre de 2026"),
     ],
 }
 
@@ -663,6 +673,7 @@ LAYOUTS["roobet"] = {
         (ANJOUAN, "Registro de Anjouan", "leído el 24 de diciembre de 2026"),
         ("https://roobet.com/promotions/nba-heat-check", "Heat Check", "promo terminada"),
         (WARN_URL, "Aviso de Brasil", "25 de noviembre de 2026"),
+        (BNLDATA, "BNLData, MP 1.394/2026", "24 de diciembre de 2026"),
     ],
 }
 
@@ -673,7 +684,7 @@ LAYOUTS["duelbits"] = {
         ("Bono", "Hasta 25 % de rakeback, de la ventaja de la casa", False),
         ("Antes de retirar", "Apostar el 10 % del depósito", False),
         ("Documentos", "Cerca de 2.000 EUR acumulados, o en cualquier momento", False),
-        ("Países", "Acepta México, Argentina, Colombia, Chile y Perú. Excluye Cuba", False),
+        ("Países", "Acepta México, Argentina, Colombia, Chile y Perú. " + CHILE_LEY + " Excluye Cuba", False),
     ],
     "band_title": "Antes de depositar en Duelbits",
     "band": [
@@ -713,7 +724,7 @@ LAYOUTS["duelbits"] = {
         ),
         (
             "¿En qué países no se puede usar?",
-            "Según el centro de ayuda (artículo 16451925), la lista de países restringidos incluye, entre otros, Cuba, Estados Unidos, Reino Unido, España, Francia e Italia. México, Argentina, Colombia, Chile, Perú y Brasil figuran como aceptados. Que acepte un país no es una licencia local. Atención (25 nov 2026): el Ministerio de Salud de Brasil indica que la MP 1.394/2026 prohíbe casinos y apuestas online en todo el país.",
+            "Según el centro de ayuda (artículo 16451925), la lista de países restringidos incluye, entre otros, Cuba, Estados Unidos, Reino Unido, España, Francia e Italia. México, Argentina, Colombia, Chile, Perú y Brasil figuran como aceptados. " + CHILE_LEY + " Que acepte un país no es una licencia local. " + WARN_TEXT,
         ),
         (
             "¿Cuánto hay que apostar antes de retirar?",
@@ -738,6 +749,7 @@ LAYOUTS["duelbits"] = {
         (CGA_PDF, "Lista de licencias CGA", "23 de diciembre de 2026"),
         (ANJOUAN, "Registro de Anjouan", "leído el 24 de diciembre de 2026"),
         (WARN_URL, "Aviso de Brasil", "25 de noviembre de 2026"),
+        (BNLDATA, "BNLData, MP 1.394/2026", "24 de diciembre de 2026"),
     ],
 }
 
@@ -823,6 +835,7 @@ LAYOUTS["goated"] = {
         ("https://www.goated.com/help/article/9378854-deposits-and-withdrawals-on-goated", "Ayuda: depósitos", "leída el 23 de diciembre de 2026"),
         (ANJOUAN, "Registro de Anjouan", "consultado el 24 de diciembre de 2026"),
         (WARN_URL, "Aviso de Brasil", "25 de noviembre de 2026"),
+        (BNLDATA, "BNLData, MP 1.394/2026", "24 de diciembre de 2026"),
     ],
 }
 
