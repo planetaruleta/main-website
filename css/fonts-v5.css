@@ -1,6 +1,7 @@
 /* Display and text faces for the mint newspaper.
    Gambarino (regular) for the masthead and headlines.
-   Switzer (variable) for text, navigation and the dateline. */
+   Switzer (variable) for text, navigation and the dateline.
+   Both faces are self-hosted. font-display: swap keeps text visible while they load. */
 @font-face {
   font-family: "Gambarino";
   src: url("/assets/fonts/Gambarino-Regular.woff2") format("woff2");

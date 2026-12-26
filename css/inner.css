@@ -218,6 +218,24 @@ html body .mesa-scroll {
   padding: 8px 12px 12px !important;
   overflow-x: auto !important;
 }
+html body .article .table-wrap {
+  min-height: 17rem;
+  contain: layout;
+}
+html body .article .table-wrap table {
+  width: 100%;
+}
+html body main p a,
+html body main li a,
+html body main .answer-box a,
+html body main .lead a,
+html body main td a,
+html body main .hub-src a,
+html body main .kicker a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: max(1px, 0.08em);
+}
 html body th,
 html body td,
 html body th:first-child,
@@ -345,6 +363,9 @@ html body.home .timeline > li {
   html body .table-wrap,
   html body .mesa-scroll {
     max-width: 100%;
+  }
+  html body .article .table-wrap {
+    min-height: 18rem;
   }
 }
 

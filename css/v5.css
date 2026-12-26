@@ -1555,7 +1555,7 @@ footer.pr-footer .pr-footer-top{display:grid;grid-template-columns:minmax(0,1fr)
 footer.pr-footer a{color:#F1EBDD!important;text-decoration:none!important;border:0!important;background:none!important}
 footer.pr-footer a:hover{color:#F0B48F!important;text-decoration:underline!important;text-underline-offset:4px}
 footer.pr-footer a:focus-visible{outline:2px solid #F0B48F!important;outline-offset:3px}
-footer.pr-footer .pr-footer-name{display:inline-flex;align-items:center;gap:14px;font:400 36px/1 "Gambarino",Georgia,serif;letter-spacing:-.02em;white-space:nowrap}
+footer.pr-footer .pr-footer-name{display:inline-flex;align-items:center;gap:14px;min-height:44px;font:400 36px/1 "Gambarino",Georgia,serif;letter-spacing:-.02em;white-space:nowrap}
 footer.pr-footer a.pr-footer-name:hover{text-decoration:none!important}
 footer.pr-footer .pr-footer-logo{flex:none;width:50px;height:32px;object-fit:contain;display:block;background:transparent;border:0}
 footer.pr-footer p{margin:0;font:inherit;color:inherit;max-width:none}
@@ -1564,7 +1564,7 @@ footer.pr-footer .pr-footer-nav{display:grid;grid-template-columns:repeat(4,auto
 footer.pr-footer h2{margin:0 0 8px!important;padding:0;border:0;font:600 15px/1.4 "Switzer",system-ui,sans-serif!important;letter-spacing:0!important;color:#F0B48F!important}
 footer.pr-footer ul{list-style:none;margin:0;padding:0}
 footer.pr-footer li{margin:0;padding:0}
-footer.pr-footer li a{display:inline-flex;align-items:center;min-height:36px;font-size:16px;font-weight:500}
+footer.pr-footer li a{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:500}
 footer.pr-footer .pr-footer-legal{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px;align-items:center;margin-top:48px;padding-top:24px;border-top:1px solid rgba(241,235,221,.28);font-size:15px;color:#D3E2DB}
 footer.pr-footer strong{font-weight:600;color:#F1EBDD}
 footer.pr-footer .pr-footer-age{display:grid;place-items:center;width:48px;height:48px;border:1.5px solid #F0B48F;border-radius:50%;font-weight:600;color:#F0B48F}
