@@ -25,6 +25,9 @@ DATA_PATH = ROOT / "content" / "novedades.json"
 HOME_PATH = ROOT / "index.html"
 START = "<!-- novedades:home -->"
 END = "<!-- /novedades:home -->"
+HERO_RE = re.compile(
+    r'(Última publicación, <time datetime=")[^"]+(">)[^<]+(</time>)'
+)
 MONTHS = {
     1: "ENE", 2: "FEB", 3: "MAR", 4: "ABR", 5: "MAY", 6: "JUN",
     7: "JUL", 8: "AGO", 9: "SEP", 10: "OCT", 11: "NOV", 12: "DIC",
@@ -118,6 +121,16 @@ def replace_marked(text: str, body: str) -> str:
     return pattern.sub(body, text, count=1)
 
 
+def sync_hero_date(text: str, day: date) -> str:
+    """Keep the homepage hero 'Última publicación' date on the newest Novedades item."""
+    iso = day.isoformat()
+    label = format_lead(day)
+    updated, n = HERO_RE.subn(rf"\g<1>{iso}\g<2>{label}\g<3>", text, count=1)
+    if n != 1:
+        raise SystemExit(f"{HOME_PATH}: missing Última publicación hero date")
+    return updated
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true", help="fail if the homepage strip is stale")
@@ -125,7 +138,7 @@ def main() -> int:
     items = load_items()
     rendered = render_items(items)
     current = HOME_PATH.read_text(encoding="utf-8")
-    updated = replace_marked(current, rendered)
+    updated = sync_hero_date(replace_marked(current, rendered), items[0]["date"])
     if args.check:
         if current != updated:
             print("index.html Novedades strip is stale. Run: python3 scripts/render_novedades.py", file=sys.stderr)
