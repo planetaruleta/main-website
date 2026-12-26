@@ -966,7 +966,7 @@ La ventaja por unidad apostada sigue en 1/37 ≈ 2,70 %. Cada ciclo que no se co
 
 Paroli: probabilidades de llegar al paso de 4 y de completar el ciclo
 
-Con p = 18/37, llegar al paso de 4 unidades exige dos aciertos consecutivos: p² = 324/1.369 ≈ **23,67 %**. Completar el ciclo exige un tercero: p³ = 5.832/50.653 ≈ **11,51 %**, frente al 88,49 % de ciclos que terminan en −1.
+Con p = 18/37, llegar al paso de 4 unidades exige dos aciertos consecutivos: p² = 324/1.369 ≈ **23,67 %**. Completar el ciclo exige un tercero: p³ = 5.832/50.653 ≈ **11,51 %**, frente al 88,49 % de ciclos que terminan en −1, y la ventaja por unidad apostada sigue en 1/37 ≈ 2,70 %.
 
 Repetir ciclos puede acumular pérdidas.
 
@@ -1155,7 +1155,7 @@ Guía · +18 · alfabetización
 
 Actualizado: 30 oct 2026 (lista de países restringidos, ayuda sobre Sudamérica y KYC, releídas en las páginas de Cloudbet). El resto de la guía se revisó el 22 oct 2026. Editor senior · Planeta Ruleta
 
-**Respuesta corta:** Cloudbet se registra con email y contraseña, o con Google o GitHub. Su ayuda y sus términos (revisados el 30 oct 2026) publican 22 jurisdicciones restringidas; de América Latina, el único país nombrado es Cuba. El KYC es por niveles: sin verificar o en nivel 1 hay topes de 2.200 USD. Publica licencia de Curaçao OGL/2024/328/0599. Una licencia offshore no es una licencia local de tu país. +18.
+**Respuesta corta:** Cloudbet se registra con email y contraseña, o con Google o GitHub. Su ayuda y sus términos (revisados el 30 oct 2026) publican 22 jurisdicciones restringidas; de América Latina, el único país nombrado es Cuba. El KYC es por niveles: sin verificar o en nivel 1 hay topes de 2.200 USD. Publica licencia de Curaçao OGL/2024/328/0599, a nombre de Halcyon Super Holdings B.V. (148526). Una licencia offshore no es una licencia local de tu país. +18.
 
 Antes de abrir una cuenta en una sala cripto conviene saber cinco cosas: cómo es el registro, desde qué países no se puede usar, cuándo te piden verificar tu identidad (KYC), qué licencia publica y cuánto es lo mínimo para depositar y apostar.
 
