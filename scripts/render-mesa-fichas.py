@@ -657,8 +657,8 @@ FICHAS = {
         "rewrite": True,
         "h1": "Rainbet: bono de bienvenida, retiros y KYC",
         "h1_visible": "Rainbet: bono de bienvenida, retiros y KYC",
-        "title": "Rainbet: bono de bienvenida, retiros, países y KYC | Planeta Ruleta",
-        "description": "Rainbet: bono de bienvenida 40x o sin ese rollover, apuesta máxima 2% o 1% según la página, retiros, países y KYC. Sin puntaje. +18.",
+        "title": "Rainbet: retiros, bono de bienvenida y verificación | Planeta Ruleta",
+        "description": "Revisa los mínimos y plazos para retirar de Rainbet, los dos caminos de su bono de bienvenida y cuándo puede pedirte documentos. +18.",
         "modified": "2026-11-04",
         "dateline": '<span>Bono, retiros y KYC revisados el 23 dic 2026 · ficha del <time datetime="2026-11-04">4 nov 2026</time></span>',
         "lede": [
@@ -869,8 +869,8 @@ FICHAS = {
     "stake": {
         "name": "Stake",
         "h1": "Stake: ficha de casino",
-        "title": "Stake: licencia, KYC y rakeback (ficha) | Planeta Ruleta",
-        "description": "Según sus términos (§14.3, leídos el 24 dic 2026), Stake.com no se puede usar desde Argentina, Brasil, Colombia, Cuba, México, Paraguay ni Perú. Licencia de Curazao. +18.",
+        "title": "Stake: rakeback, retiros, KYC y países restringidos | Planeta Ruleta",
+        "description": "Cómo funciona el rakeback de Stake, qué documentos pide y desde qué países restringe Stake.com el acceso, según sus propios términos. +18.",
         "modified": "2026-12-25",
         "lede": [
             "Stake está en Casinos como operador crypto/offshore. Los Terms de Stake.com (§14.3, verificados el 30 oct 2026) listan a Argentina, Colombia, México y Perú, junto con otros países, como \"Prohibited Jurisdictions\": desde ahí no se puede usar Stake.com.",
@@ -947,8 +947,8 @@ FICHAS = {
         "rewrite": True,
         "h1": "Bono Cloudbet: qué incluye y qué no",
         "h1_visible": "Bono Cloudbet: qué incluye y qué no",
-        "title": "Bono Cloudbet 2026: paquete hasta 2.500 USD, giros gratis y bono sin depósito",
-        "description": "Bono Cloudbet: paquete de hasta 2.500 USD en 30 días, con 10% de rakeback y cash drops. Giros gratis, bono sin depósito, KYC y retiro, según sus términos. +18.",
+        "title": "Bono Cloudbet: condiciones, giros gratis y retiros",
+        "description": "El paquete de Cloudbet llega hasta 2.500 USD y no incluye giros gratis. Revisa qué dice sobre giros, bono sin depósito, retiros y verificación. +18.",
         "modified": "2026-12-25",
         "dateline": '<span>Bono, giros y retiros revisados el 23 dic 2026 · ficha del <time datetime="2026-11-23">23 nov 2026</time></span>',
         "lede": [
