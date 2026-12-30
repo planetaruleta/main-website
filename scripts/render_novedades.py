@@ -95,7 +95,7 @@ def render_items(items: list[dict]) -> str:
         '        <div class="nv-grid">',
         '          <article class="lead-story">',
         f'            <p class="kick"><time datetime="{lead["date"].isoformat()}">{format_lead(lead["date"])}</time></p>',
-        f'            <h3 class="hl"><a {attr(lead["href"])}>{html.escape(lead["title"])}</a></h3>',
+        f'            <h2 class="hl"><a {attr(lead["href"])}>{html.escape(lead["title"])}</a></h2>',
         f'            <p class="deck">{html.escape(lead["line"])}</p>',
         "          </article>",
         '          <ol class="older">',
@@ -103,7 +103,7 @@ def render_items(items: list[dict]) -> str:
     for item in older:
         lines.append(
             f'            <li><p class="d">{item["date"].day}<small>{format_older_label(item["date"])}</small></p>'
-            f'<div><h3><a {attr(item["href"])}>{html.escape(item["title"])}</a></h3>'
+            f'<div><h2><a {attr(item["href"])}>{html.escape(item["title"])}</a></h2>'
             f'<p>{html.escape(item["line"])}</p></div></li>'
         )
     lines.extend([

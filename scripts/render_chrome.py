@@ -319,11 +319,29 @@ def apply_icons(text: str) -> str:
     return text
 
 
+# Each page keeps its own masthead. Keep the theme toggle name aligned with its
+# visible text; the label is also needed on mobile, where that text is hidden.
+TONE_LABEL = "Oscuro Claro: cambiar tono"
+TONE_BUTTON_RE = re.compile(r'<button\b[^>]*\bclass="tone"[^>]*>')
+
+
+def apply_tone(text: str) -> str:
+    def repl(match: re.Match[str]) -> str:
+        button = match.group(0)
+        label = f'aria-label="{esc_attr(TONE_LABEL)}"'
+        if re.search(r'\saria-label="[^"]*"', button):
+            return re.sub(r'aria-label="[^"]*"', label, button, count=1)
+        return button[:-1] + " " + label + ">"
+
+    return TONE_BUTTON_RE.sub(repl, text)
+
+
 def render_page(text: str, path: str, nav: dict) -> str:
     text = apply_nav(text, path, nav)
     text = apply_footer(text, path, nav)
     text = apply_brand(text)
     text = apply_icons(text)
+    text = apply_tone(text)
     return ensure_nav_js(text)
 
 
@@ -349,6 +367,8 @@ def chrome_ok(text: str, path: str, nav: dict) -> list[str]:
         problems.append("footer is not after main")
     if not NAV_JS_RE.search(text):
         problems.append("missing /js/nav.js")
+    if apply_tone(text) != text:
+        problems.append("theme toggle label drift")
     if BRAND_HEADER not in text:
         problems.append("missing light/dark header logo")
     if 'href="/favicon.ico"' not in text or 'href="/favicon-32x32.png"' not in text:

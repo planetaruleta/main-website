@@ -767,12 +767,12 @@ html body .older .d small {
   margin-top: 6px;
   line-height: 1.2;
 }
-html body .older h3 {
+html body .older :is(h2, h3) {
   font-size: 23px;
   line-height: 1.12;
   margin: 0;
 }
-html body .older h3 a { text-decoration: none; }
+html body .older :is(h2, h3) a { text-decoration: none; }
 html body .older p {
   margin: 6px 0 0;
   font-size: 15px;
@@ -935,7 +935,7 @@ html body main h1 {
   margin: 0 0 14px !important;
   max-width: 16em;
 }
-html body main h2 {
+html body main h2:not(:where(.lead-story > *, .older *)) {
   font-family: "Gambarino", Georgia, serif !important;
   font-weight: 400 !important;
   font-size: clamp(28px, 3.2vw, 44px) !important;
@@ -1285,7 +1285,7 @@ html body .table-wrap {
   html body .lead-story .deck { font-size: 20px; }
   html body .older li { grid-template-columns: 5.6rem minmax(0, 1fr); gap: 0 12px; padding: 12px 0; }
   html body .older .d { font-size: 34px; }
-  html body .older h3 { font-size: 20px; }
+  html body .older :is(h2, h3) { font-size: 20px; }
   html body .pr-join,
   html body .mast-tg { padding: 10px 14px !important; }
   html body main h1 { font-size: clamp(34px, 10vw, 44px) !important; }
