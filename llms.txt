@@ -49,6 +49,9 @@ El texto de las guías, sin el menú del sitio, está en [llms-full.txt](https:/
 - [Cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/): Cómo se lee la comisión en la wallet y en el cajero. Sin una tarifa fija vigente.
 - [Cómo verificar una dirección de wallet](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/): Principio, medio y final, el portapapeles, una prueba en la misma red, y por qué no vale una dirección de chat.
 - [Depósito cripto o compra con tarjeta](https://www.planetaruleta.com/guias/deposito-cripto-o-tarjeta/): Enviar USDT que ya tienes no es lo mismo que comprar cripto con tarjeta en el cajero.
+- [Giros gratis: cuánto valen y qué te piden para retirar](https://www.planetaruleta.com/guias/giros-gratis-cuanto-valen/): Giros gratis, tiros gratis y tiradas gratis: qué pasa con lo que ganas, requisito de apuesta, vencimiento y juegos, según Cloudbet, Rainbet y Shuffle. +18.
+- [Verificar la licencia de un casino cripto: Curazao y Anjouan](https://www.planetaruleta.com/guias/verificar-licencia-casino-cripto-curazao-anjouan/): Cómo verificar la licencia de un casino cripto en los registros de Curazao y Anjouan: titular, número, estado y qué no dice una licencia offshore. +18.
+- [Estafas P2P con USDT: comprobantes y pagos de terceros](https://www.planetaruleta.com/guias/estafas-p2p-usdt/): Estafas al comprar o vender USDT por P2P: comprobantes falsos, pagos de terceros, contracargos, chat fuera de la plataforma y qué hacer si te pasa. +18.
 
 ## Retiros, seguridad y calculadoras
 
