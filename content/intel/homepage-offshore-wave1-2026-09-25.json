@@ -220,6 +220,12 @@
   ],
   "senales_timeline": [
     {
+      "id": "lobby-codigos-flash-ev-2026-12-30",
+      "tipo": "bono",
+      "fecha": "2026-12-30",
+      "status": "ready"
+    },
+    {
       "id": "regulacion-chile-ley-21866-publicada-2026-12-25",
       "tipo": "regulacion",
       "fecha": "2026-12-25",
@@ -237,7 +243,8 @@
       "tipo": "lobby",
       "fecha": "2026-12-22",
       "status": "ready",
-      "ends_at": "2026-12-28T00:00:00Z"
+      "ends_at": "2026-12-28T00:00:00Z",
+      "expired": true
     },
     {
       "id": "lobby-rainbet-christmas-cash-bonanza-2026-12-19",

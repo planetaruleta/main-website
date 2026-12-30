@@ -204,12 +204,7 @@ LAYOUTS["shuffle"] = {
         ("4", "Prueba de domicilio"),
     ],
     "steps_note": "Los términos piden el documento antes del primer retiro. Ayuda de verificación y términos, leídos el 25 de septiembre de 2026.",
-    "promo": {
-        "k": "Promo abierta",
-        "title": "Gates of Waifu 2500",
-        "body": "Pozo de 20.000 USD para los 1.000 mejores multiplicadores. Termina el 27 de diciembre. 18:00 de México, 19:00 de Colombia y Perú, 21:00 de Argentina. Cierre publicado: 28 dic 00:00 UTC. Exige rango Wood o superior. No aclara si el premio es efectivo o bono.",
-        "href": "/actualidad/#lobby-shuffle-gates-of-waifu-2500-2026-12-22",
-    },
+    "promo": None,
     "faqs": [
         (
             "¿El rakeback de Shuffle es un bono de bienvenida con rollover?",

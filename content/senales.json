@@ -1,6 +1,17 @@
 {
   "senales": [
     {
+      "id": "lobby-codigos-flash-ev-2026-12-30",
+      "fecha": "2026-12-30",
+      "operador": "Rainbet · Shuffle · Stake",
+      "categoria": "Bono",
+      "kicker": "Rainbet · Shuffle · Stake · Bono",
+      "titulo": "Códigos flash del 29 de diciembre: valor esperado negativo",
+      "resumen": "El 29 de diciembre se publicaron 18 códigos flash en los canales oficiales de Telegram de Rainbet (7), Shuffle (4) y Stake (7). Los 18 pierden valor esperado aun con 1% de ventaja de la casa. Devuelven de $0,25 a $0,47 por cada $1.000 apostados.\nEl menos negativo da $1 por $4.000 apostados en 7 días (Rainbet y dos drops diarios de Stake): −$39 al 1% y −$159 al 4%. El más negativo da $75 por $300.000 en Shuffle VIP: −$2.925 al 1%. Los posts no dicen cuándo vencen los códigos, si hay que apostar después del canje ni qué países de Latinoamérica son elegibles.",
+      "numero": "$0,25 a $0,47",
+      "fuentes_html": "Fuente · canales oficiales de Telegram de Rainbet, Shuffle y Stake · cálculo propio de valor esperado al 1% y al 4% de ventaja de la casa · 30 DIC 2026"
+    },
+    {
       "id": "regulacion-chile-ley-21866-publicada-2026-12-25",
       "fecha": "2026-12-25",
       "operador": "Chile",
@@ -32,6 +43,7 @@
       "resumen": "Nota del canal (Telegram n.º 54, 22 dic 2026): Shuffle publica la promo \"$20,000 - Gates of Waifu 2500!\". El pozo es de $20.000 USD, repartido entre los 1.000 mejores multiplicadores individuales en Gates of Waifu 2500. Apuesta mínima $0,40 USD. Solo Real Play.\nTermina el 27 de diciembre. 18:00 de México, 19:00 de Colombia y Perú, 21:00 de Argentina. Elegibilidad: rango Wood o superior. Las cuentas en modo Rollover quedan fuera. Los términos de la promo no aclaran si el premio entra en efectivo o bono con rollover, ni listan países elegibles. Solo suma si ya ibas a jugar ese volumen.",
       "numero": "$20.000",
       "ends_at": "2026-12-28T00:00:00Z",
+      "expired": true,
       "fuentes_html": "Fuente · <a href=\"https://t.me/planetaruleta/54\" target=\"_blank\" rel=\"noopener\">Telegram · post n.º 54</a> · Cierre publicado: 28 dic 00:00 UTC · 22 DIC 2026"
     },
     {
