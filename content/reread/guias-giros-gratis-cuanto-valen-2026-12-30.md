@@ -1,6 +1,6 @@
 # Sources: giros-gratis-cuanto-valen
 
-Draft only, 30 Dec 2026. Not published, no PR. Scope: Planeta Ruleta is a crypto-casino fact-checker for all of LatAm, not Argentina-first.
+Published 30 Dec 2026 in PR #143. Scope: Planeta Ruleta is a crypto-casino fact-checker for all of LatAm, not Argentina-first.
 Proposed slug: `/guias/giros-gratis-cuanto-valen/`
 Captures: `/workspace/growth/seo-2026-12-30/articles/_sources/` (hashes in `SHA256SUMS`). All reads below were made on 30 Dec 2026 unless noted.
 "stated" = the source says it. "observed" = we saw it on the page (including absence).
