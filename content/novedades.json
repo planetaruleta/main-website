@@ -2,6 +2,13 @@
   "note": "The 3–4 most recent things actually shipped, newest first. Aviv's rule (22 Nov 2026): the homepage must not go more than 4 days without a visible update. After editing this file, run: python3 scripts/render_novedades.py && python3 scripts/render_novedades.py --check",
   "items": [
     {
+      "date": "2026-12-30",
+      "title": "Códigos flash del 29 de diciembre: valor esperado negativo",
+      "href": "/actualidad/#lobby-codigos-flash-ev-2026-12-30",
+      "line": "Revisamos 18 códigos de Rainbet, Shuffle y Stake: aun con 1% de ventaja de la casa, ninguno compensa lo que pide apostar, y sus mensajes no dicen cuándo vencen, si piden apostar después del canje ni en qué países valen.",
+      "source": "Official Telegram channels of Rainbet, Shuffle and Stake, 29 Dec 2026, plus our EV calculation at 1% and 4% house edge. Homepage Novedades lead for the 30 Dec Actualidad item. Links the in-page archive anchor."
+    },
+    {
       "date": "2026-12-25",
       "title": "Chile: la ley que prohíbe las plataformas de apuestas en línea sin autorización ya está publicada",
       "href": "/actualidad/#regulacion-chile-ley-21866-publicada-2026-12-25",
@@ -14,13 +21,6 @@
       "href": "/actualidad/#lobby-goated-dana-race-2026-12-23",
       "line": "Termina el 4 de febrero. 10:00 de México, 11:00 de Colombia y Perú, 13:00 de Argentina.",
       "source": "Homepage Novedades lead for the 23 Dec Actualidad item. Links the in-page archive anchor. Date is the publication day of the guide and ficha. To stay at the 4-item cap, the 16 Dec Telegram row is dropped."
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Shuffle Gates of Waifu 2500: pozo de $20.000",
-      "href": "/actualidad/#lobby-shuffle-gates-of-waifu-2500-2026-12-22",
-      "line": "Termina el 27 de diciembre. 18:00 de México, 19:00 de Colombia y Perú, 21:00 de Argentina.",
-      "source": "Canal post n.º 54, 22 dic 2026. Homepage Novedades lead for the 22 Dec Actualidad item. Link is the in-page archive anchor. Date is the canal post day. To stay at the 4-item cap, the 10 Dec Retiros row is dropped."
     },
     {
       "date": "2026-12-19",
