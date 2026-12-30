@@ -832,16 +832,16 @@ Guía · +18 · alfabetización
 
 revisado 8 nov 2026. Nuestro cálculo y los supuestos de esta guía. Editor senior · Planeta Ruleta
 
-**Respuesta corta:** no como forma de ganarle a la casa. En la versión 1 → 2 → 4, completar los tres aciertos tiene probabilidad 11,51 %, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. Reiniciar una secuencia no reinicia la probabilidad ni vuelve positiva la cuenta. +18.
+**Respuesta corta:** no como forma de ganarle a la casa. En la versión 1 → 2 → 4, completar los tres aciertos tiene probabilidad 11,51 %, frente al 88,49 % de ciclos que terminan en −1, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. Reiniciar una secuencia no reinicia la probabilidad ni vuelve positiva la cuenta. +18.
 
 Es alfabetización para mayores de 18, no consejo de apuesta ni una guía para aplicar un sistema.
 
-Lo corto: 1-2-4, 23,67 %, 11,51 % y la ventaja de 2,70 %
+Lo corto: 1-2-4, 23,67 %, 11,51 % frente al 88,49 % en −1, y la ventaja de 2,70 %
 
 ## Lo corto
 
 - **En la versión más común, 1 → 2 → 4:** la progresión aumenta después de un acierto y vuelve al inicio tras una pérdida o tres aciertos. Describimos el modelo, no una recomendación.
-- **En ruleta europea**, con las reglas del modelo de abajo, llegar al paso de 4 unidades tiene una probabilidad de **23,67 %**; completar los tres aciertos, **11,51 %**, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. Son eventos distintos.
+- **En ruleta europea**, con las reglas del modelo de abajo, llegar al paso de 4 unidades tiene una probabilidad de **23,67 %**; completar los tres aciertos, **11,51 %**, frente al 88,49 % de ciclos que terminan en −1, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. Son eventos distintos.
 - **Cada ciclo que pierde termina en −1 unidad; el que se completa, en +7, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %.** Esto no limita a una unidad lo que puedes perder al repetir ciclos.
 - **La ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %.** Reiniciar una secuencia no reinicia la probabilidad ni vuelve positiva la cuenta.
 
@@ -867,7 +867,7 @@ Los giros son independientes. El modelo no encuentra un límite de mesa dentro d
 
 Con esos supuestos, la probabilidad de acertar un giro es p = 18/37; la de perderlo, q = 19/37. Para llegar al paso de 4 unidades hacen falta **dos** aciertos consecutivos: p² = 324/1.369 ≈ **23,67 %**.
 
-Para completar el ciclo hace falta un tercero: p³ = 5.832/50.653 ≈ **11,51 %**, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %.
+Para completar el ciclo hace falta un tercero: p³ = 5.832/50.653 ≈ **11,51 %**, frente al 88,49 % de ciclos que terminan en −1, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %.
 
 ### 2.2 Cuánto deja cada final posible
 
@@ -979,9 +979,7 @@ En el modelo europeo de esta guía hacen falta dos aciertos consecutivos: (18/37
 
 ### ¿Cuántas veces se completa el ciclo de tres?
 
-Con la ruleta europea y las reglas del modelo, la probabilidad es (18/37)³ = 5.832/50.653 ≈ 11,51 %, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %.
-
-El resto, 88,49 %, termina en un resultado de −1 unidad por ciclo, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. Son probabilidades teóricas, no cuotas que deba cumplir una sesión.
+Con la ruleta europea y las reglas del modelo, la probabilidad es (18/37)³ = 5.832/50.653 ≈ 11,51 %, frente al 88,49 % de ciclos que terminan en −1, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. Son probabilidades teóricas, no cuotas que deba cumplir una sesión.
 
 ### ¿Paroli o martingala?
 
@@ -3008,7 +3006,7 @@ Guía · +18 · alfabetización
 
 revisado 10 nov 2026. Lecturas de términos, validador del sello, página de registro, ayuda y pie del sitio. Editor senior · Planeta Ruleta
 
-**Respuesta corta:** esta guía no responde con un sí ni con un no si Rainbet es confiable. En el registro de anjouangaming.com, leído el 23 dic 2026, figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com. Esta observación no confirma su validez jurídica. Una licencia de Anjouan no es una licencia local de tu país. +18.
+**Respuesta corta:** esta guía no responde con un sí ni con un no a si Rainbet es confiable. En el registro de anjouangaming.com, leído el 23 dic 2026, figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com. Esta observación no confirma su validez jurídica. Una licencia de Anjouan no es una licencia local de tu país. +18.
 
 Es alfabetización para mayores de 18, no una recomendación de sala, no un puntaje y no una conclusión sobre si es legal apostar donde vives.
 
@@ -3032,11 +3030,9 @@ Retiros, mínimo, comisiones y KYC: [ficha de Rainbet](https://www.planetaruleta
 
 ### 1.1 El validador del sello
 
-**Página de validación del sello de Anjouan, leída el 10 nov 2026.** Muestra "Rain Group Ltd", el sitio registrado rainbet.com, "Operating status: VALID" y "License No. ALSI-152406029-FI2, issued by the Offshore Finance Authority of the State of Anjouan".
+**Página de validación del sello de Anjouan, leída el 10 nov 2026.** Muestra "Rain Group Ltd", el sitio registrado rainbet.com, "Operating status: VALID" y "License No. ALSI-152406029-FI2, issued by the Offshore Finance Authority of the State of Anjouan". Arriba, la misma página muestra el aviso "This seal validation page has expired since it was generated on: Jun 11, 2025" y, en la línea siguiente, dice que ese mensaje puede deberse a un intento de validación desde una página cargada hace más de 20 minutos.
 
-Aviso de caducidad de la página de validación y cómo lo leemos
-
-Arriba, la misma página muestra el aviso "This seal validation page has expired since it was generated on: Jun 11, 2025" y, en la línea siguiente, dice que ese mensaje puede deberse a un intento de validación desde una página cargada hace más de 20 minutos.
+Cómo leemos "VALID" y el aviso de caducidad de la página de validación
 
 Citamos "VALID" solo junto con ese aviso de caducidad de la página de validación. **No leemos "VALID" como una confirmación nuestra de que la licencia está vigente**, ni el aviso de junio de 2025 como una prueba de que la licencia haya vencido. Son textos de esa página, no un veredicto nuestro.
 
