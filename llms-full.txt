@@ -317,13 +317,21 @@ Guía · +18 · alfabetización
 
 # Qué es el rakeback y en qué se diferencia del cashback y el lossback
 
-El rakeback suele ser una devolución de una parte de la ventaja de la casa sobre lo que apuestas, ganes o pierdas. El cashback y el lossback, en cambio, suelen calcularse sobre lo que pierdes. Cada sala fija su base y su porcentaje en sus términos. El porcentaje, cuando la sala lo publica, está en sus términos o en su ayuda; aquí no lo transcribimos ni lo inventamos.
+**Respuesta corta:** el rakeback suele ser una devolución de una parte de la ventaja de la casa sobre lo que apuestas, ganes o pierdas. El cashback y el lossback suelen calcularse sobre lo que pierdes. Cada sala fija su base y su porcentaje en sus términos. Esta guía no transcribe esos porcentajes. Ningún rakeback convierte la ventaja de la casa en positiva. +18.
+
+El rakeback suele ser una devolución de una parte de la ventaja de la casa sobre lo que apuestas, ganes o pierdas. El cashback y el lossback, en cambio, suelen calcularse sobre lo que pierdes. Cada sala fija su base y su porcentaje en sus términos.
+
+El porcentaje, cuando la sala lo publica, está en sus términos o en su ayuda; aquí no lo transcribimos ni lo inventamos.
 
 ## Qué es el rakeback
 
 **Definición.** El término nace en el póker: devolución de una parte del **rake**, la comisión que la casa saca del pozo. En casino, se usa a menudo para una devolución ligada a la ventaja de la casa sobre lo apostado, no a lo perdido. La definición exacta la fija cada sala: no todas calculan sobre la misma base ni pagan del mismo modo.
 
-**Ejemplo hipotético (no es dato de una sala).** Supón que ya cumples la condición de la sala para recibir rakeback y apuestas 1.000 en un juego con ventaja de la casa de 2,70 %. La pérdida esperada sobre ese volumen es 27, esperada y no garantizada. Con una tasa hipotética del 4 % de esa ventaja, el rakeback esperado sería 1,08. En este ejemplo sigues con un costo esperado de 25,92: el rakeback no elimina la ventaja de la casa. Los 1.000, el 2,70 % y el 4 % son cifras redondas del ejemplo, no un porcentaje publicado por un operador.
+Ejemplo hipotético de rakeback y enlaces de cálculo
+
+**Ejemplo hipotético (no es dato de una sala).** Supón que ya cumples la condición de la sala para recibir rakeback y apuestas 1.000 en un juego con ventaja de la casa de 2,70 %. La pérdida esperada sobre ese volumen es 27, esperada y no garantizada. Con una tasa hipotética del 4 % de esa ventaja, el rakeback esperado sería 1,08.
+
+En este ejemplo sigues con un costo esperado de 25,92: el rakeback no elimina la ventaja de la casa. Los 1.000, el 2,70 % y el 4 % son cifras redondas del ejemplo, no un porcentaje publicado por un operador.
 
 Para hacer esta cuenta con tus números: [calculadora de rakeback vs cashback](https://www.planetaruleta.com/guias/calculadora-rakeback-cashback/).
 
@@ -344,7 +352,9 @@ Sin esas respuestas, el % solo es marketing. El porcentaje concreto de una sala 
 
 ## Rakeback en casino: por qué la definición cambia de sala en sala
 
-En casino, algunos operadores usan rakeback de forma laxa para hablar de devolución ligada a ventaja de la casa / actividad, no siempre con la misma definición de póker. En el [FAQ del sitio](https://www.planetaruleta.com/faq/#rakeback-match) ya dejamos claro: **rakeback ≠ match de depósito**. Un match te multiplica el depósito bajo reglas de bono; un rakeback (bien definido) te devuelve algo sobre el rake o equivalente. No los uses como sinónimos.
+En casino, algunos operadores usan rakeback de forma laxa para hablar de devolución ligada a ventaja de la casa / actividad, no siempre con la misma definición de póker. En el [FAQ del sitio](https://www.planetaruleta.com/faq/#rakeback-match) ya dejamos claro: **rakeback ≠ match de depósito**.
+
+Un match te multiplica el depósito bajo reglas de bono; un rakeback (bien definido) te devuelve algo sobre el rake o equivalente. No los uses como sinónimos.
 
 Si un casino dice rakeback en un lobby de slots, pide la definición exacta en el T&C antes de comparar con un cashback clásico.
 
@@ -361,6 +371,8 @@ Igual que con cashback:
 ## Qué publican las salas sobre su rakeback
 
 Cada fila cita su propia fuente; una tasa no se extiende a otros juegos, niveles ni salas. El orden es el de las fichas, no un ranking. **Esta guía no transcribe el porcentaje de ninguna sala**, aunque alguna lo publique: la cifra está en la fuente, se revisa ahí y caduca. Donde la página revisada no publica una tasa, lo decimos. No hay un mejor rakeback.
+
+Tabla: qué dice cada sala, base, condición, fuente y fecha
 
 | Sala | Qué dice que devuelve (texto de la sala) | Base | Condición para recibirlo | Fuente y fecha |
 | --- | --- | --- | --- | --- |
@@ -408,11 +420,15 @@ No. El rakeback suele calcularse sobre la ventaja de la casa o sobre lo apostado
 
 ### ¿El rakeback se paga en efectivo o en bono?
 
-Depende de la sala. En las páginas revisadas el 10 nov 2026, Stake y Shuffle lo describen como cash; Roobet dice que una parte pasa al saldo y otra al vault; Rainbet dice que una parte aporta al Daily Reload; Cloudbet, en el Welcome Package, acredita una parte a la cuenta y el resto al Rewards Calendar. Cash retirable y bono con requisitos de apuesta no son lo mismo: hay que leer el término de cada sala.
+Depende de la sala. En las páginas revisadas el 10 nov 2026, Stake y Shuffle lo describen como cash; Roobet dice que una parte pasa al saldo y otra al vault; Rainbet dice que una parte aporta al Daily Reload; Cloudbet, en el Welcome Package, acredita una parte a la cuenta y el resto al Rewards Calendar.
+
+Cash retirable y bono con requisitos de apuesta no son lo mismo: hay que leer el término de cada sala.
 
 ### ¿Qué es el rakeback en Stake?
 
-Según la ayuda "What is Rakeback?" del 24 ago 2026, leída el 10 nov 2026, Stake lo describe como una devolución en efectivo de una parte de la ventaja de la casa en juegos de casino, con un cálculo análogo en póker y en apuestas deportivas según el método que esa ayuda declara. Las apuestas deportivas anuladas o cobradas anticipadamente no califican. Se empieza a recibir al alcanzar el nivel Bronze del VIP Club, después de apostar un total de 10.000 USD, y se reclama en la página VIP. Esta guía no transcribe el porcentaje de esa ayuda. Las exclusiones de jurisdicción del sitio global se tratan en la guía Stake por país.
+Según la ayuda "What is Rakeback?" del 24 ago 2026, leída el 10 nov 2026, Stake lo describe como una devolución en efectivo de una parte de la ventaja de la casa en juegos de casino, con un cálculo análogo en póker y en apuestas deportivas según el método que esa ayuda declara. Las apuestas deportivas anuladas o cobradas anticipadamente no califican.
+
+Se empieza a recibir al alcanzar el nivel Bronze del VIP Club, después de apostar un total de 10.000 USD, y se reclama en la página VIP. Esta guía no transcribe el porcentaje de esa ayuda. Las exclusiones de jurisdicción del sitio global se tratan en la guía Stake por país.
 
 ## Dónde seguir
 
@@ -633,27 +649,33 @@ Guía · +18 · alfabetización
 
 # RTP de la ruleta y ventaja de la casa: europea, americana y francesa, con la cuenta a la vista
 
-El RTP de la ruleta (return to player) no es un número que alguien elige: sale de contar casillas. Esta guía muestra la cuenta para la ruleta europea, la americana y las reglas francesas (la partage y en prison), qué cambia según la apuesta, qué publican algunas salas y cómo leer esos números dentro de una promo. Lo básico de RTP y volatilidad está en la guía general [RTP y volatilidad en slots](https://www.planetaruleta.com/guias/rtp-volatilidad/). Es alfabetización para mayores de 18, no consejo de apuesta ni recomendación de ninguna sala.
+**Respuesta corta:** el RTP sale de contar casillas. En europea, 36/37 ≈ 97,30 % y la ventaja es 1/37 ≈ 2,70 %. En americana, 36/38 ≈ 94,74 % y la ventaja es 5,26 %. Con la partage, solo en apuestas simples, el RTP sube a ≈ 98,65 % y la ventaja baja a 1,35 %. Es un promedio teórico, no el resultado de una sesión. +18.
+
+El RTP de la ruleta (return to player) no es un número que alguien elige: sale de contar casillas. Esta guía muestra la cuenta para la ruleta europea, la americana y las reglas francesas (la partage y en prison), qué cambia según la apuesta, qué publican algunas salas y cómo leer esos números dentro de una promo.
+
+Lo básico de RTP y volatilidad está en la guía general [RTP y volatilidad en slots](https://www.planetaruleta.com/guias/rtp-volatilidad/). Es alfabetización para mayores de 18, no consejo de apuesta ni recomendación de ninguna sala.
 
 ## 1. RTP y ventaja de la casa: la misma cuenta, vista de dos lados
 
-RTP = 100 % − ventaja de la casa. Si una apuesta tiene una ventaja de 2,70 %, su RTP es 97,30 %. Los dos son promedios teóricos sobre muchísimas apuestas. En ruleta la ventaja sale de un lugar concreto: el cero (o los ceros). Si no existieran, cada apuesta pagaría exactamente lo justo y el RTP sería 100 %.
+RTP = 100 % − ventaja de la casa. Si una apuesta tiene una ventaja de 2,70 %, su RTP es 97,30 %. Los dos son promedios teóricos sobre muchísimas apuestas.
+
+En ruleta la ventaja sale de un lugar concreto: el cero (o los ceros). Si no existieran, cada apuesta pagaría exactamente lo justo y el RTP sería 100 %.
 
 ## 2. La cuenta (matemática de manual)
 
 Esto no es una cifra de ningún operador. Es la cuenta con las reglas estándar de cada rueda.
 
-**Ruleta europea (un cero, 37 casillas).** Un pleno (un solo número) paga 35 a 1. Si apuestas 1:
+**Ruleta europea (un cero, 37 casillas).** Un pleno (un solo número) paga 35 a 1. Si apuestas 1, ganas 35 con probabilidad 1/37, pierdes 1 con probabilidad 36/37. El resultado esperado es −1/37: ventaja **2,70 %**, RTP 36/37 ≈ **97,30 %**.
 
-- Ganas 35 con probabilidad 1/37, pierdes 1 con probabilidad 36/37.
-- Resultado esperado = 35 × 1/37 − 1 × 36/37 = −1/37 = −0,0270… → ventaja **2,70 %**, RTP 36/37 = 97,297… ≈ **97,30 %**.
+Con rojo (paga 1 a 1, 18 casillas rojas de 37) la ventaja es la misma. En la ruleta de un cero, todas las apuestas estándar tienen la misma ventaja de 1/37: cambiar de apuesta cambia cuánto se mueve tu saldo, no el costo de diseño.
 
-Con rojo (paga 1 a 1, 18 casillas rojas de 37): 1 × 18/37 − 1 × 19/37 = −1/37. La misma ventaja. En la ruleta de un cero, todas las apuestas estándar tienen la misma ventaja de 1/37: cambiar de apuesta cambia cuánto se mueve tu saldo, no el costo de diseño.
+**Ruleta americana (dos ceros, 38 casillas).** El pleno sigue pagando 35 a 1, pero ahora hay 38 casillas. Ventaja **5,26 %**, RTP 36/38 ≈ **94,74 %**.
 
-**Ruleta americana (dos ceros, 38 casillas).** El pleno sigue pagando 35 a 1, pero ahora hay 38 casillas:
+La excepción: la apuesta a cinco números (0, 00, 1, 2 y 3) paga 6 a 1. Ventaja **7,89 %**, RTP ≈ **92,11 %**. Es la apuesta con más ventaja de la rueda americana estándar.
 
-- Resultado esperado = 35 × 1/38 − 1 × 37/38 = −2/38 = −0,0526… → ventaja **5,26 %**, RTP 36/38 = 94,736… ≈ **94,74 %**.
-- La excepción: la apuesta a cinco números (0, 00, 1, 2 y 3) paga 6 a 1. Resultado esperado = 6 × 5/38 − 1 × 33/38 = −3/38 → ventaja **7,89 %**, RTP ≈ **92,11 %**. Es la apuesta con más ventaja de la rueda americana estándar.
+Nuestro cálculo con reglas estándar. Redondeo a dos decimales. Una mesa concreta puede tener otras reglas: manda lo que diga la ficha del juego.
+
+Tabla: rueda, casillas, ventaja y RTP
 
 | Rueda y regla | Casillas | Ventaja de la casa | RTP |
 | --- | --- | --- | --- |
@@ -663,20 +685,43 @@ Con rojo (paga 1 a 1, 18 casillas rojas de 37): 1 × 18/37 − 1 × 19/37 = −1
 | Americana, casi todas las apuestas | 38 | 2/38 ≈ 5,26 % | 36/38 ≈ 94,74 % |
 | Americana, apuesta a cinco números | 38 | 3/38 ≈ 7,89 % | 35/38 ≈ 92,11 % |
 
-Nuestro cálculo con reglas estándar. Redondeo a dos decimales. Una mesa concreta puede tener otras reglas: manda lo que diga la ficha del juego.
+Cuentas del pleno, del rojo y de la apuesta a cinco números
+
+**Ruleta europea (un cero, 37 casillas).** Un pleno (un solo número) paga 35 a 1. Si apuestas 1:
+
+- Ganas 35 con probabilidad 1/37, pierdes 1 con probabilidad 36/37.
+- Resultado esperado = 35 × 1/37 − 1 × 36/37 = −1/37 = −0,0270… → ventaja **2,70 %**, RTP 36/37 = 97,297… ≈ **97,30 %**.
+
+Con rojo (paga 1 a 1, 18 casillas rojas de 37): 1 × 18/37 − 1 × 19/37 = −1/37. La misma ventaja.
+
+**Ruleta americana (dos ceros, 38 casillas).** El pleno sigue pagando 35 a 1, pero ahora hay 38 casillas:
+
+- Resultado esperado = 35 × 1/38 − 1 × 37/38 = −2/38 = −0,0526… → ventaja **5,26 %**, RTP 36/38 = 94,736… ≈ **94,74 %**.
+- La excepción: la apuesta a cinco números (0, 00, 1, 2 y 3) paga 6 a 1. Resultado esperado = 6 × 5/38 − 1 × 33/38 = −3/38 → ventaja **7,89 %**, RTP ≈ **92,11 %**. Es la apuesta con más ventaja de la rueda americana estándar.
 
 ## 3. Ruleta francesa: la partage y en prison
 
-La rueda francesa tiene un solo cero, igual que la europea. Lo que la distingue son dos reglas que **solo** tocan las apuestas simples (rojo/negro, par/impar, 1–18/19–36) cuando sale el cero:
+La rueda francesa tiene un solo cero, igual que la europea. Lo que la distingue son dos reglas que **solo** tocan las apuestas simples (rojo/negro, par/impar, 1–18/19–36) cuando sale el cero.
 
-- **La partage:** sale cero y pierdes solo la mitad de tu apuesta simple. Cuenta con 1 apostado: 18/37 × (+1) + 18/37 × (−1) + 1/37 × (−½) = −1/74 = −0,0135… → ventaja **1,35 %**, RTP ≈ **98,65 %**. Es la mitad de 2,70 %, porque el cero ahora cuesta la mitad.
-- **En prison:** sale cero y tu apuesta queda presa para el giro siguiente. En la versión más simple (un solo nivel): si el giro siguiente gana, recuperas tu apuesta sin ganancia; si pierde, o vuelve a salir cero, la pierdes. Cuenta: en las 36 casillas sin cero, 18 ganan y 18 pierden, y se compensan; queda el cero: 1/37 × (18/37 × 0 + 19/37 × (−1)) = −19/1.369 ≈ −1,39 %, RTP ≈ 98,61 %. Hay variantes de la regla (por ejemplo, con varios niveles de prisión) que dan otro número. Por eso importa leer la regla exacta de la mesa.
+**La partage:** sale cero y pierdes solo la mitad de tu apuesta simple. Ventaja **1,35 %**, RTP ≈ **98,65 %**. Es la mitad de 2,70 %, porque el cero ahora cuesta la mitad.
+
+**En prison:** sale cero y tu apuesta queda presa para el giro siguiente. En la versión más simple (un solo nivel), la ventaja es ≈ **1,39 %** y el RTP ≈ 98,61 %. Hay variantes de la regla (por ejemplo, con varios niveles de prisión) que dan otro número. Por eso importa leer la regla exacta de la mesa.
 
 Fuera de las apuestas simples, la francesa vuelve a 2,70 %: un pleno o una docena no tienen la partage. Y que una mesa diga francesa en el nombre no garantiza la regla: búscala en las reglas del juego.
 
+Cuentas de la partage y de en prison
+
+**La partage:** sale cero y pierdes solo la mitad de tu apuesta simple. Cuenta con 1 apostado: 18/37 × (+1) + 18/37 × (−1) + 1/37 × (−½) = −1/74 = −0,0135… → ventaja **1,35 %**, RTP ≈ **98,65 %**. Es la mitad de 2,70 %, porque el cero ahora cuesta la mitad.
+
+**En prison:** sale cero y tu apuesta queda presa para el giro siguiente. En la versión más simple (un solo nivel): si el giro siguiente gana, recuperas tu apuesta sin ganancia; si pierde, o vuelve a salir cero, la pierdes.
+
+Cuenta: en las 36 casillas sin cero, 18 ganan y 18 pierden, y se compensan; queda el cero: 1/37 × (18/37 × 0 + 19/37 × (−1)) = −19/1.369 ≈ −1,39 %, RTP ≈ 98,61 %. Hay variantes de la regla (por ejemplo, con varios niveles de prisión) que dan otro número. Por eso importa leer la regla exacta de la mesa.
+
 ## 4. Qué publican las salas (revisado 22 oct 2026)
 
-Esto sí es lo que publica cada sala en la página pública del juego, sin iniciar sesión. Las citas entre comillas van tal cual; el resto es nuestro resumen.
+Esto sí es lo que publica cada sala en la página pública del juego, sin iniciar sesión. Shuffle publica "2.70% fixed house edge" y un RTP de 97,30 %. Rainbet publica "Max RTP 97.30 %" y no dice a qué rueda o apuesta se refiere. Las citas entre comillas van tal cual; el resto es nuestro resumen.
+
+Citas de Shuffle, Rainbet, Cloudbet, Stake, Roobet y Duelbits
 
 - **Shuffle (Originals, ruleta europea):** su página dice "2.70% fixed house edge" y que la estructura europea da un RTP de 97,30 %. Coincide con el cálculo de un solo cero del punto 2. Ficha: [/casinos/shuffle/](https://www.planetaruleta.com/casinos/shuffle/).
 - **Rainbet (Originals Roulette):** su página dice "Max RTP 97.30 %". No dice si la rueda es europea, americana o francesa, así que no lo asumimos. Fíjate que dice "Max" y la página no explica a qué apuesta o variante se refiere. Ficha: [/casinos/rainbet/](https://www.planetaruleta.com/casinos/rainbet/).
@@ -690,6 +735,10 @@ Las citas entre comillas van tal cual las publica cada sala (con punto decimal).
 ## 5. Por giro y a largo plazo: qué significa de verdad 97,30 %
 
 En un giro no recuperas el 97,30 % de nada: ganas o pierdes. El RTP es el promedio de muchísimos giros. Lo que sí cambia con el tiempo es cuánto pesa la ventaja frente a la suerte.
+
+La pérdida esperada crece en línea recta con los giros. La variación crece más lento. En pocos giros la suerte tapa la ventaja; en muchos, la ventaja tapa la suerte. Eso es largo plazo: no es una fecha, es la cantidad de apuestas.
+
+Tabla hipotética de 1 a 10.000 giros y volatilidad del pleno
 
 *Ejemplo hipotético (no es dato):* 1 unidad por giro a rojo, ruleta europea.
 
@@ -710,6 +759,8 @@ Con un pleno, la ventaja por giro es la misma (1/37), pero la variación típica
 
 La forma más útil de leer la ventaja es en dinero: **pérdida esperada = total apostado × ventaja de la casa**. Lo que cuenta es todo lo que pasa por la mesa, no lo que depositaste.
 
+Ejemplo hipotético: 200 apuestas de 1 USD
+
 *Ejemplo hipotético (no es dato):* 200 apuestas de 1 USD = 200 USD apostados.
 
 - Europea: 200 × 1/37 ≈ **5,41 USD** de pérdida esperada.
@@ -720,11 +771,19 @@ Por eso el rollover de un bono importa tanto: cada vez que una promo pide aposta
 
 ## 7. Sistemas y rachas: lo que no cambia el RTP
 
+Subir la apuesta después de perder cambia el tamaño de las apuestas y la forma de las rachas, no la ventaja de cada una. Ningún sistema de apuestas convierte −1/37 en positivo. La rueda no tiene memoria: la probabilidad del próximo rojo sigue siendo 18/37 en la europea.
+
+Martingala, rachas y ruleta en vivo o digital
+
 - **Martingala y parecidos:** subir la apuesta después de perder cambia el tamaño de las apuestas y la forma de las rachas, no la ventaja de cada una. Cada apuesta sigue costando 1/37 en promedio, y el total apostado crece. Ningún sistema de apuestas convierte −1/37 en positivo. El Paroli, que sube después de ganar, con la cuenta paso a paso: [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/).
 - **"Hace diez giros que no sale rojo":** la rueda no tiene memoria. La probabilidad del próximo rojo sigue siendo 18/37 en la europea.
 - **Ruleta en vivo o digital:** si las reglas son las mismas (un cero o dos, la partage o no), la cuenta es la misma. Lo que cambia la cuenta es la regla, no la pantalla.
 
 ## 8. Cómo leer esos números en una promo
+
+Cada vez que un bono pide apostar X veces, todo ese volumen pasa por la ventaja de la casa del juego que elijas. Por eso importa qué rueda es. Un "Max RTP" no es lo mismo que un RTP: si la cifra dice "max", pregúntate en qué apuesta o variante aplica.
+
+Rollover, contribución, cashback, Max RTP y retiro
 
 1. **Rollover = apuestas expuestas a la ventaja.** Cada vez que un bono pide apostar X veces, todo ese volumen pasa por la ventaja de la casa del juego que elijas. Por eso importa qué rueda es.
 2. **Contribución de la ruleta.** Una promo puede contar la ruleta distinto que los slots para el rollover, o excluirla: eso está en sus términos. Lee la tabla de contribución y el límite de apuesta: [/guias/max-bet-contribucion-bono/](https://www.planetaruleta.com/guias/max-bet-contribucion-bono/).
@@ -1062,7 +1121,7 @@ Guía · +18 · alfabetización
 
 revisado 2 dic 2026. Nuestro cálculo y los supuestos de esta guía. Editor senior · Planeta Ruleta
 
-**Respuesta corta:** No como forma de ganarle a la casa. La martingala duplica la apuesta después de una pérdida y vuelve a 1 después de un acierto; en ruleta europea, con una apuesta simple que pierde completa con el cero, la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. Con un tope de mesa hipotético de 100 veces la mínima, siete pérdidas seguidas dejan −127 unidades, y el resultado esperado por ciclo es negativo.
+**Respuesta corta:** no como forma de ganarle a la casa. Duplicas después de perder y vuelves a 1 después de un acierto. En ruleta europea, con una apuesta simple que pierde completa con el cero, la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. +18.
 
 Si buscas saber si doblar después de perder funciona, la pregunta es qué cambia y qué sigue igual. Describimos el modelo, no una recomendación. Es alfabetización para mayores de 18, no consejo de apuesta ni una guía para aplicar un sistema. Un recuento de esta y otras progresiones está en [progresiones en la ruleta](https://www.planetaruleta.com/guias/progresiones-ruleta/).
 
@@ -1070,9 +1129,17 @@ Si buscas saber si doblar después de perder funciona, la pregunta es qué cambi
 
 **Definición del modelo.** En la martingala clásica, apuestas 1 unidad; si pierdes, duplicas; si ganas, vuelves a 1. Un ciclo termina cuando ganas una vez o cuando ya no puedes seguir duplicando. Una unidad es una medida abstracta de la cuenta, no una cantidad de dinero que te proponemos apostar.
 
-El modelo de toda esta guía es el mismo que el del hub y el de [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/): rueda europea de un solo cero, 37 casillas (18 rojas, 18 negras y un cero); apuesta simple (rojo/negro, par/impar o 1–18/19–36) que paga 1 a 1; el cero hace perder toda esa apuesta, sin la partage ni en prison. Los giros son independientes: p = 18/37 de acertar y q = 19/37 de perder, en cada giro. El modelo no incluye bonos ni recompensas. Las reglas de las ruedas están en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
-
 **Matemática de manual. Ejemplo hipotético, no dato de una sala.** Con un **tope de mesa hipotético de 100 veces la apuesta mínima**, las apuestas posibles del ciclo son 1, 2, 4, 8, 16, 32 y 64 (siete pasos; 128 ya superaría ese tope).
+
+Si el ciclo se completa antes de chocar con el tope, el resultado neto es +1 unidad: las pérdidas 1 + 2 + … + 2^(k−2) = 2^(k−1) − 1 las cubre la apuesta ganadora de 2^(k−1), y sobra 1. El ciclo que no se puede completar, con este tope hipotético, deja −127 unidades (2^7 − 1). Eso no convierte la esperanza en positiva.
+
+Supuestos del modelo y tabla del ciclo con tope hipotético
+
+El modelo de toda esta guía es el mismo que el del hub y el de [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/): rueda europea de un solo cero, 37 casillas (18 rojas, 18 negras y un cero); apuesta simple (rojo/negro, par/impar o 1–18/19–36) que paga 1 a 1.
+
+El cero hace perder toda esa apuesta, sin la partage ni en prison.
+
+Los giros son independientes: p = 18/37 de acertar y q = 19/37 de perder, en cada giro. El modelo no incluye bonos ni recompensas. Las reglas de las ruedas están en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
 
 | Paso | Apuesta | Neto del ciclo si ganas en este paso | Acumulado si pierdes este paso |
 | --- | --- | --- | --- |
@@ -1084,8 +1151,6 @@ El modelo de toda esta guía es el mismo que el del hub y el de [sistema Paroli 
 | 6 | 32 | +1 | −63 |
 | 7 | 64 | +1 | −127 |
 
-Si el ciclo se completa antes de chocar con el tope, el resultado neto es +1 unidad: las pérdidas 1 + 2 + … + 2^(k−2) = 2^(k−1) − 1 las cubre la apuesta ganadora de 2^(k−1), y sobra 1. El ciclo que no se puede completar, con este tope hipotético, deja −127 unidades (2^7 − 1). Eso no convierte la esperanza en positiva.
-
 ## 2. Ganar 1 unidad muchas veces, perder 127 de una vez (tope hipotético de 100 veces la mínima)
 
 Con ese tope hipotético de 100 veces la mínima, si fallan las siete apuestas la pérdida es **127 unidades**, con probabilidad q^7 = (19/37)^7 ≈ **0,94 %**. El resultado esperado por ciclo es **−0,2052 unidades**; lo apostado esperado por ciclo, **7,5938 unidades**; el cociente es **−2,70 %**. Es pérdida esperada, no garantizada.
@@ -1096,28 +1161,44 @@ La probabilidad de ver al menos un ciclo perdido en 10, 50 o 100 ciclos es **9,0
 
 La idea de que solo hay que tener paciencia choca con dos límites, ambos hipotéticos en esta cuenta: el de la mesa y el de tus fondos. Una mesa real puede cortar antes o después; eso no mejora la ventaja por unidad apostada.
 
+En ambos casos, un ciclo que sí se completa deja +1 unidad. En ambos, el resultado esperado dividido por lo apostado esperado es −2,70 %. Con los fondos hipotéticos de 1.023 unidades, diez pérdidas seguidas bastan para agotarlos: la pérdida es **1.023 unidades**, con probabilidad ≈ **0,13 %**.
+
+Tabla de tope hipotético de mesa y de fondos de 1.023 unidades
+
 | Límite (hipotético; no es el de una sala) | Apuestas del ciclo | Pérdida si fallan todas | P por ciclo | P(al menos un ciclo perdido) en 10 / 50 / 100 ciclos | Resultado esperado por ciclo |
 | --- | --- | --- | --- | --- | --- |
 | Tope de mesa = 100 veces la mínima | 1 a 64 (siete: 1, 2, 4, 8, 16, 32, 64); 2^7 − 1 = 127 u | 127 u | (19/37)^7 ≈ 0,94 % | 9,03 % / 37,69 % / 61,17 % | −0,2052 u (lo apostado esperado: 7,5938 u; cociente −2,70 %) |
 | Fondos hipotéticos de 1.023 u, sin tope de mesa por debajo de 512 | 1 a 512 (diez apuestas); 2^10 − 1 = 1.023 u | 1.023 u | ≈ 0,13 % | 1,27 % / 6,18 % / 11,98 % | −0,3056 u (lo apostado esperado: 11,3082 u; cociente −2,70 %) |
 
-En ambos casos, un ciclo que sí se completa deja +1 unidad. En ambos, el resultado esperado dividido por lo apostado esperado es −2,70 %. Con los fondos hipotéticos de 1.023 unidades, diez pérdidas seguidas bastan para agotarlos: la pérdida es **1.023 unidades**, con probabilidad ≈ **0,13 %**.
-
 ## 4. Por qué la ventaja no se mueve
 
-**Matemática de manual.** Con los supuestos de la sección 1, el resultado esperado de apostar 1 unidad es 1 × 18/37 − 1 × 19/37 = −1/37 ≈ **−2,70 %**. Una apuesta más grande no recibe una probabilidad mejor por venir después de una pérdida. Cualquier regla que solo elija el tamaño de la siguiente apuesta deja el resultado esperado de la sesión, dividido por lo apostado esperado, en −1/37.
+**Matemática de manual.** Con los supuestos de la sección 1, el resultado esperado de apostar 1 unidad es 1 × 18/37 − 1 × 19/37 = −1/37 ≈ **−2,70 %**. Una apuesta más grande no recibe una probabilidad mejor por venir después de una pérdida.
 
-Se ve en las dos filas de la sección 3: en ambos casos, un cociente de −2,70 %, que es −1/37. Las cifras −0,2052 y 7,5938 (y −0,3056 y 11,3082) son el resultado esperado y lo apostado esperado por ciclo, redondeados a cuatro decimales; sin redondear, su cociente es exactamente −1/37. Duplicar no reinicia la rueda ni vuelve positiva la cuenta. El detalle de por qué una racha no cambia esa ventaja está en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
+Cualquier regla que solo elija el tamaño de la siguiente apuesta deja el resultado esperado de la sesión, dividido por lo apostado esperado, en −1/37. Duplicar no reinicia la rueda ni vuelve positiva la cuenta.
+
+Cociente −2,70 % en las dos filas del modelo
+
+Se ve en las dos filas de la sección 3: en ambos casos, un cociente de −2,70 %, que es −1/37. Las cifras −0,2052 y 7,5938 (y −0,3056 y 11,3082) son el resultado esperado y lo apostado esperado por ciclo, redondeados a cuatro decimales; sin redondear, su cociente es exactamente −1/37.
+
+El detalle de por qué una racha no cambia esa ventaja está en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
 
 ## 5. Variantes: gran martingala y anti-martingala
 
-**Definición del modelo, sin una cuenta propia.** En una variante que a veces se llama gran martingala, después de cada pérdida se apuesta el doble más una unidad (1, 3, 7, 15…). Un acierto después de una o más pérdidas deja algo más que +1 (+2 si se gana la segunda apuesta, de 3; +4 si se gana la cuarta, de 15), pero la misma racha de pérdidas cuesta más que en la clásica (−4, −11 y −26 tras dos, tres y cuatro pérdidas, frente a −3, −7 y −15), y con un mismo tope hipotético caben menos pasos antes de que se corte el ciclo. No calculamos esa variante aquí: también elige solo el tamaño de la siguiente apuesta, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 % en ruleta europea, con las reglas del modelo.
+**Definición del modelo, sin una cuenta propia.** En una variante que a veces se llama gran martingala, después de cada pérdida se apuesta el doble más una unidad (1, 3, 7, 15…). No calculamos esa variante aquí: también elige solo el tamaño de la siguiente apuesta, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 % en ruleta europea, con las reglas del modelo.
+
+Gran martingala: aciertos, rachas y tope hipotético
+
+Un acierto después de una o más pérdidas deja algo más que +1 (+2 si se gana la segunda apuesta, de 3; +4 si se gana la cuarta, de 15). La misma racha de pérdidas cuesta más que en la clásica (−4, −11 y −26 tras dos, tres y cuatro pérdidas, frente a −3, −7 y −15).
+
+Con un mismo tope hipotético caben menos pasos antes de que se corte el ciclo.
 
 La anti-martingala sube después de un acierto, no después de una pérdida. La versión 1 → 2 → 4, con la cuenta de cada final, está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/). Otras progresiones que no duplican, como el d'Alembert y la secuencia de Fibonacci, se comparan en [progresiones en la ruleta](https://www.planetaruleta.com/guias/progresiones-ruleta/). Ninguna de ellas cambia la ventaja de 2,70 % por unidad apostada.
 
 ## 6. Mitos que vas a leer
 
-**Lo que se suele decir, no un dato:** se suele decir que ya toca rojo o que, con una martingala, con suficiente saldo nunca pierdes. En el modelo europeo, el siguiente giro mantiene p = 18/37, con independencia de los anteriores. Un reinicio en una hoja no es un reinicio de la rueda. Para distinguir racha de predicción, también puedes leer [por qué el juego no está por pagar](https://www.planetaruleta.com/guias/rtp-volatilidad/). Un saldo finito o un tope de mesa hipotético pueden cortar la duplicación: con el tope hipotético de 100 veces la mínima, siete pérdidas seguidas dejan −127 unidades, con probabilidad 0,94 %, y el resultado esperado por ciclo sigue siendo −0,2052 unidades (−2,70 % de lo apostado).
+**Lo que se suele decir, no un dato:** se suele decir que ya toca rojo o que, con una martingala, con suficiente saldo nunca pierdes. En el modelo europeo, el siguiente giro mantiene p = 18/37, con independencia de los anteriores. Un reinicio en una hoja no es un reinicio de la rueda. Para distinguir racha de predicción, también puedes leer [por qué el juego no está por pagar](https://www.planetaruleta.com/guias/rtp-volatilidad/).
+
+Un saldo finito o un tope de mesa hipotético pueden cortar la duplicación: con el tope hipotético de 100 veces la mínima, siete pérdidas seguidas dejan −127 unidades, con probabilidad 0,94 %, y el resultado esperado por ciclo sigue siendo −0,2052 unidades (−2,70 % de lo apostado).
 
 Tampoco se arregla el sistema por cambiar de paño. En una rueda americana de dos ceros, con una apuesta que paga 1 a 1 y pierde con cualquiera de los ceros, la ventaja es 2/38 ≈ **5,26 %**. Con los mismos siete pasos (tope hipotético de 100 veces la mínima), la probabilidad de siete pérdidas seguidas es **1,12 %**. La ventaja por unidad no se mueve.
 
@@ -1135,7 +1216,9 @@ No como forma de ganarle a la casa. En el modelo de ruleta europea de un cero, c
 
 ### ¿Qué pasa si llego al límite de la mesa?
 
-En el modelo, el ciclo se corta porque ya no puedes seguir duplicando. Con el tope hipotético de 100 veces la mínima, no se puede apostar 128: si fallan las siete apuestas (1 a 64), la pérdida es 127 unidades, con probabilidad 0,94 %, y el resultado esperado por ciclo es −0,2052 unidades (−2,70 % de lo apostado). Un tope real puede caer en otro sitio; eso no mejora la ventaja por unidad apostada.
+En el modelo, el ciclo se corta porque ya no puedes seguir duplicando. Con el tope hipotético de 100 veces la mínima, no se puede apostar 128: si fallan las siete apuestas (1 a 64), la pérdida es 127 unidades, con probabilidad 0,94 %, y el resultado esperado por ciclo es −0,2052 unidades (−2,70 % de lo apostado).
+
+Un tope real puede caer en otro sitio; eso no mejora la ventaja por unidad apostada.
 
 ### ¿Cuántas pérdidas seguidas hacen falta para perderlo todo?
 
@@ -1143,9 +1226,13 @@ Depende del límite hipotético que se use, no hay un número único. Con el top
 
 Ningún número de esta guía predice tu sesión. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
 
+Fuentes y alcance del cálculo
+
 ## Fuentes
 
-Nuestro cálculo del 20 nov 2026, con rueda europea de un cero y apuesta simple, sin la partage ni en prison. Los topes de mesa y los fondos del modelo son hipotéticos, no límites de una sala. La cuenta de las ruedas está también en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/). La anti-martingala 1-2-4 está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/) (revisado 8 nov 2026). No hay fuentes externas en esta guía.
+Nuestro cálculo del 20 nov 2026, con rueda europea de un cero y apuesta simple, sin la partage ni en prison. Los topes de mesa y los fondos del modelo son hipotéticos, no límites de una sala. La cuenta de las ruedas está también en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
+
+La anti-martingala 1-2-4 está en [sistema Paroli en la ruleta](https://www.planetaruleta.com/guias/sistema-paroli-ruleta/) (revisado 8 nov 2026). No hay fuentes externas en esta guía.
 
 URL: https://www.planetaruleta.com/guias/martingala-ruleta/
 
@@ -2032,14 +2119,22 @@ Guía · +18 · alfabetización
 
 Revisado el 16 dic 2026
 
-El TXID, o hash de transacción, es el identificador público de un envío que ya salió a una blockchain. Si tu retiro no tiene TXID, la sala todavía no lo envió: no hay nada que buscar en un explorador. Si lo tiene, lo pegas en el explorador de esa red y ves si la transacción está pendiente o confirmada. La red equivocada es otro problema: la misma moneda (USDT, por ejemplo) vive en varias cadenas, y mandarla por la que tu wallet o la sala no usa puede dejarla fuera de alcance.
+**Respuesta corta:** el TXID es el hash público de un envío que ya salió a una blockchain. Si el retiro no tiene TXID, la sala todavía no lo envió. Pégalo en el explorador de esa red. USDT vive en varias cadenas: mandarlo por una red que tu wallet no usa puede dejarlo fuera de alcance. Shuffle dice que puede ser irrecuperable. Duelbits dice que suele ser una pérdida permanente. +18.
 
-Publicado el 16 dic 2026. Según los términos de Shuffle, un retiro a una dirección incorrecta o por una red que la wallet no soporta puede ser irrecuperable, y Shuffle no está obligado a intentar recuperarlo. Duelbits dice que enviar por la red equivocada suele ser una pérdida permanente y que, si escribes a soporte, la recuperación no está garantizada. Planeta Ruleta no recupera fondos ni opera un casino.
+El TXID, o hash de transacción, es el identificador público de un envío que ya salió a una blockchain. Si tu retiro no tiene TXID, la sala todavía no lo envió: no hay nada que buscar en un explorador.
+
+Si lo tiene, lo pegas en el explorador de esa red y ves si la transacción está pendiente o confirmada. La red equivocada es otro problema: la misma moneda (USDT, por ejemplo) vive en varias cadenas, y mandarla por la que tu wallet o la sala no usa puede dejarla fuera de alcance.
+
+Publicado el 16 dic 2026. Según los términos de Shuffle, un retiro a una dirección incorrecta o por una red que la wallet no soporta puede ser irrecuperable, y Shuffle no está obligado a intentar recuperarlo.
+
+Duelbits dice que enviar por la red equivocada suele ser una pérdida permanente y que, si escribes a soporte, la recuperación no está garantizada. Planeta Ruleta no recupera fondos ni opera un casino.
 
 1. Separa el ID de retiro (el número de la sala) del TXID (el hash de la red).
 2. Copia el TXID desde el historial o el aviso. En Roobet está en las notificaciones y en el detalle del retiro.
 3. Abre el explorador de la red que elegiste, no el de otra, y pega el TXID.
 4. Si elegiste mal la red, para. No reenvíes "para probar". Guarda red, dirección, monto, hora y TXID, y escribe a soporte desde el sitio.
+
+Guías relacionadas: reloj del retiro, moneda y red
 
 Si todavía no hay TXID, el tema es el reloj de la sala: [cuánto tarda](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/) y [por qué lo rechazan o lo demoran](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/). El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/). Para elegir moneda, [USDT y BTC](https://www.planetaruleta.com/guias/usdt-vs-btc-bankroll/). La red, como carril y no como TXID, tiene su sección más abajo y tres guías: [TRC-20 y ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/), [el costo de enviar](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/) y [cómo verificar la dirección](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/).
 
@@ -2054,9 +2149,17 @@ Roobet (ayuda de cómo retirar en cripto, fechada 24 jul 2026, leída el 16 dic 
 
 ## La red del retiro
 
-La red de un retiro es la blockchain que eliges en el cajero en el momento de enviar. No es el nombre de la sala y no es tu banco. USDT en TRC-20 viaja por Tron. USDT en ERC-20 viaja por Ethereum. El TXID solo se busca en el explorador de esa red. Elegir la red es anterior al hash: si no hay red correcta, el hash confirma un envío que no puedes usar.
+La red de un retiro es la blockchain que eliges en el cajero en el momento de enviar. No es el nombre de la sala y no es tu banco. USDT en TRC-20 viaja por Tron. USDT en ERC-20 viaja por Ethereum.
 
-Tether, en su página de protocolos (leída el 17 dic 2026), dice que sus tokens existen en varias blockchains y que 1 token en una y 1 token en otra deben tratarse como la misma unidad. También pide que cada plataforma deje claro qué protocolos soporta. Esa unidad no mueve el envío de cadena. Lo que firmaste viaja solo por la red que elegiste. Si esa red no es la de tu wallet o la de la sala, el problema es el de la sección de red equivocada, no el reloj del retiro. La comparación está en [USDT en TRC-20 y en ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/). Cómo se lee la comisión, en [el costo de enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/).
+El TXID solo se busca en el explorador de esa red. Elegir la red es anterior al hash: si no hay red correcta, el hash confirma un envío que no puedes usar.
+
+Tether, protocolos y por qué la unidad no mueve el envío de cadena
+
+Tether, en su página de protocolos (leída el 17 dic 2026), dice que sus tokens existen en varias blockchains y que 1 token en una y 1 token en otra deben tratarse como la misma unidad. También pide que cada plataforma deje claro qué protocolos soporta.
+
+Esa unidad no mueve el envío de cadena. Lo que firmaste viaja solo por la red que elegiste. Si esa red no es la de tu wallet o la de la sala, el problema es el de la sección de red equivocada, no el reloj del retiro.
+
+La comparación está en [USDT en TRC-20 y en ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/). Cómo se lee la comisión, en [el costo de enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/).
 
 ## 2. Cómo seguir el TXID
 
@@ -2064,6 +2167,8 @@ Tether, en su página de protocolos (leída el 17 dic 2026), dice que sus tokens
 2. Confirma la red que elegiste en el cajero. USDT en Ethereum y USDT en Tron no comparten explorador.
 3. Pega el hash en el buscador de ese explorador.
 4. Lee el estado que muestre esa página. Una transacción confirmada ya está escrita en la cadena. Una pendiente se difundió y espera confirmaciones. Si no aparece, o copiaste mal el hash, o estás en el explorador de otra red, o la sala todavía no la envió.
+
+Exploradores que publica Roobet, confirmaciones y la lista de etherscan
 
 Roobet publica esta lista de exploradores para seguir el retiro:
 
@@ -2074,21 +2179,41 @@ Roobet publica esta lista de exploradores para seguir el retiro:
 - DOGE: Dogechain
 - Solana, SUI y BNB: el explorador de cada una de esas redes
 
-La misma ayuda dice que, para que la wallet lo muestre, hacen falta 1 confirmación en BTC, LTC, DOGE, XRP y TRX, y 3 en ETH, USDT y USDC. Añade que algunas wallets piden otra cantidad. En el artículo de "no me llegó el retiro", Roobet repite que ellos envían al instante y que el tiempo de llegada lo pone la blockchain, no un reloj de la sala.
+La misma ayuda dice que, para que la wallet lo muestre, hacen falta 1 confirmación en BTC, LTC, DOGE, XRP y TRX, y 3 en ETH, USDT y USDC. Añade que algunas wallets piden otra cantidad.
 
-Ojo con la lista. Roobet manda ETH, USDT y USDC a etherscan.io, que es el explorador de Ethereum. Si retiraste USDT por otra red, etherscan no es el lugar. La ayuda de comisiones de Roobet dice que la comisión de red, para BTC, ETH (incluye Base y Arbitrum en esa página), LTC, USDT, USDC, XRP, TRX, DOGE, SOL, SUI o BNB, se ve al pie del cajero. No convierte a Base o Arbitrum en la red de ese TXID: la red es la que elegiste en el cajero.
+En el artículo de "no me llegó el retiro", Roobet repite que ellos envían al instante y que el tiempo de llegada lo pone la blockchain, no un reloj de la sala.
+
+Ojo con la lista. Roobet manda ETH, USDT y USDC a etherscan.io, que es el explorador de Ethereum. Si retiraste USDT por otra red, etherscan no es el lugar.
+
+La ayuda de comisiones de Roobet dice que la comisión de red, para BTC, ETH (incluye Base y Arbitrum en esa página), LTC, USDT, USDC, XRP, TRX, DOGE, SOL, SUI o BNB, se ve al pie del cajero. No convierte a Base o Arbitrum en la red de ese TXID: la red es la que elegiste en el cajero.
 
 ## 3. Red equivocada: qué ocurre
 
-USDT no es una sola cadena. Es un token que se emite en varias. La dirección de destino puede "verse bien" y aun así ser la red incorrecta. Stake, al explicar cómo retirar USDT, distingue cuatro cadenas en el cajero: ERC20, BEP20 y Polygon (las tres direcciones empiezan por 0x) y TRC20 (empieza por T). El prefijo no alcanza para separar Ethereum, BSC y Polygon.
+USDT no es una sola cadena. Es un token que se emite en varias. La dirección de destino puede "verse bien" y aun así ser la red incorrecta.
 
-Lo que cada sala escribe, leído el 16 dic 2026:
+Stake, al explicar cómo retirar USDT, distingue cuatro cadenas en el cajero: ERC20, BEP20 y Polygon (las tres direcciones empiezan por 0x) y TRC20 (empieza por T). El prefijo no alcanza para separar Ethereum, BSC y Polygon.
 
-- **Shuffle, términos §10.15** (versión del 5 nov 2025). El retiro cripto sale a la dirección y a la red que tú indicas. Es tu responsabilidad que la dirección sea correcta y que la wallet reciba ese activo. Un envío a una dirección incorrecta, o por una red que la wallet no soporta, puede ser irrecuperable. Shuffle no está obligado a intentar recuperarlo. El §10.16 añade que la comisión de red la fija la red, no Shuffle, y puede descontarse del monto.
-- **Duelbits, ayuda de comisiones** (3 oct 2026). Al depositar USDT hay que usar la red que muestra el cajero. Enviar por la red equivocada, el ejemplo que dan es USDT ERC-20 a una dirección TRC-20, suele ser una pérdida permanente. En el FAQ, la misma página dice que si ya pasó puedes escribir a support@duelbits.com: la recuperación puede ser posible en algunos casos y no está garantizada. En XRP, omitir el destination tag o memo puede hacer perder los fondos. Los retiros son solo en cripto, aunque hayas depositado por otro medio.
-- **Rainbet, términos §7.9.** Un depósito hecho con una cripto o una red no soportadas tiene un riesgo alto de perderse para siempre, y Rainbet dice que no responde por esos fondos. La cláusula habla de depósitos, no de retiros. No la estiramos al retiro.
-- **Cloudbet, ayuda de cómo retirar** (4 nov 2026). Antes de confirmar ves la comisión de red. Hay que elegir el tipo de red y la dirección. La ayuda dice que Cloudbet no responde por la pérdida que salga de datos incorrectos. No publica, en las páginas que abrimos, una frase del tipo "la red equivocada siempre se recupera" ni la contraria.
-- **Stake, redes que dice aceptar** (ayuda "Acceptable Blockchain Networks"). Pide enviar las monedas por su red correspondiente para que el depósito se acredite. La tabla incluye, entre otras, BTC en su red, USDT en ERC20, BEP20, Polygon, Tron y Solana, y USDC en ERC20, BEP20, Polygon y Solana. La lista de redes que dice no soportar nombra Cronos por la red Cronos, Arbitrum, Optimism, Base, y "tokens" en ERC20 y en BEP20. Esa última línea convive con USDT y USDC en ERC20 dentro de la tabla. No las conciliamos: las dos están publicadas. La página habla de depósitos que se acreditan. No dice, en el texto que leímos, que un retiro por la red equivocada se recupere.
+Lo que cada sala escribe, leído el 16 dic 2026, está en el pliegue de abajo. Ninguna de las páginas citadas promete recuperar una cripto enviada por la red equivocada.
+
+Qué publican Shuffle, Duelbits, Rainbet, Cloudbet y Stake
+
+**Shuffle, términos §10.15** (versión del 5 nov 2025). El retiro cripto sale a la dirección y a la red que tú indicas. Es tu responsabilidad que la dirección sea correcta y que la wallet reciba ese activo.
+
+Un envío a una dirección incorrecta, o por una red que la wallet no soporta, puede ser irrecuperable. Shuffle no está obligado a intentar recuperarlo. El §10.16 añade que la comisión de red la fija la red, no Shuffle, y puede descontarse del monto.
+
+**Duelbits, ayuda de comisiones** (3 oct 2026). Al depositar USDT hay que usar la red que muestra el cajero. Enviar por la red equivocada, el ejemplo que dan es USDT ERC-20 a una dirección TRC-20, suele ser una pérdida permanente.
+
+En el FAQ, la misma página dice que si ya pasó puedes escribir a support@duelbits.com: la recuperación puede ser posible en algunos casos y no está garantizada. En XRP, omitir el destination tag o memo puede hacer perder los fondos. Los retiros son solo en cripto, aunque hayas depositado por otro medio.
+
+**Rainbet, términos §7.9.** Un depósito hecho con una cripto o una red no soportadas tiene un riesgo alto de perderse para siempre, y Rainbet dice que no responde por esos fondos. La cláusula habla de depósitos, no de retiros. No la estiramos al retiro.
+
+**Cloudbet, ayuda de cómo retirar** (4 nov 2026). Antes de confirmar ves la comisión de red. Hay que elegir el tipo de red y la dirección. La ayuda dice que Cloudbet no responde por la pérdida que salga de datos incorrectos. No publica, en las páginas que abrimos, una frase del tipo "la red equivocada siempre se recupera" ni la contraria.
+
+**Stake, redes que dice aceptar** (ayuda "Acceptable Blockchain Networks"). Pide enviar las monedas por su red correspondiente para que el depósito se acredite. La tabla incluye, entre otras, BTC en su red, USDT en ERC20, BEP20, Polygon, Tron y Solana, y USDC en ERC20, BEP20, Polygon y Solana.
+
+La lista de redes que dice no soportar nombra Cronos por la red Cronos, Arbitrum, Optimism, Base, y "tokens" en ERC20 y en BEP20. Esa última línea convive con USDT y USDC en ERC20 dentro de la tabla. No las conciliamos: las dos están publicadas.
+
+La página habla de depósitos que se acreditan. No dice, en el texto que leímos, que un retiro por la red equivocada se recupere.
 
 La ayuda de Stake para retirar USDT nombra cuatro cadenas (ERC20, BEP20, Polygon y TRC20). La tabla de redes también lista Solana para USDT. Las dos páginas están publicadas. La que manda, en el momento del retiro, es la que muestra el cajero.
 
@@ -2101,6 +2226,8 @@ La ayuda de Stake para retirar USDT nombra cuatro cadenas (ERC20, BEP20, Polygon
 5. Si el TXID se confirma en el explorador de la red que elegiste, la red hizo su trabajo. El problema, si la wallet no lo muestra, es que esa wallet no mira esa red, o que la dirección no era la tuya.
 
 Nadie, en las páginas que leímos, promete deshacer una transacción ya confirmada. La blockchain no tiene un botón de volver atrás. Por eso el momento de mirar la red es antes de confirmar, cuando el cajero todavía muestra el nombre de la cadena y la comisión.
+
+Fuentes y fichas
 
 ## Fuentes
 
