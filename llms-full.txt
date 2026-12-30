@@ -12,7 +12,7 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 
 ## Bonos y rollover
 
-9 guías. Las dos cuentas, juntas, están en [calculadoras](https://www.planetaruleta.com/calculadoras/).
+10 guías. Las dos cuentas, juntas, están en [calculadoras](https://www.planetaruleta.com/calculadoras/).
 
 - **[Cómo calcular un rollover de 30x o de 40x](https://www.planetaruleta.com/guias/como-calcular-rollover-30x-40x/)**
 
@@ -41,6 +41,9 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 - **[Calculadora: rakeback vs cashback](https://www.planetaruleta.com/guias/calculadora-rakeback-cashback/)**
 
   Compara rakeback y cashback con el volumen, la ventaja de la casa y los porcentajes de los términos.
+- **[Giros gratis: cuánto valen y qué te piden para retirar](https://www.planetaruleta.com/guias/giros-gratis-cuanto-valen/)**
+
+  Giros gratis, tiros gratis y tiradas gratis: qué pasa con lo que ganas, requisito de apuesta, vencimiento y juegos, según Cloudbet, Rainbet y Shuffle. +18.
 
 ## Retiros y KYC
 
@@ -78,7 +81,7 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 
 ## Seguridad
 
-2 guías. El mapa de clones y bonos falsos está en [seguridad](https://www.planetaruleta.com/seguridad/).
+4 guías. El mapa de clones y bonos falsos está en [seguridad](https://www.planetaruleta.com/seguridad/).
 
 - **[Depositar para retirar: bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/)**
 
@@ -86,6 +89,12 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
 - **[¿Rainbet es confiable? Licencia, dueño y qué pudimos verificar](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/)**
 
   Licencia de Anjouan, dueño y qué pudimos verificar, y qué no. Sin puntaje ni veredicto.
+- **[Verificar la licencia de un casino cripto: Curazao y Anjouan](https://www.planetaruleta.com/guias/verificar-licencia-casino-cripto-curazao-anjouan/)**
+
+  Cómo verificar la licencia de un casino cripto en los registros de Curazao y Anjouan: titular, número, estado y qué no dice una licencia offshore. +18.
+- **[Estafas P2P con USDT: comprobantes y pagos de terceros](https://www.planetaruleta.com/guias/estafas-p2p-usdt/)**
+
+  Estafas al comprar o vender USDT por P2P: comprobantes falsos, pagos de terceros, contracargos, chat fuera de la plataforma y qué hacer si te pasa. +18.
 
 ## Juegos y RTP
 
@@ -3903,6 +3912,410 @@ Esta guía no califica a ninguna sala. No es consejo de apuesta. Si el juego se 
 Ficha: [Goated](https://www.planetaruleta.com/casinos/goated/). Actualidad: [avisos con fecha](https://www.planetaruleta.com/actualidad/).
 
 URL: https://www.planetaruleta.com/guias/goated-casino/
+
+Guía · +18 · alfabetización
+
+# Giros gratis, tiros gratis y tiradas gratis: cuánto valen y qué te piden para retirar
+
+Lecturas del 30 dic 2026 de términos de giros gratis de Cloudbet, Rainbet y Shuffle. Editor senior · Planeta Ruleta
+
+**Respuesta corta:** unos giros gratis no son efectivo. En Cloudbet y Rainbet, lo que ganas con los giros entra como bono y hay que apostarlo antes de retirarlo. En Shuffle, depende de lo que diga la página de cada promoción. Las tres páginas de términos leídas el 30 dic 2026 no publican cuánto vale cada giro ni un tope de retiro de esas ganancias. +18.
+
+Es alfabetización para mayores de 18, no una recomendación de sala ni una invitación a depositar. Revisar la ley local es responsabilidad tuya.
+
+Giros gratis, tiros gratis y tiradas gratis son tres nombres para lo mismo: rondas en un slot que el casino te da sin cobrar la apuesta. Lo que cambia de una sala a otra es qué pasa con lo que ganas y qué condiciones hay que cumplir para retirarlo.
+
+Esta guía junta lo que publican los términos de giros gratis de Cloudbet, Rainbet y Shuffle, leídos el 30 dic 2026. Para leer cualquier promo con método, está [cómo leer una promo de casino](https://www.planetaruleta.com/guias/como-leer-una-promo-casino/).
+
+## 1. Qué mirar en unos giros gratis
+
+Antes de contar los giros, busca seis datos en los términos de la oferta:
+
+- **Valor por giro:** cuánto se apuesta en cada giro. Si no está publicado, no puedes saber cuánto vale el paquete.
+- **Ganancias:** si entran como saldo retirable o como bono.
+- **Requisito de apuesta:** cuántas veces hay que apostar esas ganancias antes de retirarlas.
+- **Tope de retiro:** si hay un máximo que puedes retirar de lo ganado con los giros.
+- **Vencimiento:** cuántos días tienes para usar los giros y para cumplir el requisito.
+- **Juegos y depósito:** en qué slots se usan y si hace falta depositar o usar un código.
+
+Si un dato no aparece, queda como no publicado. No lo completes con lo que diga otra sala.
+
+## 2. Qué publican Cloudbet, Rainbet y Shuffle
+
+| Sala | Qué pasa con lo ganado | Requisito de apuesta | Vencimiento | Juegos | Valor por giro y tope de retiro |
+| --- | --- | --- | --- | --- | --- |
+| [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/) | Se acredita como fondos de bono | Hay que apostarlo; el requisito se indica en el menú Rewards al acreditarse el bono | 7 días para usar los giros; 24 horas para cumplir el requisito desde que activas el bono | Solo los juegos indicados | No publicados en esos términos |
+| [Rainbet](https://www.planetaruleta.com/casinos/rainbet/) | Bono generado por los giros del primer depósito | 40 veces | No publicado en esos términos | Sweet Bonanza, slots de Pragmatic | No publicados en esos términos |
+| [Shuffle](https://www.planetaruleta.com/casinos/shuffle/) | Según las reglas de la página de la promoción: efectivo, fondos de bono o con requisito de apuesta | Según la promoción | 7 días; si no se usan, vencen solos | Slots seleccionados de Pragmatic Play | No publicados en esos términos |
+
+Fuente: términos de giros gratis de Cloudbet, términos de la promoción de depósito de Rainbet y términos de giros gratis de Pragmatic de Shuffle, leídos el 30 dic 2026. Cada fila vale solo para la oferta que describen esos términos.
+
+### 2.1 Cloudbet
+
+**Términos de giros gratis de Cloudbet, leídos el 30 dic 2026.** Dicen que los giros solo están disponibles para quien recibió un aviso de Cloudbet o usó un código válido ligado a una oferta de giros. Se usan durante 7 días desde que se acreditan, salvo que el menú Rewards diga otra cosa, y solo en los juegos indicados.
+
+Lo ganado se acredita como fondos de bono y hay que apostarlo antes de retirarlo, salvo que Rewards diga otra cosa. El requisito aparece en Rewards cuando se acredita el bono, y hay que activar el bono para empezar. Desde la activación tienes 24 horas para cumplirlo; si no, los fondos de bono se pierden. Solo cuentan las apuestas hechas con fondos de bono.
+
+Contribución por juego, verificación del teléfono y países excluidos en Cloudbet
+
+Según los mismos términos, las apuestas en slots aportan el 100 % al requisito. Otros juegos de casino aportan el 10 %, y los juegos provably fair no cuentan. Piden verificar el número de teléfono para reclamar los giros, y pueden aplicar controles KYC adicionales.
+
+La lista de países excluidos de las ofertas de giros incluye, entre otros, Perú, Nicaragua, Panamá y Cuba. Si la oferta está atada a un código, a un requisito de depósito o a otra condición, los giros solo quedan disponibles después de cumplirla.
+
+**Página del paquete de bienvenida de Cloudbet, leída el 30 dic 2026.** Describe rakeback, cash drops y el Cash Vault, y no menciona giros gratis. La [ficha de Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/) lo dice así: el paquete de bienvenida no incluye giros gratis.
+
+### 2.2 Rainbet
+
+**Términos de la promoción de depósito de Rainbet, leídos el 30 dic 2026.** En la promoción con bloqueo de apuesta, el bono generado por los giros gratis del primer depósito tiene un requisito de apuesta de 40 veces. Esos giros solo se usan en slots de Pragmatic y se otorgan para Sweet Bonanza. Se reclaman automáticamente al depositar.
+
+La promoción pide un depósito mínimo de 30 USD. Si un bono de giros se cancela, se pierden el bono y las ganancias. Los giros solo están disponibles si juegas desde un país admitido por Pragmatic Play. Esos términos no publican el valor por giro, cuántos giros se dan, un vencimiento ni un tope de retiro.
+
+Giros gratis semanales de Rainbet para niveles Gold o superiores
+
+**Ayuda "Weekly Freespins" de Rainbet, leída el 30 dic 2026.** Dice que cada miércoles los jugadores con nivel Gold o superior reciben giros gratis en un juego destacado de Pragmatic Play. El número de giros y su valor dependen de la actividad reciente y de los resultados de cada cuenta. Se reclaman en la pestaña Rewards. Esa ayuda no dice si lo ganado tiene requisito de apuesta.
+
+### 2.3 Shuffle
+
+**Términos de giros gratis de Pragmatic de Shuffle, leídos el 30 dic 2026.** Los giros se dan en slots seleccionados de Pragmatic Play, según los detalles de la promoción, y solo a quien cumple los criterios de esa promoción. Se reclaman en el panel VIP. Valen 7 días y después vencen solos; los premios vencidos no se reponen.
+
+Lo ganado se acredita según las reglas de la página de la promoción, por ejemplo si entra como efectivo, como fondos de bono o con requisito de apuesta. Los giros no se cambian por efectivo ni por otro premio. Esos términos no publican valor por giro, requisito de apuesta ni tope de retiro: remiten a cada promoción.
+
+La lista de lugares no elegibles incluye Perú, entre otros.
+
+### 2.4 Stake, Roobet, Duelbits y Goated
+
+En las páginas públicas de promociones y centros de ayuda de Stake, Duelbits y Goated, consultados el 30 dic 2026, no encontramos términos dedicados de giros gratis. La ayuda de Roobet "Promo Codes Explained", del 19 ago 2026, dice que sus códigos promocionales suelen dar giros gratis o un saldo de entre 0,15 y 0,50 USD, pero no explica qué pasa con lo ganado. Por eso esta guía no atribuye condiciones de giros a esas cuatro salas.
+
+## 3. Ejemplo hipotético: cuánto puede quedar después del requisito
+
+Ejemplo hipotético con 20 giros, requisito de 40 veces y RTP de 96 %
+
+**Ejemplo hipotético (no es dato de una sala).** Supón 20 giros de 0,20 USD cada uno en un slot con RTP de 96 %. El valor apostado es 4 USD, y la ganancia esperada de los giros es 4 × 0,96 = 3,84 USD. Es un promedio esperado, no lo que vas a ganar.
+
+Si esa ganancia queda como bono con un requisito de 40 veces, hay que apostar 3,84 × 40 = 153,60 USD. Con el mismo RTP de 96 %, la pérdida esperada durante ese requisito es 153,60 × 0,04 = 6,14 USD, esperada y no garantizada.
+
+En este ejemplo, el valor esperado al terminar es 3,84 − 6,14 = −2,30 USD, antes de cualquier tope de retiro o vencimiento. Los 20 giros, los 0,20 USD, el 96 % y las 40 veces son cifras del ejemplo. Si las ganancias se acreditan como efectivo sin requisito, esta resta no aplica.
+
+Cálculo propio del 30 dic 2026.
+
+## 4. Códigos flash y valor esperado
+
+Algunos giros y saldos llegan por códigos flash publicados en canales de Telegram. En [los códigos flash del 29 de diciembre](https://www.planetaruleta.com/actualidad/#lobby-codigos-flash-ev-2026-12-30), revisamos 18 códigos publicados en los canales oficiales de Telegram de Rainbet, Shuffle y Stake. Los 18 pierden valor esperado aun con 1 % de ventaja de la casa, y devuelven de 0,25 a 0,47 USD por cada 1.000 USD apostados.
+
+Nuestra lectura: un código o unos giros gratis no cambian la ventaja de la casa. Antes de perseguir un requisito de apuesta, mira cuánto volumen pide.
+
+## 5. Antes de usar unos giros gratis
+
+- ¿Cuánto vale cada giro?
+- ¿Lo ganado es efectivo o bono?
+- ¿Cuántas veces hay que apostarlo y en cuánto tiempo?
+- ¿Hay tope de retiro?
+- ¿En qué juegos se usan y cuáles aportan al requisito?
+- ¿Hace falta depositar, usar un código o verificar el teléfono?
+
+Si lo ganado queda como bono, el requisito funciona como otros requisitos de apuesta: mira [qué significa un bono sin rollover](https://www.planetaruleta.com/guias/bono-sin-rollover/) y [qué se revisa antes de retirar](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
+
+## 6. Preguntas frecuentes
+
+### ¿Qué son los giros gratis, tiros gratis o tiradas gratis?
+
+Son tres nombres para rondas en un slot que el casino te da sin cobrar la apuesta. Lo que importa no es el nombre, sino qué pasa con lo que ganas: si entra como efectivo o como bono, y qué requisito de apuesta, vencimiento y juegos aplican según los términos de la oferta.
+
+### ¿Cuánto vale un giro gratis?
+
+Depende del valor de cada giro y de las condiciones sobre lo ganado. Los términos de giros gratis de Cloudbet, Rainbet y Shuffle, leídos el 30 dic 2026, no publican el valor por giro. Sin ese dato y sin el requisito de apuesta, el número de giros solo no dice cuánto puedes llegar a retirar.
+
+### ¿Se puede retirar lo que ganas con giros gratis?
+
+Depende de la sala. Según los términos leídos el 30 dic 2026, en Cloudbet lo ganado se acredita como fondos de bono y hay que apostarlo antes de retirarlo. En Rainbet, el bono generado por los giros del primer depósito tiene un requisito de 40 veces. En Shuffle, depende de las reglas de la página de cada promoción.
+
+### ¿Cuánto duran los giros gratis?
+
+Según los términos leídos el 30 dic 2026, en Cloudbet se pueden usar durante 7 días desde que se acreditan, salvo que el menú Rewards diga otra cosa, y hay 24 horas para cumplir el requisito desde que activas el bono. En Shuffle valen 7 días y después vencen solos. Los términos de Rainbet revisados no publican un vencimiento para sus giros del primer depósito.
+
+### ¿Cloudbet da giros gratis con el paquete de bienvenida?
+
+No como parte del paquete de bienvenida. La página del paquete de bienvenida de Cloudbet, leída el 30 dic 2026, no menciona giros gratis. Sus términos de giros gratis, leídos el mismo día, dicen que solo los recibe quien fue avisado por Cloudbet o usó un código válido ligado a una oferta de giros.
+
+### ¿Los códigos flash con giros o saldo tienen valor esperado positivo?
+
+En la revisión del 30 dic 2026, no. De los 18 códigos flash publicados el 29 de diciembre en los canales oficiales de Telegram de Rainbet, Shuffle y Stake, los 18 pierden valor esperado aun con 1 % de ventaja de la casa. Devuelven de 0,25 a 0,47 USD por cada 1.000 USD apostados. Es una pérdida esperada, no garantizada.
+
+Los términos cambian: revisa la versión vigente en la web oficial de tu sala. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
+
+Fuentes y alcance de esta guía
+
+## Fuentes
+
+Consultadas el 30 dic 2026.
+
+- [Cloudbet, términos de giros gratis](https://www.cloudbet.com/en/promotions/casino/freespin-terms).
+- [Cloudbet, paquete de bienvenida](https://www.cloudbet.com/en/promotions/general/welcome-package).
+- [Rainbet, términos de la promoción de depósito](https://rainbet.com/deposit-promotion-terms).
+- [Rainbet, ayuda "Weekly Freespins"](https://help.rainbet.com/en/articles/15297503-weekly-freespins).
+- [Shuffle, términos de giros gratis de Pragmatic](https://help.shuffle.com/en/articles/12805530-pragmatic-free-spins-terms-conditions).
+- [Roobet, ayuda "Promo Codes Explained"](https://help.roobet.com/en/articles/4739870-promo-codes-explained) (19 ago 2026).
+- [Ficha de Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/) y [códigos flash del 29 de diciembre](https://www.planetaruleta.com/actualidad/#lobby-codigos-flash-ev-2026-12-30), en Planeta Ruleta.
+
+URL: https://www.planetaruleta.com/guias/giros-gratis-cuanto-valen/
+
+Guía · +18 · alfabetización
+
+# Cómo verificar la licencia de un casino cripto: Curazao y Anjouan
+
+Lecturas del 30 dic 2026 de los registros de la Curaçao Gaming Authority y de Anjouan Gaming. Editor senior · Planeta Ruleta
+
+**Respuesta corta:** para verificar una licencia, busca el titular y el número en el registro del regulador, no solo en el sello del casino. El 30 dic 2026, la página de verificación de la Curaçao Gaming Authority muestra titular, número, tipo, estado y emisión. El registro de Anjouan Gaming muestra empresa, estado, número, tipo, fechas y dominios. Una licencia offshore no es una licencia local de tu país. +18.
+
+Es alfabetización para mayores de 18, no una recomendación de sala, no un puntaje y no una conclusión sobre si es legal apostar donde vives. Revisar la ley local es responsabilidad tuya.
+
+Muchos casinos cripto muestran un sello de Curazao o de Anjouan en el pie del sitio. El sello es un punto de partida. La comprobación se hace en el registro del regulador, comparando el titular y el número de licencia.
+
+Esta guía explica el procedimiento con los registros oficiales leídos el 30 dic 2026 y usa como ejemplos las licencias que registramos para los siete casinos que cubrimos.
+
+## 1. Antes de empezar: junta el titular y el número
+
+Busca en el pie del sitio o en los términos del casino el nombre de la empresa titular y el número de licencia. Anota también el dominio en el que estás, desde un favorito que hayas guardado tú.
+
+El titular y el número van juntos. Un número sin titular, o un titular sin número, no alcanza para encontrar la fila correcta en un registro.
+
+## 2. Curazao: la página de verificación de la Curaçao Gaming Authority
+
+**Páginas de verificación de licencia en cga.cw, leídas el 30 dic 2026.** Cada licencia tiene una página con el título "License" seguido del número. Muestra el titular, el número, el tipo (por ejemplo, B2C), el estado y la fecha de emisión. Al pie dice que una comprobación real siempre muestra la dirección cga.cw en el navegador.
+
+Si abres esa página directamente, muestra "WEBSITE NOT CHECKED" y explica que la comprobación debe abrirse haciendo clic en el sello del sitio del operador. También dice que la imagen de un sello se puede copiar en otro sitio, y que lo que cuenta es hacer clic en el sello desde el sitio del operador.
+
+Estados que vimos el 30 dic 2026 en las páginas de verificación de cga.cw
+
+| Casino | Titular y número | Estado en cga.cw | Emisión en cga.cw |
+| --- | --- | --- | --- |
+| [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/) | Halcyon Super Holdings B.V. (148526), OGL/2024/328/0599 | Assessment in progress | 23 May 2025 |
+| [Stake](https://www.planetaruleta.com/casinos/stake/) | Medium Rare N.V. (145353), OGL/2024/1451/0918 | Assessment in progress | 9 Jun 2025 |
+| [Shuffle](https://www.planetaruleta.com/casinos/shuffle/) | Natural Nine B.V. (160998), OGL/2024/1337/0628 | Granted | 16 Oct 2024 |
+| [Roobet](https://www.planetaruleta.com/casinos/roobet/) | Raw Entertainment B.V. (157205), OGL/2024/687/0427 | Granted | 31 Jul 2024 |
+| [Duelbits](https://www.planetaruleta.com/casinos/duelbits/) | Liquid Entertainment N.V. (153298), OGL/2024/1507/0838 | Assessment in progress | 1 Nov 2024 |
+
+Fuente: páginas de verificación de licencia de la Curaçao Gaming Authority en cga.cw, leídas el 30 dic 2026. Los números de registro de empresa entre paréntesis son los que publican nuestras fichas. Esta tabla no es un ranking.
+
+Las páginas de verificación no explican qué significa "Assessment in progress". Por eso lo citamos tal como aparece, sin traducirlo a vigente o vencida.
+
+### 2.1 La lista de licencias en PDF
+
+**Página "License register" de cga.cw, leída el 30 dic 2026.** Enlaza una lista de licencias de juego en línea en PDF fechada el 28 dic 2026. La misma página advierte que esas listas no garantizan la validez actual de las licencias, porque el estado puede cambiar con el tiempo.
+
+Qué muestra la lista del 28 dic 2026 para estas cinco licencias
+
+En esa lista, Halcyon Super Holdings B.V., OGL/2024/328/0599, figura con estado "Assessment in progress", emisión 23-Nov-25 y vencimiento 23-May-26. Medium Rare N.V., OGL/2024/1451/0918, figura con "Assessment in progress", emisión 9-Dec-25 y vencimiento 9-Jun-26. Liquid Entertainment N.V., OGL/2024/1507/0838, figura con "Assessment in progress", emisión 24-Jun-25 y vencimiento 24-Dec-25.
+
+Natural Nine B.V., OGL/2024/1337/0628, y Raw Entertainment B.V., OGL/2024/687/0427, figuran con emisión 24-Dec-25, vencimiento N/A y estado "Indefinite".
+
+Nuestra lectura: las fechas de emisión de la lista no coinciden con las de las páginas de verificación, y tres fechas de vencimiento impresas en esa lista son anteriores al 30 dic 2026 mientras el estado sigue en "Assessment in progress". La lista no explica esas diferencias, así que no las interpretamos como una licencia vencida ni como una licencia vigente.
+
+## 3. Anjouan: el registro público de Anjouan Gaming
+
+**Registro de licencias de anjouangaming.com, leído el 30 dic 2026.** Se presenta como el registro público oficial de los titulares de licencias de juego por internet regulados por la Anjouan Gaming Authority. Sus columnas son empresa, estado, número de licencia, tipo, fecha de emisión, fecha de vencimiento y dominios.
+
+**Página "Verify a Licence" de anjouangaming.com, leída el 30 dic 2026.** Permite buscar por número de licencia, nombre de empresa o dominio. Dice que la verificación confirma si una entidad tiene una licencia emitida por la autoridad y su estado actual, y que no es un respaldo de sus servicios.
+
+Rainbet y Goated en el registro de Anjouan, leído el 30 dic 2026
+
+En el registro figura Rain Group Ltd, número ALSI-152406029-FI2, tipo b2c, estado "valid", emisión 2024-06-14, vencimiento 2027-06-13, dominio rainbet.com. También figura Mirai Kaze Ltd, número ALSI-202411063-FI2, tipo b2c, estado "valid", emisión 2024-11-04, vencimiento 2027-11-03, dominio goated.com.
+
+Fuente: registro de licencias de anjouangaming.com, leído el 30 dic 2026. Más detalle sobre Rainbet: [qué pudimos verificar de Rainbet](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/) y la [ficha de Rainbet](https://www.planetaruleta.com/casinos/rainbet/). Sobre Goated: [guía de Goated](https://www.planetaruleta.com/guias/goated-casino/) y la [ficha de Goated](https://www.planetaruleta.com/casinos/goated/).
+
+### 3.1 Estados, dominios y lo que el registro no confirma
+
+**Página de definiciones de estado de anjouangaming.com, leída el 30 dic 2026.** Nombra cuatro estados: Active, Suspended, Revoked y Expired. Dice que solo las entidades con estado Active están autorizadas a realizar actividades de juego por internet con licencia. El registro, en cambio, usa la palabra "valid" en las filas que revisamos.
+
+**Aviso del registro de anjouangaming.com, leído el 30 dic 2026.** Dice que el registro se actualiza periódicamente y puede no reflejar cambios posteriores. También dice que un dominio incluido solo confirma que fue notificado a la autoridad como asociado a actividades con licencia, no la propiedad del dominio, y que figurar en el registro no es un respaldo.
+
+### 3.2 El sello de Anjouan y su página de validación
+
+**Páginas sobre el sello interactivo de anjouangaming.com, leídas el 30 dic 2026.** Dicen que el sello enlaza a la entrada del titular en el registro público y que, al hacer clic, muestra el estado actual de la licencia. El sello solo puede mostrarse mientras la licencia sigue activa, y debe retirarse si la licencia se suspende, se revoca o vence.
+
+La página de validación del sello de Rainbet no se pudo leer el 30 dic 2026: el servidor pidió una comprobación anti-bot y su certificado de seguridad figuraba vencido desde el 1 sep 2026 (eso afecta al servidor web de validación, no es un dato sobre la licencia). La última lectura que tenemos es la de nuestra guía de Rainbet, del 10 nov 2026.
+
+Cómo leemos "VALID" y el aviso de caducidad de la página de validación
+
+Según esa lectura del 10 nov 2026, la página de validación mostraba "Operating status: VALID" y, arriba, el aviso "This seal validation page has expired since it was generated on: Jun 11, 2025". La misma página decía que ese mensaje puede deberse a una validación desde una página cargada hace más de 20 minutos.
+
+Citamos "VALID" solo junto con ese aviso. No lo leemos como una confirmación nuestra de que la licencia esté vigente, ni el aviso como prueba de que haya vencido. Para el estado actual, la referencia es el registro público.
+
+## 4. Paso a paso
+
+1. Anota el titular y el número de licencia que publica el casino, y el dominio desde tu favorito.
+2. Si la licencia es de Curazao, abre la página de verificación en cga.cw. Si es de Anjouan, busca en el registro de anjouangaming.com por número, empresa o dominio.
+3. Compara titular y número con la fila del registro. Si no coinciden, no des la licencia por comprobada.
+4. Anota el estado tal como aparece y la fecha en que lo leíste.
+5. Si llegaste desde un sello, revisa que la dirección del navegador sea la del regulador.
+
+## 5. Qué dice y qué no dice una licencia
+
+Una fila en el registro muestra lo que ese registro publica ese día: titular, número y estado. No es un dictamen nuestro ni de una autoridad de tu país.
+
+Una licencia offshore no es una licencia local de tu país. No dice si apostar en línea está permitido donde vives, y no acredita por sí sola que un retiro se pague. Esta guía no concluye sobre la legalidad en ningún país.
+
+## 6. Preguntas frecuentes
+
+### ¿Cómo verifico la licencia de un casino cripto?
+
+Anota el titular y el número de licencia que publica el casino. Después búscalos en el registro del regulador: la página de verificación de cga.cw si es de Curazao, o el registro de anjouangaming.com si es de Anjouan. Compara titular y número, y anota el estado tal como aparece y la fecha de lectura. Una licencia offshore no es una licencia local de tu país.
+
+### ¿Qué muestra la página de verificación de la Curaçao Gaming Authority?
+
+Según las páginas de verificación en cga.cw, leídas el 30 dic 2026, muestra el titular, el número de licencia, el tipo, el estado y la fecha de emisión. Si la abres directamente, indica "WEBSITE NOT CHECKED", porque la comprobación del sitio debe abrirse desde el sello del operador. También advierte que la imagen de un sello se puede copiar en otro sitio.
+
+### ¿Qué significa "Assessment in progress" en el registro de Curazao?
+
+Las páginas de verificación de cga.cw, leídas el 30 dic 2026, no lo explican. Ese día figuraban así Halcyon Super Holdings B.V., OGL/2024/328/0599; Medium Rare N.V., OGL/2024/1451/0918; y Liquid Entertainment N.V., OGL/2024/1507/0838. Lo citamos tal como aparece, sin traducirlo a vigente o vencida.
+
+### ¿Cómo verifico una licencia de Anjouan?
+
+En el registro de anjouangaming.com, que según su página "Verify a Licence", leída el 30 dic 2026, permite buscar por número de licencia, nombre de empresa o dominio. Ese día figuraban Rain Group Ltd, ALSI-152406029-FI2, con dominio rainbet.com, y Mirai Kaze Ltd, ALSI-202411063-FI2, con dominio goated.com, ambas con estado "valid". El registro dice que figurar en él no es un respaldo.
+
+### ¿Una licencia de Curazao o de Anjouan es una licencia de mi país?
+
+No. Una licencia offshore no es una licencia local de tu país. Muestra lo que publica el registro del regulador que la emite, no una autorización local, y no dice si apostar en línea está permitido donde vives. Revisar la ley local es responsabilidad tuya. +18.
+
+Los registros cambian: revisa la versión vigente en el sitio del regulador. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
+
+Fuentes y alcance de esta guía
+
+## Fuentes
+
+Consultadas el 30 dic 2026, salvo donde se indica otra fecha.
+
+- Curaçao Gaming Authority, páginas de verificación de licencia: [OGL/2024/328/0599](https://cga.cw/register/verify/OGL/2024/328/0599), [OGL/2024/1451/0918](https://cga.cw/register/verify/OGL/2024/1451/0918), [OGL/2024/1337/0628](https://cga.cw/register/verify/OGL/2024/1337/0628), [OGL/2024/687/0427](https://cga.cw/register/verify/OGL/2024/687/0427) y [OGL/2024/1507/0838](https://cga.cw/register/verify/OGL/2024/1507/0838).
+- [Curaçao Gaming Authority, License register](https://www.cga.cw/en/133i348441001) y su [lista de licencias de juego en línea del 28 dic 2026](https://gamingcontrol.spin-cdn.com/media/license_registry/20261228_20261228_ogl_registry.pdf).
+- [Anjouan Gaming, registro de licencias](https://anjouangaming.com/license-register/), [Verify a Licence](https://anjouangaming.com/public-register/verify-a-licence/), [definiciones de estado](https://anjouangaming.com/public-register/licence-status-definitions/) y [aviso del registro](https://anjouangaming.com/public-register/registry-disclaimer/).
+- [Anjouan Gaming, sello interactivo](https://anjouangaming.com/resources/interactive-licence-seal/) y [política del sello](https://anjouangaming.com/regulatory-framework/interactive-licence-seal-policy/).
+- [Guía de Rainbet](https://www.planetaruleta.com/guias/rainbet-que-se-puede-verificar/), lectura de la página de validación del sello del 10 nov 2026.
+
+URL: https://www.planetaruleta.com/guias/verificar-licencia-casino-cripto-curazao-anjouan/
+
+Guía · +18 · alfabetización
+
+# Estafas al comprar o vender USDT por P2P: comprobantes falsos y pagos de terceros
+
+Lecturas del 30 dic 2026 de las ayudas P2P de Bybit y OKX, y de una copia archivada del 9 mar 2025 de la ayuda P2P de Binance. Editor senior · Planeta Ruleta
+
+**Respuesta corta:** si vendes USDT por P2P, no liberes la cripto por un comprobante o un SMS: revisa en tu banco o billetera que el dinero llegó y que quien paga es el comprador. Si compras, paga solo a la cuenta que muestra la orden y no sigas la conversación fuera de la plataforma. Si algo no cuadra, abre una apelación desde la orden antes de cancelarla. +18.
+
+Es alfabetización para mayores de 18, no una recomendación de ninguna plataforma ni de ninguna sala.
+
+En una operación P2P compras o vendes USDT directamente con otra persona, y el pago en moneda local va por fuera de la plataforma, por ejemplo por SPEI, Nequi, Yape, Plin o una transferencia. Ahí aparecen los comprobantes falsos, los pagos desde cuentas de terceros y los chats fuera de la plataforma.
+
+Esto también toca a quien retira USDT de un casino y después lo vende por P2P para pasarlo a moneda local. Esta guía junta lo que publican las ayudas P2P de Bybit y OKX, leídas el 30 dic 2026, y una copia archivada del 9 mar 2025 de la ayuda de Binance.
+
+## 1. Qué retiene la plataforma y qué no
+
+**Ayuda de OKX "How can I protect myself from scammers?", leída el 30 dic 2026.** Dice que OKX solo retiene la cripto del vendedor una vez hecha la orden, lo que llama escrow. No retiene el dinero ni congela pagos del comprador, porque el pago se hace fuera de la plataforma. Libera la cripto al comprador cuando el vendedor confirma que recibió el pago.
+
+**Ayuda de Bybit "How to Avoid Crypto P2P Scams", leída el 30 dic 2026.** Dice que Bybit no retiene ni custodia dinero fiat ni cripto de los usuarios. Por eso no describimos el P2P de todas las plataformas como una custodia igual.
+
+Nuestra lectura: en los dos casos, la parte que ocurre en tu banco o billetera queda fuera del control de la plataforma. La prueba de que te pagaron es el saldo en tu cuenta, no un mensaje.
+
+## 2. Comprobantes falsos
+
+**Ayuda de Binance "How to Avoid Proof of Payment Scams on P2P Trading", copia archivada del 9 mar 2025.** Describe el comprobante falso como capturas falsas de transferencias con las que alguien dice que ya pagó y pide liberar la cripto de inmediato. Recomienda no liberar la cripto solo por una captura y entrar a tu banco o billetera para confirmar que recibiste el monto correcto.
+
+La misma ayuda dice que un comprobante fraudulento puede tener faltas de ortografía, texto mal alineado o fuentes distintas. Si no puedes entrar a tu cuenta para verificar el pago, dice que no liberes la cripto aunque te presionen.
+
+**Ayuda de Bybit sobre estafas P2P, leída el 30 dic 2026.** Suma los SMS falsos: mensajes que parecen avisos del banco y dicen que recibiste fondos. Pide entrar a tu banco para confirmar antes de liberar la cripto. OKX también advierte sobre SMS falsos y correos que se hacen pasar por servicios de pago.
+
+El mismo cuidado aplica si cobras por SPEI, Nequi, Yape, Plin o transferencia: revisa el movimiento en la app o en tu banco, no en la imagen que te mandaron.
+
+## 3. Pagos de terceros y triangulación
+
+**Ayuda de OKX sobre protección frente a estafadores, leída el 30 dic 2026.** Dice que todos los pagos deben hacerse desde una cuenta que coincida con la identidad verificada de quien paga, y que no se aceptan pagos de terceros. Si recibes un pago de una cuenta de un tercero, pide no liberar la cripto y abrir una disputa.
+
+OKX describe la triangulación así: el comprador paga desde una tarjeta a nombre de otra persona, el vendedor acepta el pago y libera la cripto, y tiempo después el banco avisa que esa otra persona denunció que le robaron los fondos. OKX dice que no puede intervenir porque el pago ocurre fuera de su plataforma.
+
+**Ayuda de Bybit sobre disputas P2P, leída el 30 dic 2026.** Si el vendedor pide pagar a una cuenta que no coincide con su nombre verificado en Bybit, indica no enviar el pago, avisarle que los pagos de terceros están prohibidos y cancelar la orden. Si insiste, abrir una apelación.
+
+Estafas en triángulo y pagos parciales, según Bybit y OKX
+
+Bybit describe una estafa en triángulo en la que dos estafadores abren órdenes distintas con el mismo vendedor, reutilizan comprobantes y presionan para que libere dos veces. Pide no aceptar pagos de terceros y comprobar que el nombre de quien paga coincide con el nombre verificado del comprador.
+
+OKX advierte sobre pagos parciales: una orden por un monto grande pagada con un monto mucho menor, acompañada de capturas falsas o editadas para apurar la liberación. Pide verificar el monto real recibido antes de liberar.
+
+## 4. Contracargos y pagos revertidos
+
+**Ayuda de Bybit sobre estafas P2P, leída el 30 dic 2026.** Describe estafas de contracargo o de cheques: después de recibir la cripto, el comprador revierte el pago o usa cheques sin fondos. Recomienda confirmar los fondos en tu cuenta antes de liberar la cripto, no aceptar cheques ni pagos de terceros, y apelar de inmediato ante un pago con cheque.
+
+OKX, en su aviso sobre P2P leído el 30 dic 2026, dice que todos los pagos son finales al completarse, salvo que la ley exija otra cosa, y que no tiene derecho ni obligación de resolver disputas sobre un pago completado.
+
+## 5. Chat fuera de la plataforma y soporte falso
+
+**Ayuda de OKX sobre comunicación fuera de la plataforma, leída el 30 dic 2026.** Describe anuncios falsos de venta de USDT. Después de que el comprador abre la orden, le piden seguir por WhatsApp, Telegram u otra app, exigen pagos extra fuera de la plataforma y cancelan la operación después de recibir el dinero.
+
+Entre las señales, OKX menciona correos o mensajes de un falso soporte. Pide quedarse en el chat de la plataforma, no pagar después de que la orden se canceló por tiempo y usar la apelación si algo parece sospechoso.
+
+**Ayuda de Bybit sobre estafas P2P, leída el 30 dic 2026.** Describe a quienes se hacen pasar por personal de Bybit por correo, chat o llamada para pedir que liberes cripto. Dice que Bybit nunca envía correos para completar operaciones o liberar fondos. También describe intermediarios que contactan por Telegram o WhatsApp y hacen que ambas partes envíen fondos a cuentas equivocadas.
+
+Cancelar después de pagar y el botón de acuerdo mutuo, según Bybit
+
+Bybit describe casos en que, después del pago, piden cancelar la orden por un supuesto problema técnico y luego desaparecen. Indica no cancelar una orden después de pagar y apelar desde la página de la orden.
+
+También advierte que, durante una apelación, pueden presionarte para pulsar "Mutual Agreement", que cancela la orden al instante y libera la cripto a la otra parte. Pide usarlo solo si estás seguro de que no pagaste o de que ya te devolvieron el dinero.
+
+## 6. Si vendes USDT que retiraste de un casino
+
+Si el casino te envió USDT y lo vendes por P2P, actúas como vendedor. Las mismas comprobaciones aplican: confirma el dinero en tu cuenta, compara el nombre de quien paga con el del comprador y no liberes la cripto por un comprobante.
+
+Antes de esa venta, revisa la red y la dirección del retiro: [USDT en TRC-20 y en ERC-20](https://www.planetaruleta.com/guias/usdt-trc20-vs-erc20/), [cómo verificar una dirección de wallet](https://www.planetaruleta.com/guias/verificar-direccion-de-wallet/) y [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/). Si el casino paga por métodos locales, mira [retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/).
+
+## 7. Si ya pasó
+
+1. Deja de enviar pagos o cripto y no sigas la conversación con la otra parte.
+2. Guarda capturas o grabaciones del chat, el nombre de usuario, los datos de pago, los comprobantes con su referencia y el número de orden.
+3. Abre la apelación o disputa desde la orden, antes de cancelarla.
+4. Habla con tu banco por sus canales oficiales si hubo un pago que no reconoces.
+5. Desconfía de quien ofrezca recuperar el dinero a cambio de otro pago.
+
+**Ayudas de Bybit y OKX, leídas el 30 dic 2026.** Bybit pide detener todo, guardar evidencia y apelar cuanto antes. También dice que recuperar activos perdidos puede ser muy difícil y que no se garantiza el reembolso. OKX dice que puede congelar activos de la otra parte en la plataforma solo si la orden todavía no se liberó. También dice que no puede recuperar dinero ya transferido.
+
+OKX indica que, dentro de las 72 horas desde que se creó la orden, se puede abrir una disputa desde la orden, y que después hay que contactar a su soporte. El patrón de quien pide otro pago para recuperar dinero está en [bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/) y en [seguridad y estafas](https://www.planetaruleta.com/seguridad/).
+
+## 8. Preguntas frecuentes
+
+### ¿Cómo sé si un comprobante de pago P2P es falso?
+
+No lo decidas por la imagen. Según la ayuda de Binance sobre comprobantes falsos, en una copia archivada del 9 mar 2025, un comprobante fraudulento puede tener faltas de ortografía, texto mal alineado o fuentes distintas, pero la comprobación es entrar a tu banco o billetera y confirmar que recibiste el monto correcto. Si no puedes verificarlo, no liberes la cripto.
+
+### ¿Puedo aceptar un pago de una cuenta que no está a nombre del comprador?
+
+Las ayudas revisadas dicen que no. OKX, en su ayuda leída el 30 dic 2026, dice que no se aceptan pagos de terceros y que, si recibes uno, no liberes la cripto y abras una disputa, porque puede ser triangulación. Bybit dice que los pagos de terceros están prohibidos y pide no pagar a una cuenta que no coincide con el nombre verificado del vendedor.
+
+### ¿Qué es la triangulación en P2P?
+
+Según OKX, en su ayuda leída el 30 dic 2026, es cuando el comprador paga desde una tarjeta a nombre de otra persona. El vendedor acepta el pago y libera la cripto, y después el banco avisa que esa persona denunció el pago como robado. OKX dice que no puede intervenir porque el pago ocurre fuera de su plataforma.
+
+### ¿Qué hago si me piden seguir la operación por WhatsApp o Telegram?
+
+No salgas del chat de la plataforma. OKX, en su ayuda leída el 30 dic 2026, describe estafas que llevan la conversación fuera de la plataforma, piden pagos extra y cancelan la operación después de recibir el dinero. Bybit también pide comunicarse solo por el chat de la orden P2P.
+
+### ¿La plataforma me devuelve el dinero si me estafan en P2P?
+
+No está garantizado. Bybit, en su ayuda leída el 30 dic 2026, dice que recuperar activos perdidos puede ser muy difícil y que el reembolso no se garantiza. OKX dice que puede congelar activos de la otra parte solo si la orden no se liberó, y que no puede recuperar dinero ya transferido fuera de la plataforma.
+
+Guarda la evidencia y usa los canales oficiales de la plataforma y de tu banco. No garantizamos resultados. +18.
+
+Fuentes y alcance de esta guía
+
+## Fuentes
+
+Consultadas el 30 dic 2026. La ayuda de Binance se consultó en una copia archivada del 9 mar 2025, porque la página en vivo pidió una comprobación anti-bot.
+
+- [Bybit, How to Avoid Crypto P2P Scams](https://www.bybit.com/en/help-center/article/How-to-Avoid-Crypto-P2P-Scams).
+- [Bybit, escenarios de disputa P2P](https://www.bybit.com/en/help-center/article/Common-P2P-Dispute-scenarios-and-Solutions-for-Canceled-Completed-Orders).
+- [Bybit, FAQ de apelaciones P2P](https://www.bybit.com/en/help-center/article/FAQ-P2P-Order-Appeals).
+- [OKX, How can I protect myself from scammers?](https://www.okx.com/help/how-can-i-protect-myself-from-scammers)
+- [OKX, comunicación fuera de la plataforma en P2P](https://www.okx.com/help/how-do-i-avoid-scams-from-off-site-communication-in-p2p-transactions).
+- [OKX, cómo abrir una disputa P2P](https://www.okx.com/help/how-do-i-raise-a-dispute-when-using-p2p-trading).
+- [Binance, How to Avoid Proof of Payment Scams on P2P Trading](https://web.archive.org/web/20250309120332/https://www.binance.com/en/support/faq/detail/5e9f3b787b164524815a27e0d830d7f8), copia archivada del 9 mar 2025.
+
+URL: https://www.planetaruleta.com/guias/estafas-p2p-usdt/
 
 [Inicio](https://www.planetaruleta.com/) / [Casinos](https://www.planetaruleta.com/casinos/) / México
 

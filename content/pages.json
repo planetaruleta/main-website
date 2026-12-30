@@ -1310,6 +1310,63 @@
         "WebPage",
         "WebSite"
       ]
+    },
+    "/guias/giros-gratis-cuanto-valen/": {
+      "file": "guias/giros-gratis-cuanto-valen/index.html",
+      "legacy_date_modified": "2026-12-30",
+      "legacy_lastmod": "2026-12-30",
+      "legacy_visible_header": null,
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/verificar-licencia-casino-cripto-curazao-anjouan/": {
+      "file": "guias/verificar-licencia-casino-cripto-curazao-anjouan/index.html",
+      "legacy_date_modified": "2026-12-30",
+      "legacy_lastmod": "2026-12-30",
+      "legacy_visible_header": null,
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    "/guias/estafas-p2p-usdt/": {
+      "file": "guias/estafas-p2p-usdt/index.html",
+      "legacy_date_modified": "2026-12-30",
+      "legacy_lastmod": "2026-12-30",
+      "legacy_visible_header": null,
+      "reread": null,
+      "jsonld_types": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question",
+        "WebPage",
+        "WebSite"
+      ]
     }
   },
   "llms_txt": [
