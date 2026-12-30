@@ -1970,7 +1970,7 @@ Publicado el 16 dic 2026. Planeta Ruleta no es un casino: no procesamos retiros 
 
 Guías relacionadas: estados, rollover, comisión y el hub
 
-El mapa de las guías está en [retiros y pagos](https://www.planetaruleta.com/retiros/). Los estados (pendiente, en proceso, en revisión) están en [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Lo que hay que completar antes de pedir el retiro está en [rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/). La comisión que ves antes de firmar no es un plazo: [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/).
+El mapa de las guías está en [retiros y pagos](https://www.planetaruleta.com/retiros/). Lo que significan los estados pendiente y en revisión se explica en [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Lo que hay que completar antes de pedir el retiro está en [rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/). La comisión que ves antes de firmar no es un plazo: [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/).
 
 ## 1. Los dos relojes
 
