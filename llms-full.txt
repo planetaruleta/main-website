@@ -832,16 +832,22 @@ Guía · +18 · alfabetización
 
 revisado 8 nov 2026. Nuestro cálculo y los supuestos de esta guía. Editor senior · Planeta Ruleta
 
+**Respuesta corta:** no como forma de ganarle a la casa. En la versión 1 → 2 → 4, completar los tres aciertos tiene probabilidad 11,51 %, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. Reiniciar una secuencia no reinicia la probabilidad ni vuelve positiva la cuenta. +18.
+
 Es alfabetización para mayores de 18, no consejo de apuesta ni una guía para aplicar un sistema.
+
+Lo corto: 1-2-4, 23,67 %, 11,51 % y la ventaja de 2,70 %
 
 ## Lo corto
 
 - **En la versión más común, 1 → 2 → 4:** la progresión aumenta después de un acierto y vuelve al inicio tras una pérdida o tres aciertos. Describimos el modelo, no una recomendación.
-- **En ruleta europea**, con las reglas del modelo de abajo, llegar al paso de 4 unidades tiene una probabilidad de **23,67 %**; completar los tres aciertos, **11,51 %**. Son eventos distintos.
-- **Cada ciclo que pierde termina en −1 unidad; el que se completa, en +7.** Esto no limita a una unidad lo que puedes perder al repetir ciclos.
+- **En ruleta europea**, con las reglas del modelo de abajo, llegar al paso de 4 unidades tiene una probabilidad de **23,67 %**; completar los tres aciertos, **11,51 %**, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. Son eventos distintos.
+- **Cada ciclo que pierde termina en −1 unidad; el que se completa, en +7, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %.** Esto no limita a una unidad lo que puedes perder al repetir ciclos.
 - **La ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %.** Reiniciar una secuencia no reinicia la probabilidad ni vuelve positiva la cuenta.
 
-El Paroli cambia el tamaño de las apuestas después de un acierto, pero no cambia el cero de la ruleta. Si buscas saber si esta progresión funciona, la pregunta es qué cambia y qué sigue igual. Aquí desarmamos la versión 1-2-4 con la cuenta a la vista. Es alfabetización para mayores de 18, no consejo de apuesta ni una guía para aplicar un sistema.
+El Paroli cambia el tamaño de las apuestas después de un acierto, pero no cambia el cero de la ruleta. Si buscas saber si esta progresión funciona, la pregunta es qué cambia y qué sigue igual.
+
+Aquí desarmamos la versión 1-2-4 con la cuenta a la vista. Es alfabetización para mayores de 18, no consejo de apuesta ni una guía para aplicar un sistema.
 
 ## 1. Qué es el sistema Paroli
 
@@ -851,15 +857,23 @@ Una unidad es una medida abstracta de la cuenta, no una cantidad de dinero que t
 
 ## 2. La cuenta, paso a paso
 
-**Matemática de manual. Ejemplo hipotético (no es dato de una sala).** Supuestos: rueda europea de un solo cero, 37 casillas (18 rojas, 18 negras y un cero); una apuesta simple paga 1 a 1; el cero hace perder toda esa apuesta, sin la partage ni en prison. Los giros son independientes. El modelo no encuentra un límite de mesa dentro de 1-2-4 y termina tras una pérdida o tres aciertos. No incluye bonos ni recompensas. Para las reglas de las ruedas, consulta [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
+**Matemática de manual. Ejemplo hipotético (no es dato de una sala).** Supuestos: rueda europea de un solo cero, 37 casillas (18 rojas, 18 negras y un cero); una apuesta simple paga 1 a 1; el cero hace perder toda esa apuesta, sin la partage ni en prison.
+
+Supuestos del modelo: giros independientes, sin tope dentro de 1-2-4
+
+Los giros son independientes. El modelo no encuentra un límite de mesa dentro de 1-2-4 y termina tras una pérdida o tres aciertos. No incluye bonos ni recompensas. Para las reglas de las ruedas, consulta [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
 
 ### 2.1 Llegar al tercer paso no es completarlo
 
-Con esos supuestos, la probabilidad de acertar un giro es p = 18/37; la de perderlo, q = 19/37. Para llegar al paso de 4 unidades hacen falta **dos** aciertos consecutivos: p² = 324/1.369 ≈ **23,67 %**. Para completar el ciclo hace falta un tercero: p³ = 5.832/50.653 ≈ **11,51 %**.
+Con esos supuestos, la probabilidad de acertar un giro es p = 18/37; la de perderlo, q = 19/37. Para llegar al paso de 4 unidades hacen falta **dos** aciertos consecutivos: p² = 324/1.369 ≈ **23,67 %**.
+
+Para completar el ciclo hace falta un tercero: p³ = 5.832/50.653 ≈ **11,51 %**, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %.
 
 ### 2.2 Cuánto deja cada final posible
 
-Los resultados son netos respecto del comienzo del ciclo; no incluyen la devolución de lo apostado como si fuera ganancia.
+Los resultados son netos respecto del comienzo del ciclo; no incluyen la devolución de lo apostado como si fuera ganancia. Cada ciclo que pierde termina en −1 unidad; el que se completa, en +7, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %.
+
+Tabla: probabilidad y resultado neto de cada final
 
 | Final del ciclo del modelo | Probabilidad | Resultado neto |
 | --- | --- | --- |
@@ -868,13 +882,17 @@ Los resultados son netos respecto del comienzo del ciclo; no incluyen la devoluc
 | Dos aciertos y una pérdida | p²q = 6.156/50.653 ≈ 12,15 % | +1 + 2 − 4 = −1 unidad |
 | Tres aciertos | p³ = 5.832/50.653 ≈ 11,51 % | +1 + 2 + 4 = +7 unidades |
 
-Las probabilidades exactas suman 1; las cifras redondeadas pueden no sumar 100 %. No hay un final de casi ganar: llegar al tercer paso y perder también deja −1.
+Las probabilidades exactas suman 1; las cifras redondeadas pueden no sumar 100 %. No hay un final de casi ganar: llegar al tercer paso y perder también deja −1, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %.
 
 ### 2.3 Por qué la ventaja no se mueve
 
 En este modelo, **resultado esperado por ciclo ÷ total esperado apostado por ciclo = (−3.997/50.653) ÷ (3.997/1.369) = −1/37 ≈ −2,70 %**.
 
-El resultado esperado por ciclo es unas −0,079 unidades y el total esperado apostado, unas 2,92 unidades. Es pérdida esperada, no garantizada. La comparación correcta usa todo lo apostado, no solo la unidad inicial. La relación entre esas dos esperanzas mide el costo por volumen; no es el promedio de los porcentajes de cada ciclo.
+−0,079 unidades, 2,92 apostadas y el costo por volumen
+
+El resultado esperado por ciclo es unas −0,079 unidades y el total esperado apostado, unas 2,92 unidades. Es pérdida esperada, no garantizada.
+
+La comparación correcta usa todo lo apostado, no solo la unidad inicial. La relación entre esas dos esperanzas mide el costo por volumen; no es el promedio de los porcentajes de cada ciclo.
 
 Ver el desarrollo exacto
 
@@ -892,15 +910,25 @@ Cada giro del modelo conserva la misma desventaja por unidad apostada; una apues
 
 ## 3. Lo que el Paroli sí cambia: la forma de las rachas
 
-Dentro de este ciclo idealizado, el saldo no termina más de una unidad por debajo del comienzo: las otras cantidades expuestas provienen de ganancias del propio ciclo que se vuelven a apostar. Esa es la parte limitada de la idea de pérdidas mínimas. **Las ganancias también son dinero tuyo: volver a apostarlas es volver a exponerlas a pérdida.**
+Dentro de este ciclo idealizado, el saldo no termina más de una unidad por debajo del comienzo: las otras cantidades expuestas provienen de ganancias del propio ciclo que se vuelven a apostar.
 
-La otra parte de la cuenta es que **88,49 %** de los ciclos termina en −1. El modelo tiene un promedio de **unos 8,7 ciclos por cada ciclo completado**: 1/p³ ≈ 8,69. No es una espera máxima ni significa que después de ocho pérdidas toque ganar. Puede haber más ciclos perdedores consecutivos. Tampoco significa que un +7 compense necesariamente todo lo perdido antes.
+**Las ganancias también son dinero tuyo: volver a apostarlas es volver a exponerlas a pérdida.**
+
+La otra parte de la cuenta es que **88,49 %** de los ciclos termina en −1, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %.
+
+8,7 ciclos, el límite por ciclo y por qué +7 no borra lo anterior
+
+Esa es la parte limitada de la idea de pérdidas mínimas. El modelo tiene un promedio de **unos 8,7 ciclos por cada ciclo completado**: 1/p³ ≈ 8,69.
+
+No es una espera máxima ni significa que después de ocho pérdidas toque ganar. Puede haber más ciclos perdedores consecutivos. Tampoco significa que un +7 compense necesariamente todo lo perdido antes, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %.
 
 El límite de una unidad es **por ciclo**, no por sesión. Repetir ciclos acumula exposición y puede acumular pérdidas. La casa conserva su ventaja sobre todo lo que pasa por la apuesta, incluidas las ganancias que se vuelven a apostar. Ninguna de estas cifras es una razón para aumentar el volumen.
 
 ## 4. Paroli vs martingala
 
 Comparten la misma limitación: cambiar una progresión no cambia la ventaja de una apuesta con las mismas reglas. Lo que cambia es cómo se distribuyen las rachas y el tamaño de la exposición.
+
+Tabla: Paroli del modelo frente a la martingala clásica
 
 | Aspecto | Paroli del modelo | Martingala clásica |
 | --- | --- | --- |
@@ -909,15 +937,25 @@ Comparten la misma limitación: cambiar una progresión no cambia la ventaja de 
 | Qué riesgo no desaparece | Repetir ciclos puede acumular pérdidas | La progresión exige importes crecientes y encuentra límites de mesa o de fondos |
 | ¿Cambia la ventaja por unidad apostada? | No | No |
 
-No hay un ganador en esta comparación ni una recomendación de usar uno de los dos. Un recuento de la martingala, el d'Alembert, la Labouchère y otras progresiones está en [progresiones en la ruleta](https://www.planetaruleta.com/guias/progresiones-ruleta/). El detalle de por qué una racha no cambia la cuenta está en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
+No hay un ganador en esta comparación ni una recomendación de usar uno de los dos.
+
+Otras progresiones y por qué una racha no cambia la cuenta
+
+Un recuento de la martingala, el d'Alembert, la Labouchère y otras progresiones está en [progresiones en la ruleta](https://www.planetaruleta.com/guias/progresiones-ruleta/). El detalle de por qué una racha no cambia la cuenta está en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
 
 ## 5. Mitos que vas a leer
 
-**Lo que se suele decir, no un dato:** se suele decir que el Paroli deja las pérdidas al mínimo mientras las ganancias crecen muy rápido. Eso selecciona una parte de la tabla. El ciclo positivo es menos frecuente; el promedio por volumen apostado sigue siendo negativo. Un saldo que aumenta dentro de una racha no es crecimiento asegurado.
+**Lo que se suele decir, no un dato:** se suele decir que el Paroli deja las pérdidas al mínimo mientras las ganancias crecen muy rápido. Eso selecciona una parte de la tabla. El ciclo positivo es menos frecuente; el promedio por volumen apostado sigue siendo negativo.
 
-Otra idea es que ya toca rojo. En el modelo europeo, el siguiente giro mantiene p = 18/37, con independencia de los anteriores. Un reinicio en una hoja no es un reinicio de la rueda. Para distinguir racha de predicción, también puedes leer [por qué el juego no está por pagar](https://www.planetaruleta.com/guias/rtp-volatilidad/).
+Otra idea es que ya toca rojo. En el modelo europeo, el siguiente giro mantiene p = 18/37, con independencia de los anteriores. Un reinicio en una hoja no es un reinicio de la rueda.
 
-Tampoco se arregla el sistema por cambiar de paño. **Rueda americana de dos ceros:** con una apuesta que paga 1 a 1 y pierde con ambos ceros, p = 18/38; la ventaja es 2/38 ≈ **5,26 %**, y llegar al paso de 4 unidades tiene probabilidad (18/38)² ≈ **22,44 %**. Las reglas francesas la partage y en prison cambian la cuenta de las apuestas simples cuando sale el cero; no son una propiedad del Paroli. Su alcance está en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
+Racha, rueda americana y las reglas la partage y en prison
+
+Un saldo que aumenta dentro de una racha no es crecimiento asegurado. Para distinguir racha de predicción, también puedes leer [por qué el juego no está por pagar](https://www.planetaruleta.com/guias/rtp-volatilidad/).
+
+Tampoco se arregla el sistema por cambiar de paño. **Rueda americana de dos ceros:** con una apuesta que paga 1 a 1 y pierde con ambos ceros, p = 18/38; la ventaja es 2/38 ≈ **5,26 %**, y llegar al paso de 4 unidades tiene probabilidad (18/38)² ≈ **22,44 %**.
+
+Las reglas francesas la partage y en prison cambian la cuenta de las apuestas simples cuando sale el cero; no son una propiedad del Paroli. Su alcance está en [RTP de la ruleta y ventaja de la casa](https://www.planetaruleta.com/guias/rtp-ventaja-casa-ruleta/).
 
 ## 6. Qué publican las salas
 
@@ -941,7 +979,9 @@ En el modelo europeo de esta guía hacen falta dos aciertos consecutivos: (18/37
 
 ### ¿Cuántas veces se completa el ciclo de tres?
 
-Con la ruleta europea y las reglas del modelo, la probabilidad es (18/37)³ = 5.832/50.653 ≈ 11,51 %. El resto, 88,49 %, termina en un resultado de −1 unidad por ciclo. Son probabilidades teóricas, no cuotas que deba cumplir una sesión.
+Con la ruleta europea y las reglas del modelo, la probabilidad es (18/37)³ = 5.832/50.653 ≈ 11,51 %, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %.
+
+El resto, 88,49 %, termina en un resultado de −1 unidad por ciclo, y la ventaja por unidad apostada sigue siendo 1/37 ≈ 2,70 %. Son probabilidades teóricas, no cuotas que deba cumplir una sesión.
 
 ### ¿Paroli o martingala?
 
@@ -1908,7 +1948,11 @@ Guía · +18 · alfabetización
 
 Revisado el 16 dic 2026
 
-Un retiro cripto tiene dos relojes, y no corren juntos. El primero es el de la sala: cola, revisión y, si la pide, la verificación de identidad. El segundo empieza cuando ya existe un TXID: es el de la red, hasta que tu wallet muestra el saldo. Ningún plazo de la home es una garantía. Lo de abajo es lo que publica cada sala de las fichas, leído el 16 dic 2026.
+**Respuesta corta:** un retiro cripto tiene dos relojes, y no corren juntos. El de la sala va hasta que existe un TXID. El de la red empieza con el TXID, hasta que tu wallet muestra el saldo. Ningún plazo de la home es una garantía. Lo de abajo es lo que publica cada sala de las fichas, leído el 16 dic 2026. +18.
+
+Un retiro cripto tiene dos relojes, y no corren juntos. El primero es el de la sala: cola, revisión y, si la pide, la verificación de identidad. El segundo empieza cuando ya existe un TXID: es el de la red, hasta que tu wallet muestra el saldo.
+
+Ningún plazo de la home es una garantía. Lo de abajo es lo que publica cada sala de las fichas, leído el 16 dic 2026.
 
 Publicado el 16 dic 2026. Planeta Ruleta no es un casino: no procesamos retiros ni podemos acelerarlos. Que una sala publique un plazo no la vuelve legal, licenciada ni autorizada en tu país.
 
@@ -1916,6 +1960,8 @@ Publicado el 16 dic 2026. Planeta Ruleta no es un casino: no procesamos retiros 
 2. Con TXID, el reloj es el de la red. Cómo leerlo está en [TXID y red equivocada](https://www.planetaruleta.com/guias/txid-y-red-equivocada/).
 3. Compara con lo que esa sala escribe en la ayuda o en los términos, no con la home.
 4. Si ya pasó el plazo que la propia sala publica, escribe a soporte desde el sitio, con el ID de retiro.
+
+Guías relacionadas: estados, rollover, comisión y el hub
 
 El mapa de las guías está en [retiros y pagos](https://www.planetaruleta.com/retiros/). Los estados (pendiente, en proceso, en revisión) están en [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Lo que hay que completar antes de pedir el retiro está en [rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/). La comisión que ves antes de firmar no es un plazo: [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/).
 
@@ -1932,6 +1978,8 @@ Si mezclas los dos, un retiro "instantáneo" que lleva una hora parece un fallo.
 
 La fecha de cada fila es el 16 dic 2026. Los plazos son los que escribe la sala, no un tiempo medido en un retiro real.
 
+Tabla: plazos que publica cada sala, ayuda o términos y home
+
 *Plazos que la propia sala escribe. La home, cuando dice otra cosa, va en la tercera columna y no es un compromiso.*
 
 | Sala | Ayuda o términos | Home, si dice un plazo |
@@ -1943,11 +1991,17 @@ La fecha de cada fila es el 16 dic 2026. Los plazos son los que escribe la sala,
 | [Roobet](https://www.planetaruleta.com/casinos/roobet/) | La ayuda dice que envía todos los retiros al instante, en cuanto los pides, y que no da un plazo para que lleguen a la wallet porque la blockchain tiene que confirmarlos. | La ayuda no da un número de horas para que el retiro llegue a la wallet. |
 | [Duelbits](https://www.planetaruleta.com/casinos/duelbits/) | La ayuda de datos rápidos dice que el procesamiento suele ser al instante o en pocos minutos, y el FAQ de esa página añade revisiones de seguridad o congestión de la red. La página de comisiones da tiempos por moneda (por ejemplo 10 a 30 minutos en BTC y segundos en USDT por TRC-20). Los retiros son solo en cripto. El plazo de esta fila es el de la ayuda. | La ayuda no publica un plazo de la home. |
 
-"Suele", "typically" y "al instante" describen cómo la sala cuenta su operación. No son un reloj que puedas exigir minuto a minuto. En Cloudbet las 24 horas de los términos corren desde la aprobación, y la ayuda cuenta 24 horas desde que pediste el retiro. Las dos frases siguen publicadas.
+Rainbet, en la ayuda, dice que el equipo suele procesar las transacciones en 5 a 15 minutos. Cloudbet, en los términos, cuenta 24 horas desde la aprobación. Shuffle no garantiza ningún plazo. Stake no da horas. Roobet dice que envía al instante y que la llegada la marca la blockchain. Duelbits dice que suele ser al instante o en pocos minutos.
+
+"Suele", "typically" y "al instante" describen cómo la sala cuenta su operación. No son un reloj que puedas exigir minuto a minuto.
+
+En Cloudbet las 24 horas de los términos corren desde la aprobación, y la ayuda cuenta 24 horas desde que pediste el retiro. Las dos frases siguen publicadas.
 
 ## 3. Qué alarga el reloj de la sala
 
 Estas causas salen de las páginas leídas el 16 dic 2026. El detalle de un retiro frenado está en [por qué lo rechazan o lo demoran](https://www.planetaruleta.com/guias/retiro-en-revision-y-rechazo/).
+
+Cloudbet, Stake, Rainbet y Shuffle: qué nombra cada sala
 
 - **Cloudbet** nombra congestión de la blockchain, una revisión de seguridad (sobre todo si el monto es más alto de lo habitual) y mantenimiento de wallets. Su tabla de estados distingue "unos 30 minutos", "una hora", "hasta 24 horas" y "contacta a soporte".
 - **Stake** separa tres cosas: la red todavía no confirmó, un monto grande en proceso manual, y el "coin mixing" (depositar e intentar retirar sin haber apostado). Ese último, dice la ayuda, vuelve inválido el retiro.
@@ -1962,7 +2016,11 @@ Estas causas salen de las páginas leídas el 16 dic 2026. El detalle de un reti
 4. Si no hay TXID y tu sala publicó un plazo que ya pasó, escribe a soporte desde el sitio. En Cloudbet la ayuda pide hacerlo si pasan más de 24 horas desde el pedido. Lleva el ID de retiro, no la contraseña.
 5. Si ya hay TXID, deja de medir el reloj de la sala y mira el explorador de la red correcta.
 
-No pagues a quien te escriba por mensaje para "acelerar" el retiro. Los términos de Cloudbet (§7.5.5) dicen que solo aceptan retiros pedidos desde las páginas de tu cuenta, y que sus empleados y agentes no mueven cripto de otra forma. El patrón del pedido por mensaje está en [depositar para retirar](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/).
+No pagues a quien te escriba por mensaje para "acelerar" el retiro. Los términos de Cloudbet (§7.5.5) dicen que solo aceptan retiros pedidos desde las páginas de tu cuenta, y que sus empleados y agentes no mueven cripto de otra forma.
+
+El patrón del pedido por mensaje está en [depositar para retirar](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/).
+
+Fuentes y lo que esta tabla no trae
 
 ## Fuentes
 
@@ -2005,22 +2063,32 @@ Guía · +18 · alfabetización
 
 Revisado el 16 dic 2026
 
-Un casino rechaza o demora un retiro por causas que escribe en su ayuda o en sus términos: un monto más alto de lo habitual, una verificación de identidad pendiente, un depósito que todavía no apostaste, o una revisión de seguridad. Rechazado no es lo mismo que perdido. En Cloudbet, los fondos retenidos vuelven a la cuenta.
+**Respuesta corta:** un casino rechaza o demora un retiro por causas que escribe en su ayuda o en sus términos: un monto más alto de lo habitual, una verificación de identidad pendiente, un depósito que todavía no apostaste, o una revisión de seguridad. Rechazado no es lo mismo que perdido. En Cloudbet, los fondos retenidos vuelven a la cuenta. +18.
 
-Publicado el 16 dic 2026. Si el retiro sigue pendiente y quieres saber qué significa ese estado y qué revisar mientras esperas, esa guía es [qué significa un retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Esta página es la de las causas. Las salas operan offshore: una causa publicada no las vuelve legales, licenciadas ni autorizadas en tu país. Planeta Ruleta no procesa retiros.
+Un casino rechaza o demora un retiro por causas que escribe en su ayuda o en sus términos: un monto más alto de lo habitual, una verificación de identidad pendiente, un depósito que todavía no apostaste, o una revisión de seguridad.
 
-Fichas: [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/), [Stake](https://www.planetaruleta.com/casinos/stake/), [Rainbet](https://www.planetaruleta.com/casinos/rainbet/), [Shuffle](https://www.planetaruleta.com/casinos/shuffle/), [Roobet](https://www.planetaruleta.com/casinos/roobet/) y [Duelbits](https://www.planetaruleta.com/casinos/duelbits/).
+Rechazado no es lo mismo que perdido. En Cloudbet, los fondos retenidos vuelven a la cuenta.
+
+Publicado el 16 dic 2026. Si el retiro sigue pendiente y quieres saber qué significa ese estado y qué revisar mientras esperas, esa guía es [qué significa un retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Esta página es la de las causas.
+
+Las salas operan offshore: una causa publicada no las vuelve legales, licenciadas ni autorizadas en tu país. Planeta Ruleta no procesa retiros.
 
 1. Anota el texto exacto del estado y la hora.
 2. Mira si el depósito ya se apostó las veces que pide esa sala. La guía está en [rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/).
 3. Revisa el email: confirmación o documentos.
 4. Los plazos, si la sala publica uno, están en [cuánto tarda un retiro](https://www.planetaruleta.com/guias/cuanto-tarda-un-retiro-cripto/).
 
+Fichas de las salas y el hub de retiros
+
+Fichas: [Cloudbet](https://www.planetaruleta.com/casinos/cloudbet/), [Stake](https://www.planetaruleta.com/casinos/stake/), [Rainbet](https://www.planetaruleta.com/casinos/rainbet/), [Shuffle](https://www.planetaruleta.com/casinos/shuffle/), [Roobet](https://www.planetaruleta.com/casinos/roobet/) y [Duelbits](https://www.planetaruleta.com/casinos/duelbits/).
+
 El hub es [retiros y pagos](https://www.planetaruleta.com/retiros/).
 
 ## 1. La causa no es el nombre del estado
 
-"En revisión", "pending", "manual processing" o "security review" no son la misma etiqueta. Comparten una cosa: la transacción todavía no está en la blockchain. El nombre de cada estado, y qué revisar mientras esperas, está en [qué significa un retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Aquí van las causas que cada sala publica.
+"En revisión", "pending", "manual processing" o "security review" no son la misma etiqueta. Comparten una cosa: la transacción todavía no está en la blockchain.
+
+El nombre de cada estado, y qué revisar mientras esperas, está en [qué significa un retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Aquí van las causas que cada sala publica.
 
 Lo que conviene tener claro:
 
@@ -2035,27 +2103,45 @@ Según sus términos o su ayuda, leídos el 16 dic 2026. No es una lista de todo
 
 ### Monto más alto de lo habitual
 
-- **Cloudbet** (ayuda de demoras): algunos retiros se retienen un momento para verificarlos, sobre todo si son más grandes de lo habitual. Con verificación de nivel 2 no hay tope diario, pero los retiros grandes pasan por una revisión adicional. Sin verificar, o en nivel 1, el tope es de 2.200 USD por día (la ayuda escribe $2,200 USD). Si ya mandaste los documentos y siguen en revisión, el tope de 2.200 USD sigue hasta que te aprueben.
+Cloudbet y Stake publican un monto más alto de lo habitual como causa de revisión o de proceso manual.
+
+Cloudbet y Stake: monto, tope de 2.200 USD y proceso manual
+
+- **Cloudbet** (ayuda de demoras): algunos retiros se retienen un momento para verificarlos, sobre todo si son más grandes de lo habitual. Con verificación de nivel 2 no hay tope diario, pero los retiros grandes pasan por una revisión adicional.
+- Sin verificar, o en nivel 1, el tope es de 2.200 USD por día (la ayuda escribe $2,200 USD). Si ya mandaste los documentos y siguen en revisión, el tope de 2.200 USD sigue hasta que te aprueben.
 - **Stake** (ayuda de retiros cripto): los montos grandes pueden requerir proceso manual de sus administradores, y eso puede dejar el retiro en una retención temporal. No da horas.
 
 ### Verificación de identidad
 
-- **Rainbet** (términos §8.3) puede pedir foto del documento, prueba de domicilio, un selfie o una llamada antes de cualquier retiro, y también en cualquier momento. El §20.1 dice que puede restringir pagos, retiros y el acceso a los fondos si la verificación no se completa en 72 horas, que el análisis puede tardar hasta 7 días hábiles, y que no pasar el control "will result in confiscation of funds". Con el estado "Temporarily Approved" no se puede completar ningún retiro. Son palabras de Rainbet.
+Rainbet, Shuffle y Cloudbet publican la verificación de identidad como causa que puede frenar un retiro.
+
+Rainbet, Shuffle y Cloudbet: KYC, 72 horas y 7 días hábiles
+
+- **Rainbet** (términos §8.3) puede pedir foto del documento, prueba de domicilio, un selfie o una llamada antes de cualquier retiro, y también en cualquier momento.
+- El §20.1 dice que puede restringir pagos, retiros y el acceso a los fondos si la verificación no se completa en 72 horas, que el análisis puede tardar hasta 7 días hábiles, y que no pasar el control "will result in confiscation of funds".
+- Con el estado "Temporarily Approved" no se puede completar ningún retiro. Son palabras de Rainbet.
 - **Shuffle** (términos §5.2 y §10.1) puede pedir un documento oficial al llegar a un umbral y, en cualquier caso, antes del primer retiro. Puede negarse a pagar hasta estar conforme con la identidad y con que la cuenta de destino esté a tu nombre (§5.5 y §10.1).
 - **Cloudbet** ata el plazo de los términos al KYC: las 24 horas estimadas corren sujetas a que los controles estén completos (§7.5.11).
 
 ### Depósito sin apostar, o una revisión de seguridad
 
+Stake, Roobet, Shuffle, Cloudbet, Duelbits y Rainbet publican un requisito de apostar el depósito, o una revisión de seguridad.
+
+Rollover del depósito y revisión de seguridad, sala por sala
+
 - **Stake**: cada depósito tiene que apostarse al 100 % antes de retirar o hacer tip. Si depositas e intentas retirar sin haber apostado, la ayuda llama a eso "coin mixing" y dice que el retiro es inválido. En apuestas deportivas, la apuesta cuenta cuando el partido termina, no cuando la haces.
 - **Roobet** (ayuda de wagering, 25 feb 2026): en cripto hay que apostar el 100 % del depósito antes de retirar, enviar tips o usar raffles instantáneos. En cash, el 100 % antes de pedir el retiro. Un tip recibido hay que apostarlo al 30 % antes de retirarlo. Las apuestas de sportsbook cuentan cuando se liquidan.
-- **Shuffle** (§10.2): hay que apostar el 100 % del depósito antes de retirar lo que venga de ese depósito. La misma cláusula dice que eso no aplica a un retiro de activo digital hecho a la misma dirección y en la misma red del depósito correspondiente. Además, cada depósito y cada retiro cripto pasa por Chainalysis, y la cuenta puede suspenderse y revisarse si hay una alerta. El retiro también puede quedar suspendido al llegar a un umbral que Shuffle fija según el riesgo de la cuenta.
+- **Shuffle** (§10.2): hay que apostar el 100 % del depósito antes de retirar lo que venga de ese depósito. La misma cláusula dice que eso no aplica a un retiro de activo digital hecho a la misma dirección y en la misma red del depósito correspondiente.
+- Además, cada depósito y cada retiro cripto pasa por Chainalysis, y la cuenta puede suspenderse y revisarse si hay una alerta. El retiro también puede quedar suspendido al llegar a un umbral que Shuffle fija según el riesgo de la cuenta.
 - **Cloudbet** (§8.8): antes de retirar hay que apostar al menos el total de los depósitos. Cloudbet puede reducir ese requisito a su criterio.
 - **Duelbits** (ayuda de comisiones, que cita los términos §5.3): hay que apostar al menos el 10 % del depósito antes de poder pedir el retiro. La ayuda de datos rápidos dice que el procesamiento puede quedar sujeto a una revisión de seguridad. La cifra sale de la ayuda.
 - **Rainbet** (ayuda): algunos retiros pasan por una revisión de seguridad estándar. Los términos (§8.2) dicen que no hay comisión de retiro si apostaste el depósito al menos una vez; si tomaste una promoción, hay que apostar el doble.
 
 ### Rechazado no es lo mismo que perdido
 
-Cloudbet, en la ayuda de "no veo mi dinero", dice que un retiro rechazado es definitivo y que los fondos retenidos vuelven a la cuenta. El primer paso que recomienda es mirar si el saldo ya volvió. Si el rechazo llega después de haber confirmado por email, la ayuda remite a su artículo de ese caso.
+Cloudbet, en la ayuda de "no veo mi dinero", dice que un retiro rechazado es definitivo y que los fondos retenidos vuelven a la cuenta. El primer paso que recomienda es mirar si el saldo ya volvió.
+
+Si el rechazo llega después de haber confirmado por email, la ayuda remite a su artículo de ese caso.
 
 Si el estado dice rechazado y el saldo no volvió, el dato que importa es ese, no una teoría. Anótalo y escribe a soporte desde el sitio.
 
@@ -2077,6 +2163,8 @@ Contrastado con las páginas de arriba: no vimos, en los términos ni en la ayud
 - Que te pidan retirar a nombre de otra persona. Shuffle puede exigir que el medio esté a tu nombre. Rainbet (§8.4) dice que el retiro va al medio original y que otro medio queda a su criterio, con controles extra.
 
 Si ya pagaste por ese mensaje, no pagues más. El recorrido está en [bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/) y en [seguridad](https://www.planetaruleta.com/seguridad/).
+
+Fuentes y alcance de esta guía
 
 ## Fuentes
 
@@ -2920,15 +3008,23 @@ Guía · +18 · alfabetización
 
 revisado 10 nov 2026. Lecturas de términos, validador del sello, página de registro, ayuda y pie del sitio. Editor senior · Planeta Ruleta
 
+**Respuesta corta:** esta guía no responde con un sí ni con un no si Rainbet es confiable. En el registro de anjouangaming.com, leído el 23 dic 2026, figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com. Esta observación no confirma su validez jurídica. Una licencia de Anjouan no es una licencia local de tu país. +18.
+
 Es alfabetización para mayores de 18, no una recomendación de sala, no un puntaje y no una conclusión sobre si es legal apostar donde vives.
+
+Lo corto: licencia, dueño y por qué no hay un sí ni un no
 
 ## Lo corto
 
-- **Licencia, como observación del registro:** en el registro de anjouangaming.com, leído el 23 dic 2026, figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com, con estado "valid" y vencimiento 13 jun 2027. Esta observación no confirma su validez jurídica. Una licencia de Anjouan no es una licencia local de tu país.
-- **Dueño, según lo que publica Rainbet:** los términos, leídos el 23 dic 2026, nombran a Rain Group Ltd, con registro de empresa 16077. El JSON-LD de la página de inicio, leído el mismo día, nombra a RBGAMING N.V. El pie de esa página dice que Rainbet es un nombre de marca de Rain Group Ltd. No tenemos evidencia que aclare la relación entre ambas entidades.
+- **Licencia, como observación del registro:** en el registro de anjouangaming.com, leído el 23 dic 2026, figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com, con estado "valid" y vencimiento 13 jun 2027.
+- Esta observación no confirma su validez jurídica. Una licencia de Anjouan no es una licencia local de tu país.
+- **Dueño, según lo que publica Rainbet:** los términos, leídos el 23 dic 2026, nombran a Rain Group Ltd, con registro de empresa 16077. El JSON-LD de la página de inicio, leído el mismo día, nombra a RBGAMING N.V.
+- El pie de esa página dice que Rainbet es un nombre de marca de Rain Group Ltd. No tenemos evidencia que aclare la relación entre ambas entidades.
 - **Si buscas si Rainbet es confiable, esta guía no responde con un sí ni con un no.** Junta lo publicado, lo que aparece en el registro y lo que no pudimos confirmar. Sin puntaje ni veredicto.
 
-Si buscas si Rainbet es confiable, esta guía no responde con un sí ni con un no. Junta lo que Rainbet publica sobre su licencia y su dueño, lo que aparece en el registro de Anjouan y lo que no pudimos confirmar. Es alfabetización para mayores de 18, no una recomendación de sala, no un puntaje y no una conclusión sobre si es legal apostar donde vives. Cuando citamos una página, es lo que esa fuente publica, no una garantía nuestra. Cuando falta evidencia, lo decimos.
+Si buscas si Rainbet es confiable, esta guía no responde con un sí ni con un no. Junta lo que Rainbet publica sobre su licencia y su dueño, lo que aparece en el registro de Anjouan y lo que no pudimos confirmar.
+
+Es alfabetización para mayores de 18, no una recomendación de sala, no un puntaje y no una conclusión sobre si es legal apostar donde vives. Cuando citamos una página, es lo que esa fuente publica, no una garantía nuestra. Cuando falta evidencia, lo decimos.
 
 Retiros, mínimo, comisiones y KYC: [ficha de Rainbet](https://www.planetaruleta.com/casinos/rainbet/).
 
@@ -2936,15 +3032,25 @@ Retiros, mínimo, comisiones y KYC: [ficha de Rainbet](https://www.planetaruleta
 
 ### 1.1 El validador del sello
 
-**Página de validación del sello de Anjouan, leída el 10 nov 2026.** Muestra "Rain Group Ltd", el sitio registrado rainbet.com, "Operating status: VALID" y "License No. ALSI-152406029-FI2, issued by the Offshore Finance Authority of the State of Anjouan". Arriba, la misma página muestra el aviso "This seal validation page has expired since it was generated on: Jun 11, 2025" y, en la línea siguiente, dice que ese mensaje puede deberse a un intento de validación desde una página cargada hace más de 20 minutos.
+**Página de validación del sello de Anjouan, leída el 10 nov 2026.** Muestra "Rain Group Ltd", el sitio registrado rainbet.com, "Operating status: VALID" y "License No. ALSI-152406029-FI2, issued by the Offshore Finance Authority of the State of Anjouan".
 
-Citamos "VALID" solo junto con ese aviso de caducidad de la página de validación. **No leemos "VALID" como una confirmación nuestra de que la licencia está vigente**, ni el aviso de junio de 2025 como una prueba de que la licencia haya vencido. Son textos de esa página, no un veredicto nuestro. El vencimiento que aparece en la página de registro (apartado 1.2) es un dato distinto; no los mezclamos.
+Aviso de caducidad de la página de validación y cómo lo leemos
+
+Arriba, la misma página muestra el aviso "This seal validation page has expired since it was generated on: Jun 11, 2025" y, en la línea siguiente, dice que ese mensaje puede deberse a un intento de validación desde una página cargada hace más de 20 minutos.
+
+Citamos "VALID" solo junto con ese aviso de caducidad de la página de validación. **No leemos "VALID" como una confirmación nuestra de que la licencia está vigente**, ni el aviso de junio de 2025 como una prueba de que la licencia haya vencido. Son textos de esa página, no un veredicto nuestro.
+
+El vencimiento que aparece en la página de registro (apartado 1.2) es un dato distinto; no los mezclamos.
 
 ### 1.2 La página de registro
 
-**Observación de una página de registro en anjouangaming.com, leída el 23 dic 2026.** En el registro embebido figura Rain Group Ltd, estado "valid", número ALSI-152406029-FI2, tipo b2c, emisión 14 jun 2024, vencimiento 13 jun 2027, dominio asociado rainbet.com. El estado se cita en minúsculas, tal como aparece ahí.
+**Observación de una página de registro en anjouangaming.com, leída el 23 dic 2026.** En el registro embebido figura Rain Group Ltd, estado "valid", número ALSI-152406029-FI2, dominio asociado rainbet.com.
 
-Pudimos comprobar que ese dato está publicado en esa página. Esta observación del registro no confirma la validez jurídica de la licencia: muestra lo que esa página publica, no un dictamen nuestro ni de una autoridad de tu país.
+Esta observación del registro no confirma la validez jurídica de la licencia: muestra lo que esa página publica, no un dictamen nuestro ni de una autoridad de tu país.
+
+Tipo b2c, emisión, vencimiento y cómo se cita el estado
+
+En el mismo registro embebido figura tipo b2c, emisión 14 jun 2024 y vencimiento 13 jun 2027. El estado se cita en minúsculas, tal como aparece ahí. Pudimos comprobar que ese dato está publicado en esa página.
 
 ### 1.3 Qué no es una licencia de Anjouan
 
@@ -2954,15 +3060,23 @@ Aunque se confirmara su validez jurídica, una licencia de Anjouan no es una lic
 
 **Términos de Rainbet, leídos el 23 dic 2026.** El preámbulo identifica al titular y declara una licencia en Anjouan. Conservamos la grafía y los errores tipográficos del original en la cita en inglés.
 
+Cita en inglés de los términos y nuestra traducción
+
 > The Service is owned by Rain Group Ltd, a limited liability company registered in Anjouan with company registration number 16077, with registered address atHamchako, Mustamudu, Antonomous Island of Anjouan Union of Comoros, licensed in Anjouan for the provision of online games of chance.
 
 **Nuestra traducción, no el texto del operador:** el Servicio es propiedad de Rain Group Ltd, una sociedad de responsabilidad limitada registrada en Anjouan con número de registro de empresa 16077, con domicilio en Hamchako, Mustamudu, isla autónoma de Anjouan, Unión de las Comoras, licenciada en Anjouan para la prestación de juegos de azar en línea.
 
 Ese 16077 es, según el mismo párrafo, el número de registro de la empresa. No es el número de licencia.
 
-**JSON-LD de la página de inicio, leído el 23 dic 2026:** el campo `legalName` nombra a **RBGAMING N.V.**, y el texto estructurado dice que RBGAMING N.V. opera Rainbet desde la isla autónoma de Anjouan. Los términos nombran a Rain Group Ltd. El pie de la página de inicio, leído el 23 dic 2026, dice que Rainbet es un nombre de marca de Rain Group Ltd. Las menciones están publicadas en páginas de Rainbet. **No tenemos evidencia que aclare la relación entre Rain Group Ltd y RBGAMING N.V. y no resolvemos una sola razón social.**
+**JSON-LD de la página de inicio, leído el 23 dic 2026:** el campo `legalName` nombra a **RBGAMING N.V.**, y el texto estructurado dice que RBGAMING N.V. opera Rainbet desde la isla autónoma de Anjouan. Los términos nombran a Rain Group Ltd.
+
+El pie de la página de inicio, leído el 23 dic 2026, dice que Rainbet es un nombre de marca de Rain Group Ltd. Las menciones están publicadas en páginas de Rainbet. **No tenemos evidencia que aclare la relación entre Rain Group Ltd y RBGAMING N.V. y no resolvemos una sola razón social.**
 
 ## 3. Qué está confirmado y qué no
+
+Lo publicado por Rainbet, la observación del registro y lo que no confirmamos quedan separados. Una licencia de Anjouan no es una licencia local de tu país.
+
+Lista: publicado, registro, no confirmado y fecha del validador
 
 - **Publicado por Rainbet, leído el 23 dic 2026:** los términos nombran a Rain Group Ltd, registro 16077, y dicen que está licenciada en Anjouan. El JSON-LD nombra a RBGAMING N.V. El pie nombra a Rain Group Ltd.
 - **Observación del registro, leído el 23 dic 2026:** Rain Group Ltd, ALSI-152406029-FI2, estado "valid", vencimiento 13 jun 2027, dominio rainbet.com. No es un dictamen de validez jurídica.
@@ -2971,13 +3085,23 @@ Ese 16077 es, según el mismo párrafo, el número de registro de la empresa. No
 
 ## 4. Sitios oficiales y copias
 
-**Pie de la página de inicio de Rainbet, leído el 10 nov 2026.** El pie incluye un enlace "Official Sites" que lleva a una lista de direcciones oficiales. **No reproducimos esa lista ni enlazamos esa página.** El modo de usarla es partir de un favorito que hayas guardado tú y comprobar que la dirección en la que estás figura en esa lista.
+**Pie de la página de inicio de Rainbet, leído el 10 nov 2026.** El pie incluye un enlace "Official Sites" que lleva a una lista de direcciones oficiales. **No reproducimos esa lista ni enlazamos esa página.**
 
-Un final distinto o una palabra de más no basta, por sí solo, para probar que una dirección es una copia. El patrón y cómo revisarlo están en [depositar para retirar: bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/). El 1 nov 2026 publicamos un aviso sobre [las dos copias falsas del 1 nov](https://www.planetaruleta.com/actualidad/#copias-falsas-rainbet-2026-11-01). Esta guía no vuelve a afirmar ni nombra aquí ningún dominio de esas copias.
+El modo de usarla es partir de un favorito que hayas guardado tú y comprobar que la dirección en la que estás figura en esa lista.
+
+Copias: un final distinto no basta, y el aviso del 1 nov 2026
+
+Un final distinto o una palabra de más no basta, por sí solo, para probar que una dirección es una copia. El patrón y cómo revisarlo están en [depositar para retirar: bono falso y clones](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/).
+
+El 1 nov 2026 publicamos un aviso sobre [las dos copias falsas del 1 nov](https://www.planetaruleta.com/actualidad/#copias-falsas-rainbet-2026-11-01). Esta guía no vuelve a afirmar ni nombra aquí ningún dominio de esas copias.
 
 ## 5. Qué no usamos y por qué
 
-No citamos índices, notas ni recuentos de reseñas de sitios de opiniones ni de comunidades. Un número de un tercero se leería como si fuera nuestra nota. Esta página no puntúa a Rainbet y no hereda el puntaje de nadie. Tampoco usamos autodescripciones de marketing (legítimo, el más seguro, el más rápido) como si fueran hechos verificados. El artículo de ayuda "Why players trust Rainbet" es una autodescripción de marketing y no lo usamos como prueba.
+No citamos índices, notas ni recuentos de reseñas de sitios de opiniones ni de comunidades. Un número de un tercero se leería como si fuera nuestra nota. Esta página no puntúa a Rainbet y no hereda el puntaje de nadie.
+
+Autodescripciones de marketing que no usamos como prueba
+
+Tampoco usamos autodescripciones de marketing (legítimo, el más seguro, el más rápido) como si fueran hechos verificados. El artículo de ayuda "Why players trust Rainbet" es una autodescripción de marketing y no lo usamos como prueba.
 
 ## 6. Antes de depositar
 
@@ -2993,21 +3117,27 @@ Esta guía no responde con un sí ni con un no. Junta lo que Rainbet publica sob
 
 ### ¿Quién es el dueño de Rainbet?
 
-Según los términos de Rainbet, leídos el 23 dic 2026, el servicio es propiedad de Rain Group Ltd, registrada en Anjouan con número de empresa 16077. El JSON-LD de la página de inicio, leído el mismo día, nombra a RBGAMING N.V. como razón social. El pie de la página de inicio, leído el 23 dic 2026, dice que Rainbet es un nombre de marca de Rain Group Ltd. No tenemos evidencia que aclare la relación entre Rain Group Ltd y RBGAMING N.V.
+Según los términos de Rainbet, leídos el 23 dic 2026, el servicio es propiedad de Rain Group Ltd, registrada en Anjouan con número de empresa 16077. El JSON-LD de la página de inicio, leído el mismo día, nombra a RBGAMING N.V. como razón social.
+
+El pie de la página de inicio, leído el 23 dic 2026, dice que Rainbet es un nombre de marca de Rain Group Ltd. No tenemos evidencia que aclare la relación entre Rain Group Ltd y RBGAMING N.V.
 
 ### ¿Rainbet tiene licencia?
 
-Rainbet declara, en sus términos, estar licenciada en Anjouan para juegos de azar en línea. En el registro de anjouangaming.com, leído el 23 dic 2026, figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com, con estado "valid" y vencimiento 13 jun 2027. Esta observación del registro no confirma su validez jurídica. Una licencia de Anjouan no es una licencia local de tu país. Esta respuesta no es un sí ni un no.
+Rainbet declara, en sus términos, estar licenciada en Anjouan para juegos de azar en línea. En el registro de anjouangaming.com, leído el 23 dic 2026, figura Rain Group Ltd, número ALSI-152406029-FI2, asociado a rainbet.com, con estado "valid" y vencimiento 13 jun 2027.
+
+Esta observación del registro no confirma su validez jurídica. Una licencia de Anjouan no es una licencia local de tu país. Esta respuesta no es un sí ni un no.
 
 ### ¿16077 es el número de licencia?
 
-No. Según los términos de Rainbet, leídos el 23 dic 2026, 16077 es el número de registro de la empresa. El número de licencia que publica el registro de Anjouan es ALSI-152406029-FI2.
+No. Según los términos de Rainbet, leídos el 23 dic 2026, 16077 es el número de registro de la empresa. El número de licencia que publica el registro de Anjouan, a nombre de Rain Group Ltd, es ALSI-152406029-FI2.
 
 ### ¿Cómo sé si estoy en el sitio oficial?
 
 Parte de un favorito que hayas guardado y comprueba que la dirección figure en la lista de sitios oficiales que el propio pie de Rainbet enlaza como "Official Sites". Esta guía no publica esa lista. Un final distinto o una palabra de más no basta, por sí solo, para probar que una dirección es una copia.
 
 Esta guía no califica a ninguna sala: junta lo que se puede revisar y lo que no, con fecha. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
+
+Ficha de Rainbet y la página de Colombia
 
 Bono, retiros, países y KYC: [ficha de Rainbet](https://www.planetaruleta.com/casinos/rainbet/). Lo que dice la ley en Colombia, sin decir si puedes jugar: [Rainbet en Colombia](https://www.planetaruleta.com/paises/colombia/).
 
