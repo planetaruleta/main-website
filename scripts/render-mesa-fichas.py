@@ -426,7 +426,7 @@ def mast(path: str, dateline: str) -> str:
     <a class="brand" href="/">{brand_imgs("36", "24")}<span class="brand-name">Planeta Ruleta</span></a>
     {chrome}
     <div class="pr-right">
-      <button class="tone" type="button" aria-label="Cambiar tono: oscuro o claro"><span class="lbl o" data-t="oscuro">Oscuro</span><span class="sw" aria-hidden="true"></span><span class="lbl o" data-t="claro">Claro</span></button>
+      <button class="tone" type="button" aria-label="Oscuro Claro: cambiar tono"><span class="lbl o" data-t="oscuro">Oscuro</span><span class="sw" aria-hidden="true"></span><span class="lbl o" data-t="claro">Claro</span></button>
       <a class="pr-join" href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Súmate al canal</a>
     </div>
   </div>
