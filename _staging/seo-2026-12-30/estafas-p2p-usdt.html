@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<script>
+(function () {
+  var t = null;
+  try {
+    var q = new URLSearchParams(location.search).get("tono");
+    if (q === "claro" || q === "oscuro") t = q;
+    else t = localStorage.getItem("pr-tono-v5");
+  } catch (e) {}
+  if (t !== "oscuro" && t !== "claro") t = "claro";
+  document.documentElement.setAttribute("data-tone", t);
+})();
+</script>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Estafas P2P con USDT: comprobantes y pagos de terceros</title>
+  <meta name="description" content="Estafas al comprar o vender USDT por P2P: comprobantes falsos, pagos de terceros, contracargos, chat fuera de la plataforma y qué hacer si te pasa. +18." />
+  <link rel="canonical" href="https://www.planetaruleta.com/guias/estafas-p2p-usdt/" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta property="og:title" content="Estafas P2P con USDT: comprobantes y pagos de terceros" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://www.planetaruleta.com/guias/estafas-p2p-usdt/" />
+  <meta property="og:description" content="Estafas al comprar o vender USDT por P2P: comprobantes falsos, pagos de terceros, contracargos, chat fuera de la plataforma y qué hacer si te pasa. +18." />
+  <meta property="og:image" content="https://www.planetaruleta.com/img/og-planeta-ruleta.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Planeta Ruleta" />
+  <meta property="og:locale" content="es_LA" />
+  <meta property="og:site_name" content="Planeta Ruleta" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Estafas P2P con USDT: comprobantes y pagos de terceros" />
+  <meta name="twitter:description" content="Estafas al comprar o vender USDT por P2P: comprobantes falsos, pagos de terceros, contracargos, chat fuera de la plataforma y qué hacer si te pasa. +18." />
+  <meta name="twitter:image" content="https://www.planetaruleta.com/img/og-planeta-ruleta.png" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.planetaruleta.com/#organization",
+      "name": "Planeta Ruleta",
+      "url": "https://www.planetaruleta.com/",
+      "logo": "https://www.planetaruleta.com/img/logo-claro.png",
+      "email": "planetaruleta@protonmail.com",
+      "description": "Comunidad e inteligencia de casinos, en español. El día a día está en Telegram. No somos un casino.",
+      "sameAs": [
+        "https://t.me/planetaruleta"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "consultas",
+        "email": "planetaruleta@protonmail.com",
+        "url": "https://t.me/planetaruleta",
+        "availableLanguage": "es"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.planetaruleta.com/guias/estafas-p2p-usdt/#webpage",
+      "url": "https://www.planetaruleta.com/guias/estafas-p2p-usdt/",
+      "name": "Estafas P2P con USDT: comprobantes y pagos de terceros",
+      "description": "Estafas al comprar o vender USDT por P2P: comprobantes falsos, pagos de terceros, contracargos, chat fuera de la plataforma y qué hacer si te pasa. +18.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://www.planetaruleta.com/#website",
+        "name": "Planeta Ruleta",
+        "url": "https://www.planetaruleta.com/"
+      },
+      "about": {
+        "@id": "https://www.planetaruleta.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.planetaruleta.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.planetaruleta.com/guias/estafas-p2p-usdt/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.planetaruleta.com/guias/estafas-p2p-usdt/#article"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.planetaruleta.com/guias/estafas-p2p-usdt/#article",
+      "headline": "Estafas P2P con USDT: comprobantes y pagos de terceros",
+      "description": "Estafas al comprar o vender USDT por P2P: comprobantes falsos, pagos de terceros, contracargos, chat fuera de la plataforma y qué hacer si te pasa. +18.",
+      "inLanguage": "es",
+      "datePublished": "PUBLISH-DAY",
+      "dateModified": "PUBLISH-DAY",
+      "image": "https://www.planetaruleta.com/img/og-planeta-ruleta.png",
+      "author": {
+        "@id": "https://www.planetaruleta.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.planetaruleta.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.planetaruleta.com/guias/estafas-p2p-usdt/#webpage"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.planetaruleta.com/guias/estafas-p2p-usdt/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.planetaruleta.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guías",
+          "item": "https://www.planetaruleta.com/guias/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Estafas P2P con USDT",
+          "item": "https://www.planetaruleta.com/guias/estafas-p2p-usdt/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.planetaruleta.com/guias/estafas-p2p-usdt/#faq",
+      "url": "https://www.planetaruleta.com/guias/estafas-p2p-usdt/",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://www.planetaruleta.com/#website"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo sé si un comprobante de pago P2P es falso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No lo decidas por la imagen. Según la ayuda de Binance sobre comprobantes falsos, en una copia archivada del 9 mar 2025, un comprobante fraudulento puede tener faltas de ortografía, texto mal alineado o fuentes distintas, pero la comprobación es entrar a tu banco o billetera y confirmar que recibiste el monto correcto. Si no puedes verificarlo, no liberes la cripto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo aceptar un pago de una cuenta que no está a nombre del comprador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Las ayudas revisadas dicen que no. OKX, en su ayuda leída el 30 dic 2026, dice que no se aceptan pagos de terceros y que, si recibes uno, no liberes la cripto y abras una disputa, porque puede ser triangulación. Bybit dice que los pagos de terceros están prohibidos y pide no pagar a una cuenta que no coincide con el nombre verificado del vendedor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué es la triangulación en P2P?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Según OKX, en su ayuda leída el 30 dic 2026, es cuando el comprador paga desde una tarjeta a nombre de otra persona. El vendedor acepta el pago y libera la cripto, y después el banco avisa que esa persona denunció el pago como robado. OKX dice que no puede intervenir porque el pago ocurre fuera de su plataforma."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué hago si me piden seguir la operación por WhatsApp o Telegram?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No salgas del chat de la plataforma. OKX, en su ayuda leída el 30 dic 2026, describe estafas que llevan la conversación fuera de la plataforma, piden pagos extra y cancelan la operación después de recibir el dinero. Bybit también pide comunicarse solo por el chat de la orden P2P."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La plataforma me devuelve el dinero si me estafan en P2P?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No está garantizado. Bybit, en su ayuda leída el 30 dic 2026, dice que recuperar activos perdidos puede ser muy difícil y que el reembolso no se garantiza. OKX dice que puede congelar activos de la otra parte solo si la orden no se liberó, y que no puede recuperar dinero ya transferido fuera de la plataforma."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="preload" href="/assets/fonts/ibarra-real-nova-500-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/ibarra-real-nova-700-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/css/fonts.css" />
+  <script src="/js/config.js"></script>
+  <script src="/js/canal-cta.js"></script>
+  <script src="/js/analytics.min.js"></script>
+  <link rel="stylesheet" href="/css/brand.css" />
+  <style>
+    :root {
+      --bg: #0B1520;
+      --bg2: #121E2C;
+      --card: #1A2A3C;
+      --cream: #DDD9CE;
+      --cream-dim: #8E9AAB;
+      --copper: #B66F4A;
+      --copper-2: #C47D56;
+      --ink: #0B1520;
+      --line: #2A3A4E;
+      --dim: #8E9AAB;
+      --word: #fff;
+      --serif: "Ibarra Real Nova", Georgia, "Times New Roman", serif;
+      --sans: "Schibsted Grotesk", system-ui, sans-serif;
+      --wide: 1120px;
+      --pad: clamp(1.1rem, 3.2vw, 2.6rem);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      min-height: 100dvh;
+      background: var(--bg);
+      color: var(--cream);
+      font-family: "Schibsted Grotesk", system-ui, sans-serif;
+      font-weight: 500;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: "";
+      pointer-events: none;
+      position: fixed;
+      inset: 0;
+      opacity: .055;
+      z-index: 0;
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    }
+    a {
+      color: var(--copper);
+      text-decoration-line: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.18em;
+    }
+    a:hover,
+    a:focus-visible {
+      color: var(--copper-2);
+      text-decoration-thickness: 2px;
+    }
+    a:focus-visible { outline: 2px solid var(--copper); outline-offset: 3px; }
+    :target { scroll-margin-top: 5.5rem; }
+    .skip {
+      position: absolute;
+      left: var(--pad);
+      top: -4rem;
+      z-index: 40;
+      background: var(--cream);
+      color: var(--ink);
+      padding: .4rem .7rem;
+      text-decoration: none;
+    }
+    .skip:hover,
+    .skip:focus,
+    .skip:focus-visible {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .skip:focus,
+    .skip:focus-visible { top: .6rem; }
+
+    .mast {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: color-mix(in srgb, var(--bg) 92%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .mast-inner {
+      width: min(var(--wide), calc(100% - 2 * var(--pad)));
+      margin-inline: auto;
+      min-height: 3.15rem;
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: .45rem .9rem;
+      padding: max(.45rem, env(safe-area-inset-top)) 0 .45rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      color: var(--word);
+      text-decoration: none;
+      margin-right: .35rem;
+    }
+    .brand-name {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(1.2rem, 2.4vw, 1.55rem);
+      letter-spacing: -.015em;
+      line-height: 1;
+      color: var(--word);
+    }
+    .mast nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: .2rem .75rem;
+    }
+    .mast nav a {
+      color: var(--dim);
+      text-decoration: none;
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .02em;
+    }
+    .mast nav a:hover,
+    .mast nav a[aria-current="page"] { color: var(--cream); }
+    .mast-end {
+      display: flex;
+      align-items: center;
+      margin: 0;
+    }
+    .mast-tg {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--cream);
+      color: var(--ink);
+      text-decoration: none;
+      font-family: var(--sans);
+      font-weight: 700;
+      font-size: .78rem;
+      line-height: 1;
+      padding: .48rem .72rem;
+      border-radius: 4px;
+      border: 1px solid var(--ink);
+      white-space: nowrap;
+    }
+    .mast-tg:hover, .mast-tg:focus-visible { color: var(--ink); background: #fff; }
+
+    .article {
+      position: relative;
+      z-index: 1;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px 16px 48px;
+    }
+    h1 {
+      font-family: "Ibarra Real Nova", Georgia, serif;
+      font-weight: 700;
+      font-size: clamp(1.65rem, 5.4vw, 2.2rem);
+      letter-spacing: -.01em;
+      line-height: 1.18;
+      text-wrap: balance;
+      margin-bottom: .85rem;
+    }
+    .kicker {
+      display: block;
+      margin-bottom: .7rem;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--copper);
+    }
+    .lead {
+      font-family: "Ibarra Real Nova", Georgia, serif;
+      font-size: clamp(1.05rem, 3.8vw, 1.18rem);
+      line-height: 1.45;
+      color: var(--cream);
+      margin-bottom: 1.6rem;
+      padding-bottom: 1.35rem;
+      border-bottom: 1px solid color-mix(in srgb, var(--cream) 10%, transparent);
+    }
+    h2 {
+      font-family: "Ibarra Real Nova", Georgia, serif;
+      font-weight: 700;
+      font-size: clamp(1.2rem, 4.2vw, 1.4rem);
+      margin: 2rem 0 .75rem;
+      color: var(--cream);
+      line-height: 1.25;
+      text-wrap: balance;
+    }
+    p { margin-bottom: .9rem; color: var(--cream); font-size: clamp(.95rem, 3.2vw, 1.02rem); }
+    ul, ol {
+      margin: 0 0 1.1rem 1.15rem;
+      color: var(--cream);
+      font-size: clamp(.95rem, 3.2vw, 1.02rem);
+    }
+    li { margin-bottom: .5rem; }
+    li strong { color: var(--cream); }
+    .checklist { list-style: none; margin-left: 0; padding-left: 0; }
+    .checklist li {
+      position: relative;
+      padding-left: 1.4rem;
+    }
+    .checklist li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: .42rem;
+      width: .62rem;
+      height: .62rem;
+      border: 1.5px solid var(--copper);
+      border-radius: 2px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: .4rem 0 1.2rem;
+      border-radius: 12px;
+      border: 1px solid color-mix(in srgb, var(--cream) 12%, transparent);
+      background: var(--card);
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: .88rem;
+      min-width: 36rem;
+    }
+    caption {
+      caption-side: bottom;
+      text-align: left;
+      padding: .75rem 1rem .85rem;
+      color: var(--cream-dim);
+      font-size: .8rem;
+    }
+    th, td {
+      text-align: left;
+      padding: .85rem 1rem;
+      vertical-align: top;
+      border-bottom: 1px solid color-mix(in srgb, var(--cream) 10%, transparent);
+    }
+    th {
+      background: var(--bg2);
+      color: var(--copper-label);
+      font-weight: 700;
+      font-size: .72rem;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    tr:last-child td { border-bottom: none; }
+    td { color: var(--cream-dim); }
+    td:first-child { color: var(--cream); font-weight: 700; }
+
+    .reviewed {
+      margin: -0.15rem 0 1.15rem;
+      color: var(--cream-dim);
+      font-size: .82rem;
+    }
+
+    .article h3 {
+      font-family: "Ibarra Real Nova", Georgia, serif;
+      font-weight: 700;
+      font-size: clamp(1.02rem, 3.6vw, 1.12rem);
+      margin: 1.2rem 0 .4rem;
+      color: var(--cream);
+      line-height: 1.3;
+    }
+
+    .more {
+      margin-top: .35rem;
+      font-size: .95rem;
+      color: var(--cream-dim);
+    }
+    .more a { font-weight: 700; }
+
+    .site-footer {
+      position: relative;
+      z-index: 1;
+      border-top: 1px solid color-mix(in srgb, var(--cream) 10%, transparent);
+      padding: 1.25rem 16px max(1.5rem, env(safe-area-inset-bottom));
+      text-align: center;
+      font-size: .72rem;
+      letter-spacing: .03em;
+      color: var(--cream-dim);
+      line-height: 1.6;
+    }
+    .site-footer a { color: var(--cream-dim); }
+    .site-footer a:hover { color: var(--copper-2); }
+
+    .guide-list {
+      display: flex;
+      flex-direction: column;
+      gap: .75rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .guide-card {
+      background: var(--card);
+      border: 1px solid color-mix(in srgb, var(--cream) 10%, transparent);
+      border-radius: 12px;
+      padding: 1rem 1.1rem 1.05rem;
+    }
+    .guide-card h2 {
+      margin: 0 0 .35rem;
+      font-size: clamp(1.12rem, 3.8vw, 1.28rem);
+    }
+    .guide-card p {
+      margin: 0;
+      color: var(--cream-dim);
+      font-size: .95rem;
+    }
+
+    @media (min-width: 720px) {
+      .article { padding: 40px 24px 64px; }
+    }
+    @media (min-width: 780px) {
+      .mast-inner { display: flex; flex-wrap: wrap; }
+      .mast nav { margin-left: auto; justify-content: flex-end; }
+    }
+    @media (max-width: 779px) {
+      :root { --pad: 1.2rem; }
+      .mast-inner {
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        column-gap: .65rem;
+        row-gap: .7rem;
+        padding-top: .7rem;
+        padding-bottom: .6rem;
+      }
+      .brand { grid-column: 1; grid-row: 1; min-width: 0; margin-right: 0; }
+      .brand-name { font-size: 1.18rem; }
+      .mast-end { grid-column: 2; grid-row: 1; justify-self: end; }
+      .mast-tg { font-size: .72rem; padding: .5rem .62rem; }
+      .mast nav {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        justify-content: flex-start;
+        gap: .4rem .85rem;
+        padding-bottom: .1rem;
+      }
+      .mast nav a { font-size: .8rem; }
+    }
+    @media (prefers-reduced-transparency: reduce) {
+      .mast { backdrop-filter: none; background: var(--bg); }
+    }
+
+  </style>
+
+<meta name="theme-color" content="#D5E9DE" />
+<link rel="preload" href="/assets/fonts/Gambarino-Regular.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/Switzer-Variable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/css/fonts-v5.css" />
+<link rel="stylesheet" href="/css/v5.css" />
+<link rel="stylesheet" href="/css/inner.css" />
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="mast pr-mast">
+  <div class="pr-top wrap">
+    <a class="brand" href="/"><img class="logo-claro" src="/img/logo-claro.png" alt="" width="36" height="24" /><img class="logo-oscuro" src="/img/logo-oscuro.png" alt="" width="36" height="24" /><span class="brand-name">Planeta Ruleta</span></a>
+    <!-- pr-chrome:nav -->
+    <button class="pr-menu-btn" type="button" aria-expanded="false" aria-controls="pr-nav-panel">Menú</button>
+    <nav id="pr-nav-panel" class="pr-nav" aria-label="Principal">
+      <ul class="pr-nav-list">
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/casinos/">Casinos</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-casinos" aria-label="Abrir Casinos"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-casinos">
+          <li><a href="/casinos/#comparacion">Tabla comparativa</a></li>
+          <li><a href="/casinos/rainbet/">Rainbet</a></li>
+          <li><a href="/casinos/shuffle/">Shuffle</a></li>
+          <li><a href="/casinos/stake/">Stake</a></li>
+          <li><a href="/casinos/cloudbet/">Cloudbet</a></li>
+          <li><a href="/casinos/roobet/">Roobet</a></li>
+          <li><a href="/casinos/duelbits/">Duelbits</a></li>
+          <li><a href="/casinos/goated/">Goated</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/guias/" aria-current="page">Guías</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-guias" aria-label="Abrir Guías"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-guias">
+          <li><a href="/guias/#bonos-y-rollover">Bonos y rollover</a></li>
+          <li><a href="/guias/#retiros-y-kyc">Retiros y documentos</a></li>
+          <li><a href="/guias/#juegos-y-rtp">Juegos y RTP</a></li>
+          <li><a href="/guias/#por-pais">Casinos por país</a></li>
+          <li><a href="/guias/#cripto-y-pagos">Cripto y pagos</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item has-sub">
+        <div class="pr-nav-parent">
+          <a href="/actualidad/">Actualidad</a>
+          <button class="pr-nav-caret" type="button" aria-expanded="false" aria-controls="pr-sub-actualidad" aria-label="Abrir Actualidad"></button>
+        </div>
+        <ul class="pr-sub" id="pr-sub-actualidad">
+          <li><a href="/actualidad/">Alertas y novedades</a></li>
+          <li><a href="/seguridad/">Seguridad y estafas</a></li>
+        </ul>
+      </li>
+      <li class="pr-nav-item"><a href="/slots/">Slots</a></li>
+      <li class="pr-nav-item"><a href="/calculadoras/">Calculadoras</a></li>
+      </ul>
+    </nav>
+    <!-- /pr-chrome:nav -->
+    <div class="pr-right">
+      <button class="tone" type="button" aria-label="Cambiar tono: oscuro o claro"><span class="lbl o" data-t="oscuro">Oscuro</span><span class="sw" aria-hidden="true"></span><span class="lbl o" data-t="claro">Claro</span></button>
+      <a class="mast-tg pr-join" href="https://t.me/planetaruleta" target="_blank" rel="noopener" data-cta="telegram" data-cta-location="nav">Súmate al canal</a>
+    </div>
+  </div>
+  <div class="pr-masthead wrap casino-dateline">
+    <div class="dateline"><span>Guías, <time datetime="PUBLISH-DAY">PUBLISH-DAY</time></span><p class="motto">La letra chica de los casinos, sin rodeos.</p><span>Juega informado</span></div>
+  </div>
+</header>
+
+  <main id="contenido" class="article">
+    <p class="kicker">Guía · +18 · alfabetización</p>
+    <h1>Estafas al comprar o vender USDT por P2P: comprobantes falsos y pagos de terceros</h1>
+    <p>Lecturas del 30 dic 2026 de las ayudas P2P de Bybit y OKX, y de una copia archivada del 9 mar 2025 de la ayuda P2P de Binance. Editor senior · Planeta Ruleta</p>
+    <p class="answer-box"><strong>Respuesta corta:</strong> si vendes USDT por P2P, no liberes la cripto por un comprobante o un SMS: revisa en tu banco o billetera que el dinero llegó y que quien paga es el comprador. Si compras, paga solo a la cuenta que muestra la orden y no sigas la conversación fuera de la plataforma. Si algo no cuadra, abre una apelación desde la orden antes de cancelarla. +18.</p>
+    <p>Es alfabetización para mayores de 18, no una recomendación de ninguna plataforma ni de ninguna sala.</p>
+    <p class="lead">En una operación P2P compras o vendes USDT directamente con otra persona, y el pago en moneda local va por fuera de la plataforma, por ejemplo por SPEI, Nequi, Yape, Plin o una transferencia. Ahí aparecen los comprobantes falsos, los pagos desde cuentas de terceros y los chats fuera de la plataforma.</p>
+    <p>Esto también toca a quien retira USDT de un casino y después lo vende por P2P para pasarlo a moneda local. Esta guía junta lo que publican las ayudas P2P de Bybit y OKX, leídas el 30 dic 2026, y una copia archivada del 9 mar 2025 de la ayuda de Binance.</p>
+
+    <h2>1. Qué retiene la plataforma y qué no</h2>
+    <p><strong>Ayuda de OKX "How can I protect myself from scammers?", leída el 30 dic 2026.</strong> Dice que OKX solo retiene la cripto del vendedor una vez hecha la orden, lo que llama escrow. No retiene el dinero ni congela pagos del comprador, porque el pago se hace fuera de la plataforma. Libera la cripto al comprador cuando el vendedor confirma que recibió el pago.</p>
+    <p><strong>Ayuda de Bybit "How to Avoid Crypto P2P Scams", leída el 30 dic 2026.</strong> Dice que Bybit no retiene ni custodia dinero fiat ni cripto de los usuarios. Por eso no describimos el P2P de todas las plataformas como una custodia igual.</p>
+    <p>Nuestra lectura: en los dos casos, la parte que ocurre en tu banco o billetera queda fuera del control de la plataforma. La prueba de que te pagaron es el saldo en tu cuenta, no un mensaje.</p>
+
+    <h2>2. Comprobantes falsos</h2>
+    <p><strong>Ayuda de Binance "How to Avoid Proof of Payment Scams on P2P Trading", copia archivada del 9 mar 2025.</strong> Describe el comprobante falso como capturas falsas de transferencias con las que alguien dice que ya pagó y pide liberar la cripto de inmediato. Recomienda no liberar la cripto solo por una captura y entrar a tu banco o billetera para confirmar que recibiste el monto correcto.</p>
+    <p>La misma ayuda dice que un comprobante fraudulento puede tener faltas de ortografía, texto mal alineado o fuentes distintas. Si no puedes entrar a tu cuenta para verificar el pago, dice que no liberes la cripto aunque te presionen.</p>
+    <p><strong>Ayuda de Bybit sobre estafas P2P, leída el 30 dic 2026.</strong> Suma los SMS falsos: mensajes que parecen avisos del banco y dicen que recibiste fondos. Pide entrar a tu banco para confirmar antes de liberar la cripto. OKX también advierte sobre SMS falsos y correos que se hacen pasar por servicios de pago.</p>
+    <p>El mismo cuidado aplica si cobras por SPEI, Nequi, Yape, Plin o transferencia: revisa el movimiento en la app o en tu banco, no en la imagen que te mandaron.</p>
+
+    <h2>3. Pagos de terceros y triangulación</h2>
+    <p><strong>Ayuda de OKX sobre protección frente a estafadores, leída el 30 dic 2026.</strong> Dice que todos los pagos deben hacerse desde una cuenta que coincida con la identidad verificada de quien paga, y que no se aceptan pagos de terceros. Si recibes un pago de una cuenta de un tercero, pide no liberar la cripto y abrir una disputa.</p>
+    <p>OKX describe la triangulación así: el comprador paga desde una tarjeta a nombre de otra persona, el vendedor acepta el pago y libera la cripto, y tiempo después el banco avisa que esa otra persona denunció que le robaron los fondos. OKX dice que no puede intervenir porque el pago ocurre fuera de su plataforma.</p>
+    <p><strong>Ayuda de Bybit sobre disputas P2P, leída el 30 dic 2026.</strong> Si el vendedor pide pagar a una cuenta que no coincide con su nombre verificado en Bybit, indica no enviar el pago, avisarle que los pagos de terceros están prohibidos y cancelar la orden. Si insiste, abrir una apelación.</p>
+    <details class="fold">
+      <summary>Estafas en triángulo y pagos parciales, según Bybit y OKX</summary>
+      <div class="fold-body">
+    <p>Bybit describe una estafa en triángulo en la que dos estafadores abren órdenes distintas con el mismo vendedor, reutilizan comprobantes y presionan para que libere dos veces. Pide no aceptar pagos de terceros y comprobar que el nombre de quien paga coincide con el nombre verificado del comprador.</p>
+    <p>OKX advierte sobre pagos parciales: una orden por un monto grande pagada con un monto mucho menor, acompañada de capturas falsas o editadas para apurar la liberación. Pide verificar el monto real recibido antes de liberar.</p>
+      </div>
+    </details>
+
+    <h2>4. Contracargos y pagos revertidos</h2>
+    <p><strong>Ayuda de Bybit sobre estafas P2P, leída el 30 dic 2026.</strong> Describe estafas de contracargo o de cheques: después de recibir la cripto, el comprador revierte el pago o usa cheques sin fondos. Recomienda confirmar los fondos en tu cuenta antes de liberar la cripto, no aceptar cheques ni pagos de terceros, y apelar de inmediato ante un pago con cheque.</p>
+    <p>OKX, en su aviso sobre P2P leído el 30 dic 2026, dice que todos los pagos son finales al completarse, salvo que la ley exija otra cosa, y que no tiene derecho ni obligación de resolver disputas sobre un pago completado.</p>
+
+    <h2>5. Chat fuera de la plataforma y soporte falso</h2>
+    <p><strong>Ayuda de OKX sobre comunicación fuera de la plataforma, leída el 30 dic 2026.</strong> Describe anuncios falsos de venta de USDT. Después de que el comprador abre la orden, le piden seguir por WhatsApp, Telegram u otra app, exigen pagos extra fuera de la plataforma y cancelan la operación después de recibir el dinero.</p>
+    <p>Entre las señales, OKX menciona correos o mensajes de un falso soporte. Pide quedarse en el chat de la plataforma, no pagar después de que la orden se canceló por tiempo y usar la apelación si algo parece sospechoso.</p>
+    <p><strong>Ayuda de Bybit sobre estafas P2P, leída el 30 dic 2026.</strong> Describe a quienes se hacen pasar por personal de Bybit por correo, chat o llamada para pedir que liberes cripto. Dice que Bybit nunca envía correos para completar operaciones o liberar fondos. También describe intermediarios que contactan por Telegram o WhatsApp y hacen que ambas partes envíen fondos a cuentas equivocadas.</p>
+    <details class="fold">
+      <summary>Cancelar después de pagar y el botón de acuerdo mutuo, según Bybit</summary>
+      <div class="fold-body">
+    <p>Bybit describe casos en que, después del pago, piden cancelar la orden por un supuesto problema técnico y luego desaparecen. Indica no cancelar una orden después de pagar y apelar desde la página de la orden.</p>
+    <p>También advierte que, durante una apelación, pueden presionarte para pulsar "Mutual Agreement", que cancela la orden al instante y libera la cripto a la otra parte. Pide usarlo solo si estás seguro de que no pagaste o de que ya te devolvieron el dinero.</p>
+      </div>
+    </details>
+
+    <h2>6. Si vendes USDT que retiraste de un casino</h2>
+    <p>Si el casino te envió USDT y lo vendes por P2P, actúas como vendedor. Las mismas comprobaciones aplican: confirma el dinero en tu cuenta, compara el nombre de quien paga con el del comprador y no liberes la cripto por un comprobante.</p>
+    <p>Antes de esa venta, revisa la red y la dirección del retiro: <a href="/guias/usdt-trc20-vs-erc20/">USDT en TRC-20 y en ERC-20</a>, <a href="/guias/verificar-direccion-de-wallet/">cómo verificar una dirección de wallet</a> y <a href="/guias/costo-de-enviar-usdt/">cuánto cuesta enviar USDT</a>. Si el casino paga por métodos locales, mira <a href="/guias/retiros-metodos-locales/">retiros con métodos locales</a>.</p>
+
+    <h2>7. Si ya pasó</h2>
+    <ol>
+      <li>Deja de enviar pagos o cripto y no sigas la conversación con la otra parte.</li>
+      <li>Guarda capturas o grabaciones del chat, el nombre de usuario, los datos de pago, los comprobantes con su referencia y el número de orden.</li>
+      <li>Abre la apelación o disputa desde la orden, antes de cancelarla.</li>
+      <li>Habla con tu banco por sus canales oficiales si hubo un pago que no reconoces.</li>
+      <li>Desconfía de quien ofrezca recuperar el dinero a cambio de otro pago.</li>
+    </ol>
+    <p><strong>Ayudas de Bybit y OKX, leídas el 30 dic 2026.</strong> Bybit pide detener todo, guardar evidencia y apelar cuanto antes. También dice que recuperar activos perdidos puede ser muy difícil y que no se garantiza el reembolso. OKX dice que puede congelar activos de la otra parte en la plataforma solo si la orden todavía no se liberó. También dice que no puede recuperar dinero ya transferido.</p>
+    <p>OKX indica que, dentro de las 72 horas desde que se creó la orden, se puede abrir una disputa desde la orden, y que después hay que contactar a su soporte. El patrón de quien pide otro pago para recuperar dinero está en <a href="/guias/pagar-para-retirar-bono-falso/">bono falso y clones</a> y en <a href="/seguridad/">seguridad y estafas</a>.</p>
+
+    <h2 id="preguntas">8. Preguntas frecuentes</h2>
+    <h3>¿Cómo sé si un comprobante de pago P2P es falso?</h3>
+    <p>No lo decidas por la imagen. Según la ayuda de Binance sobre comprobantes falsos, en una copia archivada del 9 mar 2025, un comprobante fraudulento puede tener faltas de ortografía, texto mal alineado o fuentes distintas, pero la comprobación es entrar a tu banco o billetera y confirmar que recibiste el monto correcto. Si no puedes verificarlo, no liberes la cripto.</p>
+    <h3>¿Puedo aceptar un pago de una cuenta que no está a nombre del comprador?</h3>
+    <p>Las ayudas revisadas dicen que no. OKX, en su ayuda leída el 30 dic 2026, dice que no se aceptan pagos de terceros y que, si recibes uno, no liberes la cripto y abras una disputa, porque puede ser triangulación. Bybit dice que los pagos de terceros están prohibidos y pide no pagar a una cuenta que no coincide con el nombre verificado del vendedor.</p>
+    <h3>¿Qué es la triangulación en P2P?</h3>
+    <p>Según OKX, en su ayuda leída el 30 dic 2026, es cuando el comprador paga desde una tarjeta a nombre de otra persona. El vendedor acepta el pago y libera la cripto, y después el banco avisa que esa persona denunció el pago como robado. OKX dice que no puede intervenir porque el pago ocurre fuera de su plataforma.</p>
+    <h3>¿Qué hago si me piden seguir la operación por WhatsApp o Telegram?</h3>
+    <p>No salgas del chat de la plataforma. OKX, en su ayuda leída el 30 dic 2026, describe estafas que llevan la conversación fuera de la plataforma, piden pagos extra y cancelan la operación después de recibir el dinero. Bybit también pide comunicarse solo por el chat de la orden P2P.</p>
+    <h3>¿La plataforma me devuelve el dinero si me estafan en P2P?</h3>
+    <p>No está garantizado. Bybit, en su ayuda leída el 30 dic 2026, dice que recuperar activos perdidos puede ser muy difícil y que el reembolso no se garantiza. OKX dice que puede congelar activos de la otra parte solo si la orden no se liberó, y que no puede recuperar dinero ya transferido fuera de la plataforma.</p>
+    <!-- /faq -->
+    <p>Guarda la evidencia y usa los canales oficiales de la plataforma y de tu banco. No garantizamos resultados. +18.</p>
+
+    <details class="fold">
+      <summary>Fuentes y alcance de esta guía</summary>
+      <div class="fold-body">
+    <h2 id="fuentes">Fuentes</h2>
+    <p>Consultadas el 30 dic 2026. La ayuda de Binance se consultó en una copia archivada del 9 mar 2025, porque la página en vivo pidió una comprobación anti-bot.</p>
+    <ul>
+      <li><a href="https://www.bybit.com/en/help-center/article/How-to-Avoid-Crypto-P2P-Scams" target="_blank" rel="noopener">Bybit, How to Avoid Crypto P2P Scams</a>.</li>
+      <li><a href="https://www.bybit.com/en/help-center/article/Common-P2P-Dispute-scenarios-and-Solutions-for-Canceled-Completed-Orders" target="_blank" rel="noopener">Bybit, escenarios de disputa P2P</a>.</li>
+      <li><a href="https://www.bybit.com/en/help-center/article/FAQ-P2P-Order-Appeals" target="_blank" rel="noopener">Bybit, FAQ de apelaciones P2P</a>.</li>
+      <li><a href="https://www.okx.com/help/how-can-i-protect-myself-from-scammers" target="_blank" rel="noopener">OKX, How can I protect myself from scammers?</a></li>
+      <li><a href="https://www.okx.com/help/how-do-i-avoid-scams-from-off-site-communication-in-p2p-transactions" target="_blank" rel="noopener">OKX, comunicación fuera de la plataforma en P2P</a>.</li>
+      <li><a href="https://www.okx.com/help/how-do-i-raise-a-dispute-when-using-p2p-trading" target="_blank" rel="noopener">OKX, cómo abrir una disputa P2P</a>.</li>
+      <li><a href="https://web.archive.org/web/20250309120332/https://www.binance.com/en/support/faq/detail/5e9f3b787b164524815a27e0d830d7f8" target="_blank" rel="noopener">Binance, How to Avoid Proof of Payment Scams on P2P Trading</a>, copia archivada del 9 mar 2025.</li>
+    </ul>
+      </div>
+    </details>
+
+    <aside class="canal-cta" aria-labelledby="canal-cta-revision">
+<p class="canal-kicker">Canal · +18</p>
+<p class="canal-title" id="canal-cta-revision">El dato queda en la página. El aviso, en el canal.</p>
+<p>Cuando hay una alerta con fuente, sale en Telegram. Esta invitación no es un enlace de afiliado y no abre un depósito.</p>
+<p class="canal-cta-action"><a href="https://t.me/planetaruleta" data-site-cta-tg target="_blank" rel="noopener" data-cta="telegram" data-cta-location="guia-canal">Súmate al canal</a></p>
+</aside>
+  </main>
+
+  <!-- pr-chrome:footer -->
+<footer class="pr-footer">
+  <div class="pr-footer-in">
+    <div class="pr-footer-top">
+      <div class="pr-footer-brand">
+        <a class="pr-footer-name" href="/"><img class="pr-footer-logo" src="/img/logo-oscuro.png" alt="" width="50" height="32" aria-hidden="true" />Planeta Ruleta</a>
+        <p>La letra chica de los casinos, sin rodeos. Leemos los términos y te mostramos lo que dicen, con fuente y fecha.</p>
+      </div>
+      <nav class="pr-footer-nav" aria-label="Pie de página">
+        <div><h2>Explora</h2><ul>
+          <li><a href="/casinos/">Casinos</a></li>
+          <li><a href="/slots/">Slots y juegos</a></li>
+          <li><a href="/guias/">Guías</a></li>
+          <li><a href="/calculadoras/">Calculadoras</a></li>
+          <li><a href="/actualidad/">Actualidad</a></li>
+        </ul></div>
+        <div><h2>Ayuda</h2><ul>
+          <li><a href="/retiros/">Retiros</a></li>
+          <li><a href="/seguridad/">Seguridad y estafas</a></li>
+          <li><a href="/faq/">Preguntas frecuentes</a></li>
+          <li><a href="/juego-responsable/">Juego responsable</a></li>
+        </ul></div>
+        <div><h2>El sitio</h2><ul>
+          <li><a href="/sobre/">Quiénes somos</a></li>
+          <li><a href="/como-funciona/">Cómo funciona</a></li>
+          <li><a href="/privacidad/">Privacidad</a></li>
+        </ul></div>
+        <div><h2>Síguenos</h2><ul>
+          <li><a href="https://t.me/planetaruleta">Canal de Telegram</a></li>
+          <li><a href="https://open.spotify.com/show/2sEXlDesSrC9OpmBCGpxA1">Podcast en Spotify</a></li>
+          <li><a href="mailto:planetaruleta@protonmail.com">Escríbenos</a></li>
+        </ul></div>
+      </nav>
+    </div>
+    <div class="pr-footer-legal">
+      <span class="pr-footer-age" aria-hidden="true">+18</span>
+      <p><strong>No somos un casino. Solo para mayores de 18.</strong> Una licencia offshore no es una licencia local de tu país.</p>
+      <p class="pr-footer-copy">© 2026 Planeta Ruleta</p>
+    </div>
+  </div>
+</footer>
+<!-- /pr-chrome:footer -->
+<!-- /pr-chrome:footer -->
+  <script>
+    (() => {
+      const year = new Date().getFullYear();
+      document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = String(year); });
+    })();
+  </script>
+<script src="/js/nav.js" defer></script>
+<script src="/js/tone.js" defer></script>
+</body>
+</html>
+
