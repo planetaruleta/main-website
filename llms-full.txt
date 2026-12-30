@@ -66,7 +66,7 @@ Estas guías explican mecánicas de casino: qué es el RTP, el max bet de un bon
   Qué dicen las páginas de Rainbet, Shuffle, Cloudbet, Stake, Roobet y Duelbits sobre apostar el depósito y verificar identidad antes de retirar. En Duelbits, citamos sus términos (§5.3 y §7.3) y su centro de ayuda.
 - **[Qué significa un retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/)**
 
-  Qué significa pendiente, en proceso o en revisión, qué revisar mientras esperas y cuándo escribir a soporte. Por qué rechazan o demoran está en otra guía.
+  Si tu retiro aparece pendiente o en revisión, aquí ves qué significa cada estado y cuándo contactar a soporte. Por qué rechazan o demoran está en otra guía.
 - **[Retiros con métodos locales](https://www.planetaruleta.com/guias/retiros-metodos-locales/)**
 
   Retiro en Stake Colombia y Perú: Efecty, Nequi, Bre-B, Yape/Plin, mínimos, topes por día y plazos según su ayuda, y qué frena un retiro.
@@ -1970,7 +1970,7 @@ Publicado el 16 dic 2026. Planeta Ruleta no es un casino: no procesamos retiros 
 
 Guías relacionadas: estados, rollover, comisión y el hub
 
-El mapa de las guías está en [retiros y pagos](https://www.planetaruleta.com/retiros/). Los estados (pendiente, en proceso, en revisión) están en [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Lo que hay que completar antes de pedir el retiro está en [rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/). La comisión que ves antes de firmar no es un plazo: [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/).
+El mapa de las guías está en [retiros y pagos](https://www.planetaruleta.com/retiros/). Lo que significan los estados pendiente y en revisión se explica en [retiro pendiente o en revisión](https://www.planetaruleta.com/guias/retiro-pendiente-en-revision/). Lo que hay que completar antes de pedir el retiro está en [rollover y KYC](https://www.planetaruleta.com/guias/antes-de-retirar-rollover-kyc/). La comisión que ves antes de firmar no es un plazo: [cuánto cuesta enviar USDT](https://www.planetaruleta.com/guias/costo-de-enviar-usdt/).
 
 ## 1. Los dos relojes
 

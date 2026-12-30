@@ -1,6 +1,6 @@
 # Sources: estafas-p2p-usdt
 
-Draft only, 30 Dec 2026. Not published, no PR. Scope: Planeta Ruleta is a crypto-casino fact-checker for all of LatAm, not Argentina-first. Not Argentina- or Venezuela-specific.
+Published 30 Dec 2026 in PR #143. Scope: Planeta Ruleta is a crypto-casino fact-checker for all of LatAm, not Argentina-first. Not Argentina- or Venezuela-specific.
 Proposed slug: `/guias/estafas-p2p-usdt/`
 Captures: `/workspace/growth/seo-2026-12-30/articles/_sources/` (hashes in `SHA256SUMS`).
 
