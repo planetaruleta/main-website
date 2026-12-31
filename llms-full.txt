@@ -1929,11 +1929,11 @@ Confirma el paso que te pidieron, como el email o los documentos, y revisa si ya
 
 ¿Y si soporte no lo resuelve?
 
-Usa el proceso de reclamos de los términos de tu casino. Después puedes ir a la autoridad que le dio la licencia. Stake pide reclamar primero a su soporte, dentro de los seis meses.
+Usa el proceso de reclamos de los términos de tu casino. Stake pide reclamar primero a su soporte, dentro de los seis meses. Si no se resuelve, Stake y Cloudbet nombran a CADRE, un servicio de disputas gratuito para el jugador, y Roobet a Resolvo Curaçao. El regulador de Curazao no decide casos individuales. Paso a paso: [dónde reclamar](https://www.planetaruleta.com/faq/#reclamar).
 
 ¿Pueden pedirme documentos recién al retirar?
 
-Sí. Shuffle puede pedirlos antes del primer retiro, y Cloudbet, Rainbet y Duelbits en cualquier momento.
+Sí. Shuffle puede pedirlos antes del primer retiro, y Cloudbet, Rainbet y Duelbits en cualquier momento. Los casinos aplican estos controles para cumplir con la regulación del juego y normas contra el lavado de dinero, y para verificar identidad, edad o ubicación antes de liberar fondos (Rainbet §5.2 y Goated §5.1, leídos el 31 de diciembre de 2026).
 
 ¿Qué pasa si elegí otra red?
 
@@ -2183,6 +2183,8 @@ Verificado el 16 dic 2026, fecha de publicación de esta guía.
 - [Shuffle, términos](https://shuffle.com/info/terms) §5.2, §5.5, §10.1, §10.2, §10.4 y §10.5, y el apartado de Chainalysis (Last Updated: November 5, 2025).
 - [Roobet, wagering](https://help.roobet.com/en/articles/13239839-wagering-requirements) (25 feb 2026).
 - [Duelbits, comisiones y mínimos](https://help.duelbits.io/en/articles/16798784-duelbits-fees-limits-processing-times) y [datos rápidos](https://help.duelbits.io/en/articles/16780663-duelbits-fast-facts-statistics) (3 oct 2026).
+- [Stake, términos §4.9 y §7.7](https://stake.com/policies/terms), [origen de ingresos](https://help.stake.com/en/articles/5328395-acceptable-documents-for-source-of-funds) y [comprobante de domicilio](https://help.stake.com/en/articles/5328375-proof-of-address-acceptable-documentation) (24 nov 2026; leídos 30 y 31 dic 2026).
+- [Rainbet, términos §5.4 y §20.1](https://rainbet.com/terms); [Shuffle §4.4, §5.4, §5.6 y §9.5](https://shuffle.com/info/terms); [Goated §3.4 y §7.5](https://www.goated.com/policies/terms); [Roobet §6.4](https://roobet.com/terms-and-conditions) (leídos 30 y 31 dic 2026).
 
 Las causas de Duelbits y de Stake que están aquí salen de su ayuda. El caso de un rechazo de Cloudbet después de confirmar por email queda en el artículo de Cloudbet.
 
@@ -2203,6 +2205,18 @@ Cloudbet y Stake publican eso como causa: un monto más alto de lo habitual pued
 ### ¿Pago una comisión por mensaje para que lo liberen?
 
 No. En las páginas que leímos el 16 dic 2026 ese paso no existe. Las condiciones que sí existen (rollover, KYC, topes) se cumplen desde tu cuenta. Cloudbet dice que sus empleados no mueven cripto por fuera de la cuenta.
+
+### ¿Puede un casino cerrar mi cuenta y quedarse con el saldo?
+
+Sus términos le dan ese poder en varios casos. Los que más se repiten son tener más de una cuenta, ocultar tu ubicación, usar un medio de pago de otra persona y no pasar la verificación. Si te pasa, pide por escrito qué regla incumpliste y con qué fecha, guarda capturas del saldo y sigue el [proceso de reclamo](https://www.planetaruleta.com/faq/#reclamar). Términos de Stake, Rainbet, Shuffle, Goated y Roobet leídos el 30 y 31 de diciembre de 2026.
+
+### ¿Por qué me piden demostrar de dónde sale mi dinero?
+
+Es un control distinto del documento de identidad, y suele llegar con montos altos. Shuffle puede pedir extractos bancarios, recibos de sueldo o declaraciones de impuestos, y limitar los retiros mientras los revisa. Stake acepta, entre otros, extractos, recibos de sueldo, declaraciones de impuestos, contratos de préstamo y papeles de una herencia, emitidos en los últimos seis meses. Si no puedes demostrar el origen de un monto, no lo deposites. Leído el 31 de diciembre de 2026.
+
+### ¿Por qué rechazan mi comprobante de domicilio?
+
+Revisa cinco cosas: que se vea tu nombre completo, que se vea tu dirección, que tenga fecha reciente, que aparezca quién lo emite y que la página esté entera. Stake acepta facturas de luz, gas, agua o internet y extractos bancarios de los últimos seis meses, pero no capturas de pantalla ni facturas de celular. Cloudbet pide que sea de los últimos tres meses y tampoco acepta facturas de celular (ver [guía de Cloudbet](https://www.planetaruleta.com/guias/cloudbet-registro-paises-kyc/)). Leído el 30 de diciembre de 2026.
 
 Los términos cambian. Esta guía no dice cómo va a terminar un caso concreto. Si el juego se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/). +18.
 
@@ -3272,6 +3286,10 @@ Lo dicen los términos de esa promo. Si no lo dicen, no completes el dato. Con u
 
 Porque el 40 multiplica la base, y la base puede ser el bono o el depósito más el bono. El número de veces, solo, no alcanza.
 
+### ¿El saldo de bono se puede retirar, y qué pasa si cancelo el bono?
+
+No mientras el rollover siga activo. En Shuffle, por ejemplo, los términos del bono de depósito (leídos el 31 de diciembre de 2026) indican que no puedes retirar en la moneda del bono hasta completar el rollover o renunciar a él, y aclaran que no se puede renunciar una vez empezado el juego si todavía queda saldo. En promociones de giros gratis de Rainbet, cancelar el bono hace perder el bono y las ganancias asociadas (ver [giros gratis: cuánto valen](https://www.planetaruleta.com/guias/giros-gratis-cuanto-valen/)). Revisa siempre las reglas de cancelación antes de aceptar la oferta. Fuente: [Shuffle, términos del bono de depósito](https://help.shuffle.com/en/articles/7169435-deposit-bonus-terms-conditions).
+
 Esta cuenta no es consejo de apuesta ni una invitación a depositar. Si el juego se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/). +18.
 
 URL: https://www.planetaruleta.com/guias/rollover-sobre-deposito-o-bono/
@@ -4043,6 +4061,10 @@ En la revisión del 30 dic 2026, no. De los 18 códigos flash publicados el 29 d
 
 Los términos cambian: revisa la versión vigente en la web oficial de tu sala. No garantizamos resultados. Si se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/) donde estés. +18.
 
+### ¿Hay giros gratis o bonos sin depósito que se puedan retirar?
+
+Existen, pero casi nunca son dinero libre: suelen pedir que apuestes varias veces lo ganado, y algunos exigen un depósito antes de retirar. En Cloudbet no encontramos un bono sin depósito publicado, y la ayuda de Goated no ofrece uno de registro (leído el 23 de diciembre de 2026). Si un mensaje te regala saldo y después te pide pagar para cobrarlo, es una [señal de estafa](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/).
+
 Fuentes y alcance de esta guía
 
 ## Fuentes
@@ -4698,6 +4720,14 @@ Fuentes y fechas
 - [Roobet, países](https://help.roobet.com/en/articles/13686927-roobet-restricted-regions)
 - [Shuffle, términos](https://shuffle.com/info/terms)
 - [Goated, países](https://www.goated.com/help/article/19194853-where-can-i-play-on-goated)
+- [DIAN, oficio 1801 de 2018](https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_1801_2018.htm)
+- [Siempre al Día, 28 de diciembre de 2026](https://siemprealdia.co/colombia/impuestos/ganancias-ocasionales-en-la-declaracion-de-renta/)
+
+## Preguntas frecuentes
+
+### ¿Las ganancias de apuestas pagan impuestos en Colombia?
+
+Sí. El artículo 317 del Estatuto Tributario fija en 20 % el impuesto de ganancias ocasionales para loterías, rifas, apuestas y similares. No encontramos un concepto de la DIAN dedicado a los casinos cripto del exterior, así que consulta a un contador antes de declarar. Consultado el 31 de diciembre de 2026.
 
 ## Mira también
 
@@ -4902,6 +4932,13 @@ Fuentes y fechas
 - [Roobet, países](https://help.roobet.com/en/articles/13686927-roobet-restricted-regions)
 - [Shuffle, términos](https://shuffle.com/info/terms)
 - [Goated, países](https://www.goated.com/help/article/19194853-where-can-i-play-on-goated)
+- [SII, pregunta 4697](https://www.sii.cl/preguntas_frecuentes/declaracion_renta/001_140_4697.htm)
+
+## Preguntas frecuentes
+
+### ¿Tengo que pagar impuestos si gano en un casino extranjero?
+
+Según el Servicio de Impuestos Internos, sí. Los premios en dinero que una persona residente en Chile gana en casinos internacionales, presenciales o en línea, son renta. Pagan Impuesto de Primera Categoría y Global Complementario. Que se declaren no significa que el sitio sea legal en Chile. Página del SII actualizada el 27 de marzo de 2026. Para tu caso, consulta a un contador.
 
 ## Mira también
 

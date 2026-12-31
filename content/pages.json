@@ -625,10 +625,13 @@
       "legacy_visible_header": "2026-11-25",
       "reread": null,
       "jsonld_types": [
+        "Answer",
         "BreadcrumbList",
         "ContactPoint",
+        "FAQPage",
         "ListItem",
         "Organization",
+        "Question",
         "WebPage",
         "WebSite"
       ]
@@ -797,10 +800,13 @@
         "log_sha256": "d75556d5dfe703971d07be79f65f470a5897da279797eec1e542f9d9d322328e"
       },
       "jsonld_types": [
+        "Answer",
         "BreadcrumbList",
         "ContactPoint",
+        "FAQPage",
         "ListItem",
         "Organization",
+        "Question",
         "WebPage",
         "WebSite"
       ]
@@ -816,10 +822,13 @@
         "log_sha256": "5b199a44876874a61becd5ea5428351cc05c55d1f1062471aa27b6014be080ce"
       },
       "jsonld_types": [
+        "Answer",
         "BreadcrumbList",
         "ContactPoint",
+        "FAQPage",
         "ListItem",
         "Organization",
+        "Question",
         "WebPage",
         "WebSite"
       ]
