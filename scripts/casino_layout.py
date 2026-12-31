@@ -224,7 +224,7 @@ LAYOUTS["shuffle"] = {
         ),
         (
             "¿Shuffle puede pedirme demostrar de dónde sale mi dinero?",
-            "Sí. Los términos §5.4 le permiten pedir extractos bancarios, recibos de sueldo o declaraciones de impuestos, y limitar depósitos, apuestas y retiros mientras los revisa. También tienes que depositar con un medio de pago a tu nombre (§9.3). Leído el 31 de diciembre de 2026.",
+            "Sí. Los términos §5.4 le permiten pedir extractos bancarios, recibos de sueldo o declaraciones de impuestos, y limitar depósitos, apuestas y retiros mientras los revisa. También tienes que depositar con un medio de pago a tu nombre (§9.3). Términos de Shuffle, leídos el 31 de diciembre de 2026.",
         ),
     ],
     "more": [
@@ -672,7 +672,7 @@ LAYOUTS["roobet"] = {
         ),
         (
             "¿Dónde reclamo si Roobet no resuelve mi caso?",
-            "Primero escribe a soporte. Si el reclamo sigue sin resolverse, los términos §22.2 permiten llevarlo a Resolvo Curaçao. Es gratis para el jugador y su decisión es vinculante. Leído el 30 de diciembre de 2026.",
+            "Primero escribe a soporte. Si el reclamo sigue sin resolverse, los términos §22.2 permiten llevarlo a Resolvo Curaçao. Es gratis para el jugador y su decisión es vinculante. Términos de Roobet, leídos el 30 de diciembre de 2026.",
         ),
     ],
     "more": [

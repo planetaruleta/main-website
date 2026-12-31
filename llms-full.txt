@@ -2212,11 +2212,11 @@ Sus términos le dan ese poder en varios casos. Los que más se repiten son tene
 
 ### ¿Por qué me piden demostrar de dónde sale mi dinero?
 
-Es un control distinto del documento de identidad, y suele llegar con montos altos. Shuffle puede pedir extractos bancarios, recibos de sueldo o declaraciones de impuestos, y limitar los retiros mientras los revisa. Stake acepta, entre otros, extractos, recibos de sueldo, declaraciones de impuestos, contratos de préstamo y papeles de una herencia, emitidos en los últimos seis meses. Si no puedes demostrar el origen de un monto, no lo deposites. Leído el 31 de diciembre de 2026.
+Es un control distinto del documento de identidad, y suele llegar con montos altos. Shuffle puede pedir extractos bancarios, recibos de sueldo o declaraciones de impuestos, y limitar los retiros mientras los revisa. Stake acepta, entre otros, extractos, recibos de sueldo, declaraciones de impuestos, contratos de préstamo y papeles de una herencia, emitidos en los últimos seis meses. Si no puedes demostrar el origen de un monto, no lo deposites. Fuentes consultadas el 31 de diciembre de 2026.
 
 ### ¿Por qué rechazan mi comprobante de domicilio?
 
-Revisa cinco cosas: que se vea tu nombre completo, que se vea tu dirección, que tenga fecha reciente, que aparezca quién lo emite y que la página esté entera. Stake acepta facturas de luz, gas, agua o internet y extractos bancarios de los últimos seis meses, pero no capturas de pantalla ni facturas de celular. Cloudbet pide que sea de los últimos tres meses y tampoco acepta facturas de celular (ver [guía de Cloudbet](https://www.planetaruleta.com/guias/cloudbet-registro-paises-kyc/)). Leído el 30 de diciembre de 2026.
+Revisa cinco cosas: que se vea tu nombre completo, que se vea tu dirección, que tenga fecha reciente, que aparezca quién lo emite y que la página esté entera. Stake acepta facturas de luz, gas, agua o internet y extractos bancarios de los últimos seis meses, pero no capturas de pantalla ni facturas de celular. Cloudbet pide que sea de los últimos tres meses y tampoco acepta facturas de celular (ver [guía de Cloudbet](https://www.planetaruleta.com/guias/cloudbet-registro-paises-kyc/)). Fuentes consultadas el 30 de diciembre de 2026.
 
 Los términos cambian. Esta guía no dice cómo va a terminar un caso concreto. Si el juego se te va de las manos, [busca ayuda de juego responsable](https://www.planetaruleta.com/juego-responsable/). +18.
 
@@ -4063,7 +4063,7 @@ Los términos cambian: revisa la versión vigente en la web oficial de tu sala. 
 
 ### ¿Hay giros gratis o bonos sin depósito que se puedan retirar?
 
-Existen, pero casi nunca son dinero libre: suelen pedir que apuestes varias veces lo ganado, y algunos exigen un depósito antes de retirar. En Cloudbet no encontramos un bono sin depósito publicado, y la ayuda de Goated no ofrece uno de registro (leído el 23 de diciembre de 2026). Si un mensaje te regala saldo y después te pide pagar para cobrarlo, es una [señal de estafa](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/).
+Existen, pero casi nunca son dinero libre: suelen pedir que apuestes varias veces lo ganado, y algunos exigen un depósito antes de retirar. En Cloudbet no encontramos un bono sin depósito publicado, y la ayuda de Goated no ofrece uno de registro (consultado el 23 de diciembre de 2026). Si un mensaje te regala saldo y después te pide pagar para cobrarlo, es una [señal de estafa](https://www.planetaruleta.com/guias/pagar-para-retirar-bono-falso/).
 
 Fuentes y alcance de esta guía
 
@@ -4721,13 +4721,12 @@ Fuentes y fechas
 - [Shuffle, términos](https://shuffle.com/info/terms)
 - [Goated, países](https://www.goated.com/help/article/19194853-where-can-i-play-on-goated)
 - [DIAN, oficio 1801 de 2018](https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_1801_2018.htm)
-- [Siempre al Día, 28 de diciembre de 2026](https://siemprealdia.co/colombia/impuestos/ganancias-ocasionales-en-la-declaracion-de-renta/)
 
 ## Preguntas frecuentes
 
 ### ¿Las ganancias de apuestas pagan impuestos en Colombia?
 
-Sí. El artículo 317 del Estatuto Tributario fija en 20 % el impuesto de ganancias ocasionales para loterías, rifas, apuestas y similares. No encontramos un concepto de la DIAN dedicado a los casinos cripto del exterior, así que consulta a un contador antes de declarar. Consultado el 31 de diciembre de 2026.
+Sí. El artículo 317 del Estatuto Tributario fija en 20 % el impuesto de ganancias ocasionales para loterías, rifas, apuestas y similares. Eso es distinto de la retención en la fuente que aplican los operadores autorizados en Colombia. No encontramos un concepto de la DIAN dedicado a los casinos cripto del exterior, así que consulta a un contador antes de declarar. Consultado el 31 de diciembre de 2026.
 
 ## Mira también
 
