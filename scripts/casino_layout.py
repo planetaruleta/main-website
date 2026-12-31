@@ -222,6 +222,10 @@ LAYOUTS["shuffle"] = {
             "¿Puedo depositar en pesos?",
             "Sí, en Argentina y en México, según la ayuda de Shuffle. En Argentina el retiro es a un CBU o CVU a tu nombre. En México el depósito es por SPEI y el retiro a una CLABE. Pagar en moneda local no es una licencia local.",
         ),
+        (
+            "¿Shuffle puede pedirme demostrar de dónde sale mi dinero?",
+            "Sí. Los términos §5.4 le permiten pedir extractos bancarios, recibos de sueldo o declaraciones de impuestos, y limitar depósitos, apuestas y retiros mientras los revisa. También tienes que depositar con un medio de pago a tu nombre (§9.3). Términos de Shuffle, leídos el 31 de diciembre de 2026.",
+        ),
     ],
     "more": [
         "Empresa: Natural Nine B.V. (160998), Korporaalweg 10, Willemstad. Declarado en /info/license, términos y página de inicio.",
@@ -313,6 +317,22 @@ LAYOUTS["stake"] = {
             "¿Stake.com acepta Argentina, Colombia, México o Perú?",
             "No. Los términos §14.3, leídos el 24 de diciembre de 2026, prohíben esos cuatro países y también Brasil, Cuba y Paraguay, entre otros. Stake.com no es el sitio de PBA, ni stake.mx, ni stake.com.co, ni stake.pe.",
         ),
+        (
+            "¿Cómo cierro mi cuenta de Stake?",
+            'En la configuración, entra a "Responsible Gambling" y elige "Account Closure". El cierre es inmediato, pero puedes reabrirla después de 24 horas. Stake no borra los datos por completo. La ayuda no dice qué pasa con el saldo, así que retíralo antes. Si quieres dejar de jugar, pide la autoexclusión, que dura al menos seis meses. Ayuda del 9 y del 24 de noviembre de 2026.',
+        ),
+        (
+            "Perdí el acceso a mi 2FA de Stake. ¿Qué hago?",
+            "Escribe a recovery@stake.com desde el correo de tu cuenta. Stake te pedirá datos para comprobar que es tuya y dice que devuelve el acceso dentro de las 48 horas después de verificarlos. No abras otra cuenta: solo se permite una. Ayuda del 24 de noviembre de 2026.",
+        ),
+        (
+            "¿Por qué Stake no me deja retirar?",
+            "Las causas más comunes que publican sus términos y su ayuda son no haber apostado el 100 % del depósito antes de retirar (§8.5 y §8.10), tener una verificación de identidad pendiente (§4.8 y §8.12) o intentar operar desde una jurisdicción prohibida (§14.3, que incluye Argentina, Colombia, México y Perú en Stake.com). Si usas un sitio local como stake.com.co o stake.pe, rigen sus propias reglas y métodos.",
+        ),
+        (
+            "¿Stake cobra comisión por retirar?",
+            "Puede cobrar una comisión por retiro cripto aparte del mínimo. En su ayuda para retirar USDT (revisada el 16 de diciembre de 2026) imprime 1.00000000 USDT como comisión descontada del saldo, y aclara que la cifra vigente es la que aparece en la parte inferior de la pantalla de retiro antes de confirmar.",
+        ),
     ],
     "more": [
         "Licencia: la lista del regulador del 23 dic 2026 muestra 'Assessment in progress' y, como fecha de vencimiento, el 9 jun 2026.",
@@ -344,6 +364,11 @@ LAYOUTS["stake"] = {
         ),
         (WARN_URL, "Aviso de Brasil", "25 de noviembre de 2026"),
         (BNLDATA, "BNLData, MP 1.394/2026", "24 de diciembre de 2026"),
+        ("https://help.stake.com/en/articles/10763642-closing-your-account", "Cierre de cuenta", "ayuda del 9 de noviembre de 2026"),
+        ("https://help.stake.com/en/articles/8572588-can-i-delete-my-account", "Borrar la cuenta", "ayuda del 24 de noviembre de 2026"),
+        ("https://help.stake.com/en/articles/4793477-self-exclusion-and-account-closure", "Autoexclusión y cierre", "ayuda de Stake"),
+        ("https://help.stake.com/en/articles/5222684-what-to-do-if-you-are-unable-to-access-your-two-factor-authentication-2fa", "Recuperar el 2FA", "ayuda del 24 de noviembre de 2026"),
+        ("https://help.stake.com/en/articles/6331614-crypto-how-to-withdraw-usdt", "Cómo retirar USDT", "ayuda leída el 16 de diciembre de 2026"),
     ],
 }
 
@@ -524,6 +549,10 @@ LAYOUTS["cloudbet"] = {
             "¿Desde qué países restringe Cloudbet el registro?",
             "Los términos, §7.1.3, y la ayuda de jurisdicciones, leídos el 23 de diciembre de 2026, nombran a Cuba entre los países de habla hispana de Latinoamérica. Revisar la ley local es responsabilidad tuya. +18.",
         ),
+        (
+            "¿Cloudbet cobra si dejo de usar la cuenta?",
+            "Puede hacerlo. Después de 12 meses sin entrar, apostar, depositar ni retirar, Cloudbet intenta contactarte. Si no respondes, puede cobrar 5 USD por mes hasta que vuelvas o el saldo llegue a cero. No te deja en negativo. Términos §7.1.11, leídos el 30 de diciembre de 2026.",
+        ),
     ],
     "more": [
         "Licencia: la lista del regulador del 23 dic 2026 muestra 'Assessment in progress' y, como fecha de vencimiento, el 23 may 2026.",
@@ -641,6 +670,10 @@ LAYOUTS["roobet"] = {
             "¿Qué países no acepta Roobet?",
             "De Latinoamérica y el Caribe, los términos §3.5 nombran a Cuba, Haití, Nicaragua, Aruba, Bonaire, Curazao, Saba, San Eustaquio, Sint Maarten y San Martín. También prohíben otros países, como Estados Unidos y Reino Unido. Leído el 24 de diciembre de 2026.",
         ),
+        (
+            "¿Dónde reclamo si Roobet no resuelve mi caso?",
+            "Primero escribe a soporte. Si el reclamo sigue sin resolverse, los términos §22.2 permiten llevarlo a Resolvo Curaçao. Es gratis para el jugador y su decisión es vinculante. Términos de Roobet, leídos el 30 de diciembre de 2026.",
+        ),
     ],
     "more": [
         "Licencia: la lista del regulador del 23 dic 2026 la muestra como 'Indefinite', sin fecha de vencimiento.",
@@ -725,6 +758,10 @@ LAYOUTS["duelbits"] = {
             "¿Cuánto hay que apostar antes de retirar?",
             "Términos §5.3, leídos el 25 de noviembre de 2026: hay que apostar al menos el 10 % del depósito antes de retirar. Es una condición, no un plazo.",
         ),
+        (
+            "¿Puedo retirar mi saldo si me autoexcluyo de Duelbits?",
+            "Pídelo a soporte durante las primeras 24 horas, antes de que empiece la autoexclusión. Los plazos son 1 semana, 1 mes, 6 meses o permanente, y no se pueden acortar. Cuando termina un plazo fijo, la cuenta no se reabre sola. Ayuda del 3 de agosto de 2026, leída el 16 de diciembre de 2026.",
+        ),
     ],
     "more": [
         "Licencia: la lista del regulador del 23 dic 2026 muestra 'Assessment in progress' y, como fecha de vencimiento, el 24 dic 2025.",
@@ -745,6 +782,7 @@ LAYOUTS["duelbits"] = {
         (ANJOUAN, "Registro de Anjouan", "leído el 24 de diciembre de 2026"),
         (WARN_URL, "Aviso de Brasil", "25 de noviembre de 2026"),
         (BNLDATA, "BNLData, MP 1.394/2026", "24 de diciembre de 2026"),
+        ("https://help.duelbits.com/en/articles/4789889-duelbits-self-exclusion-policy-a-comprehensive-guide", "Autoexclusión en Duelbits", "ayuda del 3 de agosto de 2026, leída el 16 de diciembre de 2026"),
     ],
 }
 
@@ -810,6 +848,10 @@ LAYOUTS["goated"] = {
             "¿Cuánto hay que apostar antes de retirar?",
             "Según la ayuda de coin mixing, leída el 23 de diciembre de 2026, hay que apostar el 100 % de cada depósito antes de retirar o enviar propinas.",
         ),
+        (
+            "¿Qué pierdo si cierro mi cuenta de Goated?",
+            'Las recompensas, los bonos y lo que quede en el "Rewards Vault". El cierre es permanente. Retira tu saldo primero y después escribe al chat en vivo. Si cierras por un problema con el juego, dilo, para que apliquen la autoexclusión permanente. Ayuda del 13 de noviembre de 2026.',
+        ),
     ],
     "more": [
         "Licencia: el registro muestra como fecha de vencimiento el 3 nov 2027.",
@@ -831,6 +873,7 @@ LAYOUTS["goated"] = {
         (ANJOUAN, "Registro de Anjouan", "consultado el 24 de diciembre de 2026"),
         (WARN_URL, "Aviso de Brasil", "25 de noviembre de 2026"),
         (BNLDATA, "BNLData, MP 1.394/2026", "24 de diciembre de 2026"),
+        ("https://www.goated.com/help/article/9378846-responsible-gaming-self-exclusion-account-closure", "Cierre y autoexclusión", "ayuda del 13 de noviembre de 2026"),
     ],
 }
 

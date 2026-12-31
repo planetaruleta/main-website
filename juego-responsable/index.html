@@ -48,7 +48,9 @@
       "logo": "https://www.planetaruleta.com/img/logo-claro.png",
       "email": "planetaruleta@protonmail.com",
       "description": "Comunidad e inteligencia de casinos, en español y para Latinoamérica. El día a día está en Telegram. No somos un casino.",
-      "sameAs": ["https://t.me/planetaruleta"],
+      "sameAs": [
+        "https://t.me/planetaruleta"
+      ],
       "contactPoint": {
         "@type": "ContactPoint",
         "contactType": "consultas",
@@ -72,21 +74,67 @@
         "name": "Planeta Ruleta",
         "url": "https://www.planetaruleta.com/"
       },
-      "about": {"@id": "https://www.planetaruleta.com/#organization"},
-      "publisher": {"@id": "https://www.planetaruleta.com/#organization"},
-      "breadcrumb": {"@id": "https://www.planetaruleta.com/juego-responsable/#breadcrumb"}
+      "about": {
+        "@id": "https://www.planetaruleta.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.planetaruleta.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.planetaruleta.com/juego-responsable/#breadcrumb"
+      }
     },
     {
       "@type": "BreadcrumbList",
       "@id": "https://www.planetaruleta.com/juego-responsable/#breadcrumb",
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.planetaruleta.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Juego responsable", "item": "https://www.planetaruleta.com/juego-responsable/"}
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.planetaruleta.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Juego responsable",
+          "item": "https://www.planetaruleta.com/juego-responsable/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.planetaruleta.com/juego-responsable/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Puedo autoexcluirme de todos los casinos en línea a la vez?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No con un solo pedido. En los casinos cripto tienes que pedirlo en cada sitio. Para cubrir los demás, puedes instalar un bloqueador como BetBlocker: es gratis, funciona en celular y computadora, y dice bloquear más de 85.700 sitios de apuestas. Una vez que empieza el bloqueo, no se puede cancelar antes de tiempo. Consultado el 31 de diciembre de 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo me autoexcluyo en cada casino?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Casino Plazos que publica Cómo se pide Stake Sin fecha de fin, mínimo 6 meses Stake Smart, \"Self Exclusion\" Rainbet Por un período o permanente. No se puede revertir \"Responsible Gambling\", al pie del sitio Shuffle 1 día, 1 semana, 1 mes, 6 meses o sin fecha de fin Panel \"Shuffle Wise\". Tras las primeras 24 horas, hay que confirmar por correo Cloudbet 1, 3 o 5 años, o de por vida Configuración de la cuenta Roobet Pausa de 24 horas, o el plazo que elijas Configuración, \"Responsible Gaming\" Duelbits 1 semana, 1 mes, 6 meses o permanente Soporte. Empieza con 24 horas de pausa Goated 24 horas desde el sitio. Más tiempo, con soporte Configuración o chat en vivo Si el motivo es que perdiste el control, dilo con esas palabras. Pedir solo \"cerrar la cuenta\" puede permitir que la reabras: en Stake, una cuenta cerrada se puede volver a abrir después de 24 horas. Ayuda y términos consultados entre el 16 y el 31 de diciembre de 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Pierdo mi saldo si me autoexcluyo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cambia según el casino. Cloudbet te deja entrar solo para retirar. Shuffle pide que escribas a soporte para sacar lo que queda. En Duelbits tienes que pedirlo durante las primeras 24 horas. Goated aconseja retirar antes de cerrar la cuenta. En la ayuda de Stake y Roobet y en la página de juego responsable de Rainbet no encontramos qué pasa con el saldo: pregúntalo por escrito. Si quedarte para retirar te hace seguir jugando, bloquea primero y reclama el saldo después."
+          }
+        }
       ]
     }
   ]
 }
-  </script>
+</script>
   <link rel="preload" href="/assets/fonts/ibarra-real-nova-500-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/assets/fonts/ibarra-real-nova-700-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/css/fonts.css" />
@@ -229,6 +277,22 @@
 <link rel="stylesheet" href="/css/fonts-v5.css" />
 <link rel="stylesheet" href="/css/v5.css" />
 <link rel="stylesheet" href="/css/inner.css" />
+<style>
+.jr-faq{margin-top:2.2rem;padding-top:1.5rem;border-top:1px solid var(--line,rgba(0,0,0,.12))}
+.jr-faq h2{margin-top:0}
+.jr-faq h3{margin-top:1.4rem}
+.jr-src{font-size:.92em;opacity:.88}
+.jr-tbl{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.95em}
+.jr-tbl th,.jr-tbl td{text-align:left;padding:.6rem .7rem;border-bottom:1px solid var(--line,rgba(0,0,0,.12));vertical-align:top}
+.jr-tbl th{font-weight:600}
+@media (max-width:640px){
+  .jr-tbl thead{display:none}
+  .jr-tbl,.jr-tbl tbody,.jr-tbl tr,.jr-tbl td{display:block;width:100%}
+  .jr-tbl tr{margin-bottom:.85rem;padding:.75rem .85rem;border:1px solid var(--line,rgba(0,0,0,.14));border-radius:10px}
+  .jr-tbl td{padding:.25rem 0;border:0}
+  .jr-tbl td::before{content:attr(data-label) ": ";font-weight:600}
+}
+</style>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -311,6 +375,32 @@
       <p>+18. Si hay peligro inmediato para ti o para otra persona, usa el número de emergencias de tu país. Esta página no lo sustituye.</p>
       <p>Planeta Ruleta no opera un casino y no es un centro de tratamiento.</p>
     </aside>
+
+  
+    <section class="jr-faq" id="preguntas">
+      <h2>Preguntas frecuentes</h2>
+      <h3>¿Puedo autoexcluirme de todos los casinos en línea a la vez?</h3>
+      <p>No con un solo pedido. En los casinos cripto tienes que pedirlo en cada sitio. Para cubrir los demás, puedes instalar un bloqueador como BetBlocker: es gratis, funciona en celular y computadora, y dice bloquear más de 85.700 sitios de apuestas. Una vez que empieza el bloqueo, no se puede cancelar antes de tiempo. Consultado el 31 de diciembre de 2026.</p>
+      <p class="jr-src">Fuente: <a href="https://betblocker.org/es/" target="_blank" rel="noopener">BetBlocker</a>.</p>
+      <h3>¿Cómo me autoexcluyo en cada casino?</h3>
+      <table class="jr-tbl">
+<thead><tr><th>Casino</th><th>Plazos que publica</th><th>Cómo se pide</th></tr></thead>
+<tbody>
+<tr><td data-label="Casino">Stake</td><td data-label="Plazos que publica">Sin fecha de fin, mínimo 6 meses</td><td data-label="Cómo se pide">Stake Smart, "Self Exclusion"</td></tr>
+<tr><td data-label="Casino">Rainbet</td><td data-label="Plazos que publica">Por un período o permanente. No se puede revertir</td><td data-label="Cómo se pide">"Responsible Gambling", al pie del sitio</td></tr>
+<tr><td data-label="Casino">Shuffle</td><td data-label="Plazos que publica">1 día, 1 semana, 1 mes, 6 meses o sin fecha de fin</td><td data-label="Cómo se pide">Panel "Shuffle Wise". Tras las primeras 24 horas, hay que confirmar por correo</td></tr>
+<tr><td data-label="Casino">Cloudbet</td><td data-label="Plazos que publica">1, 3 o 5 años, o de por vida</td><td data-label="Cómo se pide">Configuración de la cuenta</td></tr>
+<tr><td data-label="Casino">Roobet</td><td data-label="Plazos que publica">Pausa de 24 horas, o el plazo que elijas</td><td data-label="Cómo se pide">Configuración, "Responsible Gaming"</td></tr>
+<tr><td data-label="Casino">Duelbits</td><td data-label="Plazos que publica">1 semana, 1 mes, 6 meses o permanente</td><td data-label="Cómo se pide">Soporte. Empieza con 24 horas de pausa</td></tr>
+<tr><td data-label="Casino">Goated</td><td data-label="Plazos que publica">24 horas desde el sitio. Más tiempo, con soporte</td><td data-label="Cómo se pide">Configuración o chat en vivo</td></tr>
+</tbody>
+</table>
+      <p>Si el motivo es que perdiste el control, dilo con esas palabras. Pedir solo "cerrar la cuenta" puede permitir que la reabras: en Stake, una cuenta cerrada se puede volver a abrir después de 24 horas. Ayuda y términos consultados entre el 16 y el 31 de diciembre de 2026.</p>
+      <p class="jr-src">Fuentes: <a href="https://help.stake.com/en/articles/4793477-self-exclusion-and-account-closure" target="_blank" rel="noopener">Stake</a>, <a href="https://help.stake.com/en/articles/10763642-closing-your-account" target="_blank" rel="noopener">Stake, cierre</a>, <a href="https://rainbet.com/terms" target="_blank" rel="noopener">Rainbet §6.9 a §6.12</a>, <a href="https://shuffle.com/info/responsible-gambling" target="_blank" rel="noopener">Shuffle</a>, <a href="https://www.cloudbet.com/en/support/articles/308438-about-cloudbet-s-self-exclusion" target="_blank" rel="noopener">Cloudbet</a>, <a href="https://help.roobet.com/en/articles/4901192-time-out-self-exclusion-and-account-deletion" target="_blank" rel="noopener">Roobet</a>, <a href="https://help.duelbits.com/en/articles/4789889-duelbits-self-exclusion-policy-a-comprehensive-guide" target="_blank" rel="noopener">Duelbits</a>, <a href="https://www.goated.com/help/article/9378846-responsible-gaming-self-exclusion-account-closure" target="_blank" rel="noopener">Goated</a>.</p>
+      <h3>¿Pierdo mi saldo si me autoexcluyo?</h3>
+      <p>Cambia según el casino. Cloudbet te deja entrar solo para retirar. Shuffle pide que escribas a soporte para sacar lo que queda. En Duelbits tienes que pedirlo durante las primeras 24 horas. Goated aconseja retirar antes de cerrar la cuenta. En la ayuda de Stake y Roobet y en la página de juego responsable de Rainbet no encontramos qué pasa con el saldo: pregúntalo por escrito. Si quedarte para retirar te hace seguir jugando, bloquea primero y reclama el saldo después.</p>
+      <p class="jr-src">Fuentes: las de la tabla anterior y <a href="https://www.cloudbet.com/en/support/articles/103143-can-i-access-my-account-during-the-self-exclusion-period" target="_blank" rel="noopener">Cloudbet, acceso durante la autoexclusión</a>.</p>
+    </section>
 
   </main>
   <!-- pr-chrome:footer -->
