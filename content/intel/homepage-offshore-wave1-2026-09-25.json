@@ -251,7 +251,8 @@
       "tipo": "lobby",
       "fecha": "2026-12-19",
       "status": "ready",
-      "ends_at": "2027-01-01T04:59:00Z"
+      "ends_at": "2027-01-01T04:59:00Z",
+      "expired": true
     },
     {
       "id": "lobby-shuffle-sleigh-race-2026-12-18",

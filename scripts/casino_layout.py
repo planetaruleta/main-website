@@ -422,12 +422,7 @@ LAYOUTS["rainbet"] = {
         "Las dos páginas siguen publicadas. Leídas el 23 de diciembre de 2026.",
     ],
     "steps_note": "",
-    "promo": {
-        "k": "Promo abierta",
-        "title": "Christmas Cash Bonanza",
-        "body": "Torneo de 100.000 USD para 100 ganadores. Termina el 31 de diciembre. 22:59 de México, 23:59 de Colombia y Perú. En Argentina, 01:59 del 1 de enero. Inscríbete dentro del juego. Premios en efectivo.",
-        "href": "/actualidad/#lobby-rainbet-christmas-cash-bonanza-2026-12-19",
-    },
+    "promo": None,
     "faqs": [
         (
             "¿Rainbet tiene un solo camino de bienvenida o dos?",
