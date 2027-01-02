@@ -2,6 +2,13 @@
   "note": "The 3–4 most recent things actually shipped, newest first. Aviv's rule (22 Nov 2026): the homepage must not go more than 4 days without a visible update. After editing this file, run: python3 scripts/render_novedades.py && python3 scripts/render_novedades.py --check",
   "items": [
     {
+      "date": "2027-01-01",
+      "title": "New Year New Spins de Roobet: no son giros gratis, es una devolución parcial de pérdidas",
+      "href": "https://t.me/planetaruleta/64",
+      "line": "Telegram, post n.º 64: la devolución semanal se paga como apuesta gratis para deportes y requiere inscribirse antes de jugar.",
+      "source": "Public Telegram preview https://t.me/s/planetaruleta fetched 2 Jan 2027 IL (Asia/Jerusalem): data-post planetaruleta/64, time datetime=2027-01-01T05:22:17+00:00 = 1 Jan 2027 07:22 IL. Public link https://t.me/planetaruleta/64 (HTTP 200 on 2 Jan 2027). Captures: /workspace/homepage-novedades-2027-01-02/. First line of the post, quoted exactly (R-AK(2)). The link opens the Telegram post itself (R-AK(1)); the line says so in visible text. Date is the post datetime converted to IL (R-AK(3)). Line restates the published post, with no new claims. Fallback from already-shipped content under Aviv's 22 Nov 2026 rule; today's daily report has no site addition. Existing three rows retained; 4-item cap."
+    },
+    {
       "date": "2026-12-30",
       "title": "Códigos flash del 29 de diciembre: valor esperado negativo",
       "href": "/actualidad/#lobby-codigos-flash-ev-2026-12-30",
